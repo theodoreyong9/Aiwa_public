@@ -12,6 +12,10 @@
 html,body{margin:0;height:100%;background:var(--ground);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
 body{display:flex;flex-direction:column;min-height:100dvh;padding:env(safe-area-inset-top) 16px env(safe-area-inset-bottom);background:radial-gradient(120% 70% at 50% 0%,#150c26 0%,var(--ground) 60%)}
 .mono{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none;background:conic-gradient(from 0deg at 50% 36%,transparent 0 6%,rgba(139,80,216,.34) 8% 10%,transparent 12% 24%,rgba(244,123,203,.28) 27% 29%,transparent 31% 46%,rgba(85,217,237,.24) 49% 51%,transparent 53% 68%,rgba(139,80,216,.30) 71% 73%,transparent 76% 88%,rgba(244,123,203,.12) 90% 91%,transparent 93%);filter:blur(5px);animation:aurarays 160s linear infinite}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60% 40% at 22% 24%,rgba(139,80,216,.30),transparent 70%),radial-gradient(55% 38% at 80% 30%,rgba(244,123,203,.22),transparent 70%),radial-gradient(70% 40% at 50% 86%,rgba(85,217,237,.18),transparent 70%)}
+@keyframes aurarays{to{transform:rotate(360deg)}}
+#look{background:rgba(255,255,255,.06);color:var(--text);border:1px solid var(--line);border-radius:50%;width:34px;height:34px;padding:0;font:inherit;font-size:16px;line-height:1;cursor:pointer}
 header{display:flex;justify-content:center;align-items:center;gap:12px;padding:14px 0 0}
 #lang{background:rgba(255,255,255,.06);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:6px 10px;font:inherit;font-size:12px}
 header #who{font-size:13px;letter-spacing:.22em}
@@ -56,7 +60,7 @@ footer a{color:var(--text)}
 </style>
 </head>
 <body>
-<header><span class="mono" id="who"></span><select id="lang" aria-label="Language" translate="no"></select></header>
+<header><span class="mono" id="who"></span><select id="lang" aria-label="Language" translate="no"></select><button type="button" id="look" aria-label="Orb or face" translate="no">&#9786;</button></header>
 <main>
   <div class="orb" id="orb" aria-hidden="true">
     <div class="halo"></div>
@@ -142,7 +146,7 @@ function applyLang(){
   $('cam').textContent=tr('cam'); $('scr').textContent=tr('scr'); $('clip').textContent=tr('clip'); $('snap').textContent=tr('snap'); $('stopcap').textContent=tr('stop'); $('capnote').textContent=tr('capnote');
   $('mic').setAttribute('aria-label',tr('mic')); $('mic').title=tr('mic'); $('more').setAttribute('aria-label',tr('more')); $('more').title=tr('more');
   $('foot').innerHTML=esc(tr('foot'))+' <a href="https://theodoreyong9.github.io/Aiwa_public/">'+esc(tr('aiwa'))+'</a>'+CREDIT;
-  renderGate(); if(remaining!==null) clock();
+  renderGate(); if(remaining!==null) clock(); applyLook();
 }
 (function(){
   var sel=$('lang'); for(var c in NAMES){ var o=document.createElement('option'); o.value=c; o.textContent=NAMES[c]; sel.appendChild(o); } sel.value=L;
@@ -208,7 +212,10 @@ function extras(r){
     box.appendChild(b);
   }
 }
-function setOrb(c){ $('orb').className='orb'+(head?' head':'')+(c?' '+c:''); }
+var look='head'; try{ look=localStorage.getItem('aiwa-portage-look')||'head'; }catch(e){}
+function setOrb(c){ $('orb').className='orb'+(head&&look!=='orb'?' head':'')+(c?' '+c:''); }
+function applyLook(){ $('look').textContent=(look==='orb')?'\u263A':'\u25C9'; if(!head) return; var h=(look!=='orb'); $('head').hidden=!h; $('orbsvg').style.display=h?'none':''; setOrb(''); }
+$('look').addEventListener('click',function(){ look=(look==='orb')?'head':'orb'; try{ localStorage.setItem('aiwa-portage-look',look); }catch(e){} applyLook(); });
 function setState(t){ set('state',t); setOrb(t==='thinking'?'think':''); if(head) head.state({thinks:t==='thinking'?1:0}); }
 function show(text){ set('say',text); speak(text); }
 function speak(text){
@@ -235,7 +242,7 @@ function ask(t,m,extra){
 /* the session: a pair of keys of this tab, the relay, and the first message */
 async function start(){
   $('gate').hidden=true; $('talk').hidden=false; set('say',''); setState('thinking');
-  if(window.AiwaHead&&!head){ try{ head=await AiwaHead.start($('head')); $('head').hidden=false; $('orbsvg').style.display='none'; setOrb(''); }catch(e){ head=null; } }
+  if(window.AiwaHead&&!head){ try{ head=await AiwaHead.start($('head')); applyLook(); }catch(e){ head=null; } }
   pair=await crypto.subtle.generateKey({name:'RSA-OAEP',modulusLength:2048,publicExponent:new Uint8Array([1,0,1]),hash:'SHA-256'},true,['decrypt','encrypt']);
   pubB64=b64(await crypto.subtle.exportKey('spki',pair.publicKey)); nonce=rand(16);
   es=new EventSource('https://ntfy.sh/'+door.topic+'/sse');
