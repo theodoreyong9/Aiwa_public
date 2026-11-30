@@ -1,0 +1,2454 @@
+{
+  "url": "https://obake.xsrv.jp/arcana/en.html",
+  "at": "2026-11-30T15:35:36.351Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 42126,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1830,
+      "typography": {
+        "families": [
+          [
+            "IBM Plex Mono",
+            92
+          ],
+          [
+            "Inter Tight",
+            70
+          ],
+          [
+            "Noto Sans JP",
+            45
+          ],
+          [
+            "Instrument Serif",
+            34
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            228
+          ],
+          [
+            "500",
+            13
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            89
+          ]
+        ],
+        "sizeMin": 9,
+        "sizeMedian": 12,
+        "sizeMax": 106.56,
+        "sizeMaxVw": 7.4,
+        "scaleRatio": 8.9,
+        "letterSpacingMean": 0.033,
+        "loadedFonts": [
+          {
+            "family": "IBM Plex Mono",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Instrument Serif",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Instrument Serif",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Inter Tight",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Inter Tight",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Noto Sans JP",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 241
+      },
+      "color": {
+        "background": "rgb(12, 7, 19)",
+        "backgroundLuminance": 0.002771375902756706,
+        "backgrounds": [
+          [
+            "rgb(12, 7, 19)",
+            9964
+          ],
+          [
+            "rgb(26, 15, 40)",
+            734
+          ],
+          [
+            "rgb(169, 107, 255)",
+            4
+          ],
+          [
+            "rgb(239, 230, 255)",
+            1
+          ],
+          [
+            "rgb(255, 246, 223)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(239, 230, 255)",
+            626
+          ],
+          [
+            "rgb(165, 151, 189)",
+            260
+          ],
+          [
+            "rgb(255, 255, 255)",
+            160
+          ],
+          [
+            "rgb(58, 23, 103)",
+            25
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            10
+          ]
+        ],
+        "meanSaturation": 0.41,
+        "rootVars": {
+          "--bg": "#0c0713",
+          "--bg-2": "#1a0f28",
+          "--ink": "#efe6ff",
+          "--ink-soft": "#a597bd",
+          "--line": "#efe6ff24",
+          "--accent": "#a96bff",
+          "--accent-2": "#d7a8ff",
+          "--sky": "#1d1030",
+          "--on-sky": "#fff",
+          "--serif": "'Instrument Serif',Georgia,'Times New Roman',serif",
+          "--sans": "'Inter Tight','Noto Sans JP',system-ui,sans-serif",
+          "--mono": "'IBM Plex Mono','Noto Sans JP',ui-monospace,monospace",
+          "--jp": "'Noto Sans JP',system-ui,sans-serif",
+          "--gutter": "max(16px,3.2vw)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 10,
+        "sticky": 2,
+        "fixed": 9,
+        "grid": 100,
+        "flex": 27,
+        "absolute": 129,
+        "asymmetricGrids": 59,
+        "splitScreen": false,
+        "scrollHeight": 24951,
+        "pages": 27.7,
+        "spacing": [
+          [
+            12,
+            65
+          ],
+          [
+            6,
+            64
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            7,
+            18
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            22,
+            9
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 13,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 13,
+        "animationDurations": [
+          1600,
+          48000,
+          2600,
+          1200,
+          3400,
+          1700,
+          1600,
+          1600,
+          1600,
+          1600,
+          1600,
+          24000,
+          4000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            450,
+            200
+          ],
+          [
+            500,
+            87
+          ],
+          [
+            400,
+            55
+          ],
+          [
+            1200,
+            16
+          ],
+          [
+            300,
+            15
+          ]
+        ],
+        "keyframes": [
+          "float",
+          "nudge",
+          "twinkle",
+          "cardIn",
+          "orbSpin",
+          "ritualIn",
+          "fBlink",
+          "fGlint",
+          "fShine",
+          "fNudge",
+          "fBob",
+          "aGlint",
+          "aSpark",
+          "aHop",
+          "aSlide",
+          "aShine",
+          "aKen",
+          "aBar",
+          "aRow",
+          "aDots"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 115,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 104,
+            "h": 121,
+            "area": 0.09
+          },
+          {
+            "w": 66,
+            "h": 80,
+            "area": 0.04
+          },
+          {
+            "w": 104,
+            "h": 121,
+            "area": 0.09
+          },
+          {
+            "w": 66,
+            "h": 80,
+            "area": 0.04
+          },
+          {
+            "w": 104,
+            "h": 130,
+            "area": 0.09
+          },
+          {
+            "w": 1265,
+            "h": 791,
+            "area": 1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://obake.xsrv.jp/arcana/assets/bg/grid.mp4?v=flow43"
+          }
+        ],
+        "svg": 2,
+        "images": 44,
+        "iframes": 0,
+        "customCursor": true
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 3,
+          "2d": 124
+        },
+        "raf": 351,
+        "io": 22,
+        "ro": 5,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": true,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "ARCANA Tarot Worlds",
+      "lang": "en",
+      "description": "Love it? Grab it. Eight tarot decks you can choose by the artwork, from Harmony to Hedgehog and Shadowscapes. Full 78-card decks on Rakuten."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1832,
+      "canvases": 4,
+      "animations": 25,
+      "hidden": 185
+    },
+    "scrollReveal": 70,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 10869692,
+        "layoutCount": 363,
+        "recalcStyleCount": 1026,
+        "scriptDuration": 6.749536,
+        "taskDuration": 33.903604,
+        "nodes": 3885
+      },
+      "timing": {
+        "domContentLoaded": 2480,
+        "load": 3584,
+        "first-paint": 1096,
+        "first-contentful-paint": 1096
+      }
+    },
+    "network": [
+      {
+        "url": "https://obake.xsrv.jp/arcana/en.html",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 5422
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500&family=Noto+Sans+JP:wght@400&display=swap",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 795
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/style.css?v=flow43",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 19389
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/loader/table.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50547
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/loader.js?v=flow43",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2790
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/loader/deck-1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 14416
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/loader/deck-2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 17633
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/loader/deck-3.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20543
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/loader/deck-4.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18117
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/loader/deck-5.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16312
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/loader/deck-6.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 21973
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/loader/deck-7.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18569
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/loader/deck-8.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 22565
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/products.js?v=flow43",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2283
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/vendor/gsap.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 29838
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/ui.js?v=flow43",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 23060
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/experience.js?v=flow43",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16694
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/instrumentserif/v5/jizBRFtNs2ka5fXjeivQ4LroWlx-2zI.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 33622
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/instrumentserif/v5/jizHRFtNs2ka5fXjeivQ4LroWlx-6zATiw.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 34334
+      },
+      {
+        "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDziIbV8xeT0PNSMG8swDBV2DFinzZ6dfSpjcxlEWKMRpsCsFJIYjuaX7SgXGzIpWvqzdJW3JF05l0zzwxJ3YlReSi9Ax9Bz1oqF5QQdmURh8wzwf8APpRUKEu5Ta2P/9k=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 54329
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/landscape.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 225129
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFBEj75s.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 3310920
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/intertight/v9/NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjDw-qXA.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 152681
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 55443
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/intertight/v9/NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjPQ-qXA.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 157690
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/motion-config.js?v=flow43",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 542
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/fluid.js?v=flow43",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3150
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/warp.js?v=flow43",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2897
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/flame.js?v=flow43",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3581
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/arcana-art.js?v=flow43",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 9868
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/vendor/three.module.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 81958
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/vendor/Reflector.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3320
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/vendor/lenis.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 8092
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/gpu-particles.js?v=flow43",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5795
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/scenery.js?v=flow43",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 10076
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/post.js?v=flow43",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2773
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/parlor.js?v=flow43",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 23526
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/vendor/three.core.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 103354
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/arcana-deck-1-page.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 151542
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/scene-shuffle.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 107789
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/arcana-deck-7-page.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 188449
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/arcana-deck-4-page.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 172074
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/scene-reading.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 113573
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/arcana-deck-8-page.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 190739
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/scene-shelf.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 139003
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/arcana-deck-1-list.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 149066
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/arcana-deck-2-list.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 162437
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/arcana-deck-3-list.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 178591
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/arcana-deck-4-list.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 169797
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/arcana-deck-5-list.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 160401
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/arcana-deck-6-list.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 194117
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/arcana-deck-7-list.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 178258
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/arcana-deck-8-list.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 198443
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/bg/grid-poster.jpg?v=flow43",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 74182
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/bg/grid.mp4?v=flow43",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/suit-major.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 179240
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/suit-wands.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 180875
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/suit-cups.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 165793
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/suit-swords.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 152003
+      },
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/gen/suit-pentacles.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 179712
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "vgDrift",
+        "duration": 48000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fBob",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -5400,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldFlicker",
+        "duration": 3200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -4500,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -1800,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fBlink",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -3600,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -6300,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fBob",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fNudge",
+        "duration": 1700,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fBob",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fBob",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldDust",
+        "duration": 22000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -900,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fBob",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldPush",
+        "duration": 16000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nudge",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldDust",
+        "duration": 34000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fShine",
+        "duration": 3400,
+        "delay": 1200,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "orbSpin",
+        "duration": 24000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "orbSpin",
+        "duration": 4000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -2700,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 540,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 540,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "text-shadow",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "-webkit-text-stroke-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "text-shadow",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "-webkit-text-stroke-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "text-shadow",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "-webkit-text-stroke-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "text-shadow",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "-webkit-text-stroke-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "text-shadow",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "-webkit-text-stroke-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "text-shadow",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "-webkit-text-stroke-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "text-shadow",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000A4180000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A02000A4180000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x3ff400123a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x3ff400123a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0904A1BA4180000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x3ff400123a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x3ff400123a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://obake.xsrv.jp/arcana/assets/bg/grid.mp4?v=flow43",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 18914,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1793,
+      "typography": {
+        "families": [
+          [
+            "IBM Plex Mono",
+            92
+          ],
+          [
+            "Inter Tight",
+            69
+          ],
+          [
+            "Noto Sans JP",
+            45
+          ],
+          [
+            "Instrument Serif",
+            33
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            228
+          ],
+          [
+            "500",
+            11
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            88
+          ]
+        ],
+        "sizeMin": 0,
+        "sizeMedian": 12,
+        "sizeMax": 58.5,
+        "sizeMaxVw": 15,
+        "scaleRatio": 4.9,
+        "letterSpacingMean": 0.033,
+        "loadedFonts": [
+          {
+            "family": "IBM Plex Mono",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Instrument Serif",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Instrument Serif",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Inter Tight",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Inter Tight",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Noto Sans JP",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 239
+      },
+      "color": {
+        "background": "rgb(12, 7, 19)",
+        "backgroundLuminance": 0.002771375902756706,
+        "backgrounds": [
+          [
+            "rgb(12, 7, 19)",
+            2880
+          ],
+          [
+            "rgb(26, 15, 40)",
+            1027
+          ],
+          [
+            "rgb(169, 107, 255)",
+            4
+          ],
+          [
+            "rgb(239, 230, 255)",
+            1
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(239, 230, 255)",
+            419
+          ],
+          [
+            "rgb(165, 151, 189)",
+            236
+          ],
+          [
+            "rgba(239, 230, 255, 0.16)",
+            159
+          ],
+          [
+            "rgb(255, 255, 255)",
+            130
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            22
+          ]
+        ],
+        "meanSaturation": 0.48,
+        "rootVars": {
+          "--bg": "#0c0713",
+          "--bg-2": "#1a0f28",
+          "--ink": "#efe6ff",
+          "--ink-soft": "#a597bd",
+          "--line": "#efe6ff24",
+          "--accent": "#a96bff",
+          "--accent-2": "#d7a8ff",
+          "--sky": "#1d1030",
+          "--on-sky": "#fff",
+          "--serif": "'Instrument Serif',Georgia,'Times New Roman',serif",
+          "--sans": "'Inter Tight','Noto Sans JP',system-ui,sans-serif",
+          "--mono": "'IBM Plex Mono','Noto Sans JP',ui-monospace,monospace",
+          "--jp": "'Noto Sans JP',system-ui,sans-serif",
+          "--gutter": "max(16px,3.2vw)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 8,
+        "sticky": 2,
+        "fixed": 6,
+        "grid": 99,
+        "flex": 27,
+        "absolute": 113,
+        "asymmetricGrids": 54,
+        "splitScreen": false,
+        "scrollHeight": 25627,
+        "pages": 30.4,
+        "spacing": [
+          [
+            12,
+            69
+          ],
+          [
+            6,
+            64
+          ],
+          [
+            14,
+            32
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            5,
+            17
+          ],
+          [
+            7,
+            17
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            22,
+            11
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 12,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 12,
+        "animationDurations": [
+          1600,
+          48000,
+          1200,
+          3400,
+          1700,
+          1600,
+          1600,
+          1600,
+          1600,
+          1600,
+          24000,
+          4000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            450,
+            200
+          ],
+          [
+            500,
+            87
+          ],
+          [
+            400,
+            55
+          ],
+          [
+            1200,
+            16
+          ],
+          [
+            300,
+            15
+          ]
+        ],
+        "keyframes": [
+          "float",
+          "nudge",
+          "twinkle",
+          "cardIn",
+          "orbSpin",
+          "ritualIn",
+          "fBlink",
+          "fGlint",
+          "fShine",
+          "fNudge",
+          "fBob",
+          "aGlint",
+          "aSpark",
+          "aHop",
+          "aSlide",
+          "aShine",
+          "aKen",
+          "aBar",
+          "aRow",
+          "aDots"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 111,
+      "media": {
+        "canvases": [
+          {
+            "w": 487,
+            "h": 1055,
+            "area": 1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://obake.xsrv.jp/arcana/assets/bg/grid.mp4?v=flow43"
+          }
+        ],
+        "svg": 2,
+        "images": 36,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 119,
+          "webgl2": 1
+        },
+        "raf": 298,
+        "io": 21,
+        "ro": 5,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": true,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "ARCANA Tarot Worlds",
+      "lang": "en",
+      "description": "Love it? Grab it. Eight tarot decks you can choose by the artwork, from Harmony to Hedgehog and Shadowscapes. Full 78-card decks on Rakuten."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1825,
+      "canvases": 3,
+      "animations": 24,
+      "hidden": 138
+    },
+    "scrollReveal": 27,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 14916260,
+        "layoutCount": 82,
+        "recalcStyleCount": 332,
+        "scriptDuration": 4.933275,
+        "taskDuration": 15.739701,
+        "nodes": 3711
+      },
+      "timing": {
+        "domContentLoaded": 2128,
+        "load": 2610,
+        "first-paint": 1052,
+        "first-contentful-paint": 1052
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "vgDrift",
+        "duration": 48000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fBob",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -5400,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldFlicker",
+        "duration": 3200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "orbSpin",
+        "duration": 24000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fShine",
+        "duration": 3400,
+        "delay": 1200,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -4500,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -1800,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -3600,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -6300,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fBob",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fNudge",
+        "duration": 1700,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fBob",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fBob",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldDust",
+        "duration": 22000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -900,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fBob",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldPush",
+        "duration": 16000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nudge",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fBlink",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldDust",
+        "duration": 34000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "orbSpin",
+        "duration": 4000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ldShuffle",
+        "duration": 7200,
+        "delay": -2700,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1200,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1200,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1200,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1200,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 1200,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 900,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "rotate",
+        "duration": 1400,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1400,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1200,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 1200,
+        "delay": 225,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 900,
+        "delay": 225,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "rotate",
+        "duration": 1400,
+        "delay": 225,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1400,
+        "delay": 225,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1200,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 135,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1200,
+        "delay": 135,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 1200,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 900,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "rotate",
+        "duration": 1400,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1400,
+        "delay": 45,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000A4180000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

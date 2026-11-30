@@ -1,0 +1,2047 @@
+{
+  "url": "https://snapa.sites.uprock.pro/",
+  "at": "2026-11-30T15:38:23.552Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 11470,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 511,
+      "typography": {
+        "families": [
+          [
+            "General Sans",
+            98
+          ],
+          [
+            "Kobzarks",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            98
+          ],
+          [
+            "400",
+            2
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 10.497,
+        "sizeMedian": 14.9957,
+        "sizeMax": 142.459,
+        "sizeMaxVw": 9.9,
+        "scaleRatio": 9.5,
+        "letterSpacingMean": -0.039,
+        "loadedFonts": [
+          {
+            "family": "General Sans",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Kobzarks",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 100
+      },
+      "color": {
+        "background": "rgb(1, 13, 24)",
+        "backgroundLuminance": 0.0036024864866313817,
+        "backgrounds": [
+          [
+            "rgb(250, 243, 239)",
+            12312
+          ],
+          [
+            "rgb(251, 252, 253)",
+            7776
+          ],
+          [
+            "rgb(255, 255, 255)",
+            3
+          ],
+          [
+            "rgb(214, 151, 22)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(222, 41, 0)",
+            142
+          ],
+          [
+            "rgb(255, 253, 255)",
+            98
+          ],
+          [
+            "rgb(0, 0, 0)",
+            26
+          ],
+          [
+            "rgba(222, 41, 0, 0.4)",
+            21
+          ],
+          [
+            "rgba(255, 253, 255, 0.8)",
+            13
+          ]
+        ],
+        "meanSaturation": 0.24,
+        "rootVars": {
+          "--text-dark": "#010d18",
+          "--link-color--link-primary<deleted|variable-ad940cb5-1815-151e-2cbc-4f27dec2b1e5>": "var(--base-color-brand--blue\\<deleted\\|variable-de000a4d-0fee-1f9e-af85-624658122d10\\>)",
+          "--border-color--border-primary<deleted|variable-d4c54ba4-ee41-67ce-58a5-5216ca039f83>": "var(--base-color-neutral--neutral-lightest\\<deleted\\|variable-eede0174-1898-a99e-0c79-395339ec1911\\>)",
+          "--text-color--text-secondary<deleted|variable-0a60224d-1a94-b160-ae24-af3c6d95a994>": "var(--base-color-neutral--neutral-darker\\<deleted\\|variable-dda6ad91-259a-0202-f70f-965feb273058\\>)",
+          "--background-color--background-primary<deleted|variable-9f6b6bb4-0795-c8ab-f302-bbebab6f2554>": "var(--base-color-neutral--black\\<deleted\\|variable-419fddc9-288d-5141-33c5-0873c4ce2f53\\>)",
+          "--text-color--text-alternate<deleted|variable-2688eaeb-df93-32fe-efb9-d54fbd7bd424>": "var(--base-color-neutral--white\\<deleted\\|variable-248be024-93cf-6ec4-8eec-0e9f047a83ae\\>)",
+          "--background-color--background-secondary<deleted|variable-2dd539ce-5be2-4493-8245-a883e87dab6d>": "var(--base-color-brand--blue\\<deleted\\|variable-de000a4d-0fee-1f9e-af85-624658122d10\\>)",
+          "--background-color--background-tertiary<deleted|variable-6632d948-2d2d-2556-731d-05a71c92f234>": "var(--base-color-brand--pink\\<deleted\\|variable-c4661572-8a15-7367-e98c-cc1a0987f6d1\\>)",
+          "--background-color--background-error<deleted|variable-89aecd3e-2fe8-312c-65a2-e3e7c57d326c>": "var(--base-color-system--error-red\\<deleted\\|variable-ad7a5e8d-bd95-fba4-5110-cbccfa2520c4\\>)",
+          "--text-color--text-error<deleted|variable-4a51c5d2-820c-a0d9-b49e-0e5d273c964f>": "var(--base-color-system--error-red-dark\\<deleted\\|variable-f7a8b234-8033-a5d6-4d85-0326277c2bf8\\>)",
+          "--bg-button": "white",
+          "--border-color--border-alternate<deleted|variable-551aa6d2-4bf8-6036-137a-78e1c71841a4>": "var(--base-color-neutral--neutral-darker\\<deleted\\|variable-dda6ad91-259a-0202-f70f-965feb273058\\>)",
+          "--text-color--text-primary<deleted|variable-7cd2a57e-6f21-74f7-6ce6-096306cecf3e>": "var(--base-color-neutral--black\\<deleted\\|variable-419fddc9-288d-5141-33c5-0873c4ce2f53\\>)",
+          "--background-color--background-warning<deleted|variable-0aa1a7ce-e851-b6b5-66db-1a1a96e8e04b>": "var(--base-color-system--warning-yellow\\<deleted\\|variable-b0ee00e7-091a-a3f5-1619-b09d07f4475a\\>)",
+          "--text-color--text-warning<deleted|variable-825aa1d8-b093-0b89-37c5-87d980df10f5>": "var(--base-color-system--warning-yellow-dark\\<deleted\\|variable-296491a7-483e-1229-36b5-e13808cc9004\\>)",
+          "--text-primary": "#fffdff",
+          "--text-secondary": "#fffdffcc",
+          "--text-tetriary": "#ffffff80",
+          "--bg": "#faf3ef",
+          "--accent": "#de2900",
+          "--accent-40": "#de290066",
+          "--yellow": "#d69716",
+          "--white": "white",
+          "--accent-50": "#de290080",
+          "--accent-20": "#de290033",
+          "--base-color-brand--blue<deleted|variable-de000a4d-0fee-1f9e-af85-624658122d10>": "#2d62ff",
+          "--base-color-neutral--neutral-lightest<deleted|variable-eede0174-1898-a99e-0c79-395339ec1911>": "#eee",
+          "--base-color-neutral--neutral-darker<deleted|variable-dda6ad91-259a-0202-f70f-965feb273058>": "#222",
+          "--base-color-neutral--black<deleted|variable-419fddc9-288d-5141-33c5-0873c4ce2f53>": "#000",
+          "--base-color-neutral--white<deleted|variable-248be024-93cf-6ec4-8eec-0e9f047a83ae>": "#fff",
+          "--base-color-brand--pink<deleted|variable-c4661572-8a15-7367-e98c-cc1a0987f6d1>": "#dd23bb",
+          "--base-color-system--error-red<deleted|variable-ad7a5e8d-bd95-fba4-5110-cbccfa2520c4>": "#f8e4e4",
+          "--base-color-system--error-red-dark<deleted|variable-f7a8b234-8033-a5d6-4d85-0326277c2bf8>": "#3b0b0b",
+          "--base-color-system--warning-yellow<deleted|variable-b0ee00e7-091a-a3f5-1619-b09d07f4475a>": "#fcf8d8",
+          "--base-color-system--warning-yellow-dark<deleted|variable-296491a7-483e-1229-36b5-e13808cc9004>": "#5e5515"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 9,
+        "fixed": 4,
+        "grid": 12,
+        "flex": 98,
+        "absolute": 57,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 21825,
+        "pages": 24.3,
+        "spacing": [
+          [
+            22,
+            25
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            45,
+            8
+          ],
+          [
+            30,
+            8
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            4,
+            6
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            300,
+            24
+          ],
+          [
+            1000,
+            12
+          ],
+          [
+            800,
+            12
+          ],
+          [
+            1200,
+            4
+          ],
+          [
+            400,
+            4
+          ]
+        ],
+        "keyframes": [
+          "spin"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 46,
+      "media": {
+        "canvases": [],
+        "videos": [],
+        "svg": 5,
+        "images": 19,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {},
+        "raf": 1428,
+        "io": 5,
+        "ro": 30,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": true,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": true,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Snapa — A New Standard for Instant Photography",
+      "lang": "en-US",
+      "description": "Snapa is a new-generation instant camera with a 4-lens optical system, sonar autofocus, and large-format prints — full control from your phone."
+    },
+    "featuresBeforeScroll": {
+      "elements": 511,
+      "canvases": 0,
+      "animations": 0,
+      "hidden": 43
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 1,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 3561012,
+        "layoutCount": 568,
+        "recalcStyleCount": 1630,
+        "scriptDuration": 0.200934,
+        "taskDuration": 0.758031,
+        "nodes": 1518
+      },
+      "timing": {
+        "domContentLoaded": 1308,
+        "load": 2619,
+        "first-paint": 1276,
+        "first-contentful-paint": 1276
+      }
+    },
+    "network": [
+      {
+        "url": "https://snapa.sites.uprock.pro/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 27221
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/css/snapa.shared.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 20138
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/js/snapa.94b339a6.9f940ea5bc7b917a.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4926
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 26372
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3393
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16436
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a69b30fcc24456128ed15b7_-D-hero.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 134230
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70cfe774d52990f5682487_mask-scroll-1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 229698
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70cfe7fa41638c9fa25f9d_mask-scroll-2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 175619
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70cfe7f2ad69dfe113d22b_mask-scroll-3.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 210503
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70eb0dcb299a5494cf3b4e_choose-01.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 142520
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70eb0d701b0ed33a41e215_choose-02.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 356159
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70eb0d3a04a595027e550c_choose-03.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 301747
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70eb0d510b60efd201813a_choose-04.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 152943
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a71e402ed619f880e26acef_paper.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 49405
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a733fc8c70466a25c09aa88_-D-Footer.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 149996
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/fonts/6a69b0d9af469793ef48cce9_GeneralSans-Medium.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 25013
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/fonts/6a71bfaff82ac928126507d7_kobzarks.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 90872
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a7449772d47aa78245ed471_logo-dark.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1908
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a744321584b9c46e54d5d1c_order-p-1600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 57646
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a746685fc28e421fdebf4e2_snapa-Pearl.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 4176
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a746685a9b02f5de82c4fdf_snapa-MatteBlack.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 3492
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a7466858745e8c281e79f3e_snapa-SoftBeige.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 4210
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a746684fd21e46b8c889052_Extra-Paper-Pack.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 4918
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a746685df467e11b4ef40d8_Camera-Strap.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 7500
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a746685dc18d86eaa4682a9_Protective-Case.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 6646
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a6b293eaba34143f681f67b_feuture-scroll_01-p-1080.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 50860
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a6b293efa34ad2ecf59fc2d_feuture-scroll_02-p-1080.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 68979
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a6b293ef1b3879973dca6ee_feuture-scroll_03-p-1080.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 25334
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a6b293e1629e045a37311a4_feuture-scroll_04-p-1080.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 61678
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70d6fe58ab09e58b836fd3_big-print-p-1600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 99723
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70e6f89f2c49e88cc6d762_circle.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 27947
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a7307133535591f2f8475b2_phone-screen-4.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 53872
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a7307137da25f8f1eb23193_phone-screen-3.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 68441
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a730713d4ee8f25b8352f5d_phone-screen-2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 66827
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a73012583d4a9bbf6739eb0_phone-screen-1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 42205
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a73005ff4ea42dc2234a175_iPhone.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 12056
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4599
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a69d070d206b6a606fe4dea_-M-hero.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser"
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70cfe774d52990f5682487_mask-scroll-1-m.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser"
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70cfe7fa41638c9fa25f9d_mask-scroll-2-m.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser"
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70cfe7f2ad69dfe113d22b_mask-scroll-3-m.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser"
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70eb0dcb299a5494cf3b4e_choose-01-m.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser"
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70eb0d701b0ed33a41e215_choose-02-m.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser"
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70eb0d3a04a595027e550c_choose-03-m.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser"
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a70eb0d510b60efd201813a_choose-04-m.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser"
+      },
+      {
+        "url": "https://snapa.sites.uprock.pro/assets/images/6a733fc89e4abae09bf62c01_-M-Footer.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser"
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 526.4473459200058,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 545.2728959022434,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 545.2728959022434,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 9082,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 513,
+      "typography": {
+        "families": [
+          [
+            "General Sans",
+            91
+          ],
+          [
+            "Kobzarks",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            91
+          ],
+          [
+            "400",
+            2
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 14.56,
+        "sizeMedian": 14.56,
+        "sizeMax": 49.92,
+        "sizeMaxVw": 12.8,
+        "scaleRatio": 3.4,
+        "letterSpacingMean": -0.046,
+        "loadedFonts": [
+          {
+            "family": "General Sans",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Kobzarks",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 93
+      },
+      "color": {
+        "background": "rgb(1, 13, 24)",
+        "backgroundLuminance": 0.0036024864866313817,
+        "backgrounds": [
+          [
+            "rgb(250, 243, 239)",
+            4113
+          ],
+          [
+            "rgb(251, 252, 253)",
+            987
+          ],
+          [
+            "rgb(255, 255, 255)",
+            3
+          ],
+          [
+            "rgb(214, 151, 22)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(222, 41, 0)",
+            140
+          ],
+          [
+            "rgb(255, 253, 255)",
+            96
+          ],
+          [
+            "rgb(0, 0, 0)",
+            27
+          ],
+          [
+            "rgba(222, 41, 0, 0.4)",
+            21
+          ],
+          [
+            "rgba(255, 255, 255, 0.5)",
+            13
+          ]
+        ],
+        "meanSaturation": 0.24,
+        "rootVars": {
+          "--text-dark": "#010d18",
+          "--link-color--link-primary<deleted|variable-ad940cb5-1815-151e-2cbc-4f27dec2b1e5>": "var(--base-color-brand--blue\\<deleted\\|variable-de000a4d-0fee-1f9e-af85-624658122d10\\>)",
+          "--border-color--border-primary<deleted|variable-d4c54ba4-ee41-67ce-58a5-5216ca039f83>": "var(--base-color-neutral--neutral-lightest\\<deleted\\|variable-eede0174-1898-a99e-0c79-395339ec1911\\>)",
+          "--text-color--text-secondary<deleted|variable-0a60224d-1a94-b160-ae24-af3c6d95a994>": "var(--base-color-neutral--neutral-darker\\<deleted\\|variable-dda6ad91-259a-0202-f70f-965feb273058\\>)",
+          "--background-color--background-primary<deleted|variable-9f6b6bb4-0795-c8ab-f302-bbebab6f2554>": "var(--base-color-neutral--black\\<deleted\\|variable-419fddc9-288d-5141-33c5-0873c4ce2f53\\>)",
+          "--text-color--text-alternate<deleted|variable-2688eaeb-df93-32fe-efb9-d54fbd7bd424>": "var(--base-color-neutral--white\\<deleted\\|variable-248be024-93cf-6ec4-8eec-0e9f047a83ae\\>)",
+          "--background-color--background-secondary<deleted|variable-2dd539ce-5be2-4493-8245-a883e87dab6d>": "var(--base-color-brand--blue\\<deleted\\|variable-de000a4d-0fee-1f9e-af85-624658122d10\\>)",
+          "--background-color--background-tertiary<deleted|variable-6632d948-2d2d-2556-731d-05a71c92f234>": "var(--base-color-brand--pink\\<deleted\\|variable-c4661572-8a15-7367-e98c-cc1a0987f6d1\\>)",
+          "--background-color--background-error<deleted|variable-89aecd3e-2fe8-312c-65a2-e3e7c57d326c>": "var(--base-color-system--error-red\\<deleted\\|variable-ad7a5e8d-bd95-fba4-5110-cbccfa2520c4\\>)",
+          "--text-color--text-error<deleted|variable-4a51c5d2-820c-a0d9-b49e-0e5d273c964f>": "var(--base-color-system--error-red-dark\\<deleted\\|variable-f7a8b234-8033-a5d6-4d85-0326277c2bf8\\>)",
+          "--bg-button": "white",
+          "--border-color--border-alternate<deleted|variable-551aa6d2-4bf8-6036-137a-78e1c71841a4>": "var(--base-color-neutral--neutral-darker\\<deleted\\|variable-dda6ad91-259a-0202-f70f-965feb273058\\>)",
+          "--text-color--text-primary<deleted|variable-7cd2a57e-6f21-74f7-6ce6-096306cecf3e>": "var(--base-color-neutral--black\\<deleted\\|variable-419fddc9-288d-5141-33c5-0873c4ce2f53\\>)",
+          "--background-color--background-warning<deleted|variable-0aa1a7ce-e851-b6b5-66db-1a1a96e8e04b>": "var(--base-color-system--warning-yellow\\<deleted\\|variable-b0ee00e7-091a-a3f5-1619-b09d07f4475a\\>)",
+          "--text-color--text-warning<deleted|variable-825aa1d8-b093-0b89-37c5-87d980df10f5>": "var(--base-color-system--warning-yellow-dark\\<deleted\\|variable-296491a7-483e-1229-36b5-e13808cc9004\\>)",
+          "--text-primary": "#fffdff",
+          "--text-secondary": "#fffdffcc",
+          "--text-tetriary": "#ffffff80",
+          "--bg": "#faf3ef",
+          "--accent": "#de2900",
+          "--accent-40": "#de290066",
+          "--yellow": "#d69716",
+          "--white": "white",
+          "--accent-50": "#de290080",
+          "--accent-20": "#de290033",
+          "--base-color-brand--blue<deleted|variable-de000a4d-0fee-1f9e-af85-624658122d10>": "#2d62ff",
+          "--base-color-neutral--neutral-lightest<deleted|variable-eede0174-1898-a99e-0c79-395339ec1911>": "#eee",
+          "--base-color-neutral--neutral-darker<deleted|variable-dda6ad91-259a-0202-f70f-965feb273058>": "#222",
+          "--base-color-neutral--black<deleted|variable-419fddc9-288d-5141-33c5-0873c4ce2f53>": "#000",
+          "--base-color-neutral--white<deleted|variable-248be024-93cf-6ec4-8eec-0e9f047a83ae>": "#fff",
+          "--base-color-brand--pink<deleted|variable-c4661572-8a15-7367-e98c-cc1a0987f6d1>": "#dd23bb",
+          "--base-color-system--error-red<deleted|variable-ad7a5e8d-bd95-fba4-5110-cbccfa2520c4>": "#f8e4e4",
+          "--base-color-system--error-red-dark<deleted|variable-f7a8b234-8033-a5d6-4d85-0326277c2bf8>": "#3b0b0b",
+          "--base-color-system--warning-yellow<deleted|variable-b0ee00e7-091a-a3f5-1619-b09d07f4475a>": "#fcf8d8",
+          "--base-color-system--warning-yellow-dark<deleted|variable-296491a7-483e-1229-36b5-e13808cc9004>": "#5e5515"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 9,
+        "fixed": 4,
+        "grid": 11,
+        "flex": 96,
+        "absolute": 58,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 20172,
+        "pages": 23.9,
+        "spacing": [
+          [
+            21,
+            27
+          ],
+          [
+            10,
+            25
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            25,
+            9
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            8,
+            4
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            300,
+            24
+          ],
+          [
+            1000,
+            12
+          ],
+          [
+            800,
+            12
+          ],
+          [
+            1200,
+            4
+          ],
+          [
+            400,
+            4
+          ]
+        ],
+        "keyframes": [
+          "spin"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 39,
+      "media": {
+        "canvases": [],
+        "videos": [],
+        "svg": 5,
+        "images": 19,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {},
+        "raf": 1830,
+        "io": 5,
+        "ro": 30,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": true,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": true,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Snapa — A New Standard for Instant Photography",
+      "lang": "en-US",
+      "description": "Snapa is a new-generation instant camera with a 4-lens optical system, sonar autofocus, and large-format prints — full control from your phone."
+    },
+    "featuresBeforeScroll": {
+      "elements": 513,
+      "canvases": 0,
+      "animations": 0,
+      "hidden": 38
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 3279668,
+        "layoutCount": 346,
+        "recalcStyleCount": 1273,
+        "scriptDuration": 0.093752,
+        "taskDuration": 0.500156,
+        "nodes": 1349
+      },
+      "timing": {
+        "domContentLoaded": 1141,
+        "load": 2492,
+        "first-paint": 1112,
+        "first-contentful-paint": 1112
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

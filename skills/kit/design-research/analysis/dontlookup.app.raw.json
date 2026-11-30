@@ -1,0 +1,2143 @@
+{
+  "url": "https://www.dontlookup.app/",
+  "at": "2026-11-30T15:30:32.954Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 35450,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 280,
+      "typography": {
+        "families": [
+          [
+            "Nunito",
+            13
+          ],
+          [
+            "Marsipan",
+            10
+          ],
+          [
+            "Arial",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "800",
+            13
+          ],
+          [
+            "400",
+            5
+          ],
+          [
+            "600",
+            4
+          ],
+          [
+            "700",
+            3
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            10
+          ]
+        ],
+        "sizeMin": 7.25,
+        "sizeMedian": 11,
+        "sizeMax": 40,
+        "sizeMaxVw": 2.8,
+        "scaleRatio": 3.6,
+        "letterSpacingMean": 0.064,
+        "loadedFonts": [
+          {
+            "family": "Marsipan",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Nunito",
+            "weight": "400 800",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 25
+      },
+      "color": {
+        "background": "rgb(244, 243, 239)",
+        "backgroundLuminance": 0.8956627580202199,
+        "backgrounds": [
+          [
+            "rgba(255, 255, 255, 0.96)",
+            31
+          ],
+          [
+            "rgb(244, 243, 239)",
+            31
+          ],
+          [
+            "rgb(248, 224, 138)",
+            24
+          ],
+          [
+            "rgb(0, 0, 0)",
+            20
+          ],
+          [
+            "rgb(255, 255, 255)",
+            15
+          ],
+          [
+            "rgba(244, 243, 239, 0.94)",
+            12
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(20, 20, 15)",
+            118
+          ],
+          [
+            "rgb(0, 0, 0)",
+            8
+          ],
+          [
+            "rgb(244, 243, 239)",
+            3
+          ]
+        ],
+        "meanSaturation": 0.08,
+        "rootVars": {
+          "--paper": "#f4f3ef",
+          "--ink": "#14140f",
+          "--red": "#c0342a",
+          "--btn-h": "44px",
+          "--convert": "#9abeef",
+          "--follow": "#2b5a9b",
+          "--y1": "#f8e08a",
+          "--y2": "#f2c31a",
+          "--y3": "#c98f06",
+          "--btn-r": "14px",
+          "--display": "'Marsipan', 'Luckiest Guy', ui-rounded, \"SF Pro Rounded\", system-ui, sans-serif",
+          "--body": "'Nunito', ui-rounded, \"SF Pro Rounded\", system-ui, sans-serif",
+          "--font": "var(--body)",
+          "--hand": "var(--body)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 6,
+        "sticky": 0,
+        "fixed": 20,
+        "grid": 10,
+        "flex": 28,
+        "absolute": 90,
+        "asymmetricGrids": 2,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            10,
+            17
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            9,
+            6
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 66,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 63,
+        "animationDurations": [
+          2300,
+          900,
+          700,
+          700,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            9
+          ],
+          [
+            130,
+            7
+          ],
+          [
+            200,
+            6
+          ],
+          [
+            180,
+            6
+          ],
+          [
+            260,
+            6
+          ]
+        ],
+        "keyframes": [
+          "feeAlarm",
+          "urgent",
+          "brink",
+          "pulse",
+          "tapbeat",
+          "dropIn",
+          "fadeUp",
+          "riseIn",
+          "pilewipe",
+          "coindrop-0",
+          "coindrop-1",
+          "coindrop-2",
+          "coindrop-3",
+          "coindrop-4",
+          "coindrop-5",
+          "coindrop-6",
+          "coindrop-7",
+          "coindrop-8",
+          "coindrop-9",
+          "coindrop-10"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 29,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 6,
+        "images": 58,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 1,
+          "2d": 26
+        },
+        "raf": 68,
+        "io": 0,
+        "ro": 0,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Don't Look Up — a game about keeping everyone looking down",
+      "lang": "en",
+      "description": "You are very rich, very tall, and standing on quite a lot of people. Keep them distracted and they keep paying. Let them look up, and they push you over."
+    },
+    "featuresBeforeScroll": {
+      "elements": 280,
+      "canvases": 1,
+      "animations": 66,
+      "hidden": 50
+    },
+    "scrollReveal": 21,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 10182896,
+        "layoutCount": 164,
+        "recalcStyleCount": 372,
+        "scriptDuration": 0.350173,
+        "taskDuration": 34.490251,
+        "nodes": 1034
+      },
+      "timing": {
+        "domContentLoaded": 254,
+        "load": 285,
+        "first-paint": 192,
+        "first-contentful-paint": 192
+      }
+    },
+    "network": [
+      {
+        "url": "https://www.dontlookup.app/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 46845
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/index-urJsVLlw.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 264190
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/brand/cursor_lens.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 4191
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/brand/icon_launch.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 19191
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/brand/wordmark.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 139116
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/steps/new_yellow.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 114557
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/steps/new_blue.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 119972
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/steps/new_red.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 131969
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/brand/coin.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 58581
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/brand/coin3d.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 41157
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/fonts/Marsipan-Regular.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 36174
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/fonts/nunito-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 39430
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/ambient_sound.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 6841605
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/TV.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 263391
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/football.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 59584
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/cat.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 33264
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/viral_dance.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 87419
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/finance_guru.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 47938
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/priest.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 619881
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/church_sound2.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 38499
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/politician_new.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 96796
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/hat_shirt_sound_intro.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 58144
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/hat_shirt_crowd_sound.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 569272
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/panic_music.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 1893769
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/youlose.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 61740
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/crowd_celebration.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 161886
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/win_music.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 251407
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/win_final_sound.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 162274
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/audio/outoftime.aac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/x-aac",
+        "fromCache": false,
+        "bytes": 76620
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/giant.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 8622429
+      },
+      {
+        "url": "blob:https://www.dontlookup.app/0d00b41f-d20c-46a4-937c-3a44431060ac",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/prop_tv.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 1951893
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/prop_ball.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 168605
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/prop_cat.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 1233066
+      },
+      {
+        "url": "blob:https://www.dontlookup.app/2dee4f15-db8a-40e7-a375-d510ce3b840b",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.dontlookup.app/061f18cd-c936-46db-8da3-2b69f17b5a50",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.dontlookup.app/636b7968-72e2-4659-814f-5798e4bba6d1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/brand/icon_ball.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 16461
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/brand/icon_cat.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 9797
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/cards/ball.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 89615
+      },
+      {
+        "url": "https://www.dontlookup.app/assets/cards/cat.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 78151
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1560,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 910,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 2340,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1040,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1300,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 520,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 2470,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 260,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1430,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dots",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1690,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 650,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 2080,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1170,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 130,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1820,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dropIn",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 2210,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 780,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 390,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1950,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-1",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-0",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-5",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-11",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "pilewipe",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "riseIn",
+        "duration": 700,
+        "delay": 900,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-3",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-19",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-4",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-6",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-8",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-2",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeUp",
+        "duration": 700,
+        "delay": 500,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-9",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-16",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-18",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-14",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-7",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-15",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-13",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-17",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-10",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-12",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 1950,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 780,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 1430,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 2470,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 1690,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 650,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 130,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 2210,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 2340,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 910,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 390,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 1300,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 520,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 2080,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 1560,
+        "iterations": null,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000EC250000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xf8c0013bc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xf8c0013bc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xf8c0013bc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xf8c0013bc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 7870,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 280,
+      "typography": {
+        "families": [
+          [
+            "Marsipan",
+            10
+          ],
+          [
+            "Nunito",
+            8
+          ]
+        ],
+        "weights": [
+          [
+            "800",
+            10
+          ],
+          [
+            "400",
+            5
+          ],
+          [
+            "600",
+            2
+          ],
+          [
+            "700",
+            1
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            9
+          ]
+        ],
+        "sizeMin": 7.25,
+        "sizeMedian": 12,
+        "sizeMax": 21.84,
+        "sizeMaxVw": 5.6,
+        "scaleRatio": 1.8,
+        "letterSpacingMean": 0.074,
+        "loadedFonts": [
+          {
+            "family": "Marsipan",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Nunito",
+            "weight": "400 800",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 18
+      },
+      "color": {
+        "background": "rgb(244, 243, 239)",
+        "backgroundLuminance": 0.8956627580202199,
+        "backgrounds": [
+          [
+            "rgb(244, 243, 239)",
+            31
+          ],
+          [
+            "rgb(248, 224, 138)",
+            25
+          ],
+          [
+            "rgba(255, 255, 255, 0.96)",
+            21
+          ],
+          [
+            "rgb(255, 255, 255)",
+            13
+          ],
+          [
+            "rgba(244, 243, 239, 0.94)",
+            13
+          ],
+          [
+            "rgb(0, 0, 0)",
+            9
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(20, 20, 15)",
+            105
+          ],
+          [
+            "rgb(0, 0, 0)",
+            4
+          ],
+          [
+            "rgb(244, 243, 239)",
+            3
+          ]
+        ],
+        "meanSaturation": 0.08,
+        "rootVars": {
+          "--paper": "#f4f3ef",
+          "--ink": "#14140f",
+          "--red": "#c0342a",
+          "--btn-h": "44px",
+          "--convert": "#9abeef",
+          "--follow": "#2b5a9b",
+          "--y1": "#f8e08a",
+          "--y2": "#f2c31a",
+          "--y3": "#c98f06",
+          "--btn-r": "14px",
+          "--display": "'Marsipan', 'Luckiest Guy', ui-rounded, \"SF Pro Rounded\", system-ui, sans-serif",
+          "--body": "'Nunito', ui-rounded, \"SF Pro Rounded\", system-ui, sans-serif",
+          "--font": "var(--body)",
+          "--hand": "var(--body)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 6,
+        "sticky": 0,
+        "fixed": 23,
+        "grid": 9,
+        "flex": 28,
+        "absolute": 89,
+        "asymmetricGrids": 2,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            10,
+            17
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 65,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 62,
+        "animationDurations": [
+          900,
+          700,
+          700,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            9
+          ],
+          [
+            130,
+            7
+          ],
+          [
+            200,
+            6
+          ],
+          [
+            180,
+            6
+          ],
+          [
+            260,
+            6
+          ]
+        ],
+        "keyframes": [
+          "feeAlarm",
+          "urgent",
+          "brink",
+          "pulse",
+          "tapbeat",
+          "dropIn",
+          "fadeUp",
+          "riseIn",
+          "pilewipe",
+          "coindrop-0",
+          "coindrop-1",
+          "coindrop-2",
+          "coindrop-3",
+          "coindrop-4",
+          "coindrop-5",
+          "coindrop-6",
+          "coindrop-7",
+          "coindrop-8",
+          "coindrop-9",
+          "coindrop-10"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 30,
+      "media": {
+        "canvases": [
+          {
+            "w": 585,
+            "h": 1266,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 6,
+        "images": 58,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 1,
+          "2d": 26
+        },
+        "raf": 79,
+        "io": 0,
+        "ro": 0,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Don't Look Up — a game about keeping everyone looking down",
+      "lang": "en",
+      "description": "You are very rich, very tall, and standing on quite a lot of people. Keep them distracted and they keep paying. Let them look up, and they push you over."
+    },
+    "featuresBeforeScroll": {
+      "elements": 280,
+      "canvases": 1,
+      "animations": 65,
+      "hidden": 29
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 16395688,
+        "layoutCount": 35,
+        "recalcStyleCount": 114,
+        "scriptDuration": 0.109529,
+        "taskDuration": 7.266763,
+        "nodes": 861
+      },
+      "timing": {
+        "domContentLoaded": 246,
+        "load": 260,
+        "first-paint": 172,
+        "first-contentful-paint": 172
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 1950,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 780,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 1430,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 2470,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 1690,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 650,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 130,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 2210,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 2340,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dots",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 910,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 390,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dropIn",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 1300,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 520,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 2080,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 1560,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 1040,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 1170,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 260,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinsolid",
+        "duration": 5000,
+        "delay": 1820,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-1",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-0",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-5",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-11",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "pilewipe",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "riseIn",
+        "duration": 700,
+        "delay": 900,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-3",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-19",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-4",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-6",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-8",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-2",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeUp",
+        "duration": 700,
+        "delay": 500,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-9",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-16",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-18",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-14",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-7",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-15",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-13",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-17",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-10",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coindrop-12",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1560,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 910,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 2340,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1040,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1300,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 520,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 2470,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 260,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1430,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1690,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 650,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 2080,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1170,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 130,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "coinface",
+        "duration": 5000,
+        "delay": 1820,
+        "iterations": null,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000EC250000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

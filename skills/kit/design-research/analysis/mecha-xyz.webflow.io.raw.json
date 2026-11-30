@@ -1,0 +1,1664 @@
+{
+  "url": "https://mecha-xyz.webflow.io/",
+  "at": "2026-11-30T15:33:57.294Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 14571,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1926,
+      "typography": {
+        "families": [
+          [
+            "Neue Haas Grotesk",
+            156
+          ],
+          [
+            "Flecha M",
+            15
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            171
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            134
+          ]
+        ],
+        "sizeMin": 10,
+        "sizeMedian": 10,
+        "sizeMax": 80,
+        "sizeMaxVw": 5.6,
+        "scaleRatio": 8,
+        "letterSpacingMean": 0.009,
+        "loadedFonts": [
+          {
+            "family": "Neue Haas Grotesk",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Flecha M",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 171
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            3848
+          ],
+          [
+            "rgb(235, 240, 240)",
+            732
+          ],
+          [
+            "rgb(233, 237, 239)",
+            497
+          ],
+          [
+            "rgb(235, 234, 224)",
+            248
+          ],
+          [
+            "rgb(145, 26, 70)",
+            80
+          ],
+          [
+            "rgb(0, 0, 0)",
+            6
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(38, 41, 51)",
+            467
+          ],
+          [
+            "rgba(38, 41, 51, 0.45)",
+            409
+          ],
+          [
+            "rgba(38, 41, 51, 0.6)",
+            39
+          ],
+          [
+            "rgb(0, 0, 0)",
+            28
+          ],
+          [
+            "rgb(255, 255, 255)",
+            8
+          ]
+        ],
+        "meanSaturation": 0.15,
+        "rootVars": {
+          "--_🟢-colors---primary--pure-white": "#fff",
+          "--body": "\"Neue Haas Grotesk\", Verdana, sans-serif",
+          "--_🟢-colors---primary--pure-black": "var(--_🟢-colors---palette--dark-gray)",
+          "--heading-family": "\"Flecha M\", Verdana, sans-serif",
+          "--_🟢-typography---heading-large--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---heading-large--font-size": "5rem",
+          "--_🟢-typography---heading-large--line-height": ".92",
+          "--_🟢-typography---heading-large--font-weight": "400",
+          "--_🟢-typography---heading-large--letter-spacing": "-.02em",
+          "--_🟢-typography---heading-medium--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---heading-medium--font-size": "3.75rem",
+          "--_🟢-typography---heading-medium--line-height": ".92",
+          "--_🟢-typography---heading-medium--font-weight": "400",
+          "--_🟢-typography---heading-medium--letter-spacing": "-.02em",
+          "--_🟢-typography---heading-small--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---heading-small--font-size": "3rem",
+          "--_🟢-typography---heading-small--line-height": ".92",
+          "--_🟢-typography---heading-small--font-weight": "400",
+          "--_🟢-typography---heading-small--letter-spacing": "-.02em",
+          "--title-family": "\"Neue Haas Grotesk\", Verdana, sans-serif",
+          "--_🟢-typography---title-large--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---title-large--font-size": "2.25rem",
+          "--_🟢-typography---title-large--line-height": "1.16",
+          "--_🟢-typography---title-large--font-weight": "400",
+          "--_🟢-typography---title-large--letter-spacing": "-.04em",
+          "--_🟢-typography---title-medium--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---title-medium--font-size": "1.75rem",
+          "--_🟢-typography---title-medium--line-height": "1.24",
+          "--_🟢-typography---title-medium--font-weight": "400",
+          "--_🟢-typography---title-medium--letter-spacing": "-.04em",
+          "--_🟢-typography---title-small--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---title-small--font-size": "1.25rem",
+          "--_🟢-typography---title-small--line-height": "1.32",
+          "--_🟢-typography---title-small--font-weight": "400",
+          "--_🟢-typography---title-small--letter-spacing": "-.04em",
+          "--_🟢-typography---body-medium--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---body-medium--font-size": ".875rem",
+          "--_🟢-typography---body-medium--line-height": "1.44",
+          "--_🟢-typography---body-medium--font-weight": "400",
+          "--_🟢-typography---body-medium--letter-spacing": ".02em"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 6,
+        "sticky": 1,
+        "fixed": 12,
+        "grid": 74,
+        "flex": 244,
+        "absolute": 190,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 12407,
+        "pages": 13.8,
+        "spacing": [
+          [
+            32,
+            74
+          ],
+          [
+            8,
+            53
+          ],
+          [
+            20,
+            32
+          ],
+          [
+            28,
+            31
+          ],
+          [
+            40,
+            10
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            140,
+            8
+          ],
+          [
+            110,
+            6
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSTransition"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          258.7031015366479,
+          258.7031015366479
+        ],
+        "easings": [
+          "ease"
+        ],
+        "transitionDurationsMs": [
+          [
+            800,
+            20
+          ],
+          [
+            200,
+            19
+          ],
+          [
+            500,
+            12
+          ],
+          [
+            600,
+            5
+          ],
+          [
+            750,
+            4
+          ]
+        ],
+        "keyframes": [
+          "spin"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 5,
+      "media": {
+        "canvases": [
+          {
+            "w": 425,
+            "h": 306,
+            "area": 0.03
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Greenwaycomputervision%20Short2.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Greenwaycomputervision%20Short2.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Greenwaycomputervision%20Short2.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Greenwaycomputervision%20Short2.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Reka%201%20Grey.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Tr%20Greenville%20Robot%20Edit.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Aescape%20Edit%203.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Pojazd%20Sand.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Pojazd%20Sand.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Pojazd%20Sand.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Pojazd%20Sand.webm"
+          }
+        ],
+        "svg": 12,
+        "images": 93,
+        "iframes": 0,
+        "customCursor": true
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 2,
+          "webgl2": 1
+        },
+        "raf": 2361,
+        "io": 12,
+        "ro": 206,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": true,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": true,
+        "jQuery": true,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": true,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": true,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Mecha Capital | Robotics & AI Investment in Legacy Ind.",
+      "lang": "en",
+      "description": "Mecha Capital deploys physical automation into waste management, healthcare, and landscaping. Investing in robotics and AI to transform legacy industries."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1926,
+      "canvases": 1,
+      "animations": 0,
+      "hidden": 4
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 3
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 11003684,
+        "layoutCount": 1460,
+        "recalcStyleCount": 2178,
+        "scriptDuration": 0.523871,
+        "taskDuration": 7.161366,
+        "nodes": 5222
+      },
+      "timing": {
+        "domContentLoaded": 399,
+        "load": 518,
+        "first-paint": 292,
+        "first-contentful-paint": 292
+      }
+    },
+    "network": [
+      {
+        "url": "https://mecha-xyz.webflow.io/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 43770
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/css/mecha-xyz.webflow.shared.d529032f5.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 22702
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef9bc_Warstwa_1%20(1).png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 75615
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/69e776c5f7729eda0138d932/69eab0a15f1a891d41f61e84_jfground.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 905032
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/69e776c5f7729eda0138d932/69fb8f9769b6245e6438db08_Group%202147203513%20(1).avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 38272
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/69e776c5f7729eda0138d932/69eab315984261e89c9370e8_AMPSortation_nosound%204.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 353923
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/69e776c5f7729eda0138d932/69fd4fcaa991161138c8438c_Group%202147203558%20(4).avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 32644
+      },
+      {
+        "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6a180066e6ba27b81a7ef915",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 31105
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/js/webflow.schunk.d526b2079e7923fa.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 91251
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/js/webflow.schunk.39eb9a839e5f63d7.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 46647
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/js/webflow.c7b391f8.0761f3b60a49c66c.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 49737
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 29658
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 18615
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/gsap/3.15.0/CustomEase.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4122
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollToPlugin.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2259
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/gsap/3.15.0/SplitText.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3937
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/gsap/3.15.0/DrawSVGPlugin.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2403
+      },
+      {
+        "url": "https://unpkg.com/lenis@1.3.23/dist/lenis.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 437
+      },
+      {
+        "url": "https://unpkg.com/lenis@1.3.23/dist/lenis.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5651
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef926_NeueHaasGroteskText-55Roman-Web.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 31001
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef932_FlechaM-Regular.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 39735
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef9a0_image%2035917.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 1625
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef9a4_Frame%202147224524.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5062
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef9a7_Frame%202147224616.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 1419
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef9a6_Group%202147203407.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2090
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef9a5_Group%202147203515.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 1391
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef9a3_Group%202147203502.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 13216
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef9bd_Group%202147203505%20(3).png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 69865
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef959_fsaxvvvas-p-500.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpg",
+        "fromCache": false,
+        "bytes": 38398
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef9c2_ready%20for%20export.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 118906
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 201446
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/loaders/GLTFLoader.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 19641
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef99e_data.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 2800
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/utils/BufferGeometryUtils.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6113
+      },
+      {
+        "url": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Aescape%20Edit%203.webm",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/webm",
+        "fromCache": false
+      },
+      {
+        "url": "https://pub-1b4063cac4b14c2ba151fd94c6eb8117.r2.dev/M_Mecha._v2.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 434557
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef938_data.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 2802
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef9a9_Group%202147203410%20(1).png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 1219
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef971_Zrzut%2520ekranu%25202026-04-27%2520o%252016.45.23-p-500.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 11401
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef974_image%2035830.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 623546
+      },
+      {
+        "url": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Greenwaycomputervision%20Short2.webm",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/webm",
+        "fromCache": false,
+        "bytes": 2301956
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef972_image%2035832.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 390097
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef975_image%252035833-p-500.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 144624
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef99c_cut_1-ezgif.com-optimize.gif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 1873072
+      },
+      {
+        "url": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Reka%201%20Grey.webm",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/webm",
+        "fromCache": false,
+        "bytes": 418126
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef973_image%252035841-p-500.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 39025
+      },
+      {
+        "url": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Tr%20Greenville%20Robot%20Edit.webm",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/webm",
+        "fromCache": false,
+        "bytes": 770328
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a7f2c1e9ecdbd6366392c4f_Group%202147203423.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 654
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a7f2c1e0b4efede4ba2778e_Group%202147203414.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 661
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a7f2c1efbdf2725ea97ba9f_Group%202147203515.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 926
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a7f2c4f8328621606be6f01_Group%202147203509%20(2).svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 884
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef97f_building-space%201%20(1).png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 748456
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a180066e6ba27b81a7ef915/6a180066e6ba27b81a7ef97e_smart-robotic-farmers-concept-robot-farmers-agriculture-technology-farm-automation%20(2)%201.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 512030
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.86, 0, 0.27, 0.98)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 541.296898463352,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 258.7031015366479,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 258.7031015366479,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.86, 0, 0.27, 0.98)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.86, 0, 0.27, 0.98)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 577.2473725028684,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.86, 0, 0.27, 0.98)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 553.7351798757935,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 577.2473725028674,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.86, 0, 0.27, 0.98)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.86, 0, 0.27, 0.98)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 553.7351798757919,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 583.6893680633622,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.86, 0, 0.27, 0.98)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 566.3215083724809,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.86, 0, 0.27, 0.98)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.86, 0, 0.27, 0.98)"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "An import map rule for specifier 'three' was removed, as it conflicted with already resolved module specifiers."
+      },
+      {
+        "level": "warning",
+        "text": "An import map rule for specifier 'three/addons/' was removed, as it conflicted with already resolved module specifiers."
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000C4170000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x31fc00131a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x31fc00131a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x31fc00131a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x31fc00131a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Aescape%20Edit%203.webm",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 5946,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1878,
+      "typography": {
+        "families": [
+          [
+            "Neue Haas Grotesk",
+            42
+          ],
+          [
+            "Flecha M",
+            10
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            52
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            35
+          ]
+        ],
+        "sizeMin": 10,
+        "sizeMedian": 10,
+        "sizeMax": 32.5769,
+        "sizeMaxVw": 8.4,
+        "scaleRatio": 3.3,
+        "letterSpacingMean": 0.005,
+        "loadedFonts": [
+          {
+            "family": "Neue Haas Grotesk",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Flecha M",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 52
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            987
+          ],
+          [
+            "rgb(211, 219, 222)",
+            714
+          ],
+          [
+            "rgb(235, 240, 240)",
+            93
+          ],
+          [
+            "rgb(145, 26, 70)",
+            48
+          ],
+          [
+            "rgb(0, 0, 0)",
+            2
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(38, 41, 51)",
+            254
+          ],
+          [
+            "rgba(38, 41, 51, 0.45)",
+            48
+          ],
+          [
+            "rgb(34, 34, 34)",
+            36
+          ],
+          [
+            "rgb(0, 0, 0)",
+            23
+          ],
+          [
+            "rgb(255, 255, 255)",
+            5
+          ]
+        ],
+        "meanSaturation": 0.18,
+        "rootVars": {
+          "--_🟢-colors---primary--pure-white": "#fff",
+          "--body": "\"Neue Haas Grotesk\", Verdana, sans-serif",
+          "--_🟢-colors---primary--pure-black": "var(--_🟢-colors---palette--dark-gray)",
+          "--heading-family": "\"Flecha M\", Verdana, sans-serif",
+          "--_🟢-typography---heading-large--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---heading-large--font-size": "5rem",
+          "--_🟢-typography---heading-large--line-height": ".92",
+          "--_🟢-typography---heading-large--font-weight": "400",
+          "--_🟢-typography---heading-large--letter-spacing": "-.02em",
+          "--_🟢-typography---heading-medium--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---heading-medium--font-size": "3.75rem",
+          "--_🟢-typography---heading-medium--line-height": ".92",
+          "--_🟢-typography---heading-medium--font-weight": "400",
+          "--_🟢-typography---heading-medium--letter-spacing": "-.02em",
+          "--_🟢-typography---heading-small--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---heading-small--font-size": "3rem",
+          "--_🟢-typography---heading-small--line-height": ".92",
+          "--_🟢-typography---heading-small--font-weight": "400",
+          "--_🟢-typography---heading-small--letter-spacing": "-.02em",
+          "--title-family": "\"Neue Haas Grotesk\", Verdana, sans-serif",
+          "--_🟢-typography---title-large--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---title-large--font-size": "2.25rem",
+          "--_🟢-typography---title-large--line-height": "1.16",
+          "--_🟢-typography---title-large--font-weight": "400",
+          "--_🟢-typography---title-large--letter-spacing": "-.04em",
+          "--_🟢-typography---title-medium--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---title-medium--font-size": "1.75rem",
+          "--_🟢-typography---title-medium--line-height": "1.24",
+          "--_🟢-typography---title-medium--font-weight": "400",
+          "--_🟢-typography---title-medium--letter-spacing": "-.04em",
+          "--_🟢-typography---title-small--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---title-small--font-size": "1.25rem",
+          "--_🟢-typography---title-small--line-height": "1.32",
+          "--_🟢-typography---title-small--font-weight": "400",
+          "--_🟢-typography---title-small--letter-spacing": "-.04em",
+          "--_🟢-typography---body-medium--font-color": "var(--_🟢-colors---primary--pure-black)",
+          "--_🟢-typography---body-medium--font-size": ".875rem",
+          "--_🟢-typography---body-medium--line-height": "1.44",
+          "--_🟢-typography---body-medium--font-weight": "400",
+          "--_🟢-typography---body-medium--letter-spacing": ".02em"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 5,
+        "sticky": 1,
+        "fixed": 13,
+        "grid": 76,
+        "flex": 294,
+        "absolute": 202,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 4213,
+        "pages": 5,
+        "spacing": [
+          [
+            8,
+            86
+          ],
+          [
+            20,
+            48
+          ],
+          [
+            33,
+            45
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            102,
+            14
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            29,
+            12
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            800,
+            20
+          ],
+          [
+            200,
+            19
+          ],
+          [
+            500,
+            12
+          ],
+          [
+            600,
+            11
+          ],
+          [
+            750,
+            4
+          ]
+        ],
+        "keyframes": [
+          "spin"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 3,
+      "media": {
+        "canvases": [
+          {
+            "w": 502,
+            "h": 742,
+            "area": 0.28
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Greenwaycomputervision%20Short2.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Greenwaycomputervision%20Short2.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Greenwaycomputervision%20Short2.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Greenwaycomputervision%20Short2.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Reka%201%20Grey.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Tr%20Greenville%20Robot%20Edit.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Aescape%20Edit%203.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Pojazd%20Sand.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Pojazd%20Sand.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Pojazd%20Sand.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Pojazd%20Sand.webm"
+          }
+        ],
+        "svg": 12,
+        "images": 93,
+        "iframes": 0,
+        "customCursor": true
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 2,
+          "webgl2": 1
+        },
+        "raf": 1147,
+        "io": 12,
+        "ro": 206,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": true,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": true,
+        "jQuery": true,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": true,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": true,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Mecha Capital | Robotics & AI Investment in Legacy Ind.",
+      "lang": "en",
+      "description": "Mecha Capital deploys physical automation into waste management, healthcare, and landscaping. Investing in robotics and AI to transform legacy industries."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1878,
+      "canvases": 1,
+      "animations": 0,
+      "hidden": 2
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 11557396,
+        "layoutCount": 906,
+        "recalcStyleCount": 1587,
+        "scriptDuration": 1.394298,
+        "taskDuration": 5.689436,
+        "nodes": 4157
+      },
+      "timing": {
+        "domContentLoaded": 1443,
+        "load": 1531,
+        "first-paint": 1376,
+        "first-contentful-paint": 1376
+      }
+    },
+    "animationsReported": [],
+    "console": [
+      {
+        "level": "warning",
+        "text": "An import map rule for specifier 'three' was removed, as it conflicted with already resolved module specifiers."
+      },
+      {
+        "level": "warning",
+        "text": "An import map rule for specifier 'three/addons/' was removed, as it conflicted with already resolved module specifiers."
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000C4170000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://widelabco.sfo3.cdn.digitaloceanspaces.com/Aescape%20Edit%203.webm",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

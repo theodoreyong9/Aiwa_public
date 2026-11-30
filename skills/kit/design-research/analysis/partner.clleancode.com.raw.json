@@ -1,0 +1,2904 @@
+{
+  "url": "https://partner.clleancode.com/",
+  "at": "2026-11-30T15:36:42.154Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 13081,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 4725,
+      "typography": {
+        "families": [
+          [
+            "font",
+            385
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            208
+          ],
+          [
+            "400",
+            174
+          ],
+          [
+            "600",
+            3
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            54
+          ],
+          [
+            "capitalize",
+            3
+          ],
+          [
+            "lowercase",
+            1
+          ]
+        ],
+        "sizeMin": 10.0858,
+        "sizeMedian": 24.3648,
+        "sizeMax": 150,
+        "sizeMaxVw": 10.4,
+        "scaleRatio": 6.2,
+        "letterSpacingMean": -0.003,
+        "loadedFonts": [
+          {
+            "family": "font",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "font",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "font",
+            "weight": "600",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 385
+      },
+      "color": {
+        "background": "rgb(19, 19, 19)",
+        "backgroundLuminance": 0.006512090792594475,
+        "backgrounds": [
+          [
+            "rgb(19, 19, 19)",
+            8284
+          ],
+          [
+            "rgb(182, 244, 25)",
+            3446
+          ],
+          [
+            "rgb(236, 236, 232)",
+            2322
+          ],
+          [
+            "rgb(28, 28, 26)",
+            1548
+          ],
+          [
+            "rgb(255, 255, 255)",
+            1176
+          ],
+          [
+            "rgb(53, 53, 53)",
+            328
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            740
+          ],
+          [
+            "rgb(0, 0, 0)",
+            140
+          ],
+          [
+            "rgb(10, 10, 10)",
+            108
+          ],
+          [
+            "rgb(182, 244, 25)",
+            69
+          ],
+          [
+            "rgb(242, 242, 238)",
+            55
+          ]
+        ],
+        "meanSaturation": 0.16,
+        "rootVars": {
+          "--brand-main": "#000",
+          "--brand-secondary": "#fff",
+          "--dark": "#000",
+          "--light": "#fff",
+          "--black": "#000",
+          "--bg": "#131313",
+          "--white": "#fff",
+          "--green": "#b6f419",
+          "--grey": "#353535",
+          "--grey-light": "#e4e4e0",
+          "--off-white": "#fafafa",
+          "--light-green": "#cbff46",
+          "--grey300": "#ffffff1a",
+          "--green-line": "linear-gradient(180deg,var(--black) 0%,var(--green) 50%,var(--black))",
+          "--font-sans": "\"font\",system-ui,sans-serif",
+          "--font-base": "16px",
+          "--line-height-base": "1.5rem",
+          "--font-size-h1": "2.5rem",
+          "--font-size-h2": "2rem",
+          "--font-size-section-title": "clamp(50px,42.95px + 1.88vw,70px)",
+          "--font-size-h3": "1.75rem",
+          "--font-size-h4": "1.5rem",
+          "--font-size-h5": "1.25rem",
+          "--font-size-h6": "1rem",
+          "--font-weight-h1": "500",
+          "--font-weight-h2": "500",
+          "--font-weight-h3": "500",
+          "--font-weight-h4": "500",
+          "--font-weight-h5": "500",
+          "--font-weight-h6": "500",
+          "--text-base-size": "1em",
+          "--text-scale-ratio": "1.2",
+          "--text-xs": "calc((1em / var(--text-scale-ratio)) / var(--text-scale-ratio))",
+          "--text-sm": "calc(var(--text-xs) * var(--text-scale-ratio))",
+          "--text-md": "calc(var(--text-sm) * var(--text-scale-ratio) * var(--text-scale-ratio))",
+          "--text-lg": "calc(var(--text-md) * var(--text-scale-ratio))",
+          "--text-xl": "calc(var(--text-lg) * var(--text-scale-ratio))",
+          "--breakpoint-xs": "375px",
+          "--breakpoint-sm": "576px",
+          "--breakpoint-md": "768px"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 18,
+        "sticky": 10,
+        "fixed": 6,
+        "grid": 69,
+        "flex": 405,
+        "absolute": 306,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 55532,
+        "pages": 61.7,
+        "spacing": [
+          [
+            12,
+            79
+          ],
+          [
+            8,
+            67
+          ],
+          [
+            30,
+            47
+          ],
+          [
+            7,
+            40
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            18,
+            12
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 18,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 4,
+        "animationDurations": [
+          150,
+          3200,
+          400,
+          550,
+          600,
+          300,
+          300,
+          300,
+          300,
+          2400,
+          300,
+          450,
+          450,
+          450,
+          450,
+          1000,
+          24000,
+          2400
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            350,
+            18
+          ],
+          [
+            450,
+            16
+          ],
+          [
+            720,
+            12
+          ],
+          [
+            250,
+            6
+          ],
+          [
+            300,
+            5
+          ]
+        ],
+        "keyframes": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l",
+          "m"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 45,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 97,
+        "images": 270,
+        "iframes": 1,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 3
+        },
+        "raf": 2613,
+        "io": 41,
+        "ro": 29,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Clleancode – Agency Partnerships & White-Label Delivery",
+      "lang": "en",
+      "description": "Clleancode partners with agencies and product teams as a white-label development partner for web platforms, UX, engineering, and long-term support."
+    },
+    "featuresBeforeScroll": {
+      "elements": 4659,
+      "canvases": 1,
+      "animations": 14,
+      "hidden": 52
+    },
+    "scrollReveal": 7,
+    "hover": {
+      "probed": 6,
+      "changed": 2
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 10829780,
+        "layoutCount": 2557,
+        "recalcStyleCount": 7298,
+        "scriptDuration": 0.55832,
+        "taskDuration": 3.426758,
+        "nodes": 13706
+      },
+      "timing": {
+        "domContentLoaded": 375,
+        "load": 1181,
+        "first-paint": 392,
+        "first-contentful-paint": 392
+      }
+    },
+    "network": [
+      {
+        "url": "https://partner.clleancode.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 23968
+      },
+      {
+        "url": "https://partner.clleancode.com/cdn-cgi/speculation",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "other",
+        "status": 200,
+        "mime": "application/speculationrules+json",
+        "fromCache": false,
+        "bytes": 483
+      },
+      {
+        "url": "https://partner.clleancode.com/fonts/ZimulaStandard-Regular.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 67039
+      },
+      {
+        "url": "https://partner.clleancode.com/fonts/ZimulaStandard-Medium.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 67982
+      },
+      {
+        "url": "https://partner.clleancode.com/css/style.min.css?v=b7282e5f",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 26453
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/loader-shot-1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 21077
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/loader-shot-2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10504
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/loader-shot-3.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 27899
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/loader-shot-4.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19617
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/loader-shot-5.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8367
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/loader-shot-6.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12710
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/loader-shot-7.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 14377
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/loader-shot-8.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13582
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/loader-shot-9.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20091
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/loader-shot-10.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20521
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/loader-shot-11.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26926
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/loader-shot-12.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 17099
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/hero-tile-rapture-surfcamps.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19482
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/hero-tile-mikkena.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20504
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/hero-tile-laurin-soares.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 36613
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/hero-tile-stromwerk.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34865
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/trail-hotel.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 76881
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/trail-restaurant.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 71331
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/trail-spa.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 29831
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/trail-beverage.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37095
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/trail-property.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 28490
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/trail-dining.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23681
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/mikkena.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2347
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/royal-beverage.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3622
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/devolli.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2803
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/doctor-chimney.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1938
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/swiss-diamond-lugano.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5401
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/stromwerk.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2024
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/hotel-garden.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1157
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/rapture.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3202
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/garden-downtown.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5814
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/sharrcem.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3591
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/mca-kosovo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 17984
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/kosovoenergy.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2400
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/aab-college.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2911
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/integra.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7966
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/angel-by-vjosa.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2998
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/premium-bakery.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 16387
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/cdf.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 8687
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/toml.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3823
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/melody-play.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1333
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/flexograf.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 4061
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/mokne.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 4394
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/giz.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 11411
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/vita.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2752
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/trepika.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 73202
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/undp.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 33001
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/sniffles.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3263
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/autostrada-biennale.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2065
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/kujtesa.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 4205
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/sirius-wine.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3129
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/uarchitects.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5559
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/binni.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1577
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/speeex.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2575
+      },
+      {
+        "url": "https://partner.clleancode.com/img/partners/itp.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2409
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/acf.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1882
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/angularjs.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 878
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/cloudflare.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1130
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/docker.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1362
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/figma.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1078
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/github.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1092
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/gitlab.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 868
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/laravel.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1505
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/n8n.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1044
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/nestjs.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1414
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/nextjs.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 872
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/nodejs.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1354
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/nuxtjs.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1231
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/ollama.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2859
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/openai.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1263
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/php.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1238
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/postgresql.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3379
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/prisma.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1002
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/react.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1378
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/sass.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1161
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/sentry.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1036
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/storybook.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1072
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/strapi.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 960
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/tailwind.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1065
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/three-js.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1007
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/typescript.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1233
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/vite.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1399
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/vue.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 865
+      },
+      {
+        "url": "https://partner.clleancode.com/img/tech/wordpress.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 993
+      },
+      {
+        "url": "https://partner.clleancode.com/js/vendors.4c7f4373.chunk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 91528
+      },
+      {
+        "url": "https://partner.clleancode.com/js/bundle.66dbba04.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 16939
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10478
+      },
+      {
+        "url": "https://partner.clleancode.com/fonts/ZimulaStandard-SemiBold.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 68156
+      },
+      {
+        "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-110 -110 220 220' fill='none' stroke='%23B6F419' stroke-width='15'%3E%3Cpath d='M13 100V71a58 58 0 0 1 58-58h29M13-100v29a58 58 0 0 0 58 58h29M-13 100V71a58 58 0 0 0-58-58h-29M-13-100v29a58 58 0 0 1-58 58h-29'/%3E%3Cpath d='M38 100V71a33 33 0 0 1 33-33h29M38-100v29a33 33 0 0 0 33 33h29M-38 100V71a33 33 0 0 0-33-33h-29M-38-100v29a33 33 0 0 1-33 33h-29'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://partner.clleancode.com/cdn-cgi/challenge-platform/h/g/scripts/jsd/b9d4778be3d9/main.js?ray=a62aed5f0f602fbe",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 17120
+      },
+      {
+        "url": "https://partner.clleancode.com/js/common.7859a64a.chunk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 913
+      },
+      {
+        "url": "https://partner.clleancode.com/js/13.56be01cc.chunk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3333
+      },
+      {
+        "url": "https://partner.clleancode.com/js/3.4bcfe854.chunk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2685
+      },
+      {
+        "url": "https://partner.clleancode.com/js/6.5b5816da.chunk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1377
+      },
+      {
+        "url": "https://partner.clleancode.com/js/11.a8ac2b50.chunk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2256
+      },
+      {
+        "url": "https://partner.clleancode.com/js/12.f66d3704.chunk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3583
+      },
+      {
+        "url": "https://partner.clleancode.com/js/8.937113dc.chunk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1166
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/about-chip-1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23787
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/about-chip-2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40132
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/about-chip-3.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24737
+      },
+      {
+        "url": "https://partner.clleancode.com/js/4.a08df162.chunk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1363
+      },
+      {
+        "url": "https://partner.clleancode.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/b9d4778be3d9/0.10839582467699382:1796049022:vxzYF-a9Mxw847z3fWq1J29afAaru4FMJxpgoTNwwwM/a62aed5f0f602fbe",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1277
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/disc-shot-1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 15036
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/disc-shot-2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 33880
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/disc-shot-3.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 15682
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/disc-shot-4.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20068
+      },
+      {
+        "url": "https://partner.clleancode.com/img/icons/spark-tile.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 991
+      },
+      {
+        "url": "https://partner.clleancode.com/cdn-cgi/rum?",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 515
+      },
+      {
+        "url": "https://partner.clleancode.com/img/pics/work-ellipse.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2964
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "c",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "b",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "a",
+        "duration": 3200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 2,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 7491,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 3405,
+      "typography": {
+        "families": [
+          [
+            "font",
+            434
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            220
+          ],
+          [
+            "500",
+            211
+          ],
+          [
+            "600",
+            3
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            54
+          ],
+          [
+            "capitalize",
+            3
+          ],
+          [
+            "lowercase",
+            1
+          ]
+        ],
+        "sizeMin": 8.84,
+        "sizeMedian": 18,
+        "sizeMax": 86,
+        "sizeMaxVw": 22.1,
+        "scaleRatio": 4.8,
+        "letterSpacingMean": -0.003,
+        "loadedFonts": [
+          {
+            "family": "font",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "font",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "font",
+            "weight": "600",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 434
+      },
+      "color": {
+        "background": "rgb(19, 19, 19)",
+        "backgroundLuminance": 0.006512090792594475,
+        "backgrounds": [
+          [
+            "rgb(10, 10, 10)",
+            3570
+          ],
+          [
+            "rgb(19, 19, 19)",
+            3171
+          ],
+          [
+            "rgb(182, 244, 25)",
+            1400
+          ],
+          [
+            "rgb(236, 236, 232)",
+            446
+          ],
+          [
+            "rgb(28, 28, 26)",
+            328
+          ],
+          [
+            "rgb(255, 255, 255)",
+            234
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            772
+          ],
+          [
+            "rgb(250, 250, 250)",
+            292
+          ],
+          [
+            "rgb(10, 10, 10)",
+            262
+          ],
+          [
+            "rgb(0, 0, 0)",
+            147
+          ],
+          [
+            "rgb(182, 244, 25)",
+            70
+          ]
+        ],
+        "meanSaturation": 0.16,
+        "rootVars": {
+          "--brand-main": "#000",
+          "--brand-secondary": "#fff",
+          "--dark": "#000",
+          "--light": "#fff",
+          "--black": "#000",
+          "--bg": "#131313",
+          "--white": "#fff",
+          "--green": "#b6f419",
+          "--grey": "#353535",
+          "--grey-light": "#e4e4e0",
+          "--off-white": "#fafafa",
+          "--light-green": "#cbff46",
+          "--grey300": "#ffffff1a",
+          "--green-line": "linear-gradient(180deg,var(--black) 0%,var(--green) 50%,var(--black))",
+          "--font-sans": "\"font\",system-ui,sans-serif",
+          "--font-base": "16px",
+          "--line-height-base": "1.5rem",
+          "--font-size-h1": "2.5rem",
+          "--font-size-h2": "2rem",
+          "--font-size-section-title": "clamp(50px,42.95px + 1.88vw,70px)",
+          "--font-size-h3": "1.75rem",
+          "--font-size-h4": "1.5rem",
+          "--font-size-h5": "1.25rem",
+          "--font-size-h6": "1rem",
+          "--font-weight-h1": "500",
+          "--font-weight-h2": "500",
+          "--font-weight-h3": "500",
+          "--font-weight-h4": "500",
+          "--font-weight-h5": "500",
+          "--font-weight-h6": "500",
+          "--text-base-size": "1em",
+          "--text-scale-ratio": "1.2",
+          "--text-xs": "calc((1em / var(--text-scale-ratio)) / var(--text-scale-ratio))",
+          "--text-sm": "calc(var(--text-xs) * var(--text-scale-ratio))",
+          "--text-md": "calc(var(--text-sm) * var(--text-scale-ratio) * var(--text-scale-ratio))",
+          "--text-lg": "calc(var(--text-md) * var(--text-scale-ratio))",
+          "--text-xl": "calc(var(--text-lg) * var(--text-scale-ratio))",
+          "--breakpoint-xs": "375px",
+          "--breakpoint-sm": "576px",
+          "--breakpoint-md": "768px"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 17,
+        "sticky": 10,
+        "fixed": 6,
+        "grid": 76,
+        "flex": 386,
+        "absolute": 280,
+        "asymmetricGrids": 8,
+        "splitScreen": false,
+        "scrollHeight": 38739,
+        "pages": 45.9,
+        "spacing": [
+          [
+            12,
+            104
+          ],
+          [
+            8,
+            77
+          ],
+          [
+            7,
+            46
+          ],
+          [
+            24,
+            28
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            10,
+            22
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            30,
+            14
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 19,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 4,
+        "animationDurations": [
+          150,
+          3200,
+          400,
+          550,
+          600,
+          300,
+          300,
+          300,
+          300,
+          2400,
+          300,
+          450,
+          450,
+          450,
+          450,
+          1000,
+          24000,
+          2400,
+          600
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            550,
+            153
+          ],
+          [
+            450,
+            100
+          ],
+          [
+            350,
+            98
+          ],
+          [
+            300,
+            65
+          ],
+          [
+            600,
+            44
+          ]
+        ],
+        "keyframes": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l",
+          "m"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 32,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 97,
+        "images": 256,
+        "iframes": 1,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 3
+        },
+        "raf": 2683,
+        "io": 39,
+        "ro": 17,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Clleancode – Agency Partnerships & White-Label Delivery",
+      "lang": "en",
+      "description": "Clleancode partners with agencies and product teams as a white-label development partner for web platforms, UX, engineering, and long-term support."
+    },
+    "featuresBeforeScroll": {
+      "elements": 3337,
+      "canvases": 1,
+      "animations": 5,
+      "hidden": 37
+    },
+    "scrollReveal": 5,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 8886408,
+        "layoutCount": 1847,
+        "recalcStyleCount": 4906,
+        "scriptDuration": 0.343065,
+        "taskDuration": 1.768046,
+        "nodes": 8844
+      },
+      "timing": {
+        "domContentLoaded": 285,
+        "load": 600,
+        "first-paint": 228,
+        "first-contentful-paint": 228
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "b",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "a",
+        "duration": 3200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "c",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 720,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.78, 0.46)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke-dashoffset",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 2,
+      "workers": 0
+    }
+  }
+}

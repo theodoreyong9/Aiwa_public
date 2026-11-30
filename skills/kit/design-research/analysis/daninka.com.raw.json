@@ -1,0 +1,1093 @@
+{
+  "url": "https://daninka.com/world",
+  "at": "2026-11-30T15:29:31.056Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 15795,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 743,
+      "typography": {
+        "families": [
+          [
+            "DM Mono",
+            9
+          ],
+          [
+            "Bodoni Moda",
+            1
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            9
+          ],
+          [
+            "500",
+            1
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            6
+          ]
+        ],
+        "sizeMin": 11,
+        "sizeMedian": 13,
+        "sizeMax": 40,
+        "sizeMaxVw": 2.8,
+        "scaleRatio": 3.1,
+        "letterSpacingMean": 0.078,
+        "loadedFonts": [
+          {
+            "family": "Bodoni Moda",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "DM Mono",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 10
+      },
+      "color": {
+        "background": "rgb(247, 244, 236)",
+        "backgroundLuminance": 0.9053165290628467,
+        "backgrounds": [
+          [
+            "rgb(247, 244, 236)",
+            1296
+          ],
+          [
+            "rgb(35, 49, 200)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(35, 49, 200)",
+            21
+          ],
+          [
+            "rgba(35, 49, 200, 0.62)",
+            1
+          ]
+        ],
+        "meanSaturation": 0.43,
+        "rootVars": {
+          "--paper": "#F7F4EC",
+          "--ink": "#2331C8",
+          "--ink-soft": "rgba(35,49,200,.62)",
+          "--veil": "rgba(247,244,236,.94)",
+          "--serif": "'Bodoni Moda',Georgia,'Times New Roman',serif",
+          "--mono": "'DM Mono',ui-monospace,Menlo,Consolas,monospace",
+          "--mx": "0",
+          "--my": "0"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 7,
+        "sticky": 0,
+        "fixed": 12,
+        "grid": 0,
+        "flex": 6,
+        "absolute": 22,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 10800,
+        "pages": 12,
+        "spacing": [
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            27,
+            1
+          ],
+          [
+            78,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 6,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          1200,
+          900,
+          700,
+          700,
+          700,
+          700
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            380,
+            4
+          ],
+          [
+            700,
+            2
+          ],
+          [
+            350,
+            1
+          ],
+          [
+            280,
+            1
+          ],
+          [
+            1000,
+            1
+          ]
+        ],
+        "keyframes": [
+          "draw",
+          "rise",
+          "tIn",
+          "caseIn",
+          "spin",
+          "rip",
+          "bkIn",
+          "ghIn",
+          "gcIn",
+          "cam",
+          "ln",
+          "evp",
+          "lbar",
+          "lph",
+          "lphl",
+          "gpulse",
+          "pull",
+          "stin",
+          "shb"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 1,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1.06
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 1,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 1,
+          "webgl2": 1
+        },
+        "raf": 0,
+        "io": 0,
+        "ro": 0,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Daninka Pizarro · Creative Developer, Designer & Brand Engineer",
+      "lang": "en",
+      "description": "Daninka Pizarro, Creative Developer, Designer and Brand Engineer. Walk through her interactive ink world: her path from illustration to code, her skills, her process and award-winning case studies for US brands."
+    },
+    "featuresBeforeScroll": {
+      "elements": 743,
+      "canvases": 2,
+      "animations": 6,
+      "hidden": 1
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 4431484,
+        "layoutCount": 8,
+        "recalcStyleCount": 102,
+        "scriptDuration": 0.008984,
+        "taskDuration": 0.210991,
+        "nodes": 906
+      },
+      "timing": {
+        "domContentLoaded": 643,
+        "load": 643,
+        "first-paint": 564,
+        "first-contentful-paint": 564
+      }
+    },
+    "network": [
+      {
+        "url": "https://daninka.com/world/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 99768
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=DM+Mono:wght@400;500&display=swap",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 715
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYhh0.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 25049
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFT67PxzY382XsXX63LUYL6GYFcan6NJrKp-VPjfJMShrpsGFUt8oXzawIA.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 26053
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 5700,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 3000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rise",
+        "duration": 700,
+        "delay": 1100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 3900,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "tIn",
+        "duration": 1200,
+        "delay": 700,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 2100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rise",
+        "duration": 700,
+        "delay": 1340,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 1200,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "cam",
+        "duration": 7000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rise",
+        "duration": 900,
+        "delay": 1300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ln",
+        "duration": 7000,
+        "delay": 100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rise",
+        "duration": 700,
+        "delay": 1180,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rise",
+        "duration": 700,
+        "delay": 1260,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 4800,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lphl",
+        "duration": 900,
+        "delay": 5700,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lph",
+        "duration": 900,
+        "delay": 1200,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lph",
+        "duration": 900,
+        "delay": 3000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lph",
+        "duration": 900,
+        "delay": 3900,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lph",
+        "duration": 900,
+        "delay": 2100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lbar",
+        "duration": 7200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lph",
+        "duration": 900,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lph",
+        "duration": 900,
+        "delay": 4800,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rise",
+        "duration": 900,
+        "delay": 1300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rise",
+        "duration": 700,
+        "delay": 1180,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A02000F4230000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1c0c00122800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 6899,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 743,
+      "typography": {
+        "families": [
+          [
+            "DM Mono",
+            7
+          ],
+          [
+            "Bodoni Moda",
+            1
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            7
+          ],
+          [
+            "500",
+            1
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            4
+          ]
+        ],
+        "sizeMin": 11,
+        "sizeMedian": 13,
+        "sizeMax": 18,
+        "sizeMaxVw": 4.6,
+        "scaleRatio": 1.4,
+        "letterSpacingMean": 0.063,
+        "loadedFonts": [
+          {
+            "family": "Bodoni Moda",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "DM Mono",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 8
+      },
+      "color": {
+        "background": "rgb(247, 244, 236)",
+        "backgroundLuminance": 0.9053165290628467,
+        "backgrounds": [
+          [
+            "rgb(247, 244, 236)",
+            329
+          ],
+          [
+            "rgb(35, 49, 200)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(35, 49, 200)",
+            22
+          ]
+        ],
+        "meanSaturation": 0.43,
+        "rootVars": {
+          "--paper": "#F7F4EC",
+          "--ink": "#2331C8",
+          "--ink-soft": "rgba(35,49,200,.62)",
+          "--veil": "rgba(247,244,236,.94)",
+          "--serif": "'Bodoni Moda',Georgia,'Times New Roman',serif",
+          "--mono": "'DM Mono',ui-monospace,Menlo,Consolas,monospace",
+          "--mx": "0",
+          "--my": "0"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 7,
+        "sticky": 0,
+        "fixed": 12,
+        "grid": 0,
+        "flex": 7,
+        "absolute": 22,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 10128,
+        "pages": 12,
+        "spacing": [
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            56,
+            1
+          ],
+          [
+            16,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 6,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 2,
+        "animationDurations": [
+          1300,
+          1300,
+          1200,
+          700,
+          700,
+          700
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            380,
+            4
+          ],
+          [
+            700,
+            2
+          ],
+          [
+            350,
+            1
+          ],
+          [
+            280,
+            1
+          ],
+          [
+            1000,
+            1
+          ]
+        ],
+        "keyframes": [
+          "draw",
+          "rise",
+          "tIn",
+          "caseIn",
+          "spin",
+          "rip",
+          "bkIn",
+          "ghIn",
+          "gcIn",
+          "cam",
+          "ln",
+          "evp",
+          "lbar",
+          "lph",
+          "lphl",
+          "gpulse",
+          "pull",
+          "stin",
+          "shb"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 1,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1.06
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 1,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 1,
+          "webgl2": 1
+        },
+        "raf": 0,
+        "io": 0,
+        "ro": 0,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Daninka Pizarro · Creative Developer, Designer & Brand Engineer",
+      "lang": "en",
+      "description": "Daninka Pizarro, Creative Developer, Designer and Brand Engineer. Walk through her interactive ink world: her path from illustration to code, her skills, her process and award-winning case studies for US brands."
+    },
+    "featuresBeforeScroll": {
+      "elements": 743,
+      "canvases": 2,
+      "animations": 6,
+      "hidden": 1
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 2103332,
+        "layoutCount": 5,
+        "recalcStyleCount": 140,
+        "scriptDuration": 0.005547,
+        "taskDuration": 0.120023,
+        "nodes": 884
+      },
+      "timing": {
+        "domContentLoaded": 505,
+        "load": 505,
+        "first-paint": 432,
+        "first-contentful-paint": 432
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "tIn",
+        "duration": 1200,
+        "delay": 700,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ln",
+        "duration": 7000,
+        "delay": 100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "shb",
+        "duration": 1300,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 5700,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 3000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rise",
+        "duration": 700,
+        "delay": 1100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "shb",
+        "duration": 1300,
+        "delay": 180,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 3900,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 2100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rise",
+        "duration": 700,
+        "delay": 1340,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 1200,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "cam",
+        "duration": 7000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rise",
+        "duration": 700,
+        "delay": 1260,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "evp",
+        "duration": 800,
+        "delay": 4800,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lphl",
+        "duration": 900,
+        "delay": 5700,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lph",
+        "duration": 900,
+        "delay": 1200,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lph",
+        "duration": 900,
+        "delay": 3000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lph",
+        "duration": 900,
+        "delay": 3900,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lph",
+        "duration": 900,
+        "delay": 2100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lbar",
+        "duration": 7200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lph",
+        "duration": 900,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "lph",
+        "duration": 900,
+        "delay": 4800,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A02000F4230000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1c0c00116200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

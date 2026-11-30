@@ -1,0 +1,1302 @@
+{
+  "url": "https://inacionakiti.com/",
+  "at": "2026-11-30T15:31:16.127Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 5966,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 59,
+      "typography": {
+        "families": [
+          [
+            "GeneralSans-Regular-gate",
+            11
+          ],
+          [
+            "GeneralSans-Bold-gate",
+            4
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            15
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            2
+          ]
+        ],
+        "sizeMin": 12.0019,
+        "sizeMedian": 14,
+        "sizeMax": 89.7632,
+        "sizeMaxVw": 6.2,
+        "scaleRatio": 6.4,
+        "letterSpacingMean": 0.014,
+        "loadedFonts": [
+          {
+            "family": "GeneralSans-Light",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Regular",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Semibold",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Bold",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Regular-fallback",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Bold-fallback",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Regular-gate",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Bold-gate",
+            "weight": "normal",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 15
+      },
+      "color": {
+        "background": "rgb(10, 10, 10)",
+        "backgroundLuminance": 0.003035269835488375,
+        "backgrounds": [
+          [
+            "rgb(10, 10, 10)",
+            1296
+          ],
+          [
+            "rgb(238, 236, 232)",
+            1
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(238, 236, 232)",
+            22
+          ],
+          [
+            "rgba(238, 236, 232, 0.62)",
+            8
+          ],
+          [
+            "rgba(238, 236, 232, 0.8)",
+            8
+          ],
+          [
+            "rgb(169, 171, 255)",
+            2
+          ],
+          [
+            "rgb(10, 10, 10)",
+            1
+          ]
+        ],
+        "meanSaturation": 0.01,
+        "rootVars": {
+          "--ink": "#0a0a0a",
+          "--sand": "#eeece8",
+          "--accent": "#5b5fe0",
+          "--accent-hover": "#6c70e8",
+          "--accent-light": "#a9abff",
+          "--live": "#3ddc84",
+          "--on-accent": "#fff",
+          "--card": "#fff",
+          "--on-card": "#1a1a1a",
+          "--card-soft": "#f7f6f3",
+          "--on-ink": "var(--sand)",
+          "--on-ink-soft": "rgba(238, 236, 232, .8)",
+          "--on-ink-muted": "rgba(238, 236, 232, .62)",
+          "--on-ink-faint": "rgba(238, 236, 232, .3)",
+          "--on-ink-border": "rgba(238, 236, 232, .18)",
+          "--on-ink-line": "rgba(238, 236, 232, .12)",
+          "--canvas": "#0a0a0a",
+          "--fg": "#eeece8",
+          "--fg-muted": "rgba(238, 236, 232, .62)",
+          "--line": "rgba(238, 236, 232, .12)",
+          "--surface": "#141414",
+          "--accent-text": "#696de3",
+          "--font-light": "\"GeneralSans-Light\", sans-serif",
+          "--font-regular": "\"GeneralSans-Regular\", \"GeneralSans-Regular-fallback\", sans-serif",
+          "--font-semibold": "\"GeneralSans-Semibold\", sans-serif",
+          "--font-bold": "\"GeneralSans-Bold\", \"GeneralSans-Bold-fallback\", sans-serif",
+          "--step--1": "clamp(.75rem, .861rem + -.1232vw, .8333rem)",
+          "--text-ui": ".875rem",
+          "--step-0": "1rem",
+          "--step-1": "clamp(1.2rem, 1.1557rem + .197vw, 1.333rem)",
+          "--step-2": "clamp(1.44rem, 1.3277rem + .4991vw, 1.7769rem)",
+          "--step-3": "clamp(1.728rem, 1.5145rem + .949vw, 2.3686rem)",
+          "--step-4": "clamp(2.0736rem, 1.7124rem + 1.6055vw, 3.1573rem)",
+          "--step-5": "clamp(2.4883rem, 1.9149rem + 2.5488vw, 4.2087rem)",
+          "--step-6": "clamp(2.986rem, 2.1112rem + 3.8878vw, 5.6102rem)",
+          "--step-7": "clamp(3.5832rem, 2.2848rem + 5.7708vw, 7.4784rem)",
+          "--space-3xs": ".25rem",
+          "--space-2xs": ".5rem",
+          "--space-xs": ".75rem",
+          "--space-s": "1rem"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 0,
+        "fixed": 5,
+        "grid": 7,
+        "flex": 11,
+        "absolute": 9,
+        "asymmetricGrids": 2,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            8,
+            11
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            32,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 3,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          900,
+          900,
+          1200
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            7
+          ],
+          [
+            450,
+            4
+          ],
+          [
+            500,
+            3
+          ],
+          [
+            400,
+            2
+          ],
+          [
+            550,
+            2
+          ]
+        ],
+        "keyframes": [
+          "pulse-ring",
+          "underline",
+          "gate-bar",
+          "gate-rise",
+          "dock-in-ed01bbb9",
+          "bar-ed01bbb9",
+          "cookie-wiggle-ed01bbb9",
+          "grain",
+          "logo-dot-in-88979408",
+          "logo-dot-hop-88979408",
+          "navIn-88979408",
+          "hero-lead-in-26f141dd",
+          "wordIn-b70b6608",
+          "progress-b70b6608",
+          "motto-shake-fabe4044",
+          "menuOpen-6602f05b",
+          "linkIn-6602f05b",
+          "linkOut-6602f05b",
+          "portraitIn-6602f05b",
+          "fadeOut-6602f05b"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 3,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 3,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": true
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 1,
+          "webgl2": 1
+        },
+        "raf": 154,
+        "io": 0,
+        "ro": 1,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Inacio Nakiti | Frontend Engineer & Shopify Plus Specialist",
+      "lang": "en",
+      "description": "Inacio Nakiti is a Cape Town based Frontend Engineer and Shopify Plus specialist building fast, polished e-commerce and the systems behind it for brands worldwide."
+    },
+    "featuresBeforeScroll": {
+      "elements": 59,
+      "canvases": 2,
+      "animations": 4,
+      "hidden": 4
+    },
+    "scrollReveal": 1,
+    "hover": {
+      "probed": 6,
+      "changed": 2
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 5843056,
+        "layoutCount": 140,
+        "recalcStyleCount": 624,
+        "scriptDuration": 0.199799,
+        "taskDuration": 1.193447,
+        "nodes": 283
+      },
+      "timing": {
+        "domContentLoaded": 207,
+        "load": 356,
+        "first-paint": 168,
+        "first-contentful-paint": 168
+      }
+    },
+    "network": [
+      {
+        "url": "https://inacionakiti.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 25965
+      },
+      {
+        "url": "https://inacionakiti.com/assets/index-CoQKB6gy.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 70544
+      },
+      {
+        "url": "https://inacionakiti.com/assets/index-YOZ1tUyI.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 9558
+      },
+      {
+        "url": "https://inacionakiti.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 929
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10478
+      },
+      {
+        "url": "https://inacionakiti.com/assets/hero-mist-1ruqT2O6.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 89318
+      },
+      {
+        "url": "data:font/woff2;base64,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",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 6148
+      },
+      {
+        "url": "data:font/woff2;base64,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",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 5544
+      },
+      {
+        "url": "https://inacionakiti.com/assets/GeneralSans-Light-ulp9itO8.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 23813
+      },
+      {
+        "url": "https://inacionakiti.com/assets/GeneralSans-Regular-BeAhF2WT.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 23609
+      },
+      {
+        "url": "https://inacionakiti.com/assets/GeneralSans-Semibold-DFLbTJgb.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 23617
+      },
+      {
+        "url": "https://inacionakiti.com/assets/GeneralSans-Bold-Ctx684HN.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 21700
+      },
+      {
+        "url": "https://inacionakiti.com/assets/SiteView-DWZhIdWn.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 27820
+      },
+      {
+        "url": "https://inacionakiti.com/assets/useSeal-BfnaYHFZ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1020
+      },
+      {
+        "url": "https://inacionakiti.com/assets/SiteView-BPFIe396.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 16282
+      },
+      {
+        "url": "https://inacionakiti.com/assets/inacio_no_bg-u87fg45h.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 69200
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://inacionakiti.com/assets/ParticleMorph-CZWopyst.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7849
+      },
+      {
+        "url": "https://inacionakiti.com/assets/three.module-DhKp4gPc.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 117360
+      },
+      {
+        "url": "https://inacionakiti.com/assets/forms-CN07Ko8p.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1720
+      },
+      {
+        "url": "https://inacionakiti.com/assets/ParticleMorph-CeTFld5K.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 758
+      },
+      {
+        "url": "https://inacionakiti.com/assets/StoryView-B6USSkpD.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 14332
+      },
+      {
+        "url": "https://inacionakiti.com/assets/StoryView-BATevKEJ.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 2253
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5436
+      },
+      {
+        "url": "https://inacionakiti.com/cdn-cgi/rum?",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 448
+      },
+      {
+        "url": "https://inacionakiti.com/api/geo",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 453
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 637
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "grain",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "gate-rise",
+        "duration": 900,
+        "delay": 120,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "gate-rise",
+        "duration": 900,
+        "delay": 240,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "left",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "top",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 2668,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 54,
+      "typography": {
+        "families": [
+          [
+            "GeneralSans-Regular-gate",
+            11
+          ],
+          [
+            "GeneralSans-Bold-gate",
+            4
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            15
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            2
+          ]
+        ],
+        "sizeMin": 13.2955,
+        "sizeMedian": 14,
+        "sizeMax": 48.9416,
+        "sizeMaxVw": 12.5,
+        "scaleRatio": 3.5,
+        "letterSpacingMean": 0.014,
+        "loadedFonts": [
+          {
+            "family": "GeneralSans-Light",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Regular",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Semibold",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Bold",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Regular-fallback",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Bold-fallback",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Regular-gate",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "GeneralSans-Bold-gate",
+            "weight": "normal",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 15
+      },
+      "color": {
+        "background": "rgb(10, 10, 10)",
+        "backgroundLuminance": 0.003035269835488375,
+        "backgrounds": [
+          [
+            "rgb(10, 10, 10)",
+            329
+          ],
+          [
+            "rgb(238, 236, 232)",
+            1
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(238, 236, 232)",
+            19
+          ],
+          [
+            "rgba(238, 236, 232, 0.62)",
+            8
+          ],
+          [
+            "rgba(238, 236, 232, 0.8)",
+            8
+          ],
+          [
+            "rgb(169, 171, 255)",
+            2
+          ],
+          [
+            "rgb(10, 10, 10)",
+            1
+          ]
+        ],
+        "meanSaturation": 0.01,
+        "rootVars": {
+          "--ink": "#0a0a0a",
+          "--sand": "#eeece8",
+          "--accent": "#5b5fe0",
+          "--accent-hover": "#6c70e8",
+          "--accent-light": "#a9abff",
+          "--live": "#3ddc84",
+          "--on-accent": "#fff",
+          "--card": "#fff",
+          "--on-card": "#1a1a1a",
+          "--card-soft": "#f7f6f3",
+          "--on-ink": "var(--sand)",
+          "--on-ink-soft": "rgba(238, 236, 232, .8)",
+          "--on-ink-muted": "rgba(238, 236, 232, .62)",
+          "--on-ink-faint": "rgba(238, 236, 232, .3)",
+          "--on-ink-border": "rgba(238, 236, 232, .18)",
+          "--on-ink-line": "rgba(238, 236, 232, .12)",
+          "--canvas": "#0a0a0a",
+          "--fg": "#eeece8",
+          "--fg-muted": "rgba(238, 236, 232, .62)",
+          "--line": "rgba(238, 236, 232, .12)",
+          "--surface": "#141414",
+          "--accent-text": "#696de3",
+          "--font-light": "\"GeneralSans-Light\", sans-serif",
+          "--font-regular": "\"GeneralSans-Regular\", \"GeneralSans-Regular-fallback\", sans-serif",
+          "--font-semibold": "\"GeneralSans-Semibold\", sans-serif",
+          "--font-bold": "\"GeneralSans-Bold\", \"GeneralSans-Bold-fallback\", sans-serif",
+          "--step--1": "clamp(.75rem, .861rem + -.1232vw, .8333rem)",
+          "--text-ui": ".875rem",
+          "--step-0": "1rem",
+          "--step-1": "clamp(1.2rem, 1.1557rem + .197vw, 1.333rem)",
+          "--step-2": "clamp(1.44rem, 1.3277rem + .4991vw, 1.7769rem)",
+          "--step-3": "clamp(1.728rem, 1.5145rem + .949vw, 2.3686rem)",
+          "--step-4": "clamp(2.0736rem, 1.7124rem + 1.6055vw, 3.1573rem)",
+          "--step-5": "clamp(2.4883rem, 1.9149rem + 2.5488vw, 4.2087rem)",
+          "--step-6": "clamp(2.986rem, 2.1112rem + 3.8878vw, 5.6102rem)",
+          "--step-7": "clamp(3.5832rem, 2.2848rem + 5.7708vw, 7.4784rem)",
+          "--space-3xs": ".25rem",
+          "--space-2xs": ".5rem",
+          "--space-xs": ".75rem",
+          "--space-s": "1rem"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 0,
+        "fixed": 3,
+        "grid": 7,
+        "flex": 10,
+        "absolute": 7,
+        "asymmetricGrids": 2,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            8,
+            11
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 3,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          900,
+          900,
+          1200
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            7
+          ],
+          [
+            500,
+            3
+          ],
+          [
+            400,
+            2
+          ],
+          [
+            550,
+            2
+          ],
+          [
+            900,
+            1
+          ]
+        ],
+        "keyframes": [
+          "pulse-ring",
+          "underline",
+          "gate-bar",
+          "gate-rise",
+          "dock-in-ed01bbb9",
+          "bar-ed01bbb9",
+          "cookie-wiggle-ed01bbb9",
+          "grain",
+          "logo-dot-in-88979408",
+          "logo-dot-hop-88979408",
+          "navIn-88979408",
+          "hero-lead-in-26f141dd",
+          "wordIn-b70b6608",
+          "progress-b70b6608",
+          "motto-shake-fabe4044",
+          "menuOpen-6602f05b",
+          "linkIn-6602f05b",
+          "linkOut-6602f05b",
+          "portraitIn-6602f05b",
+          "fadeOut-6602f05b"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 3,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 3,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 1
+        },
+        "raf": 147,
+        "io": 0,
+        "ro": 1,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Inacio Nakiti | Frontend Engineer & Shopify Plus Specialist",
+      "lang": "en",
+      "description": "Inacio Nakiti is a Cape Town based Frontend Engineer and Shopify Plus specialist building fast, polished e-commerce and the systems behind it for brands worldwide."
+    },
+    "featuresBeforeScroll": {
+      "elements": 54,
+      "canvases": 2,
+      "animations": 4,
+      "hidden": 4
+    },
+    "scrollReveal": 1,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 4667864,
+        "layoutCount": 108,
+        "recalcStyleCount": 256,
+        "scriptDuration": 0.06838,
+        "taskDuration": 0.382511,
+        "nodes": 196
+      },
+      "timing": {
+        "domContentLoaded": 226,
+        "load": 309,
+        "first-paint": 152,
+        "first-contentful-paint": 152
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "grain",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "gate-rise",
+        "duration": 900,
+        "delay": 120,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "gate-rise",
+        "duration": 900,
+        "delay": 240,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

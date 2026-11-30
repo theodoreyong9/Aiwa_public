@@ -1,0 +1,1884 @@
+{
+  "url": "https://salinackilug.com/",
+  "at": "2026-11-30T15:38:02.845Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 27689,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 447,
+      "typography": {
+        "families": [
+          [
+            "Manrope",
+            39
+          ],
+          [
+            "Season Mix",
+            10
+          ],
+          [
+            "Cormorant Garamond",
+            4
+          ]
+        ],
+        "weights": [
+          [
+            "300",
+            32
+          ],
+          [
+            "500",
+            16
+          ],
+          [
+            "620",
+            3
+          ],
+          [
+            "400",
+            1
+          ],
+          [
+            "600",
+            1
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            26
+          ]
+        ],
+        "sizeMin": 9.6,
+        "sizeMedian": 13.76,
+        "sizeMax": 109.44,
+        "sizeMaxVw": 7.6,
+        "scaleRatio": 8,
+        "letterSpacingMean": 0.21,
+        "loadedFonts": [
+          {
+            "family": "Newsreader",
+            "weight": "200 800",
+            "style": "normal"
+          },
+          {
+            "family": "Newsreader",
+            "weight": "200 800",
+            "style": "normal"
+          },
+          {
+            "family": "Newsreader",
+            "weight": "200 800",
+            "style": "italic"
+          },
+          {
+            "family": "Newsreader",
+            "weight": "200 800",
+            "style": "italic"
+          },
+          {
+            "family": "Cormorant Garamond",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Cormorant Garamond",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Cormorant Garamond",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Manrope",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "Manrope",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Manrope",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 53
+      },
+      "color": {
+        "background": "rgb(17, 22, 14)",
+        "backgroundLuminance": 0.00724695599755387,
+        "backgrounds": [
+          [
+            "rgb(11, 14, 9)",
+            2355
+          ],
+          [
+            "rgb(17, 22, 14)",
+            1296
+          ],
+          [
+            "rgb(8, 11, 7)",
+            1296
+          ],
+          [
+            "rgb(239, 231, 214)",
+            9
+          ],
+          [
+            "rgba(22, 16, 9, 0.78)",
+            7
+          ],
+          [
+            "rgba(8, 4, 1, 0.92)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(239, 231, 214)",
+            49
+          ],
+          [
+            "rgba(239, 231, 214, 0.74)",
+            31
+          ],
+          [
+            "rgb(176, 141, 87)",
+            12
+          ],
+          [
+            "rgba(239, 231, 214, 0.58)",
+            8
+          ],
+          [
+            "rgba(8, 4, 1, 0.92)",
+            3
+          ]
+        ],
+        "meanSaturation": 0.44,
+        "rootVars": {
+          "--olive": "#11160e",
+          "--bg-deep": "#0b0e09",
+          "--moss-900": "#1a2217",
+          "--moss-800": "#222c1e",
+          "--moss-700": "#2e3a27",
+          "--ivory": "#efe7d6",
+          "--ivory-2": "rgb(239 231 214 / 0.74)",
+          "--ivory-3": "rgb(239 231 214 / 0.58)",
+          "--hair": "rgb(239 231 214 / 0.15)",
+          "--paper": "#ebe3d1",
+          "--sand": "#e0d5bd",
+          "--ink": "#1c2318",
+          "--ink-2": "rgb(28 35 24 / 0.72)",
+          "--ink-hair": "rgb(28 35 24 / 0.16)",
+          "--bronze": "#b08d57",
+          "--bronze-deep": "#8c6d41",
+          "--bronze-lit": "#d3ac6c",
+          "--serif": "'Season Mix', 'Newsreader', Georgia, serif",
+          "--roman": "'Cormorant Garamond', 'Times New Roman', serif",
+          "--sans": "'Manrope', 'Helvetica Neue', Arial, sans-serif",
+          "--gut": "clamp(1.25rem, 4.4vw, 5rem)",
+          "--ease": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "--ease-io": "cubic-bezier(0.65, 0, 0.35, 1)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 14,
+        "sticky": 11,
+        "fixed": 9,
+        "grid": 9,
+        "flex": 52,
+        "absolute": 99,
+        "asymmetricGrids": 2,
+        "splitScreen": false,
+        "scrollHeight": 23303,
+        "pages": 25.9,
+        "spacing": [
+          [
+            8,
+            18
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            12,
+            6
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 4,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 4,
+        "animationDurations": [
+          1100,
+          2400,
+          2600,
+          2400
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            600,
+            21
+          ],
+          [
+            300,
+            18
+          ],
+          [
+            700,
+            10
+          ],
+          [
+            400,
+            4
+          ],
+          [
+            500,
+            3
+          ]
+        ],
+        "keyframes": [
+          "grain",
+          "nextTick",
+          "nextNudge",
+          "breathe",
+          "wood-breath",
+          "doorLangIn",
+          "ripple",
+          "cue"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 45,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://salinackilug.com/assets/video/hero-1600.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          }
+        ],
+        "svg": 0,
+        "images": 23,
+        "iframes": 0,
+        "customCursor": true
+      },
+      "runtime": {
+        "contexts": {
+          "webgl": 1
+        },
+        "raf": 362,
+        "io": 0,
+        "ro": 1,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": true,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Šalinački lug — Spomenik prirode",
+      "lang": "sr-Latn",
+      "description": "Šalinački lug kod Smedereva: 168 hrastova lužnjaka starih oko dve stotine godina, 19 ha zaštićenog prostora, 37 vrsta ptica i Emerald područje RS0000045."
+    },
+    "featuresBeforeScroll": {
+      "elements": 447,
+      "canvases": 1,
+      "animations": 4,
+      "hidden": 52
+    },
+    "scrollReveal": 7,
+    "hover": {
+      "probed": 6,
+      "changed": 3
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 3630572,
+        "layoutCount": 35,
+        "recalcStyleCount": 386,
+        "scriptDuration": 0.068069,
+        "taskDuration": 26.887465,
+        "nodes": 1705
+      },
+      "timing": {
+        "domContentLoaded": 783,
+        "load": 1261,
+        "first-paint": 636,
+        "first-contentful-paint": 636
+      }
+    },
+    "network": [
+      {
+        "url": "https://salinackilug.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 9191
+      },
+      {
+        "url": "https://salinackilug.com/fonts/newsreader-latin-opsz-normal.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 132612
+      },
+      {
+        "url": "https://salinackilug.com/fonts/manrope-latin-400-normal.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 14602
+      },
+      {
+        "url": "https://salinackilug.com/fonts/cormorant-garamond-latin-500-normal.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 21426
+      },
+      {
+        "url": "https://salinackilug.com/fonts/cormorant-garamond-latin-ext-500-normal.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 18182
+      },
+      {
+        "url": "https://salinackilug.com/assets/img/door-stone-s.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 240789
+      },
+      {
+        "url": "https://salinackilug.com/js/main.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3402
+      },
+      {
+        "url": "https://salinackilug.com/js/intro.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 6380
+      },
+      {
+        "url": "https://salinackilug.com/js/door-gl.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5236
+      },
+      {
+        "url": "https://salinackilug.com/js/root.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 743
+      },
+      {
+        "url": "https://salinackilug.com/js/home.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1885
+      },
+      {
+        "url": "https://salinackilug.com/js/scenes.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 7345
+      },
+      {
+        "url": "https://salinackilug.com/js/place.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3691
+      },
+      {
+        "url": "https://salinackilug.com/js/shell.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 8478
+      },
+      {
+        "url": "https://salinackilug.com/js/sound.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5637
+      },
+      {
+        "url": "https://salinackilug.com/js/i18n.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1143
+      },
+      {
+        "url": "https://salinackilug.com/js/app.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2221
+      },
+      {
+        "url": "https://salinackilug.com/js/router.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5307
+      },
+      {
+        "url": "https://salinackilug.com/js/subpage.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2397
+      },
+      {
+        "url": "https://salinackilug.com/js/pages/o-lugu.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1759
+      },
+      {
+        "url": "https://salinackilug.com/js/pages/kit.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3796
+      },
+      {
+        "url": "https://salinackilug.com/css/main.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 18840
+      },
+      {
+        "url": "https://salinackilug.com/assets/video/hero-poster.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 207927
+      },
+      {
+        "url": "https://salinackilug.com/assets/img/rings-log-l.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 305049
+      },
+      {
+        "url": "https://salinackilug.com/assets/img/about-path-l.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 488896
+      },
+      {
+        "url": "https://salinackilug.com/assets/video/oaks-poster.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 329646
+      },
+      {
+        "url": "https://salinackilug.com/js/vendor/gsap.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 27820
+      },
+      {
+        "url": "https://salinackilug.com/js/vendor/ScrollTrigger.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 17744
+      },
+      {
+        "url": "https://salinackilug.com/js/vendor/lenis.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4895
+      },
+      {
+        "url": "https://salinackilug.com/o-lugu.html",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 5870
+      },
+      {
+        "url": "https://salinackilug.com/assets/brand/symbol.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 7128
+      },
+      {
+        "url": "https://salinackilug.com/fonts/newsreader-latin-opsz-italic.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 147318
+      },
+      {
+        "url": "https://salinackilug.com/fonts/manrope-latin-300-normal.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 14555
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://salinackilug.com/fonts/manrope-latin-500-normal.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 14509
+      },
+      {
+        "url": "https://salinackilug.com/fonts/cormorant-garamond-latin-400-italic.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 22056
+      },
+      {
+        "url": "https://salinackilug.com/fonts/manrope-latin-ext-500-normal.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 8525
+      },
+      {
+        "url": "https://salinackilug.com/fonts/manrope-latin-ext-300-normal.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 8761
+      },
+      {
+        "url": "https://salinackilug.com/fonts/newsreader-latin-ext-opsz-normal.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 87053
+      },
+      {
+        "url": "https://salinackilug.com/fonts/newsreader-latin-ext-opsz-italic.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 95986
+      },
+      {
+        "url": "https://salinackilug.com/fonts/manrope-latin-ext-400-normal.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 8658
+      },
+      {
+        "url": "https://salinackilug.com/assets/img/canvas-oak-l.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 285112
+      },
+      {
+        "url": "https://salinackilug.com/assets/img/map-topo-l.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 208652
+      },
+      {
+        "url": "https://salinackilug.com/assets/img/canvas-birds-l.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 280354
+      },
+      {
+        "url": "https://salinackilug.com/assets/img/rings-leaf-l.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 220757
+      },
+      {
+        "url": "https://salinackilug.com/assets/video/hero-1600.mp4",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 9749288
+      },
+      {
+        "url": "https://salinackilug.com/assets/audio/fx-enter.m4a",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mp4",
+        "fromCache": false,
+        "bytes": 11730
+      },
+      {
+        "url": "https://salinackilug.com/assets/audio/fx-drop.m4a",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mp4",
+        "fromCache": false,
+        "bytes": 13369
+      },
+      {
+        "url": "https://salinackilug.com/assets/brand/mask-organic-curtain.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 44136
+      },
+      {
+        "url": "https://salinackilug.com/assets/img/door-rings.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 5510
+      },
+      {
+        "url": "blob:https://salinackilug.com/0bc46b16-b50f-4c03-9bfc-2489385bc53a",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://salinackilug.com/assets/video/hero-1600.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "wood-breath",
+        "duration": 6800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "cue",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nextNudge",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "grain",
+        "duration": 1100,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "breathe",
+        "duration": 6800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nextTick",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "doorLangIn",
+        "duration": 1400,
+        "delay": 1400,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 380,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 380,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 380,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 380,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 380,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 380,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "margin-left",
+        "duration": 380,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "margin-top",
+        "duration": 380,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 380,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "grain",
+        "duration": 1100,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D02000240C0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x128c00121c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x128c00121c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x128c00121c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x128c00121c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [
+      "EncodingError: Unable to decode audio data",
+      "EncodingError: Unable to decode audio data"
+    ],
+    "failed": [
+      {
+        "url": "blob:https://salinackilug.com/0bc46b16-b50f-4c03-9bfc-2489385bc53a",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://salinackilug.com/assets/video/hero-1600.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 10433,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 445,
+      "typography": {
+        "families": [
+          [
+            "Manrope",
+            37
+          ],
+          [
+            "Season Mix",
+            10
+          ],
+          [
+            "Cormorant Garamond",
+            4
+          ]
+        ],
+        "weights": [
+          [
+            "300",
+            32
+          ],
+          [
+            "500",
+            14
+          ],
+          [
+            "620",
+            3
+          ],
+          [
+            "400",
+            1
+          ],
+          [
+            "600",
+            1
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            24
+          ]
+        ],
+        "sizeMin": 9.6,
+        "sizeMedian": 12.87,
+        "sizeMax": 46.8,
+        "sizeMaxVw": 12,
+        "scaleRatio": 3.6,
+        "letterSpacingMean": 0.206,
+        "loadedFonts": [
+          {
+            "family": "Newsreader",
+            "weight": "200 800",
+            "style": "normal"
+          },
+          {
+            "family": "Newsreader",
+            "weight": "200 800",
+            "style": "normal"
+          },
+          {
+            "family": "Newsreader",
+            "weight": "200 800",
+            "style": "italic"
+          },
+          {
+            "family": "Newsreader",
+            "weight": "200 800",
+            "style": "italic"
+          },
+          {
+            "family": "Cormorant Garamond",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Cormorant Garamond",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Cormorant Garamond",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Manrope",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "Manrope",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Manrope",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 51
+      },
+      "color": {
+        "background": "rgb(17, 22, 14)",
+        "backgroundLuminance": 0.00724695599755387,
+        "backgrounds": [
+          [
+            "rgb(11, 14, 9)",
+            821
+          ],
+          [
+            "rgb(17, 22, 14)",
+            329
+          ],
+          [
+            "rgb(8, 11, 7)",
+            329
+          ],
+          [
+            "rgb(239, 231, 214)",
+            9
+          ],
+          [
+            "rgba(22, 16, 9, 0.78)",
+            6
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(239, 231, 214)",
+            47
+          ],
+          [
+            "rgba(239, 231, 214, 0.74)",
+            30
+          ],
+          [
+            "rgb(176, 141, 87)",
+            12
+          ],
+          [
+            "rgba(239, 231, 214, 0.58)",
+            8
+          ],
+          [
+            "rgb(28, 35, 24)",
+            1
+          ]
+        ],
+        "meanSaturation": 0.36,
+        "rootVars": {
+          "--olive": "#11160e",
+          "--bg-deep": "#0b0e09",
+          "--moss-900": "#1a2217",
+          "--moss-800": "#222c1e",
+          "--moss-700": "#2e3a27",
+          "--ivory": "#efe7d6",
+          "--ivory-2": "rgb(239 231 214 / 0.74)",
+          "--ivory-3": "rgb(239 231 214 / 0.58)",
+          "--hair": "rgb(239 231 214 / 0.15)",
+          "--paper": "#ebe3d1",
+          "--sand": "#e0d5bd",
+          "--ink": "#1c2318",
+          "--ink-2": "rgb(28 35 24 / 0.72)",
+          "--ink-hair": "rgb(28 35 24 / 0.16)",
+          "--bronze": "#b08d57",
+          "--bronze-deep": "#8c6d41",
+          "--bronze-lit": "#d3ac6c",
+          "--serif": "'Season Mix', 'Newsreader', Georgia, serif",
+          "--roman": "'Cormorant Garamond', 'Times New Roman', serif",
+          "--sans": "'Manrope', 'Helvetica Neue', Arial, sans-serif",
+          "--gut": "clamp(1.25rem, 4.4vw, 5rem)",
+          "--ease": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "--ease-io": "cubic-bezier(0.65, 0, 0.35, 1)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 15,
+        "sticky": 11,
+        "fixed": 8,
+        "grid": 9,
+        "flex": 49,
+        "absolute": 100,
+        "asymmetricGrids": 4,
+        "splitScreen": false,
+        "scrollHeight": 22425,
+        "pages": 26.6,
+        "spacing": [
+          [
+            10,
+            18
+          ],
+          [
+            5,
+            14
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            16,
+            8
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 5,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 3,
+        "animationDurations": [
+          1200,
+          1200,
+          2400,
+          2600,
+          2400
+        ],
+        "easings": [
+          "cubic-bezier(0.22, 1, 0.36, 1)",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            600,
+            21
+          ],
+          [
+            300,
+            17
+          ],
+          [
+            700,
+            10
+          ],
+          [
+            400,
+            4
+          ],
+          [
+            500,
+            3
+          ]
+        ],
+        "keyframes": [
+          "grain",
+          "nextTick",
+          "nextNudge",
+          "breathe",
+          "wood-breath",
+          "doorLangIn",
+          "ripple",
+          "cue"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 45,
+      "media": {
+        "canvases": [
+          {
+            "w": 585,
+            "h": 1266,
+            "area": 1.01
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://salinackilug.com/assets/video/hero-720x1280.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          }
+        ],
+        "svg": 0,
+        "images": 23,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl": 1
+        },
+        "raf": 543,
+        "io": 0,
+        "ro": 1,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": true,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Šalinački lug — Spomenik prirode",
+      "lang": "sr-Latn",
+      "description": "Šalinački lug kod Smedereva: 168 hrastova lužnjaka starih oko dve stotine godina, 19 ha zaštićenog prostora, 37 vrsta ptica i Emerald područje RS0000045."
+    },
+    "featuresBeforeScroll": {
+      "elements": 445,
+      "canvases": 1,
+      "animations": 3,
+      "hidden": 52
+    },
+    "scrollReveal": 7,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 3305584,
+        "layoutCount": 29,
+        "recalcStyleCount": 207,
+        "scriptDuration": 0.030288,
+        "taskDuration": 9.521596,
+        "nodes": 1647
+      },
+      "timing": {
+        "domContentLoaded": 942,
+        "load": 1752,
+        "first-paint": 636,
+        "first-contentful-paint": 636
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "wood-breath",
+        "duration": 6800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "cue",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nextNudge",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "breathe",
+        "duration": 6800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nextTick",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "doorLangIn",
+        "duration": 1400,
+        "delay": 1400,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D02000240C0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [
+      "EncodingError: Unable to decode audio data",
+      "EncodingError: Unable to decode audio data"
+    ],
+    "failed": [
+      {
+        "url": "blob:https://salinackilug.com/cbd73cef-ecf8-49f2-877d-f4e6c252a334",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://salinackilug.com/assets/video/hero-720x1280.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

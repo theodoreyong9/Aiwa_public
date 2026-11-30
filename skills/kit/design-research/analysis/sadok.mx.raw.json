@@ -1,0 +1,1433 @@
+{
+  "url": "https://sadok.mx/",
+  "at": "2026-11-30T15:37:24.588Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 33358,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 160,
+      "typography": {
+        "families": [
+          [
+            "Handjet",
+            20
+          ],
+          [
+            "ui-sans-serif",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            11
+          ],
+          [
+            "600",
+            11
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 22,
+        "sizeMedian": 26,
+        "sizeMax": 28,
+        "sizeMaxVw": 1.9,
+        "scaleRatio": 1.1,
+        "letterSpacingMean": 0.02,
+        "loadedFonts": [
+          {
+            "family": "Handjet",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Handjet",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Handjet",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Press Start 2P",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 22
+      },
+      "color": {
+        "background": "rgb(15, 17, 16)",
+        "backgroundLuminance": 0.005398661905534106,
+        "backgrounds": [
+          [
+            "rgb(15, 17, 16)",
+            1296
+          ],
+          [
+            "rgba(15, 17, 16, 0.78)",
+            23
+          ],
+          [
+            "rgba(15, 17, 16, 0.9)",
+            2
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(232, 230, 220)",
+            16
+          ],
+          [
+            "rgb(154, 154, 144)",
+            15
+          ],
+          [
+            "rgb(255, 255, 255)",
+            8
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            1
+          ]
+        ],
+        "meanSaturation": 0.12,
+        "rootVars": {
+          "--bg-0": "#0f1110",
+          "--bg-1": "#171a18",
+          "--bg-2": "#232724",
+          "--bone": "#e8e6dc",
+          "--bone-dim": "#9a9a90",
+          "--accent": "#2e8b8b",
+          "--accent-ink": "#1f6a6a",
+          "--led": "#e23b3b",
+          "--ink": "#1c2420",
+          "--moss": "#45604f",
+          "--sage": "#9fbf8e",
+          "--paper": "#e3ead1",
+          "--page": "#f4f2ea",
+          "--text": "#1a1c1a",
+          "--text-dim": "#555a55",
+          "--text-faint": "#8b908b",
+          "--rule": "#d9d6ca",
+          "--font-display": "Handjet, system-ui, sans-serif",
+          "--font-pixel": "\"Press Start 2P\", ui-monospace, monospace",
+          "--font-quote": "\"Redaction 35\", Georgia, serif",
+          "--font-heading": "\"Emerald Bold\", system-ui, sans-serif",
+          "--font-text": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "--measure": "680px",
+          "--wide": "1120px",
+          "--gutter": "16px",
+          "--gray-block": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='24' shape-rendering='crispEdges'%3E%3Cpath fill='%23dfe2e6' d='M0 0h2v2H0zM0 4h2v2H0zM0 8h2v2H0zM2 10h2v2H2zM0 12h2v2H0zM2 14h2v2H2zM0 16h4v2H0zM2 18h2v2H2zM0 20h4v2H0zM2 22h2v2H2z'/%3E%3C/svg%3E\") 0 0 / 4px 24px repeat-x, url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='24' shape-rendering='crispEdges'%3E%3Cpath fill='%23dfe2e6' d='M0 22h2v2H0zM0 18h2v2H0zM0 14h2v2H0zM2 12h2v2H2zM0 10h2v2H0zM2 8h2v2H2zM0 6h4v2H0zM2 4h2v2H2zM0 2h4v2H0zM2 0h2v2H2z'/%3E%3C/svg%3E\") 0 100% / 4px 24px repeat-x, linear-gradient(#dfe2e6, #dfe2e6) 0 24px / 100% calc(100% - 48px) no-repeat",
+          "--gray-block-lg": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='36' shape-rendering='crispEdges'%3E%3Cpath fill='%23dfe2e6' d='M0 0h2v2H0zM0 4h2v2H0zM0 8h2v2H0zM0 12h2v2H0zM2 14h2v2H2zM0 16h2v2H0zM2 18h2v2H2zM0 20h2v2H0zM2 22h2v2H2zM0 24h4v2H0zM2 26h2v2H2zM0 28h4v2H0zM2 30h2v2H2zM0 32h4v2H0zM2 34h2v2H2z'/%3E%3C/svg%3E\") 0 0 / 4px 36px repeat-x, url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='36' shape-rendering='crispEdges'%3E%3Cpath fill='%23dfe2e6' d='M0 34h2v2H0zM0 30h2v2H0zM0 26h2v2H0zM0 22h2v2H0zM2 20h2v2H2zM0 18h2v2H0zM2 16h2v2H2zM0 14h2v2H0zM2 12h2v2H2zM0 10h4v2H0zM2 8h2v2H2zM0 6h4v2H0zM2 4h2v2H2zM0 2h4v2H0zM2 0h2v2H2z'/%3E%3C/svg%3E\") 0 100% / 4px 36px repeat-x, linear-gradient(#dfe2e6, #dfe2e6) 0 36px / 100% calc(100% - 72px) no-repeat"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 4,
+        "sticky": 0,
+        "fixed": 12,
+        "grid": 25,
+        "flex": 4,
+        "absolute": 22,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            2,
+            22
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 2,
+        "animationDurations": [
+          1200,
+          1200
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            600,
+            2
+          ],
+          [
+            240,
+            1
+          ],
+          [
+            200,
+            1
+          ]
+        ],
+        "keyframes": [
+          "preloader-dot-1",
+          "preloader-dot-2",
+          "preloader-dot-3",
+          "gate-wave-1",
+          "gate-wave-2",
+          "back-bob",
+          "cursor-step",
+          "hl-sweep",
+          "fig-marquee",
+          "ab-in",
+          "ab-bob",
+          "ab-exp",
+          "ab-max",
+          "ab-pick",
+          "ab-pop",
+          "ab-type"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 1,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "blob:https://sadok.mx/9f115fe5-a59c-44ea-bbc1-040915ec11fd"
+          }
+        ],
+        "svg": 2,
+        "images": 1,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 1,
+          "2d": 12
+        },
+        "raf": 29,
+        "io": 0,
+        "ro": 1,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Sadok Cervantes · \\Designer \\Engineer \\Entrepreneur",
+      "lang": "en",
+      "description": "Sadok Cervantes designs and builds products that have reached over 100 million people. He is one of Fast Company’s Most Innovative People."
+    },
+    "featuresBeforeScroll": {
+      "elements": 160,
+      "canvases": 1,
+      "animations": 0,
+      "hidden": 0
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 7315188,
+        "layoutCount": 27,
+        "recalcStyleCount": 139,
+        "scriptDuration": 0.688651,
+        "taskDuration": 32.78518,
+        "nodes": 575
+      },
+      "timing": {
+        "domContentLoaded": 350,
+        "load": 515,
+        "first-paint": 208,
+        "first-contentful-paint": 208
+      }
+    },
+    "network": [
+      {
+        "url": "https://sadok.mx/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 7404
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Handjet:wght,ELGR,ELSH@100..900,1.3,1.9&family=Press+Start+2P&family=Redaction+35:ital,wght@0,700;1,400&display=swap",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 787
+      },
+      {
+        "url": "https://sadok.mx/models/gameboy.glb?v=054e237dfd",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 1103305
+      },
+      {
+        "url": "https://sadok.mx/_astro/island.Cu5ZDGLw.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1895
+      },
+      {
+        "url": "https://sadok.mx/_astro/BaseLayout.Cu-CeA6V.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 12321
+      },
+      {
+        "url": "https://sadok.mx/_astro/about.Di41doWV.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 4767
+      },
+      {
+        "url": "https://sadok.mx/_astro/blog.D5ECGHe1.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 2406
+      },
+      {
+        "url": "https://sadok.mx/_astro/index.astro_astro_type_script_index_0_lang.B9TmOts1.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 451
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10478
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAOUlEQVQ4y2NgGLTg8auL/0GYIs1kGYCsmWQD0DUTwhRpRjGAHM3UNYBiL1AlEKkSjVRJSFRJynQFAEWgWvC1/0pfAAAAAElFTkSuQmCC",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/pressstart2p/v16/e3t4euO8T-267oIAQAu6jDQyK0nS.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 38848
+      },
+      {
+        "url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 11' shape-rendering='crispEdges'><path fill='%23202020' d='M5 0h3v1h-3zM4 1h1v1h-1zM7 1h1v1h-1zM3 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM7 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM0 5h1v1h-1zM7 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM2 7h1v1h-1zM7 7h1v1h-1zM3 8h1v1h-1zM7 8h1v1h-1zM4 9h1v1h-1zM7 9h1v1h-1zM5 10h3v1h-3z'/><path fill='%23a0a0a0' d='M5 1h2v1h-2zM4 2h1v1h-1zM6 2h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM2 6h1v1h-1zM6 6h1v1h-1zM3 7h1v1h-1zM6 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM5 9h2v1h-2z'/><path fill='%23f8f8f8' d='M5 2h1v1h-1zM4 3h2v1h-2zM3 4h3v1h-3zM2 5h4v1h-4zM3 6h3v1h-3zM4 7h2v1h-2zM5 8h1v1h-1z'/></svg>",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/handjet/v23/oY1n8eXHq7n1OnbQrOY_2FrEwYEMLlcdP1mCtZaLaTutCwcIhGZ0lGU0akFcO3XFHTmaUkU.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 48224
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/handjet/v23/oY1n8eXHq7n1OnbQrOY_2FrEwYEMLlcdP1mCtZaLaTutCwcIhGZ0lGU0akFcO3XFHd6dUkU.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 48479
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/handjet/v23/oY1n8eXHq7n1OnbQrOY_2FrEwYEMLlcdP1mCtZaLaTutCwcIhGZ0lGU0akFcO3XFHeedUkU.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 48899
+      },
+      {
+        "url": "https://sadok.mx/_astro/historyGuard.RZz7UHRZ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 905
+      },
+      {
+        "url": "https://sadok.mx/_astro/island.BQ0T25WY.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 276989
+      },
+      {
+        "url": "https://sadok.mx/atlas/pressstart-8.json?v=87640036a6",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1542
+      },
+      {
+        "url": "https://sadok.mx/atlas/emerald-16.json?v=87640036a6",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 2298
+      },
+      {
+        "url": "https://sadok.mx/atlas/tiny-5.json?v=87640036a6",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1909
+      },
+      {
+        "url": "https://sadok.mx/atlas/capcom-6.json?v=87640036a6",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1049
+      },
+      {
+        "url": "https://media.sadok.mx/media/hero/madonna-live-ce1b20474e-screen-av1.mp4",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 371479
+      },
+      {
+        "url": "https://sadok.mx/audio/intro.mp3?v=aa5e783287",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 799334
+      },
+      {
+        "url": "https://sadok.mx/audio/violet.mp3?v=fe46d866c4",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 784890
+      },
+      {
+        "url": "https://sadok.mx/audio/trainer-battle.mp3?v=512de66ba6",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 566803
+      },
+      {
+        "url": "https://sadok.mx/audio/ui.json?v=49c9f0f16d",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 840
+      },
+      {
+        "url": "https://sadok.mx/atlas/pressstart-8.png?v=87640036a6",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 1270
+      },
+      {
+        "url": "https://sadok.mx/atlas/emerald-16.png?v=87640036a6",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 1930
+      },
+      {
+        "url": "https://sadok.mx/atlas/tiny-5.png?v=87640036a6",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 1047
+      },
+      {
+        "url": "https://sadok.mx/atlas/capcom-6.png?v=87640036a6",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 1101
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAAAYCAYAAAAyC/XlAAAACXBIWXMAAAPoAAAD6AG1e1JrAAABHUlEQVRo3u2aMQ4CMQwE8xAKCv7/Raho7+LdcSLIWqJBhxVvBsexb4wLe7ye79lP1c+4MeI3bkxKXIqfij9VH2lNAeBAAKoC3TklhSUC3AUAuaavH8c/GlQA+AMAVCGunqN8qgIi56Bx5ChpvLqJlP8AcDIATuFCFDQONO6zZHzUxlWBs4+zAHAwAPTGVxbqAkDC0nFlq6RnFzo5ngAQAJZs/gxslVQ5+93Opg3VxFH1k7p9ASAAyGm5SxSiMfLrBaD75woAAUAPRhWfKoo6IKKvuB0FcXv6DwABAAloRUpUr3o7WsDqsbatzR0ADgeAGgVTI9SV494VI2C3MYXO+wNAAMBAoIoZJaV2QrziJRBKkwAQAFrmObFY7AT7AFgUW2G5XuchAAAAAElFTkSuQmCC",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAICAYAAAC/K3xHAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAZklEQVQ4y2OQUVH4D8IMSABZDJs8vQBRdsMUISskxwO08ChVPECKRdT2BEkegLHxxQC+mMHFJzV20fURNJMcD1DiOWLNIFoOny/JtQBbKFLkyIHyADHpmuoeoDRpEErLpOYdQnkAAIKZ9W6q2hEyAAAAAElFTkSuQmCC",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAAALCAYAAAA0oX6uAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAA2klEQVRIx9WW6w2DMAyEM0pGyEgdLSN1nPxLayRLx9UOwYGqtWQJYvD5y8OQ0ttyzl09kZX66Ooce5bS1dPAMP9Iy9Od0f+oQwQwgIKaUMY4uTzbWtt8BCfv1lo3VyC8n4Wy9D3fzaYUiDPJUAinCRTKg1MIiTMYjnlQuLo4jvroOziFUrfAODkntrYCAnhgFhzr8rWnb+4ea9+vrBgXPwJjuAjYaILdA8xgR2fMKvwIDOPWTgmv2Gx3mu2KP79iKxY9Y5d1xTst0hUv+459C+7Md+xvLPLnsWovEXE5scpZP+oAAAAASUVORK5CYII=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACQCAYAAACPtWCAAAAACXBIWXMAAAPoAAAD6AG1e1JrAAADR0lEQVR42u3aO27jMBRGYZZTpnWZMuW0LlPOEtJmGbMNb8FLSJktTJklpJ3SpQckQMBI/JBHoiiRX3FwFSTxgzr6L0kp/Hj4eZyC/dvncarXOuXldVfkdUtT43MfDodZ/nfM+3wlDBFnqsFcq0wlL7DeCQZhmHzxqichAaslFPnKjJ0ENJeUgNCCtQYQEAQECAgCotH55dJW1WGJX671rQdIQCwk3QlIhvoJaD/MNKDWxRJ6TIMpHyeCFgwCwvSDgJCAsLIlIAjY31Vt20YCYoUXRzAvQlUBHza/0sG1Gk/+kL9T560x2db+PYKTo9Yc55SAQC0IiLPkZCMgJGDL5AUW6iSrBIQEnGu+YR62QAGd/PuJD7SSyRwQBHSVa9sdJqCVqwRsfs6GeRLXHBASEP12DAJCAqLfXQQC2kaq2t4JiOUmoERAsy3Y3hy0YBAQ674dOfZzENA9aQmIfu+XB3t4qJqAm6fXdKCqNWowCG3X2BmW/PlSAgK1SALG1ZzBKI9xviAgQMDK5LkS5k36oNVg6nMf9xSHOiABzR/bS0BgdQJq2wTEDeLcxjgQEASE7SgCaou9JKAFAqoJeO/GYubv4fMbBtwdneIJeE68pYko0RtdhAyRTxqiiICncu3274lrAr7/+dAKMb2AWb5TAc8J2bqAmFHAW+32q3zx5yggCfvdbsrz8FAi/S5JePo7AnpSJwn4uP2dDsbUoXO/cwJO8f7qemuY4kWutdtri5CcgE5GvzUl4Fju2X45l4BYFrGlzvVeYaoXujXnGyvfnINyjbi9QtIVCHipHWf5pB8mFXBIKyafpC4qYORUsksQBHcLGDdCx4powFE8AdfEvRcVCAgCwnYNAUFAgIAg4DpuoUECAt8F3L7s04Fat+ZVc2/fWwKi6uNei03A/CElZNvjFZw8tWZNCQjUIjw979JBizVO7P/n/+JDCi2Py5JquPVHcW5hsNRSNSUgUAsCFiB3DRAQBAQICAICBAQBAQKCgAABQUAQECAgCAgQEAQECAgCAgQEAQECgoAAAUFAgIAgIEBAEBAgIAgIEBAEBAgIAgIEBAEBAoKAAAFBQICAICAIaBBAQBAQICD6E3CzfTwCtSAgqvIPYQF+sg4bPwwAAAAASUVORK5CYII=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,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",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://sadok.mx/_astro/rider.DrU77bqz.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5647
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHIAAAA1CAYAAACdgL+pAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAEaElEQVR42u2cW47bMAxFtYT+zmf32s9uo1vqdlx0UA0chY97SUpOVBswJuMHI/OEEkVSbg3cfn18O5i9cdtRvDflWMX3zWjv2MbofRjA4+cPeLegCucOaTsf742Wzo33jDIlkIgcRfbTOe0YKndsNyLfeDYf4O/vH/CuAe3y/v3/oHTpr/XZONe060k54mf2XuKZWrBtNsQIQA9o//z3nNRVSYpHHnq4r0lKCciBQDLtd2Q1D6zzvDLEDEALaD+mdXkSDK/7tLpQFCQo//COGz+mBrTbBel2q7MgajsDEu2GshYJ9gZojwE9U8QiXWv0IFreU7/mbHUESLZrhZSoOTbod2TGyOxwAciPWSPg8n4BRWAC3U3Ga22AYtpMrzXofTKyeGsk5y0QzOTcCZ1XWXPA9ubzyBRIeJLvwSTlveUWCaSEgy7jtKBQ6SbMUSbY+KNCadkfESqzH0eCKP1+JAAjtp9wclolTHE8cx7WaQsceQoMF81TsvbjHJ1BdKiheUwG+dkoFGRw2kLdH30+dHpmjdOE//GaICWrVGRmlT4FJjvH1mBK92u9gvZ9qfnjDJhRywLa4SmMkq1BZGVZen4nkE+ANHmgB212gVGQDACwywyBpCGy3UYFTCFoXtrVA4pvFZY0jmmeH7AEZA9seyC7FxZIHj9Z5WqQqPLP12VlRUCGICLjipTJCFYCPMDcCWTXR5WsFEipMd0CLZjJ0o4rQXqWdDBK1WB6IM+6yEI0H8qCWWCddJQp0zVrQQhNuVpbAl7mET0fAqlFYawIRSVQzc2fBdK7tnC6cCTP14XUvHBTBcwdQfbrLVCV1gjB9Op4kmOnChINvO8GsiJDxOQUS7paaXw8dzu7gtSmfpVpPrd84zSnfLpGKHsMWeP/AHJFvhYq37A8Wya7oIB0XfsdQc5KvpvWaY2dKMzxQZH51ayY5uoxcnUVxYN1otVyZ/iepzmOj2PF+64gryqJgcdOZfoCdataFn5HkKwfsGzstBrHKoEdR3YDuapQzbROFGa2wr06XXQFyJRVZibvknWiY4CkeGn+OCZvM9mDSNJ4ZYguZZXKMreUdaKemeWRStmRbBooCnJV0BxNrbkuf1E/TC8ZsOaPV4OsmL+S2Y08yEqYTE6RAYl0PSxwBxSkWERWZcJ7FchmjS+SAwCWSkLKKLZcCuTMshG6gm6VVUai/hmFSZEiUGGQpRXW//AwJ4JsrwqSjRR5Sp0xdpeArIIZBZmsx1EVO751hFw6qCbbkRrcwI+HKtm8FGQkK54BSazELlmKgFpjxfVtVomBJztSKYfeE4kQNWxV1jSI0XTX1/doN3nZimw1XKRKjsm2TID4FMWa1W72+s/vQ8oPWJiB9xFElpHPWqpe8dq1lmw3f4+ncLb+hlxDuP3S87ZyjTvSH0uvJJN25G1ZBdZwb9k8IPIyweIx6d5YkOha9yLH4gZZDVJ7g9UN8b23KTBviBcDHdYyZgHeEF8J6m2JGwFdMOG+N2L7A06pcX4b1flUAAAAAElFTkSuQmCC",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEkAAAAiCAYAAAATQPRFAAAACXBIWXMAAAPoAAAD6AG1e1JrAAABw0lEQVRo3u2ZO7LCMAxFU1LSsgzarJOSdVGyDcowFGGCsXR1JYXEIZ7JzAt2ZPlYP/t1h+N5eD2d0MZ+74NkZMypfRNdw1uh/n5TFZbaKAj1S2MkUNPxmnw0B5ofreGt3whJAlUqXArN6LdC0nZcWjQaZ9JvCul0uX4pXVtQBJIkMwIJ9TNrqX5fQipBeSylNNksSMhVtNiqQaLcDVmSx5/Z3VvCkpBMd0xCVoXiQzSmMTHJ425VSJbsZoUYsTYme1qzW4q7MXXSr+uojDoJrYWt4+jCLgoyTdElG1ssSruHvtfGNAWJDZTe75u2pAxInhT/F+7GQvp7d/McazYJyXOo9B41mnQ379Gl+ew2ZzG4iTpJW8QcEL03k6sB5HU169lMO3Rqc6wOkDVoZ17KoSTQRHaLQrBeyq026zEQvO60KUgSiN2SfvDfEmvF3Qwkz0V99GayCUhz1j1MIbloffS49UP5dHv7BGT5vQZv+i711+TXNkN6RzKlv7V3NE6EUSqF4KEJrfClhbK/aZuhwTV5DUPXqrhmRchqPJCiG0pB0iwJWQxrURGrYSyJ2eS0mIQsR4sRVjnRmMRunBnUnt3k9gQqDUMhDzYp+QAAAABJRU5ErkJggg==",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADMAAAA/CAYAAABNY/BRAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAD0ElEQVRo3t2bu4oVQRCGz/oEgpGZiZG3VFYEDQQxFDc3EUTBRBcjwYcwFMRkMREMBGXB1zBVMPMRhOVIDfz673+q+jJOn+32QO3M9FxOfVPddek+u1ot/NnZObX2ZDXKJwJIyX8F0yXQXJAhYQ6f7Y0DpMr9fL+/ISmgbmE8EBOci6CGARp23ODNRyCeZbp1z0dHv45ZyJRHm20Bg23XsYYHfOQIrp47vX66e3YcmEgA0316AxhTVgUwABkiVzMlobyNERMFHCbpZBi1yFBWUSC1xhBerCRXMwjIUIHzzq0bGwAaQO0aSFdQUOTho71JvLQG5/k6HGsyeuLu2INhyYF0AeTBRIrz8dZhtB97/Zo9VKS8B4Kx4sEsDqSZr1ohB8PdTdu3DpNysQzHnkoVfvP2IAvDXs+rg5pmwgqj3oqtcu/ugyyM1j+ccTeDeXH7yiRRRYnY4Xk0DwTC9Y2+tKZjx4ve/KWsJINpu4qXJTQF8gQWYRivS0VWAQh/j1m/uTNQKO/tlcAokMJsxbOpK/ZgSkAYhh2Jgry+f3072YA3XubA8HiJ5tq2nmBivxTEy9tQkXJ2faIJZymIxhKU112VATVW0YGObKGrwiwHBIuwC+6u2jRl3h3sF63JGIhBfXv+pN+S2WC+//g4ie1D0Ib2Iep/VZqP9Ryk2+UMT+kcUFTwRVZrbk3PKlC0FIif9fXlpT8SnUsC/cuCamQVvi8F5Cn86tqZSaB41L5hMftz8fKFNbYIYrYP4WtqYKLzJTBsIeiEc3rP4w83/7aBDDAMwkBzYFJAnhPwuloqS3BhIqswTG03awETdjFvzERALWBMUg6AuxhEV9029OL1SDXpEjCl1lGPBT2w3mP7VuvgJWDF4Zh1Iu/FFiqFScWPEhiIKQ3BZAomVtAeelprsHwJOROb1o4/fT4sAkpF9hLPh24UvdyidAgnTWkF4QelcrNcmuIFUs0G0M3MBRsYCjcc56aMs4HT625aaZbmXHot3+MNfgNgKUpnIjOqd2MAvn5pGO4ddsw/kCiGMbHKjx8WuWkGSsF4KwoeTAqIu30VjEoqI8B+BOONt+YwEZCXozFMpFgEk7onFTSrp6CgrHk0SATAx7no/2X3/CS6D8+mQAzFkx+aZGbLAIuoKRivq3GJPAeG70P0x3YWiNeNSmEUynMABmAKKYzn0XgLwT1V5S/GSRR5I5BcZLY2hoFy+jI0F4uWIJMgsII9BPsKo+21MPyWPRjvO6tgcg/RtCYlpbMuJc9SV1xlHW9mJHW8xA9Ja5/V/e86h/4niJYwvwGuewIV/mM/5wAAAABJRU5ErkJggg==",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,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",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://sadok.mx/api/visit",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 413
+      },
+      {
+        "url": "blob:https://sadok.mx/190fb7dd-0589-4775-8642-34a935854fff",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://sadok.mx/0dbedaf3-0d14-4cd7-8d3e-261b6deb9b6d",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://sadok.mx/0f0c9f36-f98d-433e-9993-769f33b99249",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://sadok.mx/a200037e-5ce1-41fc-afde-86c2e74ccccd",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://sadok.mx/283c2f69-af3b-4f9d-91cd-47a8eff39dc5",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://sadok.mx/1dc6733d-0cdb-4603-bd6d-7f040ea386c1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://sadok.mx/85bae598-f967-4449-926e-39a88a10aab1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://sadok.mx/2fcce122-c16d-4488-940f-adf40f569603",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://sadok.mx/3464521b-1040-4d5d-bc8e-f64a2070df21",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://sadok.mx/f4b21801-d955-4272-84f5-6afa81b4c23e",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://sadok.mx/cc83a055-e2dc-430b-8a26-d9f6a638681d",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://sadok.mx/89878915-d0ec-41c7-aca0-e1dc2ed94f40",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://sadok.mx/cdn-cgi/rum?",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 439
+      },
+      {
+        "url": "https://sadok.mx/audio/ui.mp3?v=49c9f0f16d",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 63091
+      },
+      {
+        "url": "blob:https://sadok.mx/9f115fe5-a59c-44ea-bbc1-040915ec11fd",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://sadok.mx/_astro/music.BbDPMqeu.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2098
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "preloader-dot-1",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "preloader-dot-2",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "back-bob",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "preloader-dot-3",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 240,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "gate-wave-2",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "gate-wave-1",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000241D0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2fd401db1600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2fd401db1600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2fd401db1600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2fd401db1600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 8640,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 160,
+      "typography": {
+        "families": [
+          [
+            "Handjet",
+            19
+          ],
+          [
+            "ui-sans-serif",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "600",
+            11
+          ],
+          [
+            "400",
+            10
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 15,
+        "sizeMedian": 26,
+        "sizeMax": 28,
+        "sizeMaxVw": 7.2,
+        "scaleRatio": 1.1,
+        "letterSpacingMean": 0.022,
+        "loadedFonts": [
+          {
+            "family": "Handjet",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Handjet",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Handjet",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Press Start 2P",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 21
+      },
+      "color": {
+        "background": "rgb(15, 17, 16)",
+        "backgroundLuminance": 0.005398661905534106,
+        "backgrounds": [
+          [
+            "rgb(15, 17, 16)",
+            329
+          ],
+          [
+            "rgba(15, 17, 16, 0.78)",
+            11
+          ],
+          [
+            "rgba(15, 17, 16, 0.9)",
+            2
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(232, 230, 220)",
+            16
+          ],
+          [
+            "rgb(154, 154, 144)",
+            15
+          ],
+          [
+            "rgb(255, 255, 255)",
+            7
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            1
+          ]
+        ],
+        "meanSaturation": 0.12,
+        "rootVars": {
+          "--bg-0": "#0f1110",
+          "--bg-1": "#171a18",
+          "--bg-2": "#232724",
+          "--bone": "#e8e6dc",
+          "--bone-dim": "#9a9a90",
+          "--accent": "#2e8b8b",
+          "--accent-ink": "#1f6a6a",
+          "--led": "#e23b3b",
+          "--ink": "#1c2420",
+          "--moss": "#45604f",
+          "--sage": "#9fbf8e",
+          "--paper": "#e3ead1",
+          "--page": "#f4f2ea",
+          "--text": "#1a1c1a",
+          "--text-dim": "#555a55",
+          "--text-faint": "#8b908b",
+          "--rule": "#d9d6ca",
+          "--font-display": "Handjet, system-ui, sans-serif",
+          "--font-pixel": "\"Press Start 2P\", ui-monospace, monospace",
+          "--font-quote": "\"Redaction 35\", Georgia, serif",
+          "--font-heading": "\"Emerald Bold\", system-ui, sans-serif",
+          "--font-text": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "--measure": "680px",
+          "--wide": "1120px",
+          "--gutter": "16px",
+          "--gray-block": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='24' shape-rendering='crispEdges'%3E%3Cpath fill='%23dfe2e6' d='M0 0h2v2H0zM0 4h2v2H0zM0 8h2v2H0zM2 10h2v2H2zM0 12h2v2H0zM2 14h2v2H2zM0 16h4v2H0zM2 18h2v2H2zM0 20h4v2H0zM2 22h2v2H2z'/%3E%3C/svg%3E\") 0 0 / 4px 24px repeat-x, url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='24' shape-rendering='crispEdges'%3E%3Cpath fill='%23dfe2e6' d='M0 22h2v2H0zM0 18h2v2H0zM0 14h2v2H0zM2 12h2v2H2zM0 10h2v2H0zM2 8h2v2H2zM0 6h4v2H0zM2 4h2v2H2zM0 2h4v2H0zM2 0h2v2H2z'/%3E%3C/svg%3E\") 0 100% / 4px 24px repeat-x, linear-gradient(#dfe2e6, #dfe2e6) 0 24px / 100% calc(100% - 48px) no-repeat",
+          "--gray-block-lg": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='36' shape-rendering='crispEdges'%3E%3Cpath fill='%23dfe2e6' d='M0 0h2v2H0zM0 4h2v2H0zM0 8h2v2H0zM0 12h2v2H0zM2 14h2v2H2zM0 16h2v2H0zM2 18h2v2H2zM0 20h2v2H0zM2 22h2v2H2zM0 24h4v2H0zM2 26h2v2H2zM0 28h4v2H0zM2 30h2v2H2zM0 32h4v2H0zM2 34h2v2H2z'/%3E%3C/svg%3E\") 0 0 / 4px 36px repeat-x, url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='36' shape-rendering='crispEdges'%3E%3Cpath fill='%23dfe2e6' d='M0 34h2v2H0zM0 30h2v2H0zM0 26h2v2H0zM0 22h2v2H0zM2 20h2v2H2zM0 18h2v2H0zM2 16h2v2H2zM0 14h2v2H0zM2 12h2v2H2zM0 10h4v2H0zM2 8h2v2H2zM0 6h4v2H0zM2 4h2v2H2zM0 2h4v2H0zM2 0h2v2H2z'/%3E%3C/svg%3E\") 0 100% / 4px 36px repeat-x, linear-gradient(#dfe2e6, #dfe2e6) 0 36px / 100% calc(100% - 72px) no-repeat"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 4,
+        "sticky": 0,
+        "fixed": 10,
+        "grid": 24,
+        "flex": 6,
+        "absolute": 22,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            2,
+            24
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            12,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 2,
+        "animationDurations": [
+          1200,
+          1200
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            600,
+            2
+          ],
+          [
+            240,
+            1
+          ],
+          [
+            200,
+            1
+          ]
+        ],
+        "keyframes": [
+          "preloader-dot-1",
+          "preloader-dot-2",
+          "preloader-dot-3",
+          "gate-wave-1",
+          "gate-wave-2",
+          "back-bob",
+          "cursor-step",
+          "hl-sweep",
+          "fig-marquee",
+          "ab-in",
+          "ab-bob",
+          "ab-exp",
+          "ab-max",
+          "ab-pick",
+          "ab-pop",
+          "ab-type"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 1,
+      "media": {
+        "canvases": [
+          {
+            "w": 585,
+            "h": 1266,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "blob:https://sadok.mx/6c7bda58-d561-4d9b-a9ad-0cc69a10b4a5"
+          }
+        ],
+        "svg": 2,
+        "images": 1,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 1,
+          "2d": 12
+        },
+        "raf": 29,
+        "io": 0,
+        "ro": 1,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Sadok Cervantes · \\Designer \\Engineer \\Entrepreneur",
+      "lang": "en",
+      "description": "Sadok Cervantes designs and builds products that have reached over 100 million people. He is one of Fast Company’s Most Innovative People."
+    },
+    "featuresBeforeScroll": {
+      "elements": 160,
+      "canvases": 1,
+      "animations": 0,
+      "hidden": 0
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 7261708,
+        "layoutCount": 16,
+        "recalcStyleCount": 42,
+        "scriptDuration": 0.447675,
+        "taskDuration": 7.946724,
+        "nodes": 506
+      },
+      "timing": {
+        "domContentLoaded": 422,
+        "load": 521,
+        "first-paint": 308,
+        "first-contentful-paint": 308
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "preloader-dot-1",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "preloader-dot-2",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "back-bob",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "preloader-dot-3",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 240,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "gate-wave-2",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "gate-wave-1",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000241D0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

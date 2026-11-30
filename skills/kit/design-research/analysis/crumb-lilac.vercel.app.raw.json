@@ -1,0 +1,1405 @@
+{
+  "url": "https://crumb-lilac.vercel.app/",
+  "at": "2026-11-30T15:28:39.936Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 18777,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 430,
+      "typography": {
+        "families": [
+          [
+            "Inter Tight Variable",
+            52
+          ],
+          [
+            "JetBrains Mono Variable",
+            46
+          ],
+          [
+            "Archivo Variable",
+            44
+          ],
+          [
+            "Instrument Serif",
+            17
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            47
+          ],
+          [
+            "900",
+            44
+          ],
+          [
+            "500",
+            40
+          ],
+          [
+            "600",
+            12
+          ],
+          [
+            "620",
+            5
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            95
+          ]
+        ],
+        "sizeMin": 9,
+        "sizeMedian": 15,
+        "sizeMax": 495.36,
+        "sizeMaxVw": 34.4,
+        "scaleRatio": 33,
+        "letterSpacingMean": 0.017,
+        "loadedFonts": [
+          {
+            "family": "Archivo Variable",
+            "weight": "100 900",
+            "style": "normal"
+          },
+          {
+            "family": "Inter Tight Variable",
+            "weight": "100 900",
+            "style": "normal"
+          },
+          {
+            "family": "JetBrains Mono Variable",
+            "weight": "100 800",
+            "style": "normal"
+          },
+          {
+            "family": "Instrument Serif",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 159
+      },
+      "color": {
+        "background": "rgb(245, 240, 232)",
+        "backgroundLuminance": 0.8755884900259806,
+        "backgrounds": [
+          [
+            "rgb(23, 22, 20)",
+            5071
+          ],
+          [
+            "rgb(197, 43, 53)",
+            3432
+          ],
+          [
+            "rgb(243, 161, 187)",
+            2733
+          ],
+          [
+            "rgb(223, 255, 0)",
+            2609
+          ],
+          [
+            "rgb(245, 240, 232)",
+            1989
+          ],
+          [
+            "rgb(43, 26, 17)",
+            1026
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(245, 240, 232)",
+            194
+          ],
+          [
+            "rgb(23, 22, 20)",
+            143
+          ],
+          [
+            "rgb(223, 255, 0)",
+            16
+          ],
+          [
+            "rgba(23, 22, 20, 0.64)",
+            5
+          ]
+        ],
+        "meanSaturation": 0.48,
+        "rootVars": {
+          "--cream": "#f5f0e8",
+          "--cream-2": "#ece5d9",
+          "--cream-3": "#e6dccb",
+          "--ink": "#171614",
+          "--ink-2": "#2a2825",
+          "--ink-soft": "rgb(23 22 20 / .64)",
+          "--line": "rgb(23 22 20 / .16)",
+          "--acid": "#dfff00",
+          "--cherry": "#c52b35",
+          "--pink": "#f3a1bb",
+          "--choc": "#573525",
+          "--choc-deep": "#2b1a11",
+          "--f-display": "\"Archivo Variable\", \"Archivo Fallback\", \"Arial Narrow\", Impact, sans-serif",
+          "--f-serif": "\"Instrument Serif\", \"Times New Roman\", Georgia, serif",
+          "--f-sans": "\"Inter Tight Variable\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+          "--f-mono": "\"JetBrains Mono Variable\", ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace",
+          "--gutter": "clamp(16px, 2.4vw, 40px)",
+          "--gap": "clamp(12px, 1.4vw, 24px)",
+          "--nav-h": "68px",
+          "--ease-out": "cubic-bezier(.16, 1, .3, 1)",
+          "--ease-in-out": "cubic-bezier(.65, 0, .35, 1)",
+          "--ease-drop": "cubic-bezier(.34, 1.4, .64, 1)",
+          "--bg": "var(--cream)",
+          "--fg": "var(--ink)",
+          "--focus": "var(--ink)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 5,
+        "sticky": 1,
+        "fixed": 7,
+        "grid": 56,
+        "flex": 36,
+        "absolute": 49,
+        "asymmetricGrids": 2,
+        "splitScreen": false,
+        "scrollHeight": 16007,
+        "pages": 17.8,
+        "spacing": [
+          [
+            10,
+            17
+          ],
+          [
+            18,
+            14
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            24,
+            6
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            250,
+            21
+          ],
+          [
+            500,
+            14
+          ],
+          [
+            350,
+            9
+          ],
+          [
+            400,
+            9
+          ],
+          [
+            700,
+            8
+          ]
+        ],
+        "keyframes": [
+          "toast-in",
+          "bag-bump",
+          "cue"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 14,
+      "media": {
+        "canvases": [],
+        "videos": [],
+        "svg": 8,
+        "images": 18,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 1
+        },
+        "raf": 1097,
+        "io": 0,
+        "ro": 1,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "CRUMB® — Not Made To Behave",
+      "lang": "en",
+      "description": "CRUMB® is a fictional donut laboratory. Edible objects, collectible flavours, and a manufacturing journey you control with your scroll."
+    },
+    "featuresBeforeScroll": {
+      "elements": 430,
+      "canvases": 0,
+      "animations": 0,
+      "hidden": 21
+    },
+    "scrollReveal": 7,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 6949220,
+        "layoutCount": 106,
+        "recalcStyleCount": 566,
+        "scriptDuration": 0.179988,
+        "taskDuration": 0.846528,
+        "nodes": 2206
+      },
+      "timing": {
+        "domContentLoaded": 153,
+        "load": 278,
+        "first-paint": 252,
+        "first-contentful-paint": 252
+      }
+    },
+    "network": [
+      {
+        "url": "https://crumb-lilac.vercel.app/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 1953
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/hero-preload.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 653
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/assets/index-CnsdlIAW.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 136517
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/assets/gsap-Dymi7_eR.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 50876
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/assets/index-BEtlSBAM.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 10174
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/assets/archivo-wdth-DY7AcnAa.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 90313
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/assets/inter-tight-DX-nOvPD.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 45364
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/hero-shell.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 841
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/s-hero-1600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 109232
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/assets/instrument-serif-italic-DKMiL14s.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 22333
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/assets/jetbrains-mono-B9CIFXIH.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 40811
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/p-strawberry-static-a-600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35129
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/p-strawberry-static-b-600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45232
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/c-dough-600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 22391
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/c-glaze-600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 29563
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/c-box-closed-600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 21402
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/c-box-open-1200.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 61607
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/p-cherry-riot-b-1200.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 139283
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/p-cherry-riot-a-1200.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 111280
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/p-dark-matter-a-600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37065
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/p-dark-matter-b-600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49898
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/p-salted-after-hours-b-600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 61462
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/p-salted-after-hours-a-600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42872
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/c-macro-800.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 38594
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/c-stack-600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41017
+      },
+      {
+        "url": "https://crumb-lilac.vercel.app/renders/p-strawberry-static-b-1200.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 95572
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "cue",
+        "duration": 2200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 6923,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 428,
+      "typography": {
+        "families": [
+          [
+            "Inter Tight Variable",
+            47
+          ],
+          [
+            "Archivo Variable",
+            44
+          ],
+          [
+            "JetBrains Mono Variable",
+            40
+          ],
+          [
+            "Instrument Serif",
+            17
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            46
+          ],
+          [
+            "900",
+            44
+          ],
+          [
+            "500",
+            34
+          ],
+          [
+            "600",
+            11
+          ],
+          [
+            "620",
+            5
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            89
+          ]
+        ],
+        "sizeMin": 11,
+        "sizeMedian": 15,
+        "sizeMax": 134.16,
+        "sizeMaxVw": 34.4,
+        "scaleRatio": 8.9,
+        "letterSpacingMean": 0.015,
+        "loadedFonts": [
+          {
+            "family": "Archivo Variable",
+            "weight": "100 900",
+            "style": "normal"
+          },
+          {
+            "family": "Inter Tight Variable",
+            "weight": "100 900",
+            "style": "normal"
+          },
+          {
+            "family": "JetBrains Mono Variable",
+            "weight": "100 800",
+            "style": "normal"
+          },
+          {
+            "family": "Instrument Serif",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 148
+      },
+      "color": {
+        "background": "rgb(245, 240, 232)",
+        "backgroundLuminance": 0.8755884900259806,
+        "backgrounds": [
+          [
+            "rgb(23, 22, 20)",
+            1078
+          ],
+          [
+            "rgb(197, 43, 53)",
+            905
+          ],
+          [
+            "rgb(223, 255, 0)",
+            776
+          ],
+          [
+            "rgb(243, 161, 187)",
+            731
+          ],
+          [
+            "rgb(245, 240, 232)",
+            602
+          ],
+          [
+            "rgb(235, 229, 218)",
+            267
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(245, 240, 232)",
+            175
+          ],
+          [
+            "rgb(23, 22, 20)",
+            140
+          ],
+          [
+            "rgb(223, 255, 0)",
+            16
+          ],
+          [
+            "rgba(23, 22, 20, 0.64)",
+            5
+          ]
+        ],
+        "meanSaturation": 0.4,
+        "rootVars": {
+          "--cream": "#f5f0e8",
+          "--cream-2": "#ece5d9",
+          "--cream-3": "#e6dccb",
+          "--ink": "#171614",
+          "--ink-2": "#2a2825",
+          "--ink-soft": "rgb(23 22 20 / .64)",
+          "--line": "rgb(23 22 20 / .16)",
+          "--acid": "#dfff00",
+          "--cherry": "#c52b35",
+          "--pink": "#f3a1bb",
+          "--choc": "#573525",
+          "--choc-deep": "#2b1a11",
+          "--f-display": "\"Archivo Variable\", \"Archivo Fallback\", \"Arial Narrow\", Impact, sans-serif",
+          "--f-serif": "\"Instrument Serif\", \"Times New Roman\", Georgia, serif",
+          "--f-sans": "\"Inter Tight Variable\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+          "--f-mono": "\"JetBrains Mono Variable\", ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace",
+          "--gutter": "clamp(16px, 2.4vw, 40px)",
+          "--gap": "clamp(12px, 1.4vw, 24px)",
+          "--nav-h": "68px",
+          "--ease-out": "cubic-bezier(.16, 1, .3, 1)",
+          "--ease-in-out": "cubic-bezier(.65, 0, .35, 1)",
+          "--ease-drop": "cubic-bezier(.34, 1.4, .64, 1)",
+          "--bg": "var(--cream)",
+          "--fg": "var(--ink)",
+          "--focus": "var(--ink)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 5,
+        "sticky": 1,
+        "fixed": 6,
+        "grid": 55,
+        "flex": 33,
+        "absolute": 43,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 14653,
+        "pages": 17.4,
+        "spacing": [
+          [
+            12,
+            19
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            24,
+            7
+          ],
+          [
+            64,
+            6
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            250,
+            21
+          ],
+          [
+            500,
+            14
+          ],
+          [
+            350,
+            9
+          ],
+          [
+            400,
+            9
+          ],
+          [
+            700,
+            8
+          ]
+        ],
+        "keyframes": [
+          "toast-in",
+          "bag-bump",
+          "cue"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 16,
+      "media": {
+        "canvases": [],
+        "videos": [],
+        "svg": 8,
+        "images": 18,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 1
+        },
+        "raf": 1103,
+        "io": 0,
+        "ro": 1,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "CRUMB® — Not Made To Behave",
+      "lang": "en",
+      "description": "CRUMB® is a fictional donut laboratory. Edible objects, collectible flavours, and a manufacturing journey you control with your scroll."
+    },
+    "featuresBeforeScroll": {
+      "elements": 428,
+      "canvases": 0,
+      "animations": 0,
+      "hidden": 20
+    },
+    "scrollReveal": 4,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 4455808,
+        "layoutCount": 50,
+        "recalcStyleCount": 339,
+        "scriptDuration": 0.127781,
+        "taskDuration": 0.418044,
+        "nodes": 1391
+      },
+      "timing": {
+        "domContentLoaded": 231,
+        "load": 333,
+        "first-paint": 204,
+        "first-contentful-paint": 204
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

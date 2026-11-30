@@ -1,0 +1,1675 @@
+{
+  "url": "https://casamomo.at/",
+  "at": "2026-11-30T15:28:14.103Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 12855,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 3023,
+      "typography": {
+        "families": [
+          [
+            "Lay Grotesk Regular",
+            621
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            621
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 13.5,
+        "sizeMedian": 21.6,
+        "sizeMax": 135,
+        "sizeMaxVw": 9.4,
+        "scaleRatio": 6.3,
+        "letterSpacingMean": -0.01,
+        "loadedFonts": [
+          {
+            "family": "Lay Grotesk Regular",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "EL PACRE Regular",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Inter",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 621
+      },
+      "color": {
+        "background": "rgb(14, 18, 1)",
+        "backgroundLuminance": 0.005281660603313019,
+        "backgrounds": [
+          [
+            "rgb(14, 18, 1)",
+            3904
+          ],
+          [
+            "rgb(255, 240, 202)",
+            1970
+          ],
+          [
+            "rgb(150, 67, 23)",
+            1340
+          ],
+          [
+            "rgb(188, 111, 69)",
+            1340
+          ],
+          [
+            "rgba(189, 131, 70, 0.1)",
+            1175
+          ],
+          [
+            "rgba(255, 240, 202, 0.07)",
+            64
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(14, 18, 1)",
+            926
+          ],
+          [
+            "rgb(255, 240, 202)",
+            538
+          ],
+          [
+            "rgb(0, 0, 0)",
+            420
+          ],
+          [
+            "rgb(0, 0, 238)",
+            279
+          ],
+          [
+            "rgb(188, 111, 69)",
+            32
+          ]
+        ],
+        "meanSaturation": 0.58,
+        "rootVars": {
+          "--casa-p1-size": "calc(var(--casa-page-w, 100vw) * 0.020000)",
+          "--casa-p1-lh": "1.2em",
+          "--casa-p1-ls": "-0.2px"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 1,
+        "fixed": 5,
+        "grid": 1,
+        "flex": 906,
+        "absolute": 493,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 19327,
+        "pages": 21.5,
+        "spacing": [
+          [
+            10,
+            65
+          ],
+          [
+            6,
+            39
+          ],
+          [
+            5,
+            33
+          ],
+          [
+            12,
+            32
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            24,
+            11
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 1,
+        "animationKinds": [
+          "Animation"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          500
+        ],
+        "easings": [
+          "cubic-bezier(0.44, 0, 0.56, 1)"
+        ],
+        "transitionDurationsMs": [],
+        "keyframes": [
+          "casa-pulse",
+          "casa-scroll-hint"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 16,
+      "media": {
+        "canvases": [],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Casa-Momo-Teaser-Compressed-4.mp4"
+          }
+        ],
+        "svg": 45,
+        "images": 29,
+        "iframes": 0,
+        "customCursor": true
+      },
+      "runtime": {
+        "contexts": {},
+        "raf": 2155,
+        "io": 87,
+        "ro": 72,
+        "mo": 31,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": true,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Casa Momo • Boutique Apartments in Graz",
+      "lang": "en",
+      "description": "Personally designed apartments for short and longer stays, between quiet minimalism and warm coziness. Discover boutique, garden, loft and urban apartments."
+    },
+    "featuresBeforeScroll": {
+      "elements": 2933,
+      "canvases": 0,
+      "animations": 4,
+      "hidden": 43
+    },
+    "scrollReveal": 27,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 38687584,
+        "layoutCount": 193,
+        "recalcStyleCount": 1182,
+        "scriptDuration": 1.517857,
+        "taskDuration": 3.351456,
+        "nodes": 7991
+      },
+      "timing": {
+        "domContentLoaded": 231,
+        "load": 930,
+        "first-paint": 308,
+        "first-contentful-paint": 308
+      }
+    },
+    "network": [
+      {
+        "url": "https://www.casamomo.at/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 59103
+      },
+      {
+        "url": "https://framerusercontent.com/assets/eegZ1ZoVjnHyJtxDMTEhJ2Bhf4.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 55812
+      },
+      {
+        "url": "https://framerusercontent.com/assets/borEE9veyD0zs6Cs5ThKJI0LcKU.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 24074
+      },
+      {
+        "url": "https://events.framer.com/script?v=2",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 11475
+      },
+      {
+        "url": "https://framerusercontent.com/images/AR2Rq8AO90zXACnVeViCZnmOhw.svg?width=216&height=27",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1941
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/rolldown-runtime.Bi-D_2cA.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1154
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/react.BQTkDk9u.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 46045
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/framer.B6aT1skJ.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 118506
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/motion.D959DY-q.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 51090
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/BJ3DMAw-EJXJuM106P7fTgwcPd-uIsLSkex_QzYKZLw.C0hjmrHB.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 54488
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/MWiDeq9TQ.CyDhUDFP.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 23491
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/shared-lib.Y07MSZWO.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 38342
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/W6RuaIblu.DsNXWS4U.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1562
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/ParallaxImage.CUHZn7sZ.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4366
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/T5PVEAy5F.D62ecnEQ.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 8006
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/ScrollRadius.CVFOi0vO.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5834
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/AOQA9ZjYa.cbAE0MRv.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 13892
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/augiA20Il.Cim357on.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1590
+      },
+      {
+        "url": "https://framerusercontent.com/sites/1bk9uGIcxVnDnwzQnwlcko/script_main.DMfaCF9H.mjs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4972
+      },
+      {
+        "url": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 xmlns:xlink=%22http://www.w3.org/1999/xlink%22 viewBox=%220 0 14 14%22 overflow=%22visible%22><path d=%22M 14 2 L 14 5 L 13 5 L 13 1 L 9 1 L 9 0 L 12 0 C 13.1 0 14 0.9 14 2 Z M 1 13 L 1 9 L 0 9 L 0 12 C 0 13.1 0.9 14 2 14 L 5 14 L 5 13 Z M 13 13 L 9 13 L 9 14 L 12 14 C 13.1 14 14 13.1 14 12 L 14 9 L 13 9 Z M 0 2 L 0 5 L 1 5 L 1 1 L 5 1 L 5 0 L 2 0 C 0.9 0 0 0.9 0 2 Z%22 fill=%22rgb(255,240,202)%22></path></svg>",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 xmlns:xlink=%22http://www.w3.org/1999/xlink%22 viewBox=%220 0 15.166 16%22 overflow=%22visible%22><path d=%22M 6.083 1.5 C 6.083 0.672 6.755 0 7.583 0 C 8.411 0 9.083 0.672 9.083 1.5 C 9.083 2.328 8.411 3 7.583 3 C 6.755 3 6.083 2.328 6.083 1.5 Z M 15.166 3.952 L 14.941 2.977 C 12.547 3.655 10.071 4 7.583 4 C 5.095 4 2.619 3.655 0.225 2.977 L 0 3.952 C 1.52 4.379 3.09 4.682 4.702 4.85 C 5.199 4.896 5.58 5.311 5.583 5.81 L 5.583 16 L 6.583 16 L 6.583 12 C 6.583 11.448 7.031 11 7.583 11 C 8.135 11 8.583 11.448 8.583 12 L 8.583 16 L 9.583 16 L 9.583 5.81 C 9.583 5.309 9.966 4.901 10.463 4.85 C 12.053 4.685 13.627 4.385 15.166 3.952 Z%22 fill=%22rgb(255,240,202)%22></path></svg>",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 xmlns:xlink=%22http://www.w3.org/1999/xlink%22 viewBox=%220 0 112 112%22 overflow=%22visible%22><path d=%22M 56 0 C 25.07 0 0 25.07 0 56 C 0 59.59 0.35 63.1 1 66.5 C 1.18 67.45 1.2 68.43 0.98 69.38 C 0.35 71.99 0.01 74.7 0.01 77.5 C 0.01 80.01 0.29 82.46 0.79 84.81 C 0.274 86.663 0.012 88.577 0.01 90.5 C 0.01 92.14 0.21 93.73 0.56 95.27 C 0.06 96.94 -0.12 98.75 0.11 100.63 C 0.85 106.44 5.56 111.16 11.37 111.89 C 13.25 112.13 15.06 111.94 16.73 111.44 C 18.27 111.79 19.86 111.99 21.5 111.99 C 23.47 111.99 25.37 111.7 27.19 111.21 C 32.282 112.311 37.557 112.246 42.62 111.02 C 43.56 110.79 44.54 110.81 45.5 111 C 48.9 111.65 52.41 112 56 112 C 86.93 112 112 86.93 112 56 C 112 25.07 86.93 0 56 0 Z M 1 77.5 C 1 75 1.28 72.55 1.81 70.16 C 2.48 72.72 3.32 75.2 4.32 77.6 C 3.12 79.19 2.15 80.95 1.43 82.83 C 1.15 81.09 1 79.31 1 77.49 Z M 4.97 90.11 C 5.91 89.26 6.99 88.55 8.17 88.03 C 9.02 87.65 10.02 87.98 10.57 88.73 C 14.1 93.62 18.39 97.91 23.28 101.44 C 24.04 101.99 24.36 102.98 23.98 103.84 C 23.46 105.02 22.75 106.1 21.9 107.04 C 21.31 107.69 20.35 107.87 19.57 107.48 C 13.065 104.22 7.79 98.945 4.53 92.44 C 4.14 91.66 4.32 90.7 4.97 90.11 Z M 18.28 109.76 C 18.03 109.88 17.78 110 17.53 110.1 C 17 110.32 16.4 110.34 15.85 110.18 C 9.074 108.224 3.776 102.926 1.82 96.15 C 1.656 95.597 1.684 95.005 1.9 94.47 C 2 94.21 2.12 93.96 2.24 93.72 C 2.6 92.98 3.64 92.94 4.02 93.66 C 7.259 99.754 12.246 104.741 18.34 107.98 C 19.06 108.37 19.02 109.4 18.28 109.76 Z M 3.49 90.16 C 2.79 88.44 2.22 86.65 1.81 84.8 C 2.27 83.19 2.94 81.65 3.78 80.21 C 4.19 79.52 5.2 79.58 5.55 80.3 C 6.42 82.11 7.39 83.86 8.44 85.56 C 8.77 86.08 8.56 86.76 7.99 87 C 6.27 87.72 4.74 88.81 3.49 90.16 Z M 24.78 101.25 C 19.296 97.457 14.543 92.704 10.75 87.22 C 13.15 86.76 15.79 86.95 18.58 88.52 C 20.62 89.67 22.33 91.38 23.48 93.42 C 25.05 96.21 25.24 98.84 24.78 101.25 Z M 26.44 103.55 C 28.13 104.6 29.88 105.57 31.69 106.44 C 32.41 106.79 32.48 107.8 31.78 108.2 C 30.35 109.04 28.8 109.7 27.17 110.17 C 25.33 109.76 23.55 109.2 21.84 108.5 C 23.19 107.25 24.27 105.72 25 104 C 25.24 103.43 25.92 103.22 26.44 103.55 Z M 25.99 99.37 C 26.04 97.6 25.72 95.72 24.83 93.78 C 23.5 90.86 21.13 88.49 18.22 87.17 C 16.28 86.29 14.4 85.96 12.63 86.01 C 10.86 86.06 9.34 85.13 8.48 83.66 C 7.58 82.11 6.74 80.52 5.99 78.88 C 5.66 78.16 5.79 77.31 6.32 76.73 C 6.54 76.48 6.77 76.24 7 76.01 C 11.23 71.78 16.98 69.63 23.01 70.06 C 33 70.77 41.14 78.87 41.93 88.85 C 42.46 95.49 39.78 101.54 35.3 105.63 C 34.7 106.18 33.83 106.34 33.1 106 C 31.47 105.25 29.88 104.42 28.34 103.52 C 26.8 102.62 25.94 101.07 25.99 99.37 Z M 42.91 88.49 C 41.98 78.28 33.72 70.03 23.52 69.1 C 17.22 68.53 11.43 70.67 7.17 74.5 C 6.1 75.46 4.4 75.05 3.94 73.69 C 3.55 72.54 3.2 71.38 2.88 70.2 C 2.502 68.81 2.558 67.338 3.04 65.98 C 5.26 59.9 9.26 54.49 14.77 50.42 C 18.942 47.345 23.785 45.306 28.9 44.47 C 49.84 41.06 68 57.2 68 77.51 C 68 91.93 58.84 104.24 46.03 108.95 C 44.67 109.45 43.18 109.5 41.77 109.13 C 40.6 108.82 39.45 108.47 38.31 108.08 C 36.95 107.62 36.54 105.91 37.5 104.85 C 41.32 100.59 43.47 94.79 42.9 88.5 Z M 1 90.5 C 1 89.3 1.12 88.11 1.32 86.95 C 1.72 88.34 2.19 89.7 2.75 91.02 C 2.16 91.78 1.65 92.6 1.24 93.48 C 1.1 92.5 1 91.51 1 90.5 Z M 13 111 C 6.38 111 1 105.62 1 99 C 1 98.43 1.05 97.88 1.13 97.34 C 3.27 103.71 8.3 108.74 14.66 110.87 C 14.12 110.95 13.56 111 13 111 Z M 21.5 111 C 20.48 111 19.49 110.9 18.52 110.76 C 19.4 110.35 20.22 109.84 20.98 109.25 C 22.29 109.81 23.64 110.28 25.03 110.68 C 23.88 110.88 22.7 111.01 21.5 111.01 Z M 34.5 111 C 32.68 111 30.9 110.85 29.16 110.57 C 31.05 109.85 32.8 108.87 34.39 107.68 C 36.79 108.68 39.27 109.52 41.82 110.19 C 39.46 110.72 37.01 111.01 34.5 111.01 Z M 56 111 C 53.8 111 51.64 110.86 49.51 110.61 C 48.51 110.49 48.29 109.14 49.2 108.71 C 61.62 102.85 69.98 89.81 68.91 74.94 C 67.69 58.02 53.99 44.32 37.07 43.1 C 22.2 42.03 9.15 50.39 3.3 62.81 C 2.87 63.72 1.52 63.5 1.4 62.5 C 1.14 60.37 1.01 58.21 1.01 56.01 C 1.01 40.57 7.33 26.1 18.74 15.56 C 28.131 6.887 40.255 1.765 53.02 1.08 C 84.69 -0.6 111 24.69 111 56 C 111 87.31 86.33 111 56 111 Z%22 fill=%22rgb(188,111,69)%22></path></svg>",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 xmlns:xlink=%22http://www.w3.org/1999/xlink%22 viewBox=%220 0 112 112.01%22 overflow=%22visible%22><path d=%22M 75.98 56.5 L 112 56.5 L 112 55.5 L 75.98 55.5 C 73.49 55.5 73.02 51.96 75.43 51.31 L 110.22 41.99 L 109.96 41.02 L 75.17 50.34 C 72.76 50.98 71.4 47.68 73.55 46.44 L 104.75 28.43 L 104.25 27.56 L 73.06 45.57 C 70.9 46.82 68.73 43.98 70.49 42.22 L 95.96 16.75 L 95.25 16.04 L 69.78 41.51 C 68.02 43.27 65.18 41.1 66.43 38.94 L 84.44 7.74 L 83.57 7.24 L 65.56 38.43 C 64.31 40.59 61.01 39.22 61.66 36.81 L 70.98 2.04 L 70.01 1.78 L 60.69 36.57 C 60.05 38.98 56.5 38.51 56.5 36.02 L 56.5 0 L 55.5 0 L 55.5 36.02 C 55.5 38.51 51.96 38.98 51.31 36.57 L 41.99 1.78 L 41.02 2.04 L 50.34 36.83 C 50.98 39.24 47.68 40.6 46.44 38.45 L 28.43 7.25 L 27.56 7.75 L 45.57 38.95 C 46.82 41.11 43.98 43.28 42.22 41.52 L 16.75 16.05 L 16.04 16.76 L 41.51 42.23 C 43.27 43.99 41.1 46.83 38.94 45.58 L 7.75 27.57 L 7.25 28.44 L 38.45 46.45 C 40.61 47.7 39.24 51 36.83 50.35 L 2.04 41.02 L 1.78 41.99 L 36.57 51.31 C 38.98 51.95 38.51 55.5 36.02 55.5 L 0 55.5 L 0 56.5 L 36.02 56.5 C 38.51 56.5 38.98 60.04 36.57 60.69 L 1.78 70.01 L 2.04 70.98 L 36.83 61.66 C 39.24 61.02 40.6 64.32 38.45 65.56 L 7.26 83.57 L 7.76 84.44 L 38.96 66.43 C 41.12 65.18 43.29 68.02 41.53 69.78 L 16.06 95.25 L 16.77 95.96 L 42.24 70.49 C 44 68.73 46.84 70.9 45.59 73.06 L 27.58 104.26 L 28.45 104.76 L 46.46 73.56 C 47.71 71.4 51.01 72.77 50.36 75.18 L 41.04 109.97 L 42.01 110.23 L 51.33 75.44 C 51.97 73.03 55.52 73.5 55.52 75.99 L 55.52 112.01 L 56.52 112.01 L 56.52 75.99 C 56.52 73.5 60.06 73.03 60.71 75.44 L 70.03 110.23 L 71 109.97 L 61.68 75.18 C 61.04 72.77 64.34 71.41 65.58 73.56 L 83.59 104.75 L 84.46 104.25 L 66.45 73.05 C 65.2 70.89 68.04 68.72 69.8 70.48 L 95.27 95.95 L 95.98 95.24 L 70.51 69.77 C 68.75 68.01 70.92 65.17 73.08 66.42 L 104.28 84.43 L 104.78 83.56 L 73.59 65.55 C 71.43 64.3 72.8 61 75.21 61.65 L 110 70.97 L 110.26 70 L 75.47 60.68 C 73.06 60.04 73.53 56.49 76.02 56.49 Z M 56 72.91 C 46.66 72.91 39.09 65.34 39.09 56 C 39.09 46.66 46.66 39.09 56 39.09 C 65.34 39.09 72.91 46.66 72.91 56 C 72.91 65.34 65.34 72.91 56 72.91 Z%22 fill=%22rgb(255,240,202)%22></path></svg>",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 xmlns:xlink=%22http://www.w3.org/1999/xlink%22 viewBox=%220 0 10 10%22 overflow=%22visible%22><path d=%22M 3 0 L 3 1 L 5.98 1 C 6.83 1 7.26 2.03 6.66 2.63 L 0 9.29 L 0.71 10 L 7.37 3.34 C 7.97 2.74 9 3.16 9 4.02 L 9 7 L 10 7 L 10 0 Z%22 fill=%22rgb(255,240,202)%22></path></svg>",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 xmlns:xlink=%22http://www.w3.org/1999/xlink%22 viewBox=%220 0 2404.809 300.206%22 overflow=%22visible%22><path d=%22M 920.143 4.81 L 866.837 4.81 L 875.253 26.855 L 798.7 243.69 L 767.838 295.394 L 846.796 295.394 C 841.186 280.163 838.379 264.932 838.379 248.901 C 838.379 234.07 840.784 218.438 845.594 201.605 L 852.006 201.605 C 889.683 201.605 918.54 210.423 945.794 226.055 C 946.996 233.669 947.799 241.285 947.799 248.499 C 947.799 264.932 944.594 280.163 938.981 295.394 L 1043.191 295.394 L 1009.123 243.69 Z M 854.814 175.552 L 891.685 70.942 L 930.565 175.554 L 854.814 175.554 Z M 2069.315 49.698 L 2069.315 250.103 L 2084.143 295.394 L 2004.384 295.394 L 2019.212 250.103 L 2019.212 121.443 L 1943.46 295.395 L 1924.623 295.395 L 1853.279 119.839 L 1853.279 250.101 L 1868.109 295.392 L 1807.989 295.392 L 1823.22 250.101 L 1823.22 49.698 L 1807.99 4.81 L 1860.496 4.81 L 1945.866 214.832 L 2037.249 4.81 L 2084.144 4.81 L 2069.316 49.699 Z M 1634.156 0 C 1552.793 0 1491.87 61.724 1491.87 149.901 C 1491.87 238.48 1550.388 300.204 1634.156 300.204 C 1717.523 300.204 1776.042 242.489 1776.042 149.901 C 1776.042 57.314 1715.119 0 1634.156 0 Z M 1665.018 266.134 C 1657.804 268.14 1650.589 268.939 1643.375 268.939 C 1599.687 268.939 1560.809 232.467 1545.178 173.949 C 1541.168 158.717 1539.166 144.289 1539.166 130.663 C 1539.166 82.165 1563.214 44.488 1602.893 34.068 C 1610.108 32.065 1617.723 31.263 1624.938 31.263 C 1667.823 31.263 1706.703 64.93 1723.135 126.253 C 1727.544 142.287 1729.548 157.517 1729.548 171.543 C 1729.548 220.041 1705.501 255.314 1665.018 266.135 Z M 2262.923 0 C 2181.558 0 2120.637 61.724 2120.637 149.901 C 2120.637 238.48 2179.155 300.204 2262.923 300.204 C 2346.291 300.204 2404.809 242.489 2404.809 149.901 C 2404.809 57.314 2343.886 0 2262.923 0 Z M 2293.786 266.134 C 2286.57 268.14 2279.357 268.939 2272.142 268.939 C 2228.454 268.939 2189.577 232.467 2173.946 173.949 C 2169.936 158.717 2167.934 144.289 2167.934 130.663 C 2167.934 82.165 2191.982 44.488 2231.661 34.068 C 2238.875 32.065 2246.49 31.263 2253.706 31.263 C 2296.591 31.263 2335.468 64.93 2351.902 126.253 C 2356.312 142.287 2358.315 157.517 2358.315 171.543 C 2358.315 220.041 2334.267 255.314 2293.786 266.135 Z M 1443.13 49.698 L 1443.13 250.103 L 1457.962 295.394 L 1378.201 295.394 L 1393.029 250.103 L 1393.029 121.443 L 1317.278 295.395 L 1298.441 295.395 L 1227.097 119.84 L 1227.097 250.103 L 1241.928 295.394 L 1181.806 295.394 L 1197.037 250.103 L 1197.037 49.698 L 1181.806 4.81 L 1234.312 4.81 L 1319.683 214.832 L 1411.068 4.81 L 1457.962 4.81 L 1443.13 49.699 Z M 413.334 4.81 L 360.026 4.81 L 368.443 26.856 L 291.89 243.691 L 261.028 295.395 L 339.986 295.395 C 334.374 280.164 331.569 264.933 331.569 248.903 C 331.569 234.071 333.974 218.44 338.784 201.606 L 345.197 201.606 C 382.873 201.606 411.731 210.424 438.985 226.056 C 440.187 233.671 440.99 241.287 440.99 248.5 C 440.99 264.933 437.784 280.164 432.172 295.395 L 536.381 295.395 L 502.313 243.691 Z M 348.004 175.555 L 384.877 70.942 L 423.755 175.554 L 348.004 175.554 Z M 232.87 228.461 L 240.485 277.359 C 214.834 289.383 175.955 300.206 135.072 300.206 C 60.523 300.204 0 238.48 0 149.901 C 0 61.724 60.923 3.607 141.886 0 L 149.101 0 C 180.363 0 212.828 9.219 236.476 20.841 L 236.877 84.168 C 210.023 50.901 174.351 31.263 137.879 31.263 C 126.655 31.263 115.834 32.865 104.612 36.873 C 67.337 49.698 46.493 82.566 46.493 127.456 C 46.493 141.885 48.498 157.517 52.907 173.949 C 68.538 232.068 102.606 268.939 150.302 268.939 C 181.966 268.939 209.621 255.713 232.87 228.459 Z M 758.016 225.253 C 758.016 263.731 728.357 300.206 644.989 300.206 C 611.721 300.206 576.588 291.967 550.936 279.943 L 558.552 231.044 C 591.017 257.898 612.925 270.143 644.187 270.143 C 694.688 270.143 707.915 254.113 707.915 238.481 C 707.915 216.035 685.069 201.207 621.341 156.717 C 590.079 135.073 554.407 108.218 554.407 70.943 C 554.407 35.271 570.84 0.001 654.608 0.001 C 687.875 0.001 711.123 8.418 736.775 20.842 L 729.159 69.739 C 702.706 44.891 681.462 30.06 651.803 30.06 C 616.532 30.06 604.508 46.894 604.508 62.525 C 604.508 84.97 623.746 99.8 660.22 123.447 C 715.932 159.92 758.016 187.177 758.016 225.251 Z%22 fill=%22rgb(255,240,202)%22></path></svg>",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 28347
+      },
+      {
+        "url": "https://framerusercontent.com/images/9jMXSAsVYwq8f382N1qGd0iM.webp?width=2000&height=1500&scale-down-to=1200",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 113101
+      },
+      {
+        "url": "https://framerusercontent.com/images/FFMB70aKEXAkAkxXAKKQTB8epk.webp?width=1500&height=1500&scale-down-to=1200",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 280360
+      },
+      {
+        "url": "https://framerusercontent.com/images/qwHsbwPqfdWdQUSwIKbIkRdc.webp?width=1500&height=1050&scale-down-to=1200",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 183641
+      },
+      {
+        "url": "https://framerusercontent.com/images/UayMv2I16UbQQBQkbI90HsJMv5o.webp?width=1500&height=1050&scale-down-to=1200",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 113910
+      },
+      {
+        "url": "https://framerusercontent.com/images/yBIxh7LgO2No9HDQ30impB370Y.webp?width=1500&height=1500&scale-down-to=1200",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 249029
+      },
+      {
+        "url": "https://framerusercontent.com/images/jHPR40TEGNdp27MUIjYyaJnHRGU.jpg?width=1920&height=1080&scale-down-to=1920",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 54904
+      },
+      {
+        "url": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Casa-Momo-Teaser-Compressed-4.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://framerusercontent.com/images/9jMXSAsVYwq8f382N1qGd0iM.webp?width=2000&height=1500&scale-down-to=1800",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 197748
+      },
+      {
+        "url": "https://framerusercontent.com/images/2xHCTBMpXtVodlF5OQINb1IbM.webp?width=1500&height=1500&scale-down-to=1200",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 101471
+      },
+      {
+        "url": "https://framerusercontent.com/images/K9tRZVOwNnZgndmDo4Fbq4.webp?width=1500&height=1050&scale-down-to=1200",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 127421
+      },
+      {
+        "url": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Casa-Momo-Teaser-Compressed-4.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 21828
+      },
+      {
+        "url": "https://framerusercontent.com/images/sXyrAPMPoUMCYGjfPIyJx3amvwg.webp?width=1500&height=1050&scale-down-to=1200",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 135553
+      },
+      {
+        "url": "https://framerusercontent.com/images/ok0JjrCxxM8lHi3hQ8qC8QmPys.webp?width=1500&height=1500&scale-down-to=1200",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 184941
+      },
+      {
+        "url": "https://framerusercontent.com/images/nCpZHO0o6riJK75pc9xxHA2OQC4.webp?width=1500&height=1500&scale-down-to=1200",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 124373
+      },
+      {
+        "url": "https://framerusercontent.com/images/Urg4dkPDgTjDQTcsFiBUcAUnQY.webp?width=1050&height=1500",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 207119
+      },
+      {
+        "url": "https://framerusercontent.com/images/AUKTjMtGsoMYUJPsPCzFeywV2Os.webp?width=1546&height=1440&scale-down-to=128",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 26694
+      },
+      {
+        "url": "https://framerusercontent.com/images/p8sUmpCvD1O2HEvz13edd68caRE.webp?width=1008&height=1217&scale-down-to=128",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 4982
+      },
+      {
+        "url": "https://framerusercontent.com/images/0ADdudN3zNVShrViEZa8KG7Ozck.webp?width=400&height=400&scale-down-to=128",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 25279
+      },
+      {
+        "url": "https://framerusercontent.com/images/xsCPwS9tKHr5B9bCX8QnCX5dKTI.webp?width=400&height=400&scale-down-to=128",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 24653
+      },
+      {
+        "url": "https://framerusercontent.com/images/7owxT1HUpLd4iIFnCf1kxusnp3o.webp?width=400&height=400&scale-down-to=128",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 23542
+      },
+      {
+        "url": "https://framerusercontent.com/images/pHlRSTnThPv3ovmPXwsTAmmYpE.webp?width=400&height=400&scale-down-to=128",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 7626
+      },
+      {
+        "url": "https://framerusercontent.com/images/ouYRvnhzyfWR6GRZQPUIRrjOyCA.webp?width=400&height=600&scale-down-to=128",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 23095
+      },
+      {
+        "url": "https://framerusercontent.com/images/2p6aB80YuOnFNMGPf2cvwhErEEc.webp?width=303&height=400&scale-down-to=128",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 23845
+      },
+      {
+        "url": "https://framerusercontent.com/images/oX2oq6XyfLyGAEy331vdyigCk.webp?width=2000&height=1500&scale-down-to=1200",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 164308
+      },
+      {
+        "url": "https://framerusercontent.com/images/oX2oq6XyfLyGAEy331vdyigCk.webp?width=2000&height=1500&scale-down-to=1800",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 294658
+      },
+      {
+        "url": "https://framerusercontent.com/images/yARciMvkc19ipMBRHX0dYXb08.webp?width=1500&height=1500&scale-down-to=1200",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 136916
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://events.framer.com/anonymous",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 416
+      },
+      {
+        "url": "https://framerusercontent.com/images/AUKTjMtGsoMYUJPsPCzFeywV2Os.webp?scale-down-to=1024&width=1546&height=1440",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 86212
+      },
+      {
+        "url": "https://framerusercontent.com/images/xsCPwS9tKHr5B9bCX8QnCX5dKTI.webp?width=400&height=400",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 18788
+      },
+      {
+        "url": "https://framerusercontent.com/images/7owxT1HUpLd4iIFnCf1kxusnp3o.webp?width=400&height=400",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 23846
+      },
+      {
+        "url": "https://framerusercontent.com/images/pHlRSTnThPv3ovmPXwsTAmmYpE.webp?width=400&height=400",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 19207
+      },
+      {
+        "url": "https://framerusercontent.com/images/ouYRvnhzyfWR6GRZQPUIRrjOyCA.webp?width=400&height=600",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 24802
+      },
+      {
+        "url": "https://framerusercontent.com/images/2p6aB80YuOnFNMGPf2cvwhErEEc.webp?width=303&height=400",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 29109
+      },
+      {
+        "url": "https://framerusercontent.com/images/p8sUmpCvD1O2HEvz13edd68caRE.webp?scale-down-to=1024&width=1008&height=1217",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 56262
+      },
+      {
+        "url": "https://framerusercontent.com/images/0ADdudN3zNVShrViEZa8KG7Ozck.webp?width=400&height=400",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 39534
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 10000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 4000,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.12, 0.23, 0.5, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 4000,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.12, 0.23, 0.5, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 4100,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.12, 0.23, 0.5, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 4100,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.12, 0.23, 0.5, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 4000,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.12, 0.23, 0.5, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 4000,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.12, 0.23, 0.5, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 400,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 400,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 430.00000000000006,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 430.00000000000006,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 460,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 460,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 490,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 490,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 600,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 600,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 630,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 630,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 659.9999999999999,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 659.9999999999999,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 690,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 690,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.44, 0, 0.56, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.44, 0, 0.56, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.44, 0, 0.56, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 400,
+        "delay": 60,
+        "iterations": 1,
+        "easing": "linear(0 0%, 0.0156 2.5641025641025643%, 0.0559 5.128205128205128%, 0.1125 7.692307692307692%, 0.1789 10.256410256410255%, 0.2505 12.82051282051282%, 0.3235 15.384615384615383%, 0.3954 17.94871794871795%, 0.4644 20.51282051282051%, 0.5293 23.076923076923077%, 0.5893 25.641025641025642%, 0.6441 28.205128205128208%, 0.6936 30.769230769230774%, 0.7378 33.333333333333336%, 0.777 35.8974358974359%, 0.8114 38.46153846153846%, 0.8415 41.02564102564102%, 0.8675 43.589743589743584%, 0.8899 46.153846153846146%, 0.9091 48.71794871794871%, 0.9255 51.28205128205127%, 0.9393 53.84615384615383%, 0.9509 56.410256410256395%, 0.9606 58.97435897435896%, 0.9686 61.53846153846152%, 0.9753 64.10256410256409%, 0.9807 66.66666666666666%, 0.9852 69.23076923076923%, 0.9888 71.7948717948718%, 0.9917 74.35897435897436%, 0.994 76.92307692307693%, 0.9958 79.4871794871795%, 0.9972 82.05128205128207%, 0.9983 84.61538461538463%, 0.9991 87.17948717948718%, 0.9997 89.74358974358975%, 1.0002 92.30769230769232%, 1.0005 94.87179487179488%, 1 97.43589743589743%, 1 100%)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear(0 0%, 1 100%)"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Casa-Momo-Teaser-Compressed-4.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 7731,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 2872,
+      "typography": {
+        "families": [
+          [
+            "Lay Grotesk Regular",
+            611
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            611
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 13,
+        "sizeMedian": 18,
+        "sizeMax": 56,
+        "sizeMaxVw": 14.4,
+        "scaleRatio": 3.1,
+        "letterSpacingMean": -0.01,
+        "loadedFonts": [
+          {
+            "family": "Lay Grotesk Regular",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "EL PACRE Regular",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Inter",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 611
+      },
+      "color": {
+        "background": "rgb(14, 18, 1)",
+        "backgroundLuminance": 0.005281660603313019,
+        "backgrounds": [
+          [
+            "rgb(14, 18, 1)",
+            995
+          ],
+          [
+            "rgba(189, 131, 70, 0.1)",
+            718
+          ],
+          [
+            "rgb(188, 111, 69)",
+            536
+          ],
+          [
+            "rgb(255, 240, 202)",
+            352
+          ],
+          [
+            "rgba(255, 240, 202, 0.07)",
+            56
+          ],
+          [
+            "rgba(255, 240, 202, 0.1)",
+            6
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(14, 18, 1)",
+            868
+          ],
+          [
+            "rgb(255, 240, 202)",
+            523
+          ],
+          [
+            "rgb(0, 0, 0)",
+            371
+          ],
+          [
+            "rgb(0, 0, 238)",
+            264
+          ],
+          [
+            "rgb(188, 111, 69)",
+            29
+          ]
+        ],
+        "meanSaturation": 0.47,
+        "rootVars": {
+          "--casa-p1-size": "calc(var(--casa-page-w, 100vw) * 0.020000)",
+          "--casa-p1-lh": "1.2em",
+          "--casa-p1-ls": "-0.2px"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 1,
+        "fixed": 3,
+        "grid": 3,
+        "flex": 875,
+        "absolute": 449,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 15158,
+        "pages": 18,
+        "spacing": [
+          [
+            10,
+            55
+          ],
+          [
+            6,
+            38
+          ],
+          [
+            4,
+            30
+          ],
+          [
+            12,
+            25
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            8,
+            16
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            24,
+            13
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 1,
+        "animationKinds": [
+          "Animation"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          500
+        ],
+        "easings": [
+          "cubic-bezier(0.44, 0, 0.56, 1)"
+        ],
+        "transitionDurationsMs": [
+          [
+            600,
+            1
+          ]
+        ],
+        "keyframes": [
+          "casa-pulse",
+          "casa-scroll-hint"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 10,
+      "media": {
+        "canvases": [],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Mobile-Casa-Momo-Teaser-Compressed-2.mp4"
+          }
+        ],
+        "svg": 41,
+        "images": 32,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {},
+        "raf": 2539,
+        "io": 77,
+        "ro": 51,
+        "mo": 35,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": true,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Casa Momo • Boutique Apartments in Graz",
+      "lang": "en",
+      "description": "Personally designed apartments for short and longer stays, between quiet minimalism and warm coziness. Discover boutique, garden, loft and urban apartments."
+    },
+    "featuresBeforeScroll": {
+      "elements": 2806,
+      "canvases": 0,
+      "animations": 0,
+      "hidden": 28
+    },
+    "scrollReveal": 18,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 41332628,
+        "layoutCount": 72,
+        "recalcStyleCount": 825,
+        "scriptDuration": 1.224419,
+        "taskDuration": 2.567654,
+        "nodes": 7477
+      },
+      "timing": {
+        "domContentLoaded": 153,
+        "load": 888,
+        "first-paint": 232,
+        "first-contentful-paint": 232
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 10000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 4000,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.12, 0.23, 0.5, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 4000,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.12, 0.23, 0.5, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 4100,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.12, 0.23, 0.5, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 4100,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.12, 0.23, 0.5, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 4000,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.12, 0.23, 0.5, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 4000,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.12, 0.23, 0.5, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "display",
+        "duration": 0,
+        "delay": 600,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 0,
+        "delay": 600,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 400,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 400,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 430.00000000000006,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 430.00000000000006,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 460,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 460,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 490,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 490,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 600,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 600,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 630,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 630,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 659.9999999999999,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 659.9999999999999,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 690,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1000,
+        "delay": 690,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.52, 0, 0, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.44, 0, 0.56, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.44, 0, 0.56, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.44, 0, 0.56, 1)"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Mobile-Casa-Momo-Teaser-Compressed-2.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

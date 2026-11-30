@@ -1,0 +1,1417 @@
+{
+  "url": "https://fojcikdominik.com/",
+  "at": "2026-11-30T15:30:51.721Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 14757,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 391,
+      "typography": {
+        "families": [
+          [
+            "OffBit",
+            2
+          ],
+          [
+            "Doto",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "700",
+            4
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            4
+          ]
+        ],
+        "sizeMin": 15.1667,
+        "sizeMedian": 17.3333,
+        "sizeMax": 39,
+        "sizeMaxVw": 2.7,
+        "scaleRatio": 2.3,
+        "letterSpacingMean": 0,
+        "loadedFonts": [
+          {
+            "family": "OffBit",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Doto",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Doto",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Doto",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Doto",
+            "weight": "800",
+            "style": "normal"
+          },
+          {
+            "family": "Doto",
+            "weight": "900",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 4
+      },
+      "color": {
+        "background": "rgb(5, 5, 5)",
+        "backgroundLuminance": 0.0015176349177441874,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            1296
+          ],
+          [
+            "rgb(205, 231, 233)",
+            0
+          ],
+          [
+            "rgb(17, 255, 0)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            15
+          ],
+          [
+            "rgb(0, 0, 0)",
+            9
+          ],
+          [
+            "rgb(205, 231, 233)",
+            4
+          ],
+          [
+            "rgb(230, 230, 230)",
+            4
+          ]
+        ],
+        "meanSaturation": 0.37,
+        "rootVars": {}
+      },
+      "layout": {
+        "fullscreenSections": 4,
+        "sticky": 1,
+        "fixed": 14,
+        "grid": 7,
+        "flex": 44,
+        "absolute": 46,
+        "asymmetricGrids": 2,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            10,
+            10
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            30,
+            2
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 2,
+        "animationDurations": [
+          1400,
+          2400
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            150,
+            31
+          ],
+          [
+            350,
+            8
+          ],
+          [
+            500,
+            3
+          ],
+          [
+            1000,
+            3
+          ],
+          [
+            300,
+            2
+          ]
+        ],
+        "keyframes": [
+          "blink",
+          "blink-slow",
+          "dot-right",
+          "astroFadeInOut",
+          "astroFadeIn",
+          "astroFadeOut",
+          "astroSlideFromRight",
+          "astroSlideFromLeft",
+          "astroSlideToRight",
+          "astroSlideToLeft"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 29,
+      "media": {
+        "canvases": [
+          {
+            "w": 2304,
+            "h": 1440,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 11,
+        "images": 24,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "bitmaprenderer": 1
+        },
+        "raf": 295,
+        "io": 1,
+        "ro": 4,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 1,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Dominik Fojcik | Crafting unique websites and experiences for founders and artists",
+      "lang": "en",
+      "description": "Aesthetically Driven Developer and Digital Artist. Crafting websites and software to empower individuals. Dedicated to details, silky-smooth animations. Constantly seeking the cutting edge."
+    },
+    "featuresBeforeScroll": {
+      "elements": 391,
+      "canvases": 1,
+      "animations": 2,
+      "hidden": 33
+    },
+    "scrollReveal": 4,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 7809568,
+        "layoutCount": 17,
+        "recalcStyleCount": 880,
+        "scriptDuration": 0.063486,
+        "taskDuration": 0.539904,
+        "nodes": 2093
+      },
+      "timing": {
+        "domContentLoaded": 418,
+        "load": 477,
+        "first-paint": 376,
+        "first-contentful-paint": 376
+      }
+    },
+    "network": [
+      {
+        "url": "https://www.fojcikdominik.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 25009
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/layout.astro_astro_type_script_index_0_lang.CHYngXk_.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 707
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/layout.astro_astro_type_script_index_1_lang.CS7Kzyaz.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1137
+      },
+      {
+        "url": "https://www.fojcikdominik.com/fonts/OffBit-DotBold.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 20382
+      },
+      {
+        "url": "https://www.fojcikdominik.com/fonts/Doto-Regular.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 4250
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/ClientRouter.astro_astro_type_script_index_0_lang.D04G5CLs.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1063
+      },
+      {
+        "url": "https://www.fojcikdominik.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 926
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/preloader.astro_astro_type_script_index_0_lang.Ckc_cmJp.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 917
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/header.astro_astro_type_script_index_0_lang.BT6TdvdO.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 944
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/layout.astro_astro_type_script_index_2_lang.Bus_C_Mv.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 35883
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10478
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/user-agent.coWwR0kL.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 813
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/foreign-host.xmX2uY6p.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 986
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/router.1Zqj-rxp.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4873
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/preloader.Dkw2cPz1.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 765
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/route.C5BJ8Q3_.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1007
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/store.L6fLKUio.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1215
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/page.Dnbs3h2V.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 645
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/on-frame.BSxQDASm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 630
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/three.DsjxbIN0.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 250389
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/debounce.B1SbJMpJ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 622
+      },
+      {
+        "url": "https://www.fojcikdominik.com/fonts/Doto-Bold.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 4466
+      },
+      {
+        "url": "https://www.fojcikdominik.com/fonts/Doto-SemiBold.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 4485
+      },
+      {
+        "url": "https://www.fojcikdominik.com/fonts/Doto-ExtraBold.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 4525
+      },
+      {
+        "url": "https://www.fojcikdominik.com/fonts/Doto-Black.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 4575
+      },
+      {
+        "url": "data:image/svg+xml,%3csvg%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M12%2023.5V0M0%2011.5H24'%20stroke='white'%20stroke-opacity='0.5'/%3e%3c/svg%3e",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml,%3csvg%20width='29'%20height='29'%20viewBox='0%200%2029%2029'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M10.3636%2015.7727C11.9545%2019.2727%2017.3636%2019.2727%2018.6364%2015.7727'%20stroke='white'%20stroke-linecap='round'%20stroke-dasharray='2%202'/%3e%3cpath%20d='M9.07653%2010.4495C9.04992%2010.3856%209.01799%2010.3218%208.98073%2010.2632C8.93815%2010.2047%208.89558%2010.1514%208.84768%2010.1035C8.59753%209.85339%208.23029%209.74162%207.88435%209.81081C7.82048%209.82678%207.7513%209.84274%207.68743%209.86936C7.62356%209.89597%207.55969%209.93322%207.50115%209.97048C7.4426%2010.0077%207.38938%2010.0503%207.34148%2010.1035C7.29358%2010.1514%207.24568%2010.2047%207.20842%2010.2632C7.17117%2010.3217%207.13924%2010.3856%207.11262%2010.4495C7.08601%2010.5134%207.06472%2010.5772%207.04875%2010.6464C7.03811%2010.7156%207.02747%2010.7848%207.02747%2010.854C7.02747%2010.9232%207.03811%2010.9924%207.04875%2011.0615C7.06472%2011.1307%207.08601%2011.1999%207.11262%2011.2638C7.13923%2011.3277%207.17117%2011.3862%207.20842%2011.4448C7.24568%2011.5033%207.29358%2011.5565%207.34148%2011.6097C7.38938%2011.6576%207.4426%2011.7002%207.50115%2011.7375C7.55969%2011.7801%207.62356%2011.812%207.68743%2011.8386C7.7513%2011.8652%207.82048%2011.8865%207.88435%2011.8972C7.95354%2011.9131%208.02273%2011.9184%208.09724%2011.9184C8.374%2011.9184%208.65076%2011.8067%208.84768%2011.6097C8.89558%2011.5565%208.93815%2011.5033%208.98073%2011.4448C9.01799%2011.3862%209.04992%2011.3277%209.07653%2011.2638C9.10315%2011.1999%209.12443%2011.1307%209.1404%2011.0616C9.15104%2010.9924%209.15637%2010.9232%209.15637%2010.854C9.15637%2010.7848%209.15104%2010.7156%209.1404%2010.6464C9.12443%2010.5772%209.10314%2010.5134%209.07653%2010.4495ZM20.6949%209.81081C20.6311%209.82678%2020.5619%209.84274%2020.498%209.86936C20.4342%209.89597%2020.3703%209.93323%2020.3117%209.97048C20.2532%2010.0077%2020.2%2010.0503%2020.1521%2010.1035C20.1042%2010.1514%2020.0563%2010.2047%2020.019%2010.2632C19.9818%2010.3217%2019.9498%2010.3856%2019.9232%2010.4495C19.8966%2010.5134%2019.8753%2010.5772%2019.8594%2010.6464C19.8487%2010.7156%2019.8381%2010.7848%2019.8381%2010.854C19.8381%2011.1361%2019.9552%2011.4128%2020.1521%2011.6098C20.2%2011.6577%2020.2532%2011.7002%2020.3117%2011.7375C20.3703%2011.7801%2020.4342%2011.812%2020.498%2011.8386C20.5619%2011.8652%2020.6311%2011.8865%2020.695%2011.8972C20.7641%2011.9131%2020.8333%2011.9185%2020.9078%2011.9185C21.1846%2011.9185%2021.4614%2011.8067%2021.6583%2011.6098C21.8552%2011.4075%2021.967%2011.1361%2021.967%2010.854C21.967%2010.5719%2021.8552%2010.3005%2021.6583%2010.1036C21.4135%209.8534%2021.0409%209.74162%2020.6949%209.81081Z'%20fill='white'/%3e%3ccircle%20cx='14.5'%20cy='14.5'%20r='14'%20stroke='white'%20stroke-linecap='round'%20stroke-linejoin='round'%20stroke-dasharray='2%202'/%3e%3c/svg%3e",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/render-path.CjArXOJJ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2995
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/screen.BQU6BZA3.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2035
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/salesforce-ai-trust-map/img-1.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 16097
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/salesforce-ai-trust-map/img-2.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 35905
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/salesforce-ai-trust-map/img-3.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 22178
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/salesforce-ai-trust-map/img-4.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 18820
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/salesforce-ai-trust-map/img-5.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 47519
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/salesforce-ai-trust-map/img-6.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 43726
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/triar/img-1.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 35012
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/triar/img-2.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 77265
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/triar/img-3.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 38943
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/triar/img-4.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 21701
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/triar/img-5.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 38867
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/catalogue/img-1.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 17972
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/catalogue/img-2.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 45263
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/catalogue/img-3.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 33221
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/catalogue/img-4.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 21041
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/revelium-milkmaid/img-1.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 83636
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/revelium-milkmaid/img-2.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 78347
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/revelium-milkmaid/img-3.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 94307
+      },
+      {
+        "url": "https://www.fojcikdominik.com/projects/revelium-milkmaid/img-4.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 79078
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/stores.Dok4SYXk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1543
+      },
+      {
+        "url": "https://cloudflareinsights.com/cdn-cgi/rum",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 35
+      },
+      {
+        "url": "https://cloudflareinsights.com/cdn-cgi/rum",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/render-app.BJBQKw4J.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 648
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/module.D0yMyFDw.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 101457
+      },
+      {
+        "url": "https://www.fojcikdominik.com/_astro/render-app-BuNcj5sy.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "https://eu-assets.i.posthog.com/array/phc_mtKXagXA9qN9qYUWx46Rxk8NScqAZmcvdUfwzWkaivQq/config.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 832
+      },
+      {
+        "url": "https://eu-assets.i.posthog.com/static/1.434.18/web-vitals-with-attribution.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7547
+      },
+      {
+        "url": "blob:https://www.fojcikdominik.com/c5a99af1-5af4-43da-9928-c4548da56d8c",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://www.fojcikdominik.com/c5a99af1-5af4-43da-9928-c4548da56d8c",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://www.fojcikdominik.com/c5a99af1-5af4-43da-9928-c4548da56d8c",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://www.fojcikdominik.com/c5a99af1-5af4-43da-9928-c4548da56d8c",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://www.fojcikdominik.com/587dd9bd-b4ea-4077-a8c8-6b18185f93fc",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://www.fojcikdominik.com/587dd9bd-b4ea-4077-a8c8-6b18185f93fc",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://www.fojcikdominik.com/587dd9bd-b4ea-4077-a8c8-6b18185f93fc",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://www.fojcikdominik.com/587dd9bd-b4ea-4077-a8c8-6b18185f93fc",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "blink-slow",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-right",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 406.79940539108475,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0, 0, 0.2, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Failed to create WebGPU Context Provider"
+      },
+      {
+        "level": "warning",
+        "text": "THREE.WebGPURenderer: WebGPU is not available, running under WebGL2 backend."
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A070200064290000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2694021c9800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2694021c9800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2694021c9800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2694021c9800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      },
+      {
+        "level": "warning",
+        "text": "THREE.WebGPURenderer: Video textures must use a color space with a sRGB transfer function, e.g. SRGBColorSpace."
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 9
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 2901,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 391,
+      "typography": {
+        "families": [
+          [
+            "Doto",
+            3
+          ],
+          [
+            "OffBit",
+            1
+          ]
+        ],
+        "weights": [
+          [
+            "700",
+            4
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            4
+          ]
+        ],
+        "sizeMin": 15,
+        "sizeMedian": 15,
+        "sizeMax": 36,
+        "sizeMaxVw": 9.2,
+        "scaleRatio": 2.4,
+        "letterSpacingMean": 0,
+        "loadedFonts": [
+          {
+            "family": "OffBit",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Doto",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Doto",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Doto",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Doto",
+            "weight": "800",
+            "style": "normal"
+          },
+          {
+            "family": "Doto",
+            "weight": "900",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 4
+      },
+      "color": {
+        "background": "rgb(5, 5, 5)",
+        "backgroundLuminance": 0.0015176349177441874,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            329
+          ],
+          [
+            "rgb(205, 231, 233)",
+            0
+          ],
+          [
+            "rgb(17, 255, 0)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            15
+          ],
+          [
+            "rgb(0, 0, 0)",
+            9
+          ],
+          [
+            "rgb(205, 231, 233)",
+            4
+          ]
+        ],
+        "meanSaturation": 0.37,
+        "rootVars": {}
+      },
+      "layout": {
+        "fullscreenSections": 4,
+        "sticky": 1,
+        "fixed": 15,
+        "grid": 7,
+        "flex": 48,
+        "absolute": 45,
+        "asymmetricGrids": 2,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            9,
+            10
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            64,
+            4
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            13,
+            2
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 2,
+        "animationDurations": [
+          1400,
+          2400
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            150,
+            31
+          ],
+          [
+            350,
+            8
+          ],
+          [
+            500,
+            7
+          ],
+          [
+            1000,
+            3
+          ],
+          [
+            300,
+            2
+          ]
+        ],
+        "keyframes": [
+          "blink",
+          "blink-slow",
+          "dot-right",
+          "astroFadeInOut",
+          "astroFadeIn",
+          "astroFadeOut",
+          "astroSlideFromRight",
+          "astroSlideFromLeft",
+          "astroSlideToRight",
+          "astroSlideToLeft"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 27,
+      "media": {
+        "canvases": [
+          {
+            "w": 390,
+            "h": 844,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 11,
+        "images": 24,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "bitmaprenderer": 1
+        },
+        "raf": 310,
+        "io": 1,
+        "ro": 4,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 1,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Dominik Fojcik | Crafting unique websites and experiences for founders and artists",
+      "lang": "en",
+      "description": "Aesthetically Driven Developer and Digital Artist. Crafting websites and software to empower individuals. Dedicated to details, silky-smooth animations. Constantly seeking the cutting edge."
+    },
+    "featuresBeforeScroll": {
+      "elements": 391,
+      "canvases": 1,
+      "animations": 2,
+      "hidden": 27
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 5901376,
+        "layoutCount": 15,
+        "recalcStyleCount": 169,
+        "scriptDuration": 0.046386,
+        "taskDuration": 0.31289,
+        "nodes": 1739
+      },
+      "timing": {
+        "domContentLoaded": 355,
+        "load": 375,
+        "first-paint": 280,
+        "first-contentful-paint": 280
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "blink-slow",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-right",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 377.5372335562812,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0, 0, 0.2, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Failed to create WebGPU Context Provider"
+      },
+      {
+        "level": "warning",
+        "text": "THREE.WebGPURenderer: WebGPU is not available, running under WebGL2 backend."
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A070200064290000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "THREE.WebGPURenderer: Video textures must use a color space with a sRGB transfer function, e.g. SRGBColorSpace."
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 9
+    }
+  }
+}
