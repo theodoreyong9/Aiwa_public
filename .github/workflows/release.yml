@@ -74,7 +74,7 @@ jobs:
         run: |
           npm ci && npm run build:wallet
           android/engine/prepare.sh
-          gradle -p android -q :domain:test :app:assembleDebug :app:assembleFull
+          gradle -p android --console=plain --warning-mode none :domain:test :app:assembleDebug :app:assembleFull
       - name: Publish
         if: steps.source.outputs.new == 'true'
         env:
