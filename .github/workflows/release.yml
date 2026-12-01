@@ -4,6 +4,11 @@ name: Release
 # published but the APK.
 on:
   workflow_dispatch:
+    inputs:
+      rebuild:
+        description: 'Build again even if this source is already published (to bring back a file built by an older run)'
+        type: boolean
+        default: false
   schedule:
     - cron: '17 * * * *'
 
@@ -37,7 +42,7 @@ jobs:
           ASSETS=$(gh release view android-latest --repo "$GITHUB_REPOSITORY" --json assets -q '.assets[].name' 2>/dev/null || true)
           MISSING=""
           for f in Aiwa.apk Aiwa-full.apk Aiwa.msi Aiwa.dmg Aiwa.deb; do if ! echo "$ASSETS" | grep -qx "$f"; then MISSING="$MISSING $f"; fi; done
-          if [ "$SHA" = "$PUBLISHED" ] && [ -z "$MISSING" ]; then echo "new=false" >> "$GITHUB_OUTPUT"; echo "Already published: $SHA"; else echo "new=true" >> "$GITHUB_OUTPUT"; echo "Building: source ${SHA}, missing:${MISSING:- none}"; fi
+          if [ "$SHA" = "$PUBLISHED" ] && [ -z "$MISSING" ] && [ "${{ inputs.rebuild }}" != "true" ]; then echo "new=false" >> "$GITHUB_OUTPUT"; echo "Already published: $SHA"; else echo "new=true" >> "$GITHUB_OUTPUT"; echo "Building: source ${SHA}, missing:${MISSING:- none}"; fi
       - uses: actions/checkout@v4
         if: steps.source.outputs.new == 'true'
         with:
