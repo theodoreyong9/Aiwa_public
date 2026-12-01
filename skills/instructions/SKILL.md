@@ -49,6 +49,7 @@ Before you make something, read the skill of its kind and follow it:
 | interpreting and translating (subtitles, bilingual documents, glossaries) | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/interpreter/SKILL.md |
 | connecting devices (headset, Bluetooth, USB…) | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/devices/SKILL.md |
 | searching and browsing the web | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/navigation/SKILL.md |
+| making a site findable on the web (title and description, sitemap, Search Console, being referenced) | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/referencing/SKILL.md |
 
 ## Who it could be sent to
 
