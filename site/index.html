@@ -4,132 +4,67 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aiwa — from agent to angel</title>
-<meta name="description" content="From agent to angel. One intelligence, multiple identities, infinite possibilities. The free app, and the book: Agent-Centric Value System.">
-<meta name="theme-color" content="#050408">
+<meta name="description" content="From agent to angel. One intelligence, multiple identities, infinite possibilities. The free app, and the manifest: Agent-Centric Value System.">
+<meta name="theme-color" content="#2b1810">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;500;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--ground:#050408;--text:#f4efe6;--dim:#a79fb8;--violet:#8b50d8;--pink:#f47bcb;--cyan:#55d9ed;
+:root{--ground:#0b0a09;--text:#f4efe6;--dim:#b3a79c;--violet:#8b50d8;--pink:#f47bcb;--cyan:#55d9ed;
   --sans:"Geist","Helvetica Neue",Arial,system-ui,sans-serif;--mono:"Geist Mono",ui-monospace,Menlo,Consolas,monospace;--pad:clamp(20px,5vw,72px);--ease:cubic-bezier(.16,1,.3,1)}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;overflow-x:clip}
-body{margin:0;min-height:100svh;background:radial-gradient(120% 80% at 50% 28%,#1a0f2e 0%,#0b0813 45%,var(--ground) 100%);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.5;overflow-x:clip;display:flex;flex-direction:column}
+body{margin:0;min-height:100svh;background:linear-gradient(180deg,#2b1810 0%,#0b0a09 100%) fixed;color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.5;overflow-x:clip;display:flex;flex-direction:column}
 a{color:inherit}
 a:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
 ::selection{background:var(--pink);color:var(--ground)}
-.mono{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
 .g{background:linear-gradient(100deg,var(--pink),var(--violet) 55%,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
-header{display:flex;justify-content:space-between;align-items:center;padding:20px var(--pad);position:relative;z-index:2}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px var(--pad);position:relative;z-index:3}
 header b{font-weight:700;letter-spacing:.34em;font-size:15px}
 header nav{display:flex;gap:18px}
 header nav a{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--dim)}
 header nav a:hover{color:var(--text)}
-main{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 var(--pad) 40px;position:relative;z-index:1}
-/* the angel: wings, halo and the orb, pure SVG and CSS */
-.angel{width:min(96vw,760px);margin:-8px auto 0;position:relative}
-.angel svg{width:100%;height:auto;display:block;overflow:visible}
-.rays{position:absolute;left:50%;top:44%;width:130%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(244,123,203,.22) 0%,rgba(139,80,216,.12) 30%,transparent 62%);filter:blur(10px);pointer-events:none;animation:breathe 6s ease-in-out infinite}
-.float{animation:float 7s ease-in-out infinite;transform-origin:50% 60%}
-.wingL{transform-origin:376px 326px;animation:flapL 6s ease-in-out infinite}
-.wingR{transform-origin:424px 326px;animation:flapR 6s ease-in-out infinite}
-.halo{transform-origin:400px 130px;animation:halo 7s ease-in-out infinite}
-.ribbon{fill:none;stroke-width:5;stroke-linecap:round;opacity:.8}
-.wave{animation:wave 5s ease-in-out infinite alternate}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-@keyframes flapL{0%,100%{transform:rotate(0)}50%{transform:rotate(-3.5deg)}}
-@keyframes flapR{0%,100%{transform:rotate(0)}50%{transform:rotate(3.5deg)}}
-@keyframes halo{0%,100%{transform:scale(1,1)}50%{transform:scale(.86,1.12)}}
-@keyframes breathe{0%,100%{opacity:.75;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.06)}}
-@keyframes wave{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
-@media (prefers-reduced-motion:reduce){.float,.wingL,.wingR,.halo,.wave,.rays{animation:none}}
-h1{font-weight:300;font-size:clamp(40px,8.4vw,104px);line-height:.98;letter-spacing:-.04em;margin:6px 0 14px}
+main{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;overflow-x:clip}
+/* the agent, as it is behind the desktop: the light around it, then the head */
+.stage{position:relative;width:100%;height:min(66svh,720px);display:flex;justify-content:center;align-items:flex-end;overflow:visible;margin-top:-64px}
+.aura{position:absolute;left:50%;top:46%;width:min(150vw,1100px);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;
+  background:radial-gradient(circle at 42% 38%,rgba(244,123,203,.34),transparent 46%),radial-gradient(circle at 60% 58%,rgba(139,80,216,.42),transparent 52%),radial-gradient(circle,rgba(255,154,85,.12),transparent 66%);
+  filter:blur(18px);animation:breathe 7s ease-in-out infinite}
+.head{position:relative;height:100%;width:auto;max-width:92vw;object-fit:contain;animation:float 8s ease-in-out infinite;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 100%);mask-image:linear-gradient(180deg,#000 82%,transparent 100%)}
+@keyframes breathe{0%,100%{opacity:.8;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.07)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.aura,.head{animation:none}}
+.copy{position:relative;z-index:2;padding:0 var(--pad);margin-top:-72px}
+h1{font-weight:300;font-size:clamp(34px,6vw,76px);line-height:1;letter-spacing:-.04em;margin:0 0 10px}
 h1 em{font-style:normal;font-weight:700}
-.lead{font-size:clamp(16px,2vw,21px);color:#d8d0e6;max-width:44ch;margin:0 auto 34px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;width:min(100%,860px)}
+.lead{font-size:clamp(15px,1.8vw,19px);color:#d9cfc4;max-width:46ch;margin:0 auto 26px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;width:min(100%,860px);margin:0 auto}
 .big{position:relative;display:flex;flex-direction:column;justify-content:center;gap:8px;min-height:116px;padding:22px 64px 22px 28px;border-radius:22px;text-decoration:none;text-align:left;overflow:hidden;
   border:1px solid rgba(255,255,255,.26);background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.04));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
   transition:transform .35s var(--ease),border-color .3s,box-shadow .35s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-.big::before{content:"";position:absolute;inset:0;opacity:0;transition:opacity .3s;background:linear-gradient(135deg,rgba(244,123,203,.45),rgba(139,80,216,.4) 55%,rgba(85,217,237,.3))}
 .big.app{background:linear-gradient(135deg,rgba(244,123,203,.55),rgba(139,80,216,.5) 60%,rgba(85,217,237,.28));border-color:rgba(255,255,255,.4)}
-.big>*{position:relative}
 .big b{font-family:var(--mono);font-weight:500;font-size:clamp(20px,3vw,28px);letter-spacing:.16em;text-transform:uppercase}
 .big small{font-size:14px;color:rgba(244,239,230,.82);line-height:1.4}
 .big .arrow{position:absolute;right:24px;top:50%;transform:translateY(-50%);font-size:28px;transition:transform .35s var(--ease)}
-@media (hover:hover){.big:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.6);box-shadow:0 14px 44px rgba(244,123,203,.28)}.big:hover::before{opacity:.5}.big:hover .arrow{transform:translate(6px,-50%)}}
+@media (hover:hover){.big:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.6);box-shadow:0 14px 44px rgba(244,123,203,.28)}.big:hover .arrow{transform:translate(6px,-50%)}}
 .big:active{transform:scale(.98)}
-footer{padding:18px var(--pad) 26px;display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;position:relative;z-index:1}
+footer{padding:26px var(--pad) 26px;display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;position:relative;z-index:2}
 footer a{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--dim)}
 footer a:hover{color:var(--text)}
-@media (max-width:640px){.two{grid-template-columns:1fr}.big{min-height:96px}.angel{margin-top:-18px}}
+@media (max-width:640px){.two{grid-template-columns:1fr}.big{min-height:96px}.stage{height:min(54svh,520px)}}
 </style>
 </head>
 <body>
 <header><b>AIWA</b><nav><a href="app.html#get">Get it</a><a href="product.html">Product</a><a href="architecture.html">Architecture</a></nav></header>
 <main>
-  <div class="angel" role="img" aria-label="Aiwa as an angel: a glowing glass sphere with ribbons of light, a halo above it and two wings of light">
-    <div class="rays"></div>
-    <svg viewBox="0 0 800 560" aria-hidden="true">
-      <defs>
-        <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9a8da" stop-opacity=".95"/><stop offset=".5" stop-color="#8b50d8" stop-opacity=".8"/><stop offset="1" stop-color="#55d9ed" stop-opacity=".55"/></linearGradient>
-        <linearGradient id="wing2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9a8da" stop-opacity=".95"/><stop offset=".5" stop-color="#8b50d8" stop-opacity=".8"/><stop offset="1" stop-color="#55d9ed" stop-opacity=".55"/></linearGradient>
-        <radialGradient id="body" cx="38%" cy="32%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".18" stop-color="#f9a8da"/><stop offset=".55" stop-color="#8b50d8"/><stop offset="1" stop-color="#2b6f9a"/></radialGradient>
-        <linearGradient id="rib" x1="0" x2="1"><stop offset="0" stop-color="#f47bcb"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#55d9ed"/></linearGradient>
-        <linearGradient id="ring" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#55d9ed" stop-opacity=".2"/></linearGradient>
-        <clipPath id="clip"><circle cx="400" cy="330" r="112"/></clipPath>
-        <filter id="soft"><feGaussianBlur stdDeviation="1.4"/></filter>
-        <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-        <!-- one feather: a long drop, pointing up and out -->
-        <path id="f" d="M0 0 C 18 -34, 20 -120, 0 -190 C -20 -120, -18 -34, 0 0 Z"/>
-      </defs>
-      <g class="float">
-        <!-- the wings: fans of feathers from the shoulders, long above, short below -->
-        <g class="wingL" filter="url(#glow)">
-          <g transform="translate(376 326)">
-            <use href="#f" transform="rotate(-38) scale(1.0 1.05)" fill="url(#wing)" opacity="0.50"/>
-            <use href="#f" transform="rotate(-48) scale(1.1 1.35)" fill="url(#wing)" opacity="0.54"/>
-            <use href="#f" transform="rotate(-58) scale(1.2 1.62)" fill="url(#wing)" opacity="0.58"/>
-            <use href="#f" transform="rotate(-68) scale(1.25 1.82)" fill="url(#wing)" opacity="0.62"/>
-            <use href="#f" transform="rotate(-78) scale(1.3 1.95)" fill="url(#wing)" opacity="0.66"/>
-            <use href="#f" transform="rotate(-88) scale(1.3 1.9)" fill="url(#wing)" opacity="0.70"/>
-            <use href="#f" transform="rotate(-98) scale(1.2 1.7)" fill="url(#wing)" opacity="0.77"/>
-            <use href="#f" transform="rotate(-108) scale(1.05 1.4)" fill="url(#wing)" opacity="0.69"/>
-            <use href="#f" transform="rotate(-117) scale(0.85 1.05)" fill="url(#wing)" opacity="0.61"/>
-          </g>
-        </g>
-        <g class="wingR" filter="url(#glow)">
-          <g transform="translate(424 326)">
-            <use href="#f" transform="rotate(38) scale(1.0 1.05)" fill="url(#wing2)" opacity="0.50"/>
-            <use href="#f" transform="rotate(48) scale(1.1 1.35)" fill="url(#wing2)" opacity="0.54"/>
-            <use href="#f" transform="rotate(58) scale(1.2 1.62)" fill="url(#wing2)" opacity="0.58"/>
-            <use href="#f" transform="rotate(68) scale(1.25 1.82)" fill="url(#wing2)" opacity="0.62"/>
-            <use href="#f" transform="rotate(78) scale(1.3 1.95)" fill="url(#wing2)" opacity="0.66"/>
-            <use href="#f" transform="rotate(88) scale(1.3 1.9)" fill="url(#wing2)" opacity="0.70"/>
-            <use href="#f" transform="rotate(98) scale(1.2 1.7)" fill="url(#wing2)" opacity="0.77"/>
-            <use href="#f" transform="rotate(108) scale(1.05 1.4)" fill="url(#wing2)" opacity="0.69"/>
-            <use href="#f" transform="rotate(117) scale(0.85 1.05)" fill="url(#wing2)" opacity="0.61"/>
-          </g>
-        </g>
-        <!-- the halo -->
-        <g class="halo" filter="url(#glow)"><ellipse cx="400" cy="130" rx="92" ry="22" fill="none" stroke="url(#ring)" stroke-width="5"/></g>
-        <ellipse cx="400" cy="130" rx="92" ry="22" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.2"/>
-        <!-- the orb of Aiwa -->
-        <circle cx="400" cy="330" r="112" fill="url(#body)" filter="url(#glow)"/>
-        <g clip-path="url(#clip)" filter="url(#soft)">
-          <g class="wave"><path class="ribbon" d="M270 322 C 320 270, 360 380, 400 322 S 480 270, 530 332" stroke="url(#rib)"/></g>
-          <g class="wave" style="animation-delay:-1.6s"><path class="ribbon" d="M270 348 C 330 392, 370 296, 425 350 S 490 392, 530 342" stroke="url(#rib)"/></g>
-          <g class="wave" style="animation-delay:-3s"><path class="ribbon" d="M270 300 C 310 342, 380 250, 420 300 S 490 342, 530 296" stroke="url(#rib)"/></g>
-        </g>
-        <circle cx="400" cy="330" r="112" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/>
-        <ellipse cx="362" cy="284" rx="30" ry="17" fill="#fff" opacity=".42" transform="rotate(-24 362 284)" filter="url(#soft)"/>
-      </g>
-    </svg>
-  </div>
-  <h1>From agent<br>to <em class="g">angel.</em></h1>
-  <p class="lead">One intelligence. Multiple identities. Infinite possibilities.</p>
-  <div class="two">
-    <a class="big app" href="app.html"><b>The App</b><small>Free, on your phone and computer. Say the outcome.</small><span class="arrow" aria-hidden="true">→</span></a>
-    <a class="big" href="book/agent-centric-value-system.pdf"><b>The Book</b><small>Agent-Centric Value System, by J.C. Dacunha. 326 pages, PDF.</small><span class="arrow" aria-hidden="true">→</span></a>
+  <div class="stage"><div class="aura"></div><img class="head" src="faces/agent.webp" width="1000" height="1300" alt="Aiwa, the agent of the application"></div>
+  <div class="copy">
+    <h1>From agent to <em class="g">angel.</em></h1>
+    <p class="lead">One intelligence. Multiple identities. Infinite possibilities.</p>
+    <div class="two">
+      <a class="big app" href="app.html"><b>The App</b><small>Free, on your phone and computer. Say the outcome.</small><span class="arrow" aria-hidden="true">→</span></a>
+      <a class="big" href="manifest/agent-centric-value-system.pdf"><b>The Manifest</b><small>Agent-Centric Value System, by J.C. Dacunha. 326 pages, PDF.</small><span class="arrow" aria-hidden="true">→</span></a>
+    </div>
   </div>
 </main>
 <footer><a href="product.html">Product</a><a href="architecture.html">Architecture</a><a href="portage.html">Portage</a></footer>
