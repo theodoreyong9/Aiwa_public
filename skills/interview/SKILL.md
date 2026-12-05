@@ -19,7 +19,7 @@ Do not build a chat that calls a model with her key (that is the portage, with h
 
 Her own profile already has one, made by itself: an interview named « Aiwa page », shown first on her profile (a button for the visitors who open it in Aiwa, and the link below).
 Its brief is her page itself, taken by the visitor's own application from her repository: do not write a brief for it, and do not ask her for a key. Her only setting is
-« Record the applications of my page » (Agent, Soldier): on, the conclusion of each talk comes back to her; off, the visitor still talks with his own agent and his own engine
+« Record the applications of my page » (Received, the « Profile » key, block « On Page »; also in Agent, Soldier): on, the conclusion of each talk comes back to her; off, the visitor still talks with his own agent and his own engine
 and nothing is sent to her. The setting is published in the offer, so it holds while her phone is off. Tell her so when she asks for this.
 The steps below are for ANOTHER interview of hers (a recruiter's, with its own brief).
 
@@ -36,7 +36,7 @@ The steps below are for ANOTHER interview of hers (a recruiter's, with its own b
 
    In the Aiwa application the link opens the interview in his own agent. Where the application is not installed it does nothing: also write the key as text next to it
    and say that it is read in Aiwa (Agent, Interview). When the visitor opens her profile in Aiwa, the application itself shows a button for the first interview she published.
-4. **What comes back.** The conclusion of each talk is read in Search, Candidates, and kept for the days she chose. Say so to her; never promise more
+4. **What comes back.** The conclusion of each talk is read in the tab Received (the key « Profile »; for another interview, in Search, Candidates), and kept for the days she chose. Say so to her; never promise more
    (no transcript of what the visitor said to his own agent, only the conclusion his agent chose to give).
 
 ## Limits to say plainly
@@ -45,3 +45,16 @@ The steps below are for ANOTHER interview of hers (a recruiter's, with its own b
 - The talk happens in his application, not in the page. The page only holds the link and the words around it.
 - Several offers can exist; the profile shows the first one as a button, links to the others can be put in the page.
 - Never put her key, her engine or her tokens in the page. What the visitor's agent knows of her is the brief.
+
+## The tab « Received » and her Aiwa address
+
+Everyone who uses Aiwa has an Aiwa address (shown at the top of Received, in Soldier and in « Me » in Search: a touch copies it). Another user can send her, from her profile sheet,
+one of the four mandates that can be reached from outside, with its context: the interpreter, the call, the portage (an invitation link) and the interview (a key). It is left as a note
+named `aiwa:share` in the issues of her profile repository, so it waits there while her phone is off. The tab Received (bottom bar, red dot when something waits) lists them with one key
+per mandate (interpreter, call, portage, interview, and « Profile » for the visitors of her page) and a key to search (field, filters, orders, labels). A sender is marked known when her address
+is one of her favourites or of the people met. Refusing closes the note. Nothing is verified about who sends: the address in the note is only what the sender wrote.
+She sends from the profile sheet of a favourite (Search, Favourites): the agent has no way to send it for her; say where to do it.
+
+## When a mandate is on and she is looking at a page
+
+On Home, when a mandate is on, a round pill with the agent's face (or light) shows in a corner of the page, and a touch on it opens the ear of the agent; the page itself keeps no face.
