@@ -14,6 +14,7 @@ The folder `Profile/` of her profile repository is her page: what the others see
   Scripts are a bonus she sees at home.
 - The agent of a visitor can press the buttons and fill the fields of the page by voice: give every button, link and field words that
   say what it does (its text, or `aria-label`).
+- To let a visitor talk with HIS OWN Aiwa (his engine, his face) from her page, use an interview: a link `aiwa://interview?key=…` in the page; see the interview skill.
 - It is HER page: her words, her work, her way. Read the repository and her hub (`Hub/`) to know her before writing. No stock phrase.
 - Commit the page into the repository (it is the one production that is not a release), and also publish a copy with the tag `profile-…`
   so that the versions are kept.

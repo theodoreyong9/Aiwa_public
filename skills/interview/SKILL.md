@@ -1,0 +1,39 @@
+---
+name: interview
+description: Interviews, and how to use them on her own page or profile so that a visitor talks with HIS OWN Aiwa, with his own engine, about her.
+---
+
+# Interviews, and « talk with your own Aiwa » on her page
+
+An interview is a short talk that the VISITOR's own agent has with him, on his phone and with his own engine (his model, his key: none of it ever reaches her),
+following a brief that she wrote. At the end the conclusion goes back to her, sealed with her public key, as a note in the issues of her public repository.
+It is the same system whether a recruiter interviews candidates or she lets the visitors of her page meet their Aiwa through hers.
+
+## When she asks for it
+
+Understand it without the word « interview ». She means this when she says that a visitor of her page or profile should be able to: talk with his own Aiwa,
+see the real face of his own agent, use his own engine, « do like the interviews », or use on her page the same system that her Aiwa has.
+Do not build a chat that calls a model with her key (that is the portage, with her engine and her tokens). Here the visitor's engine speaks.
+
+## How to set it up
+
+1. **The offer.** An interview key is made in the application (Agent, Interview, the keys; or by asking the agent): a title, a brief, the minutes (2 to 60) and the days kept.
+   The offer is published as `Interviews/<name>.json` in her public repository (the application does it; never write it by hand, it holds the public key).
+   The key is written `owner/repository~name`.
+2. **The brief is for the visitor's agent**, not for the visitor: who she is, what the page offers, what the agent should ask the visitor and what to tell him, in her words,
+   up to 8000 characters. It is public: no secret, no private fact. Tell the agent what it may NOT do (it carries out nothing, it only talks).
+3. **The page.** One plain link, with words that say what it does (the page skill applies; at a visitor's the page runs no script):
+
+   `<a href="aiwa://interview?key=owner/repository~name">Talk with your own Aiwa</a>`
+
+   In the Aiwa application the link opens the interview in his own agent. Where the application is not installed it does nothing: also write the key as text next to it
+   and say that it is read in Aiwa (Agent, Interview). When the visitor opens her profile in Aiwa, the application itself shows a button for the first interview she published.
+4. **What comes back.** The conclusion of each talk is read in Search, Candidates, and kept for the days she chose. Say so to her; never promise more
+   (no transcript of what the visitor said to his own agent, only the conclusion his agent chose to give).
+
+## Limits to say plainly
+
+- The visitor needs the application and an engine of his own. The real, animated face is the application's: a web page cannot show it, and a still image is only a picture.
+- The talk happens in his application, not in the page. The page only holds the link and the words around it.
+- Several offers can exist; the profile shows the first one as a button, links to the others can be put in the page.
+- Never put her key, her engine or her tokens in the page. What the visitor's agent knows of her is the brief.

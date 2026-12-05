@@ -41,6 +41,7 @@ Before you make something, read the skill of its kind and follow it:
 | games | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/game/SKILL.md |
 | contracts | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/contract/SKILL.md |
 | her profile page | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/profile/SKILL.md |
+| interviews, and « talk with your own Aiwa » on her page or profile | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/interview/SKILL.md |
 | the adaptation of her profile | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/profile-adaptation/SKILL.md |
 | reports | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/report/SKILL.md |
 | scenarios | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/scenarios/SKILL.md |
