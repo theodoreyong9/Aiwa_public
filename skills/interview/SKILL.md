@@ -15,6 +15,14 @@ Understand it without the word « interview ». She means this when she says tha
 see the real face of his own agent, use his own engine, « do like the interviews », or use on her page the same system that her Aiwa has.
 Do not build a chat that calls a model with her key (that is the portage, with her engine and her tokens). Here the visitor's engine speaks.
 
+## The agent of her page (nothing to set up)
+
+Her own profile already has one, made by itself: an interview named « Aiwa page », shown first on her profile (a button for the visitors who open it in Aiwa, and the link below).
+Its brief is her page itself, taken by the visitor's own application from her repository: do not write a brief for it, and do not ask her for a key. Her only setting is
+« Record the applications of my page » (Agent, Soldier): on, the conclusion of each talk comes back to her; off, the visitor still talks with his own agent and his own engine
+and nothing is sent to her. The setting is published in the offer, so it holds while her phone is off. Tell her so when she asks for this.
+The steps below are for ANOTHER interview of hers (a recruiter's, with its own brief).
+
 ## How to set it up
 
 1. **The offer.** An interview key is made in the application (Agent, Interview, the keys; or by asking the agent): a title, a brief, the minutes (2 to 60) and the days kept.
