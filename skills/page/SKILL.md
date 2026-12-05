@@ -55,3 +55,14 @@ each: its name and address, its `id` in the catalogue (https://raw.githubusercon
 libraries), what you saw on the captures that the measures do not say, and what you took from it, with where it shows in the creation.
 Never cite a reference you did not really look at. If the clone or the catalogue cannot be reached, say so in one sentence in the notes
 and design without it (no references.md). Do not add `.research/` to the repository.
+
+## The agent in the page (inside Aiwa)
+
+A page can hold a place for the REAL agent of the visitor, his own face and his own engine, wherever she wants it in the layout: an element with the attribute `data-aiwa-agent`.
+
+`<div data-aiwa-agent style="width:240px;height:240px;border-radius:24px">…what is shown outside Aiwa…</div>`
+
+- In the Aiwa application the agent is drawn exactly over that element (it follows the scroll), and a touch on it opens its ear. The size and the place are the element's: give it a width and a height.
+- Outside Aiwa the element is what the page put inside it (a picture of the face, a sentence, a link to Aiwa): always put something there.
+- The page decides where it is, not what it says: the agent speaks with the visitor's own engine and knows the page (the visitor's agent reads it); it carries out nothing in her name.
+- One place per page. To also let the visitor have a recorded talk with it, see the interview skill (the setting « On Page »).
