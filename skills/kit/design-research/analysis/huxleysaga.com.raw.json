@@ -1,0 +1,2773 @@
+{
+  "url": "https://www.huxleysaga.com/",
+  "at": "2026-12-07T15:29:05.901Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 101017,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 2700,
+      "typography": {
+        "families": [
+          [
+            "NB Architekt Regular",
+            214
+          ],
+          [
+            "NB Architekt Light",
+            57
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            214
+          ],
+          [
+            "300",
+            57
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 12,
+        "sizeMedian": 12,
+        "sizeMax": 78.3014,
+        "sizeMaxVw": 5.4,
+        "scaleRatio": 6.5,
+        "letterSpacingMean": 0.051,
+        "loadedFonts": [
+          {
+            "family": "NB Architekt Light",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "NB Architekt Regular",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 271
+      },
+      "color": {
+        "background": "rgb(0, 0, 0)",
+        "backgroundLuminance": 0,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            3888
+          ],
+          [
+            "rgba(255, 255, 255, 0.02)",
+            2366
+          ],
+          [
+            "rgb(17, 17, 17)",
+            73
+          ],
+          [
+            "rgba(255, 255, 255, 0.1)",
+            14
+          ],
+          [
+            "rgb(255, 255, 255)",
+            0
+          ],
+          [
+            "rgb(102, 102, 102)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            1766
+          ],
+          [
+            "rgb(153, 153, 153)",
+            60
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            55
+          ],
+          [
+            "rgb(0, 0, 0)",
+            43
+          ],
+          [
+            "rgb(102, 102, 102)",
+            15
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--white": "#fff",
+          "--white-0": "hsla(0,0%,100%,0)",
+          "--white-5": "hsla(0,0%,100%,.05)",
+          "--white-10": "hsla(0,0%,100%,.1)",
+          "--white-15": "hsla(0,0%,100%,.15)",
+          "--white-20": "hsla(0,0%,100%,.2)",
+          "--white-25": "hsla(0,0%,100%,.25)",
+          "--white-30": "hsla(0,0%,100%,.3)",
+          "--white-35": "hsla(0,0%,100%,.35)",
+          "--white-40": "hsla(0,0%,100%,.4)",
+          "--white-45": "hsla(0,0%,100%,.45)",
+          "--white-50": "hsla(0,0%,100%,.5)",
+          "--white-55": "hsla(0,0%,100%,.55)",
+          "--white-60": "hsla(0,0%,100%,.6)",
+          "--white-65": "hsla(0,0%,100%,.65)",
+          "--white-70": "hsla(0,0%,100%,.7)",
+          "--white-75": "hsla(0,0%,100%,.75)",
+          "--white-80": "hsla(0,0%,100%,.8)",
+          "--white-85": "hsla(0,0%,100%,.85)",
+          "--white-90": "hsla(0,0%,100%,.9)",
+          "--white-95": "hsla(0,0%,100%,.95)",
+          "--black": "#000",
+          "--black-0": "transparent",
+          "--black-5": "rgb(0 0 0/5%)",
+          "--black-10": "rgba(0,0,0,.1)",
+          "--black-15": "rgba(0,0,0,.15)",
+          "--black-20": "rgba(0,0,0,.2)",
+          "--black-25": "rgba(0,0,0,.25)",
+          "--black-30": "rgba(0,0,0,.3)",
+          "--black-35": "rgba(0,0,0,.35)",
+          "--black-40": "rgba(0,0,0,.4)",
+          "--black-45": "rgba(0,0,0,.45)",
+          "--black-50": "rgba(0,0,0,.5)",
+          "--black-55": "rgba(0,0,0,.55)",
+          "--black-60": "rgba(0,0,0,.6)",
+          "--black-65": "rgba(0,0,0,.65)",
+          "--black-70": "rgba(0,0,0,.7)",
+          "--black-75": "rgba(0,0,0,.75)",
+          "--black-80": "rgba(0,0,0,.8)",
+          "--black-85": "rgba(0,0,0,.85)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 2,
+        "fixed": 6,
+        "grid": 111,
+        "flex": 348,
+        "absolute": 250,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 10864,
+        "pages": 12.1,
+        "spacing": [
+          [
+            12,
+            177
+          ],
+          [
+            8,
+            80
+          ],
+          [
+            4,
+            43
+          ],
+          [
+            32,
+            21
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            24,
+            10
+          ],
+          [
+            64,
+            8
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 365,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            80,
+            340
+          ],
+          [
+            150,
+            108
+          ],
+          [
+            250,
+            38
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            400,
+            2
+          ]
+        ],
+        "keyframes": [
+          "scroll-d50c44b4",
+          "scrollIn-d50c44b4",
+          "blink-ee3e284c",
+          "blink-096735d2",
+          "blink-957aad69",
+          "blink-5eb20d15",
+          "blink-bc5e17d8",
+          "blink-fb04ef3f",
+          "glyph-blink",
+          "char-blink",
+          "char-only-blink",
+          "mask-glitch-1",
+          "mask-glitch-2",
+          "mask-glitch-3",
+          "mask-glitch-4",
+          "mask-glitch-5",
+          "mask-glitch-6",
+          "mask-glitch-7",
+          "mask-glitch-8",
+          "scroll"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 4,
+      "media": {
+        "canvases": [
+          {
+            "w": 1800,
+            "h": 1687,
+            "area": 1.5
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://a2.storyblok.com/f/293874221605576/d70b04701a/oracle-product-hero.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://a2.storyblok.com/f/293874221605576/8bcf144418/huxley-product-hero.mp4"
+          }
+        ],
+        "svg": 89,
+        "images": 69,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 1,
+          "webgl2": 1
+        },
+        "raf": 245,
+        "io": 239,
+        "ro": 46,
+        "mo": 37,
+        "startViewTransition": 0,
+        "workers": 1,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Huxley | Home",
+      "lang": "en",
+      "description": "The HUXLEY® saga is an original sci-fi universe created by renowned concept artist Ben Mauro. Explore all the books, products, artwork and lore."
+    },
+    "featuresBeforeScroll": {
+      "elements": 2474,
+      "canvases": 1,
+      "animations": 167,
+      "hidden": 13
+    },
+    "scrollReveal": 9,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 16516668,
+        "layoutCount": 316,
+        "recalcStyleCount": 555,
+        "scriptDuration": 0.63448,
+        "taskDuration": 99.749013,
+        "nodes": 7380
+      },
+      "timing": {
+        "domContentLoaded": 365,
+        "load": 430,
+        "first-paint": 396,
+        "first-contentful-paint": 396
+      }
+    },
+    "network": [
+      {
+        "url": "https://www.huxleysaga.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 49371
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/entry.B21Z6f7r.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 7307
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/SvgMask.Bd2uXaPf.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 307
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/LabelHighlight.DTuRQ1tQ.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 718
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/index.B88sYCGl.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 784
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/Map.YKyhqf6x.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1928
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/index.DBhVem6X.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 957
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/index.C1kz3iLi.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 579
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/index.oZGVFz8f.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1067
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/CopyContainer.DTK6zuEW.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 831
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/index.kqaPFfCC.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 356
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/index.DUpDRgaf.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 453
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/index.CP0J7BaA.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 350
+      },
+      {
+        "url": "https://www.huxleysaga.com/fonts/nb_architekt_light-webfont.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 12801
+      },
+      {
+        "url": "https://www.huxleysaga.com/fonts/nb_architekt_regular-webfont.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 13080
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/BzzpA6vP.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 201327
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/DcbWQt5D.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 50962
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/gcM3sUC3.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4055
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/GmszB24v.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 688
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/Cv-8sK0p.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 708
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/CcuL_zEo.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 282
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/CwVyN-hP.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 887
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/EK8xkDgP.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 387
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/DznTLuuN.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 123648
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/CW0hsXL1.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 688
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/2NffXi84.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 174692
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/DJqbhbY9.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 759
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/GEwFltRb.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 925
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/CH5-kAtJ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2252
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/DWk3-y4f.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 722
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/dP-A1UuZ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1905
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/BKDf34Vk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 474
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/BQxd87oU.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2683
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/DbCx0WDR.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2367
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/m5Bb-2oz.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 551
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/Dl7pbqXx.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 889
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/BvtA7eij.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 451
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/HQYLzfde.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1368
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/BBJaH4SY.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4735
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/DEx26YLs.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1462
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/CVHCFDoO.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1326
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/DhLKk56F.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1781
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/CafBCls2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2808
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/B7G5hiBY.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1306
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/D1N_cqyg.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 659
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/Bli6upzY.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 791
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/QKMbi3xx.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 592
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/DOM9jC_u.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1900
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtm.js?id=GTM-W45DSGCK",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 118330
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/af41d6f18f/instagram-logo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1623
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/0f81f55b7a/youtube-logo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1308
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/19129c761c/twitter-logo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 872
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/index.5uWU1RiV.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1288
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/index.tn0RQdqM.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 155
+      },
+      {
+        "url": "https://www.huxleysaga.com/fonts/nb_architekt_regular-webfont.woff2",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 73
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/7e6d34b96c/film-grain-default.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 594
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/default.QI88IrPf.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 3797
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/Spacer.jTTBqL3_.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 288
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/SmallHeader.CYFawdl6.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 593
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/FeaturedBlock.nAQyXWwG.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1042
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/Parallax.Bz45ArvU.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 953
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/Character.CZ4ZJ-zR.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 968
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/Testimonial.DcJAc6qn.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1061
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/List.BU8jMwnG.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 840
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/Events.C76moEdL.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 925
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/Stats.CuveUThJ.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 965
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/ShopCards.CCEKxkfw.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1586
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/PreFooter.BDD_vU9M.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1403
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/750x1632/d2261e0127/huxley-home-1-mobile-fallback.png/m/750x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 125096
+      },
+      {
+        "url": "https://app.storyblok.com/f/storyblok-v2-latest.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 15818
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/adacb843e4/huxley-nav-oracle.png/m/128x0/filters:format(avif):quality(70)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 3135
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/192x120/9de39ee048/huxley-nav-huxley.png/m/192x0/filters:format(avif):quality(70)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 1973
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/x/8cae9cd66e/huxley-home-hero-new.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/750x1632/634a335600/huxley-the-oracle-1-mobile-fallback.png/m/750x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 215089
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/750x1632/9761975aca/huxley-huxley-1-mobile-fallback.png/m/750x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 256233
+      },
+      {
+        "url": "https://www.huxleysaga.com/_nuxt/image-preloader.worker-w0Pwb2OD.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/1199a927ea/huxley-graphic-novel-hardcover.png/m/1280x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 155541
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/a15c01e220/huxley-deluxe-edition.png/m/1280x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 172585
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/979ed50f30/the-oracle-hardcover.png/m/1280x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 211913
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/d70b04701a/oracle-product-hero.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 2840101
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/8bcf144418/huxley-product-hero.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/19fdbe3587/huxley-max-1.png/m/83x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 3579
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/c0ddfe435e/huxley-phantoms-1.png/m/83x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 3331
+      },
+      {
+        "url": "https://a2.storyblok.com/f/292483617983281/1368x1348/5631acee6f/huxley-huxley-1.png/m/125x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 8605
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/4702de9967/huxley-kai-1.png/m/83x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 4485
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/35cc56d74d/huxley-karmak-1.png/m/83x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 2992
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/654615ac0a/huxley-terada-2.png/m/83x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 3760
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/cd359e059b/huxley-scrape-1.png/m/83x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 3512
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/5aca7a9d9c/huxley-oracle-1.png/m/83x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 4301
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/c56bbf1b58/huxley-dreamwalkers-1.png/m/83x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 3596
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/ebbc6397c7/huxley-necrotroopers-1.png/m/83x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 2908
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/02a9ca8cfb/huxley-combatdroids-1.png/m/83x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 4523
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/1ac1d782c6/huxley-titans-1.png/m/83x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 4339
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/19fdbe3587/huxley-max-1.png/m/1280x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/2880x1632/b19b27eaf6/huxley-testimonial-1.png/m/1920x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/61d0338df2/huxley-prefooter-3.png/m/1280x0/filters:format(avif):quality(90)",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": true,
+        "bytes": 0
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "blink-bc5e17d8",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "scrollIn-d50c44b4",
+        "duration": 2000,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "scroll-d50c44b4",
+        "duration": 2000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-957aad69",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-bc5e17d8",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-5eb20d15",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-bc5e17d8",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-bc5e17d8",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-bc5e17d8",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-bc5e17d8",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000E4150000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x369400142800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x369400142800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x369400142800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x369400142800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/x/8cae9cd66e/huxley-home-hero-new.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/8bcf144418/huxley-product-hero.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 1
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 7954,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 2223,
+      "typography": {
+        "families": [
+          [
+            "NB Architekt Regular",
+            230
+          ],
+          [
+            "NB Architekt Light",
+            60
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            230
+          ],
+          [
+            "300",
+            60
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 12,
+        "sizeMedian": 12,
+        "sizeMax": 32,
+        "sizeMaxVw": 8.2,
+        "scaleRatio": 2.7,
+        "letterSpacingMean": 0.084,
+        "loadedFonts": [
+          {
+            "family": "NB Architekt Light",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "NB Architekt Regular",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 290
+      },
+      "color": {
+        "background": "rgb(0, 0, 0)",
+        "backgroundLuminance": 0,
+        "backgrounds": [
+          [
+            "rgba(255, 255, 255, 0.02)",
+            1329
+          ],
+          [
+            "rgb(0, 0, 0)",
+            987
+          ],
+          [
+            "rgb(17, 17, 17)",
+            73
+          ],
+          [
+            "rgba(255, 255, 255, 0.1)",
+            14
+          ],
+          [
+            "rgb(255, 255, 255)",
+            0
+          ],
+          [
+            "rgb(102, 102, 102)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            1515
+          ],
+          [
+            "rgb(153, 153, 153)",
+            71
+          ],
+          [
+            "rgb(0, 0, 0)",
+            43
+          ],
+          [
+            "rgb(102, 102, 102)",
+            28
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            4
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--white": "#fff",
+          "--white-0": "hsla(0,0%,100%,0)",
+          "--white-5": "hsla(0,0%,100%,.05)",
+          "--white-10": "hsla(0,0%,100%,.1)",
+          "--white-15": "hsla(0,0%,100%,.15)",
+          "--white-20": "hsla(0,0%,100%,.2)",
+          "--white-25": "hsla(0,0%,100%,.25)",
+          "--white-30": "hsla(0,0%,100%,.3)",
+          "--white-35": "hsla(0,0%,100%,.35)",
+          "--white-40": "hsla(0,0%,100%,.4)",
+          "--white-45": "hsla(0,0%,100%,.45)",
+          "--white-50": "hsla(0,0%,100%,.5)",
+          "--white-55": "hsla(0,0%,100%,.55)",
+          "--white-60": "hsla(0,0%,100%,.6)",
+          "--white-65": "hsla(0,0%,100%,.65)",
+          "--white-70": "hsla(0,0%,100%,.7)",
+          "--white-75": "hsla(0,0%,100%,.75)",
+          "--white-80": "hsla(0,0%,100%,.8)",
+          "--white-85": "hsla(0,0%,100%,.85)",
+          "--white-90": "hsla(0,0%,100%,.9)",
+          "--white-95": "hsla(0,0%,100%,.95)",
+          "--black": "#000",
+          "--black-0": "transparent",
+          "--black-5": "rgb(0 0 0/5%)",
+          "--black-10": "rgba(0,0,0,.1)",
+          "--black-15": "rgba(0,0,0,.15)",
+          "--black-20": "rgba(0,0,0,.2)",
+          "--black-25": "rgba(0,0,0,.25)",
+          "--black-30": "rgba(0,0,0,.3)",
+          "--black-35": "rgba(0,0,0,.35)",
+          "--black-40": "rgba(0,0,0,.4)",
+          "--black-45": "rgba(0,0,0,.45)",
+          "--black-50": "rgba(0,0,0,.5)",
+          "--black-55": "rgba(0,0,0,.55)",
+          "--black-60": "rgba(0,0,0,.6)",
+          "--black-65": "rgba(0,0,0,.65)",
+          "--black-70": "rgba(0,0,0,.7)",
+          "--black-75": "rgba(0,0,0,.75)",
+          "--black-80": "rgba(0,0,0,.8)",
+          "--black-85": "rgba(0,0,0,.85)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 2,
+        "fixed": 6,
+        "grid": 96,
+        "flex": 308,
+        "absolute": 235,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 12139,
+        "pages": 14.4,
+        "spacing": [
+          [
+            12,
+            167
+          ],
+          [
+            8,
+            80
+          ],
+          [
+            32,
+            17
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            16,
+            5
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 135,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            80,
+            320
+          ],
+          [
+            150,
+            100
+          ],
+          [
+            250,
+            44
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            400,
+            2
+          ]
+        ],
+        "keyframes": [
+          "scroll-d50c44b4",
+          "scrollIn-d50c44b4",
+          "blink-ee3e284c",
+          "blink-096735d2",
+          "blink-957aad69",
+          "blink-5eb20d15",
+          "blink-bc5e17d8",
+          "blink-fb04ef3f",
+          "glyph-blink",
+          "char-blink",
+          "char-only-blink",
+          "mask-glitch-1",
+          "mask-glitch-2",
+          "mask-glitch-3",
+          "mask-glitch-4",
+          "mask-glitch-5",
+          "mask-glitch-6",
+          "mask-glitch-7",
+          "mask-glitch-8",
+          "scroll"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 4,
+      "media": {
+        "canvases": [
+          {
+            "w": 487,
+            "h": 1582,
+            "area": 1.5
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://a2.storyblok.com/f/293874221605576/d70b04701a/oracle-product-hero.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://a2.storyblok.com/f/293874221605576/8bcf144418/huxley-product-hero.mp4"
+          }
+        ],
+        "svg": 83,
+        "images": 67,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 1,
+          "webgl2": 1
+        },
+        "raf": 902,
+        "io": 126,
+        "ro": 37,
+        "mo": 28,
+        "startViewTransition": 0,
+        "workers": 1,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Huxley | Home",
+      "lang": "en",
+      "description": "The HUXLEY® saga is an original sci-fi universe created by renowned concept artist Ben Mauro. Explore all the books, products, artwork and lore."
+    },
+    "featuresBeforeScroll": {
+      "elements": 2000,
+      "canvases": 1,
+      "animations": 26,
+      "hidden": 19
+    },
+    "scrollReveal": 15,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 21950788,
+        "layoutCount": 274,
+        "recalcStyleCount": 923,
+        "scriptDuration": 0.37449,
+        "taskDuration": 6.466674,
+        "nodes": 7981
+      },
+      "timing": {
+        "domContentLoaded": 308,
+        "load": 409,
+        "first-paint": 296,
+        "first-contentful-paint": 296
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "blink-bc5e17d8",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-957aad69",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-bc5e17d8",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-5eb20d15",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-bc5e17d8",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-2a59b454",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-bc5e17d8",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-2a59b454",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 80,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.785, 0.135, 0.15, 0.86)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 80,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.785, 0.135, 0.15, 0.86)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 80,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.785, 0.135, 0.15, 0.86)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 80,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.785, 0.135, 0.15, 0.86)"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink-957aad69",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 80,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.785, 0.135, 0.15, 0.86)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 80,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.785, 0.135, 0.15, 0.86)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 80,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.785, 0.135, 0.15, 0.86)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 80,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.785, 0.135, 0.15, 0.86)"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "char-only-blink",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000E4150000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/x/8cae9cd66e/huxley-home-hero-new.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/x/8cae9cd66e/huxley-home-hero-new.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://a2.storyblok.com/f/293874221605576/8bcf144418/huxley-product-hero.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 1
+    }
+  }
+}

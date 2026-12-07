@@ -1,0 +1,1376 @@
+{
+  "url": "https://pda.archi/en",
+  "at": "2026-12-07T15:44:47.002Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 6732,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 758,
+      "typography": {
+        "families": [
+          [
+            "SequelSans",
+            138
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            107
+          ],
+          [
+            "600",
+            31
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            22
+          ]
+        ],
+        "sizeMin": 11,
+        "sizeMedian": 15,
+        "sizeMax": 60,
+        "sizeMaxVw": 4.2,
+        "scaleRatio": 4,
+        "letterSpacingMean": 0,
+        "loadedFonts": [
+          {
+            "family": "SequelSans",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "SequelSans",
+            "weight": "600",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 138
+      },
+      "color": {
+        "background": "rgb(236, 234, 229)",
+        "backgroundLuminance": 0.8233564699884944,
+        "backgrounds": [
+          [
+            "rgb(22, 22, 22)",
+            4210
+          ],
+          [
+            "rgb(236, 234, 229)",
+            2598
+          ],
+          [
+            "rgb(39, 39, 38)",
+            17
+          ],
+          [
+            "rgb(227, 224, 217)",
+            9
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(236, 234, 229)",
+            312
+          ],
+          [
+            "rgb(22, 22, 22)",
+            262
+          ],
+          [
+            "rgb(194, 188, 173)",
+            16
+          ],
+          [
+            "rgb(216, 212, 202)",
+            6
+          ],
+          [
+            "oklab(0.937118 0.000210315 0.00704205 / 0.32)",
+            6
+          ]
+        ],
+        "meanSaturation": 0.02,
+        "rootVars": {
+          "--cc-font-family": "-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\"",
+          "--cc-modal-border-radius": ".5rem",
+          "--cc-btn-border-radius": ".4rem",
+          "--cc-modal-transition-duration": ".25s",
+          "--cc-link-color": "var(--cc-btn-primary-bg)",
+          "--cc-modal-margin": "1rem",
+          "--cc-z-index": "2147483647",
+          "--cc-bg": "#fff",
+          "--cc-primary-color": "#2c2f31",
+          "--cc-secondary-color": "#5e6266",
+          "--cc-btn-primary-bg": "#30363c",
+          "--cc-btn-primary-color": "#fff",
+          "--cc-btn-primary-border-color": "var(--cc-btn-primary-bg)",
+          "--cc-btn-primary-hover-bg": "#000",
+          "--cc-btn-primary-hover-color": "#fff",
+          "--cc-btn-primary-hover-border-color": "var(--cc-btn-primary-hover-bg)",
+          "--cc-btn-secondary-bg": "#eaeff2",
+          "--cc-btn-secondary-color": "var(--cc-primary-color)",
+          "--cc-btn-secondary-border-color": "var(--cc-btn-secondary-bg)",
+          "--cc-btn-secondary-hover-bg": "#d4dae0",
+          "--cc-btn-secondary-hover-color": "#000",
+          "--cc-btn-secondary-hover-border-color": "#d4dae0",
+          "--cc-separator-border-color": "#f0f4f7",
+          "--cc-toggle-on-bg": "var(--cc-btn-primary-bg)",
+          "--cc-toggle-off-bg": "#667481",
+          "--cc-toggle-on-knob-bg": "#fff",
+          "--cc-toggle-off-knob-bg": "var(--cc-toggle-on-knob-bg)",
+          "--cc-toggle-enabled-icon-color": "var(--cc-bg)",
+          "--cc-toggle-disabled-icon-color": "var(--cc-bg)",
+          "--cc-toggle-readonly-bg": "#d5dee2",
+          "--cc-toggle-readonly-knob-bg": "#fff",
+          "--cc-toggle-readonly-knob-icon-color": "var(--cc-toggle-readonly-bg)",
+          "--cc-section-category-border": "var(--cc-cookie-category-block-bg)",
+          "--cc-cookie-category-block-bg": "#f0f4f7",
+          "--cc-cookie-category-block-border": "#f0f4f7",
+          "--cc-cookie-category-block-hover-bg": "#e9eff4",
+          "--cc-cookie-category-block-hover-border": "#e9eff4",
+          "--cc-cookie-category-expanded-block-bg": "transparent",
+          "--cc-cookie-category-expanded-block-hover-bg": "#dee4e9",
+          "--cc-overlay-bg": "rgba(0,0,0,.65)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 4,
+        "sticky": 8,
+        "fixed": 5,
+        "grid": 32,
+        "flex": 157,
+        "absolute": 78,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            4,
+            37
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            52,
+            8
+          ],
+          [
+            32,
+            7
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            150,
+            2
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            350,
+            53
+          ],
+          [
+            450,
+            32
+          ],
+          [
+            700,
+            24
+          ],
+          [
+            300,
+            6
+          ],
+          [
+            1000,
+            6
+          ]
+        ],
+        "keyframes": [],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 47,
+      "media": {
+        "canvases": [],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-11-17T15-52-12.478Z-pda-architecture-ag2r-redman-68-faubourg-saint-honore-film.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-11-17T15-52-12.478Z-pda-architecture-ag2r-redman-68-faubourg-saint-honore-film.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-06-17T15-03-06.541Z-cbdd1521-a9600678.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": false,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          }
+        ],
+        "svg": 36,
+        "images": 25,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {},
+        "raf": 404,
+        "io": 29,
+        "ro": 7,
+        "mo": 7,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Architecture firm in Paris: renovation, refurbishment — PDA",
+      "lang": "en-US",
+      "description": "PDA, Partners & Dalous Architecture, transforms office, hospitality and residential buildings in Paris: renovation, refurbishment, vertical extension."
+    },
+    "featuresBeforeScroll": {
+      "elements": 758,
+      "canvases": 0,
+      "animations": 0,
+      "hidden": 47
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 4
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 9283284,
+        "layoutCount": 125,
+        "recalcStyleCount": 596,
+        "scriptDuration": 0.147691,
+        "taskDuration": 0.946688,
+        "nodes": 2338
+      },
+      "timing": {
+        "domContentLoaded": 891,
+        "load": 891,
+        "first-paint": 812,
+        "first-contentful-paint": 812
+      }
+    },
+    "network": [
+      {
+        "url": "https://pda.archi/en",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 58473
+      },
+      {
+        "url": "https://pda.archi/_nuxt/BPdaeD0G.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 234858
+      },
+      {
+        "url": "https://pda.archi/_nuxt/uCyaXeDn.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 6698
+      },
+      {
+        "url": "https://pda.archi/_nuxt/D_MfmCAi.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 6324
+      },
+      {
+        "url": "https://pda.archi/_nuxt/CO_3Dqrm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1716
+      },
+      {
+        "url": "https://pda.archi/_nuxt/D-PgrdLx.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1255
+      },
+      {
+        "url": "https://pda.archi/_nuxt/hqgBHRfm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1331
+      },
+      {
+        "url": "https://pda.archi/_nuxt/zu_8pFa6.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1902
+      },
+      {
+        "url": "https://pda.archi/_nuxt/LYwXdbOg.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1044
+      },
+      {
+        "url": "https://pda.archi/_nuxt/DoogI30I.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5287
+      },
+      {
+        "url": "https://pda.archi/_nuxt/WKWwO9Cv.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1782
+      },
+      {
+        "url": "https://pda.archi/_nuxt/BZxkpSnv.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 458
+      },
+      {
+        "url": "https://pda.archi/_nuxt/oyksnuKX.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 8861
+      },
+      {
+        "url": "https://pda.archi/_nuxt/CNWq7NU8.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3788
+      },
+      {
+        "url": "https://pda.archi/_nuxt/RLC0NTaT.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 918
+      },
+      {
+        "url": "https://pda.archi/_nuxt/builds/meta/6aa5629c-8188-4a68-9cfb-8a1569c8e09c.json",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 525
+      },
+      {
+        "url": "https://cdn.sanity.io/images/vyp0n3a2/production/4f8674dc0ac69de45af840fabf50b1c33afd7326-2500x1698.webp?rect=0,0,2500,1552&w=1440&auto=format",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 183504
+      },
+      {
+        "url": "https://cdn.sanity.io/images/vyp0n3a2/production/43ff57e5d80d3b9e4a718942bcc75d83ed2612c6-2500x1665.jpg?rect=0,0,2500,1592&w=1440&auto=format",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 175683
+      },
+      {
+        "url": "https://cdn.sanity.io/images/vyp0n3a2/production/4f8674dc0ac69de45af840fabf50b1c33afd7326-2500x1698.webp?rect=0,0,2500,1552&w=160&auto=format",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 3972
+      },
+      {
+        "url": "https://cdn.sanity.io/images/vyp0n3a2/production/43ff57e5d80d3b9e4a718942bcc75d83ed2612c6-2500x1665.jpg?rect=0,0,2500,1592&w=160&auto=format",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 3825
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10478
+      },
+      {
+        "url": "https://pda.archi/fonts/SequelSans-MediumDisp.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 17690
+      },
+      {
+        "url": "https://pda.archi/fonts/SequelSans-SemiBoldDisp.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 17623
+      },
+      {
+        "url": "https://pda.archi/map-dark-640.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 28584
+      },
+      {
+        "url": "https://pda.archi/cdn-cgi/rum?",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 442
+      },
+      {
+        "url": "https://pda.archi/_i18n/0ff7b472/en/messages.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1255
+      },
+      {
+        "url": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-11-17T15-52-12.478Z-pda-architecture-ag2r-redman-68-faubourg-saint-honore-film.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-11-17T15-52-12.478Z-pda-architecture-ag2r-redman-68-faubourg-saint-honore-film.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-06-17T15-03-06.541Z-cbdd1521-a9600678.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://pda.archi/_nuxt/CX1BZgkn.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 731
+      },
+      {
+        "url": "https://pda.archi/_nuxt/BJG8e7Lr.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5312
+      },
+      {
+        "url": "https://pda.archi/_nuxt/DgJP15lj.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3379
+      },
+      {
+        "url": "https://pda.archi/_nuxt/DlAUqK2U.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 585
+      },
+      {
+        "url": "https://pda.archi/_nuxt/COCpmnkp.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 9252
+      },
+      {
+        "url": "https://pda.archi/_nuxt/MzSOzLsv.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 668
+      },
+      {
+        "url": "https://pda.archi/_nuxt/D6Xw4TJB.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3935
+      },
+      {
+        "url": "https://pda.archi/_nuxt/Bp-wFbBG.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 8433
+      },
+      {
+        "url": "https://pda.archi/_nuxt/Bvp07bNP.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 7046
+      },
+      {
+        "url": "https://pda.archi/_nuxt/C1Oje-2L.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2883
+      },
+      {
+        "url": "https://pda.archi/_nuxt/kH_6YVtd.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 680
+      },
+      {
+        "url": "https://pda.archi/_nuxt/BZDvFgRL.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 764
+      },
+      {
+        "url": "https://pda.archi/_nuxt/BvOLNnQC.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1720
+      },
+      {
+        "url": "https://pda.archi/_nuxt/DXgHLWXI.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2541
+      },
+      {
+        "url": "https://pda.archi/_nuxt/C0URjp0_.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 6382
+      },
+      {
+        "url": "https://pda.archi/_nuxt/CTKKJQbK.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 664
+      },
+      {
+        "url": "https://pda.archi/_nuxt/Cz1iXLAM.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 743
+      },
+      {
+        "url": "https://pda.archi/_nuxt/DybZNm82.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4527
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-11-17T15-52-12.478Z-pda-architecture-ag2r-redman-68-faubourg-saint-honore-film.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-06-17T15-03-06.541Z-cbdd1521-a9600678.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-11-17T15-52-12.478Z-pda-architecture-ag2r-redman-68-faubourg-saint-honore-film.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 3531,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 846,
+      "typography": {
+        "families": [
+          [
+            "SequelSans",
+            171
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            124
+          ],
+          [
+            "600",
+            47
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            28
+          ]
+        ],
+        "sizeMin": 11,
+        "sizeMedian": 17,
+        "sizeMax": 36,
+        "sizeMaxVw": 9.2,
+        "scaleRatio": 2.1,
+        "letterSpacingMean": 0,
+        "loadedFonts": [
+          {
+            "family": "SequelSans",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "SequelSans",
+            "weight": "600",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 171
+      },
+      "color": {
+        "background": "rgb(236, 234, 229)",
+        "backgroundLuminance": 0.8233564699884944,
+        "backgrounds": [
+          [
+            "rgb(22, 22, 22)",
+            1441
+          ],
+          [
+            "rgb(236, 234, 229)",
+            1321
+          ],
+          [
+            "rgb(39, 39, 38)",
+            19
+          ],
+          [
+            "rgb(227, 224, 217)",
+            12
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(22, 22, 22)",
+            342
+          ],
+          [
+            "rgb(236, 234, 229)",
+            291
+          ],
+          [
+            "rgb(194, 188, 173)",
+            16
+          ],
+          [
+            "rgb(216, 212, 202)",
+            6
+          ],
+          [
+            "oklab(0.937118 0.000210315 0.00704205 / 0.32)",
+            6
+          ]
+        ],
+        "meanSaturation": 0.02,
+        "rootVars": {
+          "--cc-font-family": "-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\"",
+          "--cc-modal-border-radius": ".5rem",
+          "--cc-btn-border-radius": ".4rem",
+          "--cc-modal-transition-duration": ".25s",
+          "--cc-link-color": "var(--cc-btn-primary-bg)",
+          "--cc-modal-margin": "1rem",
+          "--cc-z-index": "2147483647",
+          "--cc-bg": "#fff",
+          "--cc-primary-color": "#2c2f31",
+          "--cc-secondary-color": "#5e6266",
+          "--cc-btn-primary-bg": "#30363c",
+          "--cc-btn-primary-color": "#fff",
+          "--cc-btn-primary-border-color": "var(--cc-btn-primary-bg)",
+          "--cc-btn-primary-hover-bg": "#000",
+          "--cc-btn-primary-hover-color": "#fff",
+          "--cc-btn-primary-hover-border-color": "var(--cc-btn-primary-hover-bg)",
+          "--cc-btn-secondary-bg": "#eaeff2",
+          "--cc-btn-secondary-color": "var(--cc-primary-color)",
+          "--cc-btn-secondary-border-color": "var(--cc-btn-secondary-bg)",
+          "--cc-btn-secondary-hover-bg": "#d4dae0",
+          "--cc-btn-secondary-hover-color": "#000",
+          "--cc-btn-secondary-hover-border-color": "#d4dae0",
+          "--cc-separator-border-color": "#f0f4f7",
+          "--cc-toggle-on-bg": "var(--cc-btn-primary-bg)",
+          "--cc-toggle-off-bg": "#667481",
+          "--cc-toggle-on-knob-bg": "#fff",
+          "--cc-toggle-off-knob-bg": "var(--cc-toggle-on-knob-bg)",
+          "--cc-toggle-enabled-icon-color": "var(--cc-bg)",
+          "--cc-toggle-disabled-icon-color": "var(--cc-bg)",
+          "--cc-toggle-readonly-bg": "#d5dee2",
+          "--cc-toggle-readonly-knob-bg": "#fff",
+          "--cc-toggle-readonly-knob-icon-color": "var(--cc-toggle-readonly-bg)",
+          "--cc-section-category-border": "var(--cc-cookie-category-block-bg)",
+          "--cc-cookie-category-block-bg": "#f0f4f7",
+          "--cc-cookie-category-block-border": "#f0f4f7",
+          "--cc-cookie-category-block-hover-bg": "#e9eff4",
+          "--cc-cookie-category-block-hover-border": "#e9eff4",
+          "--cc-cookie-category-expanded-block-bg": "transparent",
+          "--cc-cookie-category-expanded-block-hover-bg": "#dee4e9",
+          "--cc-overlay-bg": "rgba(0,0,0,.65)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 4,
+        "sticky": 7,
+        "fixed": 4,
+        "grid": 25,
+        "flex": 164,
+        "absolute": 69,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            4,
+            37
+          ],
+          [
+            16,
+            30
+          ],
+          [
+            32,
+            11
+          ],
+          [
+            52,
+            6
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            20,
+            3
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            350,
+            54
+          ],
+          [
+            450,
+            32
+          ],
+          [
+            700,
+            24
+          ],
+          [
+            1000,
+            7
+          ],
+          [
+            300,
+            6
+          ]
+        ],
+        "keyframes": [],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 35,
+      "media": {
+        "canvases": [],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-11-17T15-52-12.478Z-pda-architecture-ag2r-redman-68-faubourg-saint-honore-film.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-11-17T15-52-12.478Z-pda-architecture-ag2r-redman-68-faubourg-saint-honore-film.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-06-17T15-03-06.541Z-cbdd1521-a9600678.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": false,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          }
+        ],
+        "svg": 36,
+        "images": 26,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {},
+        "raf": 568,
+        "io": 33,
+        "ro": 16,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Architecture firm in Paris: renovation, refurbishment — PDA",
+      "lang": "en-US",
+      "description": "PDA, Partners & Dalous Architecture, transforms office, hospitality and residential buildings in Paris: renovation, refurbishment, vertical extension."
+    },
+    "featuresBeforeScroll": {
+      "elements": 740,
+      "canvases": 0,
+      "animations": 0,
+      "hidden": 35
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 9741668,
+        "layoutCount": 81,
+        "recalcStyleCount": 364,
+        "scriptDuration": 0.095283,
+        "taskDuration": 0.625855,
+        "nodes": 2764
+      },
+      "timing": {
+        "domContentLoaded": 329,
+        "load": 1112,
+        "first-paint": 240,
+        "first-contentful-paint": 240
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-06-17T15-03-06.541Z-cbdd1521-a9600678.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-11-17T15-52-12.478Z-pda-architecture-ag2r-redman-68-faubourg-saint-honore-film.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://pub-4eb76b4c2c124155a2007833883a25f3.r2.dev/2026-11-17T15-52-12.478Z-pda-architecture-ag2r-redman-68-faubourg-saint-honore-film.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

@@ -1,0 +1,1908 @@
+{
+  "url": "https://opportunity.waltonfamilyfoundation.org/",
+  "at": "2026-12-07T15:30:04.463Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 19314,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1350,
+      "typography": {
+        "families": [
+          [
+            "Mona Sans",
+            87
+          ],
+          [
+            "Serrif",
+            66
+          ],
+          [
+            "SerrifCompressed",
+            14
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            132
+          ],
+          [
+            "500",
+            35
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            46
+          ]
+        ],
+        "sizeMin": 11.875,
+        "sizeMedian": 19.745,
+        "sizeMax": 212.543,
+        "sizeMaxVw": 14.8,
+        "scaleRatio": 10.8,
+        "letterSpacingMean": 0.006,
+        "loadedFonts": [
+          {
+            "family": "Serrif",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Serrif",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "SerrifCompressed",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "SerrifCompressed",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Mona Sans",
+            "weight": "200 900",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 167
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            7441
+          ],
+          [
+            "rgb(255, 252, 248)",
+            3897
+          ],
+          [
+            "rgb(18, 17, 14)",
+            2487
+          ],
+          [
+            "rgb(255, 255, 255)",
+            49
+          ],
+          [
+            "rgb(95, 135, 99)",
+            6
+          ],
+          [
+            "rgb(90, 117, 128)",
+            3
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(18, 17, 14)",
+            531
+          ],
+          [
+            "rgb(255, 255, 255)",
+            194
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            63
+          ],
+          [
+            "rgb(0, 0, 0)",
+            52
+          ],
+          [
+            "rgb(153, 153, 153)",
+            25
+          ]
+        ],
+        "meanSaturation": 0.14,
+        "rootVars": {
+          "--z-footer": "10",
+          "--z-main": "20",
+          "--z-header": "30",
+          "--z-context-cta": "300",
+          "--z-progress-bar": "400",
+          "--z-menu-mask": "500",
+          "--z-menu": "600",
+          "--z-menu-button": "700",
+          "--z-image-scatter": "200",
+          "--z-cinematic-scroll": "100",
+          "--background": "#fff",
+          "--foreground": "#12110e",
+          "--green": "#5f8763",
+          "--teal": "#337c83",
+          "--blue": "#5a7580",
+          "--yellow": "#cb9a56",
+          "--brown": "#9b8b73",
+          "--red": "#a3867d",
+          "--white-100": "#fffcf8",
+          "--gold": "#9b8b73",
+          "--sand": "#d0c4b1",
+          "--grey": "#6e6e6e",
+          "--grey-100": "#999",
+          "--grey-200": "#d1cfcc",
+          "--grey-400": "#8d8d8d",
+          "--grey-800": "#4b4b4b",
+          "--yellow-100": "#fbf3e6",
+          "--mustard": "#d69b3e",
+          "--ocean-blue": "#005b94",
+          "--lime": "#e7e72b",
+          "--light-beige": "#f3f3f0",
+          "--cream": "#e0ded5",
+          "--phase-one-bottom-shift": "0svh"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 5,
+        "sticky": 2,
+        "fixed": 11,
+        "grid": 36,
+        "flex": 115,
+        "absolute": 400,
+        "asymmetricGrids": 3,
+        "splitScreen": false,
+        "scrollHeight": 39291,
+        "pages": 43.7,
+        "spacing": [
+          [
+            8,
+            19
+          ],
+          [
+            31,
+            12
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            70,
+            4
+          ],
+          [
+            138,
+            3
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            135,
+            3
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 1,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          1000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            500,
+            38
+          ],
+          [
+            300,
+            7
+          ],
+          [
+            800,
+            1
+          ]
+        ],
+        "keyframes": [
+          "spin"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 35,
+      "media": {
+        "canvases": [
+          {
+            "w": 540,
+            "h": 540,
+            "area": 0.23
+          },
+          {
+            "w": 675,
+            "h": 675,
+            "area": 0.35
+          },
+          {
+            "w": 540,
+            "h": 540,
+            "area": 0.23
+          },
+          {
+            "w": 400,
+            "h": 631,
+            "area": 0.2
+          },
+          {
+            "w": 400,
+            "h": 631,
+            "area": 0.2
+          },
+          {
+            "w": 505,
+            "h": 319,
+            "area": 0.12
+          },
+          {
+            "w": 505,
+            "h": 353,
+            "area": 0.14
+          },
+          {
+            "w": 505,
+            "h": 319,
+            "area": 0.12
+          },
+          {
+            "w": 505,
+            "h": 353,
+            "area": 0.14
+          },
+          {
+            "w": 505,
+            "h": 353,
+            "area": 0.14
+          },
+          {
+            "w": 505,
+            "h": 353,
+            "area": 0.14
+          },
+          {
+            "w": 505,
+            "h": 319,
+            "area": 0.12
+          },
+          {
+            "w": 505,
+            "h": 381,
+            "area": 0.15
+          },
+          {
+            "w": 505,
+            "h": 353,
+            "area": 0.14
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 31,
+        "images": 96,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 18
+        },
+        "raf": 404,
+        "io": 62,
+        "ro": 11,
+        "mo": 2,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Access to Opportunity: Gallup Research | Walton Family Foundation",
+      "lang": "en",
+      "description": "Explore Walton Family Foundation and Gallup research on opportunity. See how investments in education, nature, and communities help opportunity flourish."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1334,
+      "canvases": 15,
+      "animations": 1,
+      "hidden": 38
+    },
+    "scrollReveal": 3,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 13213908,
+        "layoutCount": 1713,
+        "recalcStyleCount": 6001,
+        "scriptDuration": 1.008836,
+        "taskDuration": 3.834193,
+        "nodes": 2235
+      },
+      "timing": {
+        "domContentLoaded": 318,
+        "load": 443,
+        "first-paint": 404,
+        "first-contentful-paint": 404
+      }
+    },
+    "network": [
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 64783
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/671921b99e4f15ea-s.p.144u-zwhc_ekt.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 40075
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/SerrifCompressed_Regular-s.p.0ris51cati2fy.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 56872
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/SerrifCompressed_RegularItalic-s.p.125ze9qr3jcs~.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 58762
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/Serrif_Regular-s.p.0r1n1wkd.6akm.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 57626
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/Serrif_RegularItalic-s.p.0vfqnw23c5lc5.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 58993
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/Serrif_SemiBold-s.p.05.ng_3bqthl3.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 57007
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/chunks/03_wvljxzi0as.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 15017
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/chunks/0ji28_e_~fdtg.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7943
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/chunks/0nz2u-qe8z68i.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 48932
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/chunks/0yjw-7sa79pfd.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 70854
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/chunks/turbopack-03ox.kvb2cpj7.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4170
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/chunks/0e8mpawfoox9o.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7457
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/chunks/0al5q-y_o~az2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 10774
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/chunks/16_gb0czoz7zu.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 57676
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/chunks/03fl5k47-mq79.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 12924
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/chunks/0vbioq0e7kd0_.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6497
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/chunks/08m4jkrg0ab1h.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 8523
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/chunks/0idbl45ikwk_u.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 95212
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-PQSDBLC15P",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 186217
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N6HDM3H2",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 138231
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-front%2Fhero-front-07.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9636
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-front%2Fhero-front-05.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 5970
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-front%2Fhero-front-02.jpg&w=384&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4502
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-front%2Fhero-front-03.jpg&w=640&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42485
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-front%2Fhero-front-06.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4797
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-front%2Fhero-front-04.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11920
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-front%2Fhero-front-01.jpg&w=96&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 2634
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-back%2Fhero-back-01.jpg&w=64&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 1014
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-back%2Fhero-back-02.jpg&w=128&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 1393
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-back%2Fhero-back-03.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8149
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-back%2Fhero-back-04.jpg&w=128&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 1675
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-back%2Fhero-back-05.jpg&w=96&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4360
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-back%2Fhero-back-06.jpg&w=128&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 1969
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-1%2Fimg-trail-1-08.jpg&w=384&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13920
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-1%2Fimg-trail-1-05.jpg&w=128&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4047
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-1%2Fimg-trail-1-02.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9316
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-1%2Fimg-trail-1-04.jpg&w=128&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 2255
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-1%2Fimg-trail-1-03.jpg&w=128&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 3427
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-1%2Fimg-trail-1-06.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6442
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-1%2Fimg-trail-1-07.jpg&w=384&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20611
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fcircle-image-trail%2Fcircle-image-trail-09.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9104
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fcircle-image-trail%2Fcircle-image-trail-06.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6679
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fcircle-image-trail%2Fcircle-image-trail-05.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 5793
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fcircle-image-trail%2Fcircle-image-trail-11.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13209
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fcircle-image-trail%2Fcircle-image-trail-08.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9578
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fcircle-image-trail%2Fcircle-image-trail-07.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11663
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fcircle-image-trail%2Fcircle-image-trail-03.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8891
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fcircle-image-trail%2Fcircle-image-trail-10.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26740
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fcircle-image-trail%2Fcircle-image-trail-04.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 15202
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fcircle-image-trail%2Fcircle-image-trail-02.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13884
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fcircle-image-trail%2Fcircle-image-trail-01.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11133
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-2%2Fimg-trail-2-01.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10989
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-2%2Fimg-trail-2-02.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9532
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fcinematic-scroll%2Fcinematic-scroll-1.jpg&w=1920&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 545078
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fworking-with-nature-to-strengthen-opportunity%2Fimages%2F02-image-001.jpg&w=256&q=75",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 3899
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fhero-front%2Fhero-front-03.jpg&w=256&q=75",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9474
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fopportunity-grows-when-people-can-shape-their-path%2Fimages%2F02-image-001.jpg&w=256&q=75",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 3181
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-web@0.71.0/dist/dotlottie-player.wasm",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/wasm",
+        "fromCache": false,
+        "bytes": 496541
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/opportunity-grows-when-people-can-shape-their-path?_rsc=1r34m",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 498
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/building-opportunity-through-stronger-communities?_rsc=1r34m",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 494
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/working-with-nature-to-strengthen-opportunity?_rsc=1r34m",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 495
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/?_rsc=p37cr",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 1153
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/67percent.0boeocc7h7sk_.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 3659
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/MoreThanTwice_002.137yjs.zc205y.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 11599
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/7in10.10ua~.zxizft0.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 3908
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/50percent.069v7a_v08u59.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 3416
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/64PercentOfAdults.0r19w0ghwj8u-.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 3423
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/57_OfAdults.06grgjmninrc4.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 3412
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/80percent_OfAdults.0mwjp~k69k4iz.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 3875
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/61percent.10k6l8~19xsof.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 3631
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/8in10_002.0-jo~_02wenf5.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 3642
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/2in3.0gt0nxc~rd9z5.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 3394
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/57percent.15t8sq9uw.5la.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 3405
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/44percent_nonmetro.149wpc-dip0ay.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 8250
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/FeelingOfAgency.0zi41-n9-~29j.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 7323
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/LessThan1in4.10s.g5bga0w1j.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 2660
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/50percent.069v7a_v08u59.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/media/64PercentOfAdults.0r19w0ghwj8u-.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-PQSDBLC15P&gtm=45je6c21v9251879470za208zd9251879470xf1&_p=1796657378737&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1832882320.1796657379&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938466~115938468~120213116~120385422~124324574~124324582&sid=1796657379&sct=1&seg=0&dl=https%3A%2F%2Fopportunity.waltonfamilyfoundation.org%2F&dt=Access%20to%20Opportunity%3A%20Gallup%20Research%20%7C%20Walton%20Family%20Foundation&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1141",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/building-opportunity-through-stronger-communities?_rsc=1pn8p",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 957
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/building-opportunity-through-stronger-communities?_rsc=nn07o",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 899
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/opportunity-grows-when-people-can-shape-their-path?_rsc=1pn8p",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 981
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/opportunity-grows-when-people-can-shape-their-path?_rsc=g87zq",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 378
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/opportunity-grows-when-people-can-shape-their-path?_rsc=136no",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 3678
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/building-opportunity-through-stronger-communities?_rsc=g87zq",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 381
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/building-opportunity-through-stronger-communities?_rsc=136no",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 4404
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/working-with-nature-to-strengthen-opportunity?_rsc=1pn8p",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 967
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/static/chunks/0pk09~1okcapt.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5937
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/working-with-nature-to-strengthen-opportunity?_rsc=g87zq",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 380
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/working-with-nature-to-strengthen-opportunity?_rsc=136no",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 3882
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-1%2Fimg-trail-1-01.jpg&w=256&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 3940
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-2%2Fimg-trail-2-06.jpg&w=128&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 3472
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-2%2Fimg-trail-2-03.jpg&w=128&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 1242
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-2%2Fimg-trail-2-05.jpg&w=128&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 1854
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-2%2Fimg-trail-2-04.jpg&w=128&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 3312
+      },
+      {
+        "url": "https://opportunity.waltonfamilyfoundation.org/_next/image?url=%2Fimages%2Fimage-trail-2%2Fimg-trail-2-07.jpg&w=384&q=80",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6849
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "rotate",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-PQSDBLC15P&gtm=45je6c21v9251879470za208zd9251879470xf1&_p=1796657378737&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1832882320.1796657379&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938466~115938468~120213116~120385422~124324574~124324582&sid=1796657379&sct=1&seg=0&dl=https%3A%2F%2Fopportunity.waltonfamilyfoundation.org%2F&dt=Access%20to%20Opportunity%3A%20Gallup%20Research%20%7C%20Walton%20Family%20Foundation&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1141",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 7164,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1281,
+      "typography": {
+        "families": [
+          [
+            "Mona Sans",
+            86
+          ],
+          [
+            "Serrif",
+            62
+          ],
+          [
+            "SerrifCompressed",
+            14
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            128
+          ],
+          [
+            "500",
+            34
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            45
+          ]
+        ],
+        "sizeMin": 10.0047,
+        "sizeMedian": 14.0047,
+        "sizeMax": 58.9858,
+        "sizeMaxVw": 15.1,
+        "scaleRatio": 4.2,
+        "letterSpacingMean": 0.007,
+        "loadedFonts": [
+          {
+            "family": "Serrif",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Serrif",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "SerrifCompressed",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "SerrifCompressed",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Mona Sans",
+            "weight": "200 900",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 162
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            2672
+          ],
+          [
+            "rgb(255, 252, 248)",
+            989
+          ],
+          [
+            "rgb(18, 17, 14)",
+            987
+          ],
+          [
+            "rgb(255, 255, 255)",
+            37
+          ],
+          [
+            "rgb(90, 117, 128)",
+            0
+          ],
+          [
+            "rgb(95, 135, 99)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(18, 17, 14)",
+            430
+          ],
+          [
+            "rgb(255, 255, 255)",
+            196
+          ],
+          [
+            "rgb(0, 0, 0)",
+            52
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            31
+          ],
+          [
+            "rgb(153, 153, 153)",
+            25
+          ]
+        ],
+        "meanSaturation": 0.14,
+        "rootVars": {
+          "--z-footer": "10",
+          "--z-main": "20",
+          "--z-header": "30",
+          "--z-context-cta": "300",
+          "--z-progress-bar": "400",
+          "--z-menu-mask": "500",
+          "--z-menu": "600",
+          "--z-menu-button": "700",
+          "--z-image-scatter": "200",
+          "--z-cinematic-scroll": "100",
+          "--background": "#fff",
+          "--foreground": "#12110e",
+          "--green": "#5f8763",
+          "--teal": "#337c83",
+          "--blue": "#5a7580",
+          "--yellow": "#cb9a56",
+          "--brown": "#9b8b73",
+          "--red": "#a3867d",
+          "--white-100": "#fffcf8",
+          "--gold": "#9b8b73",
+          "--sand": "#d0c4b1",
+          "--grey": "#6e6e6e",
+          "--grey-100": "#999",
+          "--grey-200": "#d1cfcc",
+          "--grey-400": "#8d8d8d",
+          "--grey-800": "#4b4b4b",
+          "--yellow-100": "#fbf3e6",
+          "--mustard": "#d69b3e",
+          "--ocean-blue": "#005b94",
+          "--lime": "#e7e72b",
+          "--light-beige": "#f3f3f0",
+          "--cream": "#e0ded5",
+          "--phase-one-bottom-shift": "0svh"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 17,
+        "sticky": 2,
+        "fixed": 9,
+        "grid": 29,
+        "flex": 113,
+        "absolute": 356,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 35584,
+        "pages": 42.2,
+        "spacing": [
+          [
+            8,
+            18
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            50,
+            6
+          ],
+          [
+            24,
+            4
+          ],
+          [
+            100,
+            4
+          ],
+          [
+            80,
+            3
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 1,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          1000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            500,
+            38
+          ],
+          [
+            300,
+            7
+          ],
+          [
+            800,
+            1
+          ]
+        ],
+        "keyframes": [
+          "spin"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 36,
+      "media": {
+        "canvases": [
+          {
+            "w": 409,
+            "h": 409,
+            "area": 0.17
+          },
+          {
+            "w": 648,
+            "h": 648,
+            "area": 0.42
+          },
+          {
+            "w": 409,
+            "h": 409,
+            "area": 0.17
+          },
+          {
+            "w": 409,
+            "h": 409,
+            "area": 0.17
+          },
+          {
+            "w": 409,
+            "h": 409,
+            "area": 0.17
+          },
+          {
+            "w": 542,
+            "h": 599,
+            "area": 0.32
+          },
+          {
+            "w": 542,
+            "h": 599,
+            "area": 0.32
+          },
+          {
+            "w": 542,
+            "h": 549,
+            "area": 0.3
+          },
+          {
+            "w": 542,
+            "h": 599,
+            "area": 0.32
+          },
+          {
+            "w": 542,
+            "h": 599,
+            "area": 0.32
+          },
+          {
+            "w": 542,
+            "h": 599,
+            "area": 0.32
+          },
+          {
+            "w": 542,
+            "h": 599,
+            "area": 0.32
+          },
+          {
+            "w": 542,
+            "h": 619,
+            "area": 0.33
+          },
+          {
+            "w": 542,
+            "h": 650,
+            "area": 0.35
+          },
+          {
+            "w": 390,
+            "h": 844,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 28,
+        "images": 96,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 39
+        },
+        "raf": 716,
+        "io": 122,
+        "ro": 10,
+        "mo": 2,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Access to Opportunity: Gallup Research | Walton Family Foundation",
+      "lang": "en",
+      "description": "Explore Walton Family Foundation and Gallup research on opportunity. See how investments in education, nature, and communities help opportunity flourish."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1267,
+      "canvases": 15,
+      "animations": 2,
+      "hidden": 35
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 15646448,
+        "layoutCount": 1195,
+        "recalcStyleCount": 3071,
+        "scriptDuration": 0.781649,
+        "taskDuration": 2.437553,
+        "nodes": 3969
+      },
+      "timing": {
+        "domContentLoaded": 259,
+        "load": 370,
+        "first-paint": 324,
+        "first-contentful-paint": 324
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0, 0, 0.2, 1)"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-PQSDBLC15P&gtm=45je6c21v9251879470za208zd9251879470xf1&_p=1796657398032&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=486827863.1796657399&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=390x844&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=1&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115616985~115938465~115938468~119404696~119860442~120213116~120385423~123785232~124324574~124324582&sid=1796657398&sct=1&seg=0&dl=https%3A%2F%2Fopportunity.waltonfamilyfoundation.org%2F&dt=Access%20to%20Opportunity%3A%20Gallup%20Research%20%7C%20Walton%20Family%20Foundation&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1297",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

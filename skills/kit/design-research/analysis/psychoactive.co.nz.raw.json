@@ -1,0 +1,4296 @@
+{
+  "url": "https://www.psychoactive.co.nz/",
+  "at": "2026-12-07T15:39:41.309Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 347676,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1864,
+      "typography": {
+        "families": [
+          [
+            "RoobertMono",
+            47
+          ],
+          [
+            "Roobert",
+            40
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            47
+          ],
+          [
+            "400",
+            40
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            47
+          ]
+        ],
+        "sizeMin": 11.232,
+        "sizeMedian": 16,
+        "sizeMax": 209.995,
+        "sizeMaxVw": 14.6,
+        "scaleRatio": 13.1,
+        "letterSpacingMean": -0.038,
+        "loadedFonts": [
+          {
+            "family": "Roobert",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "RoobertMono",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "RoobertMono",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "RoobertMono",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "RoobertMono",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 87
+      },
+      "color": {
+        "background": "rgb(16, 16, 18)",
+        "backgroundLuminance": 0.0052441369406798334,
+        "backgrounds": [
+          [
+            "rgba(255, 255, 255, 0.02)",
+            772
+          ],
+          [
+            "rgba(255, 255, 255, 0.07)",
+            17
+          ],
+          [
+            "rgba(255, 255, 255, 0.7)",
+            13
+          ],
+          [
+            "rgb(255, 255, 255)",
+            10
+          ],
+          [
+            "rgb(19, 109, 244)",
+            6
+          ],
+          [
+            "rgb(16, 16, 18)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            740
+          ],
+          [
+            "rgba(255, 255, 255, 0.5)",
+            98
+          ],
+          [
+            "rgb(16, 16, 18)",
+            40
+          ],
+          [
+            "rgba(255, 255, 255, 0.6)",
+            30
+          ],
+          [
+            "rgba(255, 255, 255, 0.8)",
+            22
+          ]
+        ],
+        "meanSaturation": 0.17,
+        "rootVars": {
+          "--ps-color-black": "#000",
+          "--ps-color-white": "#fff",
+          "--ps-color-background": "#101012",
+          "--ps-color-foreground": "#fff",
+          "--ps-color-grey": "#cfcfd0",
+          "--ps-color-dots": "#878788",
+          "--ps-circle-line-opacity": ".1",
+          "--ps-circle-line-opacity-portrait": ".2",
+          "--ps-color-surface": "#1b1b1b",
+          "--ps-color-stroke": "#c2c2c2",
+          "--ps-color-grey-light": "#f5f5f5",
+          "--ps-color-fg-08": "#ffffff14",
+          "--ps-color-fg-12": "#ffffff1f",
+          "--ps-color-fg-18": "#ffffff2e",
+          "--ps-color-fg-40": "#fff6",
+          "--ps-color-fg-70": "#ffffffb3",
+          "--ps-color-hairline": "var(--ps-color-fg-12)",
+          "--ps-color-blue": "#136df4",
+          "--ps-color-cyan": "#17ffff",
+          "--ps-color-error": "#f33",
+          "--ps-accent-magenta": "#cc4f8c",
+          "--ps-accent-electric": "#0646ff",
+          "--ps-accent-beige": "#ffe2b7",
+          "--ps-accent-cyan-light": "#71cff7",
+          "--ps-accent-salmon": "#ff9a9a",
+          "--ps-accent-red": "#e4393c",
+          "--ps-font-sans": "\"Roobert\", sans-serif",
+          "--ps-font-mono": "\"RoobertMono\", monospace",
+          "--ps-weight-regular": "400",
+          "--ps-weight-medium": "500",
+          "--ps-font-display-4xl": "min(14.583vw, 279.994px)",
+          "--ps-font-display-3xl": "clamp(128px, 12.6vw, 241.92px)",
+          "--ps-font-display-2xl": "min(8.333vw, 159.994px)",
+          "--ps-font-display-xl": "min(6.25vw, 120px)",
+          "--ps-font-display-lg": "clamp(48px, 4.79vw, 91.968px)",
+          "--ps-font-h1": "min(5vw, 96px)",
+          "--ps-font-h2": "min(3.3333vw, 63.9994px)",
+          "--ps-font-h3": "min(2.9167vw, 56.0006px)",
+          "--ps-font-h4": "min(2.5vw, 48px)",
+          "--ps-font-h5": "clamp(20px, 2.0833vw, 39.9994px)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 9,
+        "sticky": 0,
+        "fixed": 23,
+        "grid": 41,
+        "flex": 112,
+        "absolute": 251,
+        "asymmetricGrids": 15,
+        "splitScreen": false,
+        "scrollHeight": 9405,
+        "pages": 10.5,
+        "spacing": [
+          [
+            8,
+            26
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 16,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          700,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500,
+          16000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            91
+          ],
+          [
+            350,
+            16
+          ],
+          [
+            500,
+            8
+          ],
+          [
+            1100,
+            6
+          ],
+          [
+            450,
+            4
+          ]
+        ],
+        "keyframes": [
+          "sound-wave-560d459a",
+          "loader-failsafe",
+          "site-still-in",
+          "site-mist-scan-roll",
+          "vjs-spinner-show",
+          "vjs-spinner-spin",
+          "vjs-spinner-fade",
+          "change-color-d6120996",
+          "change-color-floating",
+          "playButtonChromatic",
+          "attentionChromatic-7a81ca48",
+          "award-logo-in-b62db6a5",
+          "bdp-drift-7cf37040",
+          "mc-focus-47cd45d9",
+          "splide-loading",
+          "flicker-effect-1",
+          "flicker-effect-2",
+          "flicker-effect-3",
+          "flicker-effect-4",
+          "flicker-effect-5"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 51,
+      "media": {
+        "canvases": [
+          {
+            "w": 1120,
+            "h": 630,
+            "area": 0.11
+          },
+          {
+            "w": 252,
+            "h": 142,
+            "area": 0.11
+          },
+          {
+            "w": 101,
+            "h": 51,
+            "area": 0.02
+          },
+          {
+            "w": 101,
+            "h": 51,
+            "area": 0.02
+          },
+          {
+            "w": 101,
+            "h": 51,
+            "area": 0.02
+          },
+          {
+            "w": 101,
+            "h": 51,
+            "area": 0.02
+          },
+          {
+            "w": 101,
+            "h": 51,
+            "area": 0.02
+          },
+          {
+            "w": 101,
+            "h": 51,
+            "area": 0.02
+          },
+          {
+            "w": 101,
+            "h": 51,
+            "area": 0.02
+          },
+          {
+            "w": 101,
+            "h": 51,
+            "area": 0.02
+          },
+          {
+            "w": 101,
+            "h": 51,
+            "area": 0.02
+          },
+          {
+            "w": 101,
+            "h": 51,
+            "area": 0.02
+          },
+          {
+            "w": 101,
+            "h": 51,
+            "area": 0.02
+          },
+          {
+            "w": 101,
+            "h": 51,
+            "area": 0.02
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.5
+          },
+          {
+            "w": 560,
+            "h": 287,
+            "area": 0.5
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.1
+          },
+          {
+            "w": 247,
+            "h": 126,
+            "area": 0.1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.1
+          },
+          {
+            "w": 247,
+            "h": 126,
+            "area": 0.1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.1
+          },
+          {
+            "w": 248,
+            "h": 127,
+            "area": 0.1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.1
+          },
+          {
+            "w": 248,
+            "h": 127,
+            "area": 0.1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.44
+          },
+          {
+            "w": 504,
+            "h": 258,
+            "area": 0.44
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.1
+          },
+          {
+            "w": 265,
+            "h": 136,
+            "area": 0.1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.1
+          },
+          {
+            "w": 265,
+            "h": 136,
+            "area": 0.1
+          },
+          {
+            "w": 319,
+            "h": 191,
+            "area": 0.05
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 0
+          },
+          {
+            "w": 720,
+            "h": 450,
+            "area": 1
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/hologram.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": false,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/hologram.webm"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "blob:https://www.psychoactive.co.nz/f5b274ff-6f0c-43a2-86ad-b176f59d0ebe"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "blob:https://www.psychoactive.co.nz/04faac59-370a-421e-aa9d-011943064731"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/super-ai-720-a4e16ce1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/blackbird-720-3aa2c980.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/summer-game-fest-720-1547bf6c.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/cuetone-media-720-990b343b.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/all-blacks-jersey-launch-720-cda3123c.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/world-of-wearableart-720-a2ed87a2.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/hellboy-720-a8e1589a.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/burgerfuel-720-1a310486.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/hologram.webm"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/hologram.webm"
+          }
+        ],
+        "svg": 68,
+        "images": 31,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 73,
+          "webgl2": 4
+        },
+        "raf": 272,
+        "io": 30,
+        "ro": 28,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Psychoactive Studios | Creative Web Design & Development Agency",
+      "lang": "en-NZ",
+      "description": "Based in Wellington, NZ, working globally. A creative web design and development agency building websites for ambitious brands in the AI era. 50+ international awards and recognitions."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1935,
+      "canvases": 33,
+      "animations": 21,
+      "hidden": 39
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 15211800,
+        "layoutCount": 452,
+        "recalcStyleCount": 1704,
+        "scriptDuration": 329.781044,
+        "taskDuration": 342.245164,
+        "nodes": 7611
+      },
+      "timing": {
+        "domContentLoaded": 513,
+        "load": 518,
+        "first-paint": 492,
+        "first-contentful-paint": 492
+      }
+    },
+    "network": [
+      {
+        "url": "https://www.psychoactive.co.nz/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 52591
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/style.CCblkize.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 126028
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/fonts/Roobert-Regular-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 61227
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/fonts/RoobertMonoTRIAL-Medium-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 43625
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_payload.json?_b=56b7f0d8-c964-4745-803d-8eb36ee66c98",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 9927
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/kPxw5eQ1.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 100720
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/hePW80VL.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 858
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/B3nOBsls.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3816
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/w3mIimqB.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 32217
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/fTT4TRaD.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2559
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/Bk1ctoL5.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7323
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DAoXhKe6.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2462
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/C0TJSBcc.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2824
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DTsrajoW.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3280
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/BUpWfp3l.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 642
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/BPaacyPX.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6643
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DS3z09WF.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4883
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DWxn8li7.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 28985
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DBzICErp.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 18610
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/B2N6Wlz3.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 13546
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/BNmgnYhA.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 12032
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/hFv-HBED.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 794
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/C5AkUaHF.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 698
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/Cb2EtobY.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 735
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/CYLGorCz.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 795
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/BoYNEJoz.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1835
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/D709TQop.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2191
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/B0BPcGZx.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1615
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/Crr1clkT.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 774
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/H4J53Stn.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1222
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/Bbj4MfmE.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2970
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/B9rwDAnC.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1528
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DesiqdVm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1276
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/GjJpbk_-.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2256
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DhFTNBxW.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 767
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/C1NoGZUy.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5828
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/vtQnqce8.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 22084
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/D_VUMLmp.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 154043
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/D4ze73UD.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 44269
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DoY5hiMG.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 544
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/CNs_Ozdc.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 452
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/BHmyKxeL.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 681
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DkldV4ko.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 12325
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DbnaMSIE.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4083
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/Bm3F466N.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4643
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/C9wiGk06.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1850
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/BcaY_o7D.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3046
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/CVEHZn6R.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 809
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/CRE9NvPf.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3050
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DzYXhLcZ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2048
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/D-pXoLEK.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4141
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/CMjGDnj9.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1482
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/CYg_5iWH.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 13700
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/Bbao2cEp.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4775
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/Bx1B_OCG.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 839
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/CjkSgQew.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2120
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DVCdUwiW.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6880
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DjU58q7w.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1067
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/feEO5RDr.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 805
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DNcniVu-.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 849
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/DEPeo_lX.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1280
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/killer-klowns.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26709
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/token2049.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 32725
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/optimal-workshop.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 21546
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/medicalert.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24662
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/university-of-otago.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16549
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/silver-fern-farms.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6375
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/victim-support.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25420
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/monster-train-art.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 38078
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/soundsplash.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12255
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/oasis-protocol.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26208
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/q-bio.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26644
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/woolf.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 29279
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/Dtk-BtZU.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2712
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/D2mt5u4z.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 49971
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/Bst57NQ6.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2350
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/n2haNlza.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2188
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/zfnM-DLG.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 269592
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/fonts/Roobert-Medium-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 62428
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/partners/adidas.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3581
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/partners/hellboy.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3872
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/partners/all-blacks.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 8986
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/partners/wow.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2172
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/partners/blackbird.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2784
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/partners/super-ai.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2884
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/partners/token-2049.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2469
+      },
+      {
+        "url": "https://new-psychoactive-website-media.syd1.cdn.digitaloceanspaces.com/large_mosaic_preview_card_33ae127cb0.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 161572
+      },
+      {
+        "url": "https://new-psychoactive-website-media.syd1.cdn.digitaloceanspaces.com/01_hub_preview_82355b4f68.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 36829
+      },
+      {
+        "url": "https://new-psychoactive-website-media.syd1.cdn.digitaloceanspaces.com/03_josh_preview_87284230b4.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 71258
+      },
+      {
+        "url": "https://new-psychoactive-website-media.syd1.cdn.digitaloceanspaces.com/large_webgl_roundup_cover_5b87d03b65.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 48361
+      },
+      {
+        "url": "https://new-psychoactive-website-media.syd1.cdn.digitaloceanspaces.com/Gaming_converted_745ee510d1.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 83150
+      },
+      {
+        "url": "https://new-psychoactive-website-media.syd1.cdn.digitaloceanspaces.com/AI_1x1_converted_4d4119c422.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 81665
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_vercel/insights/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2750
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/hologram-poster.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26772
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/video-player-dots-overlay.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1137
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/frog_steps/progress-logo-14.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1491
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/logo-2.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2665
+      },
+      {
+        "url": "https://new-psychoactive-website-media.syd1.cdn.digitaloceanspaces.com/Super_AI_Hero_21cc2f4c3e.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 16052
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/qm3TBJn7.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 182564
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/super-ai-720-e0972740.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 30705
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/super-ai-720-e0972740.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 30705
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/blackbird-720-34655661.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 77447
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/blackbird-720-34655661.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 77443
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/summer-game-fest-720-5dc29009.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 186675
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/summer-game-fest-720-5dc29009.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 186673
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/cuetone-media-720-2ef155ee.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45874
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/cuetone-media-720-2ef155ee.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45870
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/all-blacks-jersey-launch-720-013d592d.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57000
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/all-blacks-jersey-launch-720-013d592d.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 56996
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/world-of-wearableart-720-cd7eca33.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 87336
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/world-of-wearableart-720-cd7eca33.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 87341
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/hellboy-720-c916e570.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 59692
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/hellboy-720-c916e570.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 59682
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/burgerfuel-720-5ad345c6.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 38011
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/burgerfuel-720-5ad345c6.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 38017
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/logo-1.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1641
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_nuxt/D2mt5u4z.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/hologram.webm",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/webm",
+        "fromCache": false,
+        "bytes": 400292
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/hologram.webm",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/webm",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/hologram.webm",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/webm",
+        "fromCache": false,
+        "bytes": 400290
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/hellboy-720-c916e570.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/blackbird-720-34655661.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/cuetone-media-720-2ef155ee.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/super-ai-720-e0972740.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/world-of-wearableart-720-cd7eca33.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/summer-game-fest-720-5dc29009.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/all-blacks-jersey-launch-720-013d592d.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/burgerfuel-720-5ad345c6.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://stream.mux.com/tpkS6goFnp12NeBrOdVAaFVPzCIVogWA0201801L01ZoMUg.m3u8",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/vnd.apple.mpegurl",
+        "fromCache": false,
+        "bytes": 1568
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/warp-hover.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 218512
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/logo-hover.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 31782
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/frog-new.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 74002
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/slider-1.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 74019
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/slider-2.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 74048
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/slider-3.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 74080
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/contact-load.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 194542
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/contact-responses.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 218401
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/contact-response-short.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 98639
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/content-load.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 98536
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/work-load.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 98512
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/about-load.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 156943
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/webflow-load.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 98612
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/home-load.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 98510
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/services-load.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 98518
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/sound-btn-hover-1.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 74087
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/accordion-open.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 43903
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/accordion-close.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 43939
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/talk-btn-hover.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26410
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/talk-btn-hover-1.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26368
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/talk-btn-hover-2.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 28241
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/talk-btn-hover-3.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 28244
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/talk-btn-hover-4.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 28313
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/talk-btn-hover-5.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 32072
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/ai-hover.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 140584
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/text-hover-short.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 50182
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/text-hover-1.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26368
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/text-hover-2.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26316
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/text-hover-3.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26356
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/text-hover-4.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26399
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/text-hover-5.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26452
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/card-hover.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 50185
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/click-1.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 20029
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/click-2.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 14400
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/click-3.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 14372
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/click-4.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 14412
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/click-5.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 14474
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/menu-close.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 43987
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/menu-hover-close.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26380
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/menu-hover-1.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 31370
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/menu-open.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 50206
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/mute-hover.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 14386
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/showreel-hover-1.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 42025
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/showreel-hover-2.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 42123
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/showreel-hover-3.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 53959
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/showreel-open-1.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 114818
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/scroll-btn-hover.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26423
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/btn-hover-down.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 18874
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/btn-hover-simple.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 14489
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/play-hover-simple.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 14652
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/play-hover-menu.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26573
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/share-hover.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26557
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/awards-footer-hover-1.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26625
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/awards-footer-hover-2.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26590
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/awards-footer-hover-3.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26585
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/awards-footer-hover-4.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26588
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/sound/awards-footer-hover-5.mp3",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 26584
+      },
+      {
+        "url": "https://stream.mux.com/DGN9W75V8nDh4aERGzkYEbj4VOptDviiaNfPY6gA6Is.m3u8",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/vnd.apple.mpegurl",
+        "fromCache": false,
+        "bytes": 1814
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/super-ai-720-a4e16ce1.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 1196996
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/blackbird-720-3aa2c980.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 1797906
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/super-ai-720-e0972740.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/summer-game-fest-720-1547bf6c.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/cuetone-media-720-990b343b.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 1373853
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/blackbird-720-34655661.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/summer-game-fest-720-5dc29009.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/awards/orpetron.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 15064
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/awards/awwwards.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 11195
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/all-blacks-jersey-launch-720-cda3123c.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 672696
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/world-of-wearableart-720-a2ed87a2.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 2206985
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/cuetone-media-720-2ef155ee.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/all-blacks-jersey-launch-720-013d592d.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/world-of-wearableart-720-cd7eca33.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/awards/tech-behemoths.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 11132
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/hellboy-720-a8e1589a.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 1755619
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/hellboy-720-c916e570.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/burgerfuel-720-5ad345c6.webp?scene=1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_ipx/s_58x58/img/Awwwards-logo.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2958
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_ipx/s_59x53/img/CSS-Awards-logo.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2009
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_ipx/s_59x58/img/Best-awards-logo.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3299
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_ipx/s_58x58/img/W3-awards-logo.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 4228
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/_ipx/s_106x53/img/awards/orpetron.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 4588
+      },
+      {
+        "url": "https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 9491
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/burgerfuel-720-1a310486.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 2398022
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/logos-flat/ray-white.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3669
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/logos-flat/summer-game-fest.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7414
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/logos-flat/ray-white.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/logos-flat/burgerfuel.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3572
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/logos-flat/summer-game-fest.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/partners/university-of-otago.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 41140
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/logos-flat/burgerfuel.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/partners/university-of-otago.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/token2049.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 32502
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/optimal-workshop.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 21364
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/medicalert.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24510
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/university-of-otago.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16299
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/silver-fern-farms.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6144
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/victim-support.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25208
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/monster-train-art.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37901
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/soundsplash.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12088
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/oasis-protocol.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26043
+      },
+      {
+        "url": "https://new-psychoactive-website-media.syd1.cdn.digitaloceanspaces.com/Super_AI_Hero_21cc2f4c3e.avif?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 16335
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/img/clients/slot/woolf.webp?scene=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 29110
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "loader-failsafe",
+        "duration": 600,
+        "delay": 5000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "award-logo-in-b62db6a5",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "sound-wave-560d459a",
+        "duration": 550,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "award-logo-in-b62db6a5",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "award-logo-in-b62db6a5",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "sound-wave-560d459a",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "sound-wave-560d459a",
+        "duration": 450,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "sound-wave-560d459a",
+        "duration": 400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "award-logo-in-b62db6a5",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "award-logo-in-b62db6a5",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "sound-wave-560d459a",
+        "duration": 750,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "sound-wave-560d459a",
+        "duration": 800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "award-logo-in-b62db6a5",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "site-mist-scan-roll",
+        "duration": 16000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mc-focus-47cd45d9",
+        "duration": 57.070204382149626,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mc-focus-47cd45d9",
+        "duration": 57.070204382149626,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mc-focus-47cd45d9",
+        "duration": 53.19556371180085,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mc-focus-47cd45d9",
+        "duration": 57.070204382149626,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mc-focus-47cd45d9",
+        "duration": 25.265046485075835,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mc-focus-47cd45d9",
+        "duration": 57.070204382149626,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mc-focus-47cd45d9",
+        "duration": 53.19556371180085,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mc-focus-47cd45d9",
+        "duration": 66.2001904377182,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "playButtonChromatic",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "attentionChromatic-7a81ca48",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "playButtonChromatic",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "attentionChromatic-7a81ca48",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "playButtonChromatic",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "attentionChromatic-7a81ca48",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "playButtonChromatic",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "attentionChromatic-7a81ca48",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "playButtonChromatic",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "attentionChromatic-7a81ca48",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "playButtonChromatic",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "attentionChromatic-7a81ca48",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "playButtonChromatic",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A07020000C020000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A020000C020000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D020000C020000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+      },
+      {
+        "level": "warning",
+        "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+      },
+      {
+        "level": "warning",
+        "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x3c1c00138e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x3c1c02fd4000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x3c1c02fd4000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x3c1c02fd4000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A080A9030C020000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/summer-game-fest-720-1547bf6c.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 7375,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1512,
+      "typography": {
+        "families": [
+          [
+            "Roobert",
+            35
+          ],
+          [
+            "RoobertMono",
+            33
+          ],
+          [
+            "Arial",
+            1
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            42
+          ],
+          [
+            "500",
+            27
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            33
+          ]
+        ],
+        "sizeMin": 10,
+        "sizeMedian": 14,
+        "sizeMax": 160,
+        "sizeMaxVw": 41,
+        "scaleRatio": 11.4,
+        "letterSpacingMean": -0.034,
+        "loadedFonts": [
+          {
+            "family": "Roobert",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "RoobertMono",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "RoobertMono",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "RoobertMono",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Roobert",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "RoobertMono",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 69
+      },
+      "color": {
+        "background": "rgb(16, 16, 18)",
+        "backgroundLuminance": 0.0052441369406798334,
+        "backgrounds": [
+          [
+            "rgb(27, 27, 27)",
+            757
+          ],
+          [
+            "rgb(16, 16, 18)",
+            490
+          ],
+          [
+            "rgb(42, 42, 42)",
+            360
+          ],
+          [
+            "rgb(0, 0, 0)",
+            329
+          ],
+          [
+            "rgba(255, 255, 255, 0.07)",
+            18
+          ],
+          [
+            "rgb(241, 241, 241)",
+            17
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            571
+          ],
+          [
+            "rgba(255, 255, 255, 0.5)",
+            76
+          ],
+          [
+            "rgb(16, 16, 18)",
+            42
+          ],
+          [
+            "rgba(255, 255, 255, 0.8)",
+            18
+          ],
+          [
+            "rgba(255, 255, 255, 0.7)",
+            13
+          ]
+        ],
+        "meanSaturation": 0.02,
+        "rootVars": {
+          "--ps-color-black": "#000",
+          "--ps-color-white": "#fff",
+          "--ps-color-background": "#101012",
+          "--ps-color-foreground": "#fff",
+          "--ps-color-grey": "#cfcfd0",
+          "--ps-color-dots": "#878788",
+          "--ps-circle-line-opacity": ".1",
+          "--ps-circle-line-opacity-portrait": ".2",
+          "--ps-color-surface": "#1b1b1b",
+          "--ps-color-stroke": "#c2c2c2",
+          "--ps-color-grey-light": "#f5f5f5",
+          "--ps-color-fg-08": "#ffffff14",
+          "--ps-color-fg-12": "#ffffff1f",
+          "--ps-color-fg-18": "#ffffff2e",
+          "--ps-color-fg-40": "#fff6",
+          "--ps-color-fg-70": "#ffffffb3",
+          "--ps-color-hairline": "var(--ps-color-fg-12)",
+          "--ps-color-blue": "#136df4",
+          "--ps-color-cyan": "#17ffff",
+          "--ps-color-error": "#f33",
+          "--ps-accent-magenta": "#cc4f8c",
+          "--ps-accent-electric": "#0646ff",
+          "--ps-accent-beige": "#ffe2b7",
+          "--ps-accent-cyan-light": "#71cff7",
+          "--ps-accent-salmon": "#ff9a9a",
+          "--ps-accent-red": "#e4393c",
+          "--ps-font-sans": "\"Roobert\", sans-serif",
+          "--ps-font-mono": "\"RoobertMono\", monospace",
+          "--ps-weight-regular": "400",
+          "--ps-weight-medium": "500",
+          "--ps-font-display-4xl": "min(14.583vw, 279.994px)",
+          "--ps-font-display-3xl": "clamp(128px, 12.6vw, 241.92px)",
+          "--ps-font-display-2xl": "min(8.333vw, 159.994px)",
+          "--ps-font-display-xl": "min(6.25vw, 120px)",
+          "--ps-font-display-lg": "clamp(48px, 4.79vw, 91.968px)",
+          "--ps-font-h1": "min(5vw, 96px)",
+          "--ps-font-h2": "min(3.3333vw, 63.9994px)",
+          "--ps-font-h3": "min(2.9167vw, 56.0006px)",
+          "--ps-font-h4": "min(2.5vw, 48px)",
+          "--ps-font-h5": "clamp(20px, 2.0833vw, 39.9994px)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 0,
+        "fixed": 13,
+        "grid": 34,
+        "flex": 82,
+        "absolute": 161,
+        "asymmetricGrids": 13,
+        "splitScreen": false,
+        "scrollHeight": 8180,
+        "pages": 9.7,
+        "spacing": [
+          [
+            6,
+            64
+          ],
+          [
+            16,
+            33
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            2,
+            19
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            10,
+            7
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 8,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 2,
+        "animationDurations": [
+          56000,
+          64000,
+          500,
+          500,
+          500,
+          500,
+          500,
+          500
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            82
+          ],
+          [
+            1000,
+            7
+          ],
+          [
+            600,
+            6
+          ],
+          [
+            450,
+            4
+          ],
+          [
+            200,
+            2
+          ]
+        ],
+        "keyframes": [
+          "sound-wave-560d459a",
+          "loader-failsafe",
+          "site-still-in",
+          "site-mist-scan-roll",
+          "vjs-spinner-show",
+          "vjs-spinner-spin",
+          "vjs-spinner-fade",
+          "change-color-d6120996",
+          "change-color-floating",
+          "playButtonChromatic",
+          "attentionChromatic-7a81ca48",
+          "award-logo-in-b62db6a5",
+          "bdp-drift-7cf37040",
+          "mc-focus-47cd45d9",
+          "splide-loading",
+          "flicker-effect-1",
+          "flicker-effect-2",
+          "flicker-effect-3",
+          "flicker-effect-4",
+          "flicker-effect-5"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 35,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.18
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.18
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.18
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.18
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.18
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.18
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.18
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.19
+          },
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": false,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "blob:https://www.psychoactive.co.nz/d984aa2f-c9c4-4735-a214-0675e00d420e"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/super-ai-720-a4e16ce1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/blackbird-720-3aa2c980.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/summer-game-fest-720-1547bf6c.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/cuetone-media-720-990b343b.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/all-blacks-jersey-launch-720-cda3123c.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/world-of-wearableart-720-a2ed87a2.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/hellboy-720-a8e1589a.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.psychoactive.co.nz/video/work/burgerfuel-720-1a310486.mp4"
+          }
+        ],
+        "svg": 24,
+        "images": 41,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 8
+        },
+        "raf": 1454,
+        "io": 17,
+        "ro": 11,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Psychoactive Studios | Creative Web Design & Development Agency",
+      "lang": "en-NZ",
+      "description": "Based in Wellington, NZ, working globally. A creative web design and development agency building websites for ambitious brands in the AI era. 50+ international awards and recognitions."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1496,
+      "canvases": 1,
+      "animations": 8,
+      "hidden": 30
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 20439348,
+        "layoutCount": 257,
+        "recalcStyleCount": 1114,
+        "scriptDuration": 0.540533,
+        "taskDuration": 3.069315,
+        "nodes": 9234
+      },
+      "timing": {
+        "domContentLoaded": 422,
+        "load": 1045,
+        "first-paint": 476,
+        "first-contentful-paint": 476
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "loader-failsafe",
+        "duration": 600,
+        "delay": 5000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "award-logo-in-b62db6a5",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "award-logo-in-b62db6a5",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "award-logo-in-b62db6a5",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "award-logo-in-b62db6a5",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "award-logo-in-b62db6a5",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "award-logo-in-b62db6a5",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "vjs-spinner-spin",
+        "duration": 1100,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "vjs-spinner-fade",
+        "duration": 1100,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "vjs-spinner-spin",
+        "duration": 1100,
+        "delay": 440,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "vjs-spinner-fade",
+        "duration": 1100,
+        "delay": 440,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "vjs-spinner-show",
+        "duration": 0,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "bdp-drift-7cf37040",
+        "duration": 64000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "bdp-drift-7cf37040",
+        "duration": 56000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/super-ai-720-a4e16ce1.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/blackbird-720-3aa2c980.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/summer-game-fest-720-1547bf6c.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/cuetone-media-720-990b343b.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/all-blacks-jersey-launch-720-cda3123c.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/world-of-wearableart-720-a2ed87a2.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/hellboy-720-a8e1589a.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.psychoactive.co.nz/video/work/burgerfuel-720-1a310486.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

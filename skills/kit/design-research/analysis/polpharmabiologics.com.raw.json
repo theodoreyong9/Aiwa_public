@@ -1,0 +1,2126 @@
+{
+  "url": "https://www.polpharmabiologics.com/",
+  "at": "2026-12-07T15:33:15.647Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 81711,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 2194,
+      "typography": {
+        "families": [
+          [
+            "Seasonsans",
+            171
+          ],
+          [
+            "Concrettem",
+            48
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            110
+          ],
+          [
+            "400",
+            109
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            21
+          ]
+        ],
+        "sizeMin": 0,
+        "sizeMedian": 16,
+        "sizeMax": 80,
+        "sizeMaxVw": 5.6,
+        "scaleRatio": 5,
+        "letterSpacingMean": -0.024,
+        "loadedFonts": [
+          {
+            "family": "Seasonsans",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Concrettem",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 219
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            11139
+          ],
+          [
+            "rgb(0, 84, 83)",
+            9220
+          ],
+          [
+            "rgba(0, 0, 0, 0.5)",
+            5131
+          ],
+          [
+            "rgb(230, 239, 239)",
+            2862
+          ],
+          [
+            "rgb(3, 48, 48)",
+            2566
+          ],
+          [
+            "rgb(32, 29, 29)",
+            2566
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(0, 84, 83)",
+            547
+          ],
+          [
+            "rgb(255, 255, 255)",
+            304
+          ],
+          [
+            "rgb(0, 0, 0)",
+            74
+          ],
+          [
+            "rgba(255, 255, 255, 0.5)",
+            16
+          ],
+          [
+            "rgb(22, 21, 23)",
+            13
+          ]
+        ],
+        "meanSaturation": 0.34,
+        "rootVars": {
+          "--_🟢-colors---primary--pure-white": "white",
+          "--body": "Seasonsans,Arial,sans-serif",
+          "--_🟢-colors---primary--deep-green": "#005453",
+          "--heading-family": "Concrettem,Arial,sans-serif",
+          "--_🟢-typography---heading-large--font-size": "5rem",
+          "--_🟢-typography---heading-large--line-height": "1",
+          "--_🟢-typography---heading-large--font-weight": "400",
+          "--_🟢-typography---heading-large--letter-spacing": "-.04em",
+          "--_🟢-typography---heading-medium--font-size": "3.75rem",
+          "--_🟢-typography---heading-medium--line-height": "1.08",
+          "--_🟢-typography---heading-medium--font-weight": "400",
+          "--_🟢-typography---heading-medium--letter-spacing": "-.04em",
+          "--_🟢-typography---heading-small--font-size": "2.5rem",
+          "--_🟢-typography---heading-small--line-height": "1.12",
+          "--_🟢-typography---heading-small--font-weight": "400",
+          "--_🟢-typography---heading-small--letter-spacing": "-.04em",
+          "--title-family": "Seasonsans,Arial,sans-serif",
+          "--_🟢-typography---title-large--font-size": "2rem",
+          "--_🟢-typography---title-large--line-height": "1.16",
+          "--_🟢-typography---title-large--font-weight": "500",
+          "--_🟢-typography---title-large--letter-spacing": "-.03em",
+          "--_🟢-typography---title-medium--font-size": "1.5rem",
+          "--_🟢-typography---title-medium--line-height": "1.24",
+          "--_🟢-typography---title-medium--font-weight": "500",
+          "--_🟢-typography---title-medium--letter-spacing": "-.01em",
+          "--_🟢-typography---title-small--font-size": "1.25rem",
+          "--_🟢-typography---title-small--line-height": "1.32",
+          "--_🟢-typography---title-small--font-weight": "500",
+          "--_🟢-typography---title-small--letter-spacing": "0em",
+          "--_rich---rich-body--body-font-family": "var(--body)",
+          "--_rich---rich-body--body-font-color": "#16151780",
+          "--_rich---rich-body--body-size": "var(--_🟢-typography---body-large--font-size)",
+          "--_rich---rich-body--body-line-height": "var(--_🟢-typography---body-large--line-height)",
+          "--_rich---rich-body--body-weight": "var(--_🟢-typography---body-large--font-weight)",
+          "--_rich---rich-body--body-letter-spacing": "var(--_🟢-typography---body-large--letter-spacing)",
+          "--_🟢-colors---primary--pure-black": "#000",
+          "--_rich---rich-spacing--body-margin-bottom": "1.25rem",
+          "--_rich---rich-spacing--quote-margin-vertical": "2rem",
+          "--_rich---rich-quote--quote-border-color": "var(--_🟢-colors---primary--red)",
+          "--_rich---rich-quote--quote-font-color": "var(--_🟢-colors---primary--deep-green)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 4,
+        "sticky": 8,
+        "fixed": 8,
+        "grid": 39,
+        "flex": 394,
+        "absolute": 235,
+        "asymmetricGrids": 24,
+        "splitScreen": false,
+        "scrollHeight": 25463,
+        "pages": 28.3,
+        "spacing": [
+          [
+            12,
+            55
+          ],
+          [
+            16,
+            43
+          ],
+          [
+            8,
+            43
+          ],
+          [
+            10,
+            30
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            24,
+            19
+          ],
+          [
+            72,
+            19
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 24,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 24,
+        "animationDurations": [
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            93
+          ],
+          [
+            400,
+            28
+          ],
+          [
+            350,
+            9
+          ],
+          [
+            200,
+            8
+          ],
+          [
+            340,
+            5
+          ]
+        ],
+        "keyframes": [
+          "spin",
+          "dotPulse"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 33,
+      "media": {
+        "canvases": [
+          {
+            "w": 2138,
+            "h": 1350,
+            "area": 0.99
+          },
+          {
+            "w": 2138,
+            "h": 1350,
+            "area": 0.99
+          },
+          {
+            "w": 1,
+            "h": 1,
+            "area": 0
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://polpharma.fra1.cdn.digitaloceanspaces.com/Hero_desk_04_09-g1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://polpharma.fra1.digitaloceanspaces.com/Hero_vertical-scrub-mobile.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://polpharma.fra1.digitaloceanspaces.com/HELISA_5-g1.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": false,
+            "muted": true,
+            "src": "https://polpharma.fra1.digitaloceanspaces.com/Autoinject_deepgreen.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://polpharma.fra1.digitaloceanspaces.com/tasma-1440-g1.mp4"
+          }
+        ],
+        "svg": 76,
+        "images": 43,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 5
+        },
+        "raf": 1401,
+        "io": 2,
+        "ro": 94,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": true,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": true,
+        "Swiper": true,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": true,
+        "jQuery": true,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": true,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": true,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Polpharma Biologics | Global Biosimilar Developer & Manufacturer",
+      "lang": "en",
+      "description": "Polpharma Biologics is a global biosimilar developer and manufacturer, taking biosimilars from cell to sell with an international track record."
+    },
+    "featuresBeforeScroll": {
+      "elements": 2194,
+      "canvases": 3,
+      "animations": 24,
+      "hidden": 39
+    },
+    "scrollReveal": 6,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 7226168,
+        "layoutCount": 810,
+        "recalcStyleCount": 2610,
+        "scriptDuration": 0.672947,
+        "taskDuration": 66.580723,
+        "nodes": 4596
+      },
+      "timing": {
+        "domContentLoaded": 818,
+        "load": 12312,
+        "first-paint": 720,
+        "first-contentful-paint": 720
+      }
+    },
+    "network": [
+      {
+        "url": "https://www.polpharmabiologics.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 50050
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/css/polpharmaxwidehue-staging.webflow.shared.7ad30b356.min.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 41332
+      },
+      {
+        "url": "https://cdn.odyn.dev/staging/9tjg/bundle.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 23847
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 3276
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6a8c3273d9e7225b8ce1d933_Vector.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 554
+      },
+      {
+        "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6a55f3bb4b824306906ca274",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 31948
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/js/webflow.b83eefd1.85f9385abb2e0be4.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 19113
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@barba/core@2/dist/barba.umd.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 9256
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@barba/prefetch@2/dist/barba-prefetch.umd.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1108
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 26578
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3/dist/CustomEase.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4011
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16943
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3/dist/SplitText.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3955
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/Flip.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 9437
+      },
+      {
+        "url": "https://unpkg.com/smooothy@0.0.35/dist/smooothy.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5770
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.23/bundled/lenis.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4108
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 38638
+      },
+      {
+        "url": "https://cdn.odyn.dev/staging/9tjg/bundle.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 142401
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v2.2.8/dist/unicornStudio.umd.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 43156
+      },
+      {
+        "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 21966
+      },
+      {
+        "url": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 544 42' preserveAspectRatio='none'><path fill='%23fff' d='M21 0.5H95C102.252 0.500001 108.624 4.26553 112.269 9.9502C114.196 12.9561 117.278 15.5 121 15.5C124.722 15.5 127.804 12.9561 129.731 9.9502C133.376 4.26553 139.748 0.5 147 0.5H198C205.252 0.500001 211.624 4.26553 215.269 9.9502C217.196 12.9561 220.278 15.5 224 15.5C227.722 15.5 230.804 12.9561 232.731 9.9502C236.376 4.26553 242.748 0.5 250 0.5H326C333.252 0.500001 339.624 4.26553 343.269 9.9502C345.196 12.9561 348.278 15.5 352 15.5C355.722 15.5 358.804 12.9561 360.731 9.9502C364.376 4.26553 370.748 0.5 378 0.5H424C431.252 0.5 437.624 4.26553 441.269 9.9502C443.196 12.9561 446.278 15.5 450 15.5C453.722 15.5 456.804 12.9561 458.731 9.9502C462.262 4.44305 468.353 0.736825 475.323 0.510742L476 0.5H523C534.322 0.5 543.5 9.67816 543.5 21C543.5 32.3218 534.322 41.5 523 41.5H476C468.748 41.5 462.376 37.7345 458.731 32.0498C456.804 29.0439 453.722 26.5 450 26.5C446.278 26.5 443.196 29.0439 441.269 32.0498C437.624 37.7345 431.252 41.5 424 41.5H378C370.748 41.5 364.376 37.7345 360.731 32.0498C358.804 29.0439 355.722 26.5 352 26.5C348.278 26.5 345.196 29.0439 343.269 32.0498C339.624 37.7345 333.252 41.5 326 41.5H250C242.748 41.5 236.376 37.7345 232.731 32.0498C230.804 29.0439 227.722 26.5 224 26.5C220.278 26.5 217.196 29.0439 215.269 32.0498C211.624 37.7345 205.252 41.5 198 41.5H147C139.748 41.5 133.376 37.7345 129.731 32.0498C127.804 29.0439 124.722 26.5 121 26.5C117.278 26.5 114.196 29.0439 112.269 32.0498C108.624 37.7345 102.252 41.5 95 41.5H21C9.67816 41.5 0.5 32.3218 0.5 21C0.5 9.67816 9.67816 0.5 21 0.5Z'/></svg>",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6a562851e0cba8ff010a77aa_SeasonSans-Medium.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 55616
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6a56288e040d41e82f9462ea_ConcretteM-Regular.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 64641
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6a7832be0fce7dcd2bff2162_shape.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 634
+      },
+      {
+        "url": "https://polpharma.fra1.cdn.digitaloceanspaces.com/Hero_desk_04_09-g1.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/Hero_vertical-scrub-mobile.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/HELISA_5-g1.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/Autoinject_deepgreen.webm",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/webm",
+        "fromCache": false,
+        "bytes": 285026
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/tasma-1440-g1.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 851 810'%3E%3Cpath d='M828.374 353.008L480.123 21.5357C449.956 -7.17857 401.044 -7.17857 370.877 21.5357L22.6258 353.008C-7.54195 381.722 -7.54191 428.277 22.6258 456.992L370.877 788.464C401.044 817.179 449.956 817.179 480.123 788.464L828.374 456.992C858.542 428.278 858.542 381.722 828.374 353.008Z' fill='%23fff'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 593 593'%3E%3Crect x='86.8' y='86.8' width='419.4' height='419.4' rx='52.3' fill='%23fff' transform='rotate(45 296.5 296.5)'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_00.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 133121
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_01.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 132242
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_02.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 130587
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_03.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 126905
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_04.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 122632
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_05.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 123419
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_06.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 121529
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_07.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 115247
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_08.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 111460
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_09.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 110836
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_10.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 100703
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_11.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 76592
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_12.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 50420
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_13.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 34605
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_14.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 13681
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/top_15.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 1450
+      },
+      {
+        "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=10870281&time=1796657490547&li_adsId=6313e2ff-727c-4586-8b47-13d9557f127c&pageLoadId=23f5ec79-cc5c-4f41-a47c-c4666ef4f693&url=https%3A%2F%2Fwww.polpharmabiologics.com%2F&cookiesTest=true&liSync=true",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 493
+      },
+      {
+        "url": "https://storage.googleapis.com/unicornstudio-production/embeds/1fS9tMUsKehA5rXg5ejN?v=1796657490561",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 14785
+      },
+      {
+        "url": "https://storage.googleapis.com/unicornstudio-production/embeds/EnWLTcHESr5tdpBnL4Wy?v=1796657490562",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 15758
+      },
+      {
+        "url": "https://storage.googleapis.com/unicornstudio-production/embeds/1fS9tMUsKehA5rXg5ejN?v=1796657490562",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 15263
+      },
+      {
+        "url": "https://challenges.cloudflare.com/turnstile/v0/g/8eb8d769d22a/api.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 28245
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6a7832be0fce7dcd2bff2168_shape-white.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 813
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6a9170b5af246846bc1a90e6_Butelka-442x932px.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 21468
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6acf6ca39a9a4e7491635c64_Butelka_new%201.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 47108
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6a7832be0fce7dcd2bff2163_green-shape.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 850
+      },
+      {
+        "url": "https://www.polpharmabiologics.com/",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 73
+      },
+      {
+        "url": "https://cdn.odyn.dev/staging/9tjg/bundle.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 23520
+      },
+      {
+        "url": "https://www.polpharmabiologics.com/partnerships",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 35435
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 350,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 1050,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 700,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 1050,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 700,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 1050,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 700,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 700,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 1050,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 350,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 700,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 350,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 1050,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 700,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 350,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 350,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 1050,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 350,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 1050,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 700,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 1050,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 1050,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 700,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 350,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 1050,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 350,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Specifying 'overflow: visible' on img, video and canvas tags may cause them to produce visual content outside of the element bounds. See https://github.com/WICG/view-transitions/blob/main/debugging_ov"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000BC0E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A02000BC0E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1edc025b4000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1edc025b4000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1edc025b4000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D02000BC0E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1edc025b4000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://cdn.odyn.dev/staging/9tjg/bundle.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` v"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://polpharma.fra1.cdn.digitaloceanspaces.com/Hero_desk_04_09-g1.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/tasma-1440-g1.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/Hero_vertical-scrub-mobile.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/HELISA_5-g1.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 23117,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 2212,
+      "typography": {
+        "families": [
+          [
+            "Seasonsans",
+            199
+          ],
+          [
+            "Concrettem",
+            47
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            125
+          ],
+          [
+            "400",
+            121
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            31
+          ]
+        ],
+        "sizeMin": 0,
+        "sizeMedian": 16,
+        "sizeMax": 36,
+        "sizeMaxVw": 9.2,
+        "scaleRatio": 2.3,
+        "letterSpacingMean": -0.02,
+        "loadedFonts": [
+          {
+            "family": "Seasonsans",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Concrettem",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 246
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            3084
+          ],
+          [
+            "rgb(0, 84, 83)",
+            2701
+          ],
+          [
+            "rgba(0, 84, 83, 0.05)",
+            1500
+          ],
+          [
+            "rgb(230, 239, 239)",
+            1094
+          ],
+          [
+            "rgb(32, 29, 29)",
+            901
+          ],
+          [
+            "rgb(3, 48, 48)",
+            587
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(0, 84, 83)",
+            489
+          ],
+          [
+            "rgb(255, 255, 255)",
+            352
+          ],
+          [
+            "rgb(0, 0, 0)",
+            93
+          ],
+          [
+            "rgb(22, 21, 23)",
+            23
+          ],
+          [
+            "rgb(230, 239, 239)",
+            17
+          ]
+        ],
+        "meanSaturation": 0.51,
+        "rootVars": {
+          "--_🟢-colors---primary--pure-white": "white",
+          "--body": "Seasonsans,Arial,sans-serif",
+          "--_🟢-colors---primary--deep-green": "#005453",
+          "--heading-family": "Concrettem,Arial,sans-serif",
+          "--_🟢-typography---heading-large--font-size": "5rem",
+          "--_🟢-typography---heading-large--line-height": "1",
+          "--_🟢-typography---heading-large--font-weight": "400",
+          "--_🟢-typography---heading-large--letter-spacing": "-.04em",
+          "--_🟢-typography---heading-medium--font-size": "3.75rem",
+          "--_🟢-typography---heading-medium--line-height": "1.08",
+          "--_🟢-typography---heading-medium--font-weight": "400",
+          "--_🟢-typography---heading-medium--letter-spacing": "-.04em",
+          "--_🟢-typography---heading-small--font-size": "2.5rem",
+          "--_🟢-typography---heading-small--line-height": "1.12",
+          "--_🟢-typography---heading-small--font-weight": "400",
+          "--_🟢-typography---heading-small--letter-spacing": "-.04em",
+          "--title-family": "Seasonsans,Arial,sans-serif",
+          "--_🟢-typography---title-large--font-size": "2rem",
+          "--_🟢-typography---title-large--line-height": "1.16",
+          "--_🟢-typography---title-large--font-weight": "500",
+          "--_🟢-typography---title-large--letter-spacing": "-.03em",
+          "--_🟢-typography---title-medium--font-size": "1.5rem",
+          "--_🟢-typography---title-medium--line-height": "1.24",
+          "--_🟢-typography---title-medium--font-weight": "500",
+          "--_🟢-typography---title-medium--letter-spacing": "-.01em",
+          "--_🟢-typography---title-small--font-size": "1.25rem",
+          "--_🟢-typography---title-small--line-height": "1.32",
+          "--_🟢-typography---title-small--font-weight": "500",
+          "--_🟢-typography---title-small--letter-spacing": "0em",
+          "--_rich---rich-body--body-font-family": "var(--body)",
+          "--_rich---rich-body--body-font-color": "#16151780",
+          "--_rich---rich-body--body-size": "var(--_🟢-typography---body-large--font-size)",
+          "--_rich---rich-body--body-line-height": "var(--_🟢-typography---body-large--line-height)",
+          "--_rich---rich-body--body-weight": "var(--_🟢-typography---body-large--font-weight)",
+          "--_rich---rich-body--body-letter-spacing": "var(--_🟢-typography---body-large--letter-spacing)",
+          "--_🟢-colors---primary--pure-black": "#000",
+          "--_rich---rich-spacing--body-margin-bottom": "1.25rem",
+          "--_rich---rich-spacing--quote-margin-vertical": "2rem",
+          "--_rich---rich-quote--quote-border-color": "var(--_🟢-colors---primary--red)",
+          "--_rich---rich-quote--quote-font-color": "var(--_🟢-colors---primary--deep-green)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 4,
+        "sticky": 5,
+        "fixed": 9,
+        "grid": 29,
+        "flex": 391,
+        "absolute": 241,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 24590,
+        "pages": 29.1,
+        "spacing": [
+          [
+            8,
+            47
+          ],
+          [
+            4,
+            43
+          ],
+          [
+            12,
+            38
+          ],
+          [
+            20,
+            32
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            10,
+            26
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            72,
+            16
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 5,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 4,
+        "animationDurations": [
+          1800,
+          1400,
+          1400,
+          1400,
+          1400
+        ],
+        "easings": [
+          "cubic-bezier(0.22, 1, 0.36, 1)",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            95
+          ],
+          [
+            400,
+            28
+          ],
+          [
+            350,
+            10
+          ],
+          [
+            200,
+            8
+          ],
+          [
+            340,
+            5
+          ]
+        ],
+        "keyframes": [
+          "spin",
+          "dotPulse"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 32,
+      "media": {
+        "canvases": [
+          {
+            "w": 585,
+            "h": 1266,
+            "area": 1
+          },
+          {
+            "w": 585,
+            "h": 1266,
+            "area": 1
+          },
+          {
+            "w": 1,
+            "h": 1,
+            "area": 0
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://polpharma.fra1.cdn.digitaloceanspaces.com/Hero_desk_04_09-g1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://polpharma.fra1.digitaloceanspaces.com/Hero_vertical-scrub-mobile.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://polpharma.fra1.digitaloceanspaces.com/HELISA_5-g1.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": false,
+            "muted": true,
+            "src": "https://polpharma.fra1.digitaloceanspaces.com/Autoinject_deepgreen.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://polpharma.fra1.digitaloceanspaces.com/tasma-1440-g1.mp4"
+          }
+        ],
+        "svg": 76,
+        "images": 45,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 5
+        },
+        "raf": 1301,
+        "io": 2,
+        "ro": 88,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": true,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": true,
+        "Swiper": true,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": true,
+        "jQuery": true,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": true,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": true,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Polpharma Biologics | Global Biosimilar Developer & Manufacturer",
+      "lang": "en",
+      "description": "Polpharma Biologics is a global biosimilar developer and manufacturer, taking biosimilars from cell to sell with an international track record."
+    },
+    "featuresBeforeScroll": {
+      "elements": 2212,
+      "canvases": 3,
+      "animations": 5,
+      "hidden": 35
+    },
+    "scrollReveal": 3,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 7835588,
+        "layoutCount": 517,
+        "recalcStyleCount": 1483,
+        "scriptDuration": 0.338119,
+        "taskDuration": 19.69855,
+        "nodes": 4056
+      },
+      "timing": {
+        "domContentLoaded": 686,
+        "load": 5651,
+        "first-paint": 588,
+        "first-contentful-paint": 588
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 700,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 1050,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dotPulse",
+        "duration": 1400,
+        "delay": 350,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 320,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 320,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 320,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 320,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 320,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 320,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 320,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 320,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 320,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Specifying 'overflow: visible' on img, video and canvas tags may cause them to produce visual content outside of the element bounds. See https://github.com/WICG/view-transitions/blob/main/debugging_ov"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000BC0E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A02000BC0E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D02000BC0E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://polpharma.fra1.cdn.digitaloceanspaces.com/Hero_desk_04_09-g1.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/tasma-1440-g1.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/Hero_vertical-scrub-mobile.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://polpharma.fra1.digitaloceanspaces.com/HELISA_5-g1.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

@@ -1,0 +1,1630 @@
+{
+  "url": "https://www.arcmarumo.com/",
+  "at": "2026-12-07T15:26:35.690Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 6999,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 108,
+      "typography": {
+        "families": [
+          [
+            "mono",
+            13
+          ],
+          [
+            "bit",
+            1
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            13
+          ],
+          [
+            "700",
+            1
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            14
+          ]
+        ],
+        "sizeMin": 13.7493,
+        "sizeMedian": 13.7493,
+        "sizeMax": 16,
+        "sizeMaxVw": 1.1,
+        "scaleRatio": 1.2,
+        "letterSpacingMean": -0.034,
+        "loadedFonts": [
+          {
+            "family": "mono",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "bit",
+            "weight": "700",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 14
+      },
+      "color": {
+        "background": "rgb(17, 17, 17)",
+        "backgroundLuminance": 0.005605391624202723,
+        "backgrounds": [
+          [
+            "rgb(17, 17, 17)",
+            2340
+          ],
+          [
+            "rgb(0, 0, 0)",
+            1497
+          ],
+          [
+            "rgb(5, 5, 5)",
+            1296
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(236, 233, 225)",
+            32
+          ],
+          [
+            "rgb(228, 223, 217)",
+            19
+          ],
+          [
+            "rgba(236, 233, 225, 0.5)",
+            8
+          ],
+          [
+            "rgb(246, 245, 238)",
+            6
+          ],
+          [
+            "rgb(252, 248, 239)",
+            2
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--bg": "#111",
+          "--brand": "#ff3131",
+          "--light": "#fcf8ef",
+          "--gray-100": "#e4dfd9",
+          "--gray-200": "#b2aeab",
+          "--body": "clamp(13px, .926vw, 18px)",
+          "--foot": "clamp(14px, 1.042vw, 20px)",
+          "--label": "#ffffffbf",
+          "--edge": "40px",
+          "--channel-ms": ".9s",
+          "--channel-snow": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.6 -0.55'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E\")",
+          "--channel-bands": "repeating-linear-gradient(to bottom, #000 0 14px, transparent 14px 19px, #000 19px 47px, transparent 47px 49px, #000 49px 83px, transparent 83px 90px)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 0,
+        "fixed": 1,
+        "grid": 3,
+        "flex": 5,
+        "absolute": 41,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            8,
+            8
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 4,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          500,
+          800,
+          800,
+          800
+        ],
+        "easings": [
+          "ease",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            900,
+            14
+          ],
+          [
+            300,
+            2
+          ],
+          [
+            600,
+            1
+          ],
+          [
+            950,
+            1
+          ],
+          [
+            500,
+            1
+          ]
+        ],
+        "keyframes": [
+          "channel-hover-logo",
+          "channel-hover",
+          "grain-shift",
+          "media-tracking",
+          "media-blink",
+          "pj-zoom-in",
+          "nf-static-flare",
+          "nf-bars-in",
+          "nf-jolt",
+          "nf-tear",
+          "nw-ticker",
+          "crt-roll",
+          "crt-flicker",
+          "swap-out",
+          "swap-in",
+          "cert-in",
+          "cert-out",
+          "sleeve-in",
+          "channel-snow",
+          "channel-blue"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 25,
+      "media": {
+        "canvases": [
+          {
+            "w": 1371,
+            "h": 853,
+            "area": 0.9
+          }
+        ],
+        "videos": [],
+        "svg": 0,
+        "images": 9,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 1,
+          "webgl2": 1
+        },
+        "raf": 252,
+        "io": 1,
+        "ro": 2,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Arc ©'26",
+      "lang": "en",
+      "description": "Arc: a multi-disciplinary designer and Awwwards Juror with over 7 years of experience crafting digital products for agencies, studios and startups."
+    },
+    "featuresBeforeScroll": {
+      "elements": 108,
+      "canvases": 1,
+      "animations": 3,
+      "hidden": 23
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 5766072,
+        "layoutCount": 68,
+        "recalcStyleCount": 394,
+        "scriptDuration": 0.182598,
+        "taskDuration": 1.275831,
+        "nodes": 304
+      },
+      "timing": {
+        "domContentLoaded": 242,
+        "load": 291,
+        "first-paint": 248,
+        "first-contentful-paint": 372
+      }
+    },
+    "network": [
+      {
+        "url": "https://www.arcmarumo.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 6029
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/media/NeueBit_Bold-s.p.1o0qymtuv0t4o.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 62394
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/media/PPNeueMontrealMono_Medium-s.p.1gnh4ljroxkv0.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 83848
+      },
+      {
+        "url": "https://www.arcmarumo.com/brand/tv-glass.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 238462
+      },
+      {
+        "url": "https://www.arcmarumo.com/brand/logo-rule.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 460
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/24l721ux8dkx7.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 11991
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/2o5lkjenmwnyt.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4019
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/3249jth5xr7lx.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 8056
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/2zssteotfl-i9.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 43722
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/07v142o5owpy6.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 66213
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/40stsqsu9i82x.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 9147
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/turbopack-1ye7vcwou_5h8.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4304
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/3zb5vxwecmax-.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6497
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/3i898asfgc_9u.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 8350
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/3nq15eu2ijf2b.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 614
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/1gvz9m-n0qmop.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 11576
+      },
+      {
+        "url": "https://www.arcmarumo.com/brand/arc-logo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2019
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.arcmarumo.com/profile?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 1012
+      },
+      {
+        "url": "https://www.arcmarumo.com/news-watch?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 1165
+      },
+      {
+        "url": "https://www.arcmarumo.com/?_rsc=8nTjltbQWvg6NcbE",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 3538
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/09ouw4cybbr0h.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4041
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/1_b_tm3wqqtaz.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1947
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/134kwktq953r0.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1813
+      },
+      {
+        "url": "https://www.arcmarumo.com/news-watch?_rsc=_3WyR1AeprQyLPWl",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 5372
+      },
+      {
+        "url": "https://www.arcmarumo.com/profile?_rsc=OaIDnoGERc4CCAQ9",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 2844
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/0cysmklug28fm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1433
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/2-5-dyx-8dsia.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16857
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/02q6dvavkkmzh.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 8924
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/27fkz_hesr-qz.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 9392
+      },
+      {
+        "url": "https://www.arcmarumo.com/aafe13344bef70fc/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2384
+      },
+      {
+        "url": "https://www.arcmarumo.com/5d18c82ce29be22e/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7779
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ngr7c3v4/production/0d2f7998cf79c6182a9aaa65c399492e7c370faa-762x1150.webp?w=1200&auto=format",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 54793
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ngr7c3v4/production/0b6a9d47b94e751d049df2b3f31706402e30836b-762x1150.webp?w=1200&auto=format",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 27947
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ngr7c3v4/production/2c6d662d3a03cc811f4c4181f3752181cb1cdb05-762x1150.webp?w=1200&auto=format",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 98983
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ngr7c3v4/production/ac9e00d6e5087d500bf2219e149e167bd56ecd75-762x1150.webp?w=1200&auto=format",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 59050
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ngr7c3v4/production/de69761688b9f069680c2424a56b4048d88e613b-762x1150.webp?w=1200&auto=format",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 72891
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ngr7c3v4/production/da5428375cc9fd88bf102e806c3339ce75d3ece5-762x1150.webp?w=1200&auto=format",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 38328
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ngr7c3v4/production/5d872c051b87858247858e962bc7fad82874f136-762x1150.webp?w=1200&auto=format",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 25801
+      },
+      {
+        "url": "https://www.arcmarumo.com/work/makereign-academy?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 1286
+      },
+      {
+        "url": "https://www.arcmarumo.com/work/makereign-academy?_rsc=y6pgQWwLckoW4aDt",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 3647
+      },
+      {
+        "url": "https://www.arcmarumo.com/_next/static/immutable/chunks/1ocoz51g5g0mk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5722
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "crt-roll",
+        "duration": 7000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-in",
+        "duration": 800,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "crt-flicker",
+        "duration": 120,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-in",
+        "duration": 800,
+        "delay": 140,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "crt-flicker",
+        "duration": 120,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-in",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "grain-shift",
+        "duration": 900,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-out",
+        "duration": 420,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-out",
+        "duration": 420,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-out",
+        "duration": 420,
+        "delay": 140,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-in",
+        "duration": 800,
+        "delay": 140,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-in",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-in",
+        "duration": 800,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 350,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 350,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 560,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 560,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 140,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 140,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 350,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 350,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 420,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 420,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 630,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 630,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 700,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 700,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 770,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 770,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 950,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 210,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 210,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 630,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 630,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 490,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 490,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 350,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 350,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "clip-path",
+        "duration": 0,
+        "delay": 2200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "channel-hover-logo",
+        "duration": 360,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "channel-hover",
+        "duration": 360,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 2726,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 108,
+      "typography": {
+        "families": [
+          [
+            "mono",
+            9
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            9
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            9
+          ]
+        ],
+        "sizeMin": 13,
+        "sizeMedian": 13,
+        "sizeMax": 13,
+        "sizeMaxVw": 3.3,
+        "scaleRatio": 1,
+        "letterSpacingMean": -0.037,
+        "loadedFonts": [
+          {
+            "family": "mono",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 9
+      },
+      "color": {
+        "background": "rgb(17, 17, 17)",
+        "backgroundLuminance": 0.005605391624202723,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            1186
+          ],
+          [
+            "rgb(17, 17, 17)",
+            594
+          ],
+          [
+            "rgb(5, 5, 5)",
+            329
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(236, 233, 225)",
+            32
+          ],
+          [
+            "rgb(228, 223, 217)",
+            14
+          ],
+          [
+            "rgba(236, 233, 225, 0.5)",
+            8
+          ],
+          [
+            "rgb(252, 248, 239)",
+            2
+          ],
+          [
+            "rgb(255, 255, 255)",
+            2
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--bg": "#111",
+          "--brand": "#ff3131",
+          "--light": "#fcf8ef",
+          "--gray-100": "#e4dfd9",
+          "--gray-200": "#b2aeab",
+          "--body": "clamp(13px, .926vw, 18px)",
+          "--foot": "clamp(14px, 1.042vw, 20px)",
+          "--label": "#ffffffbf",
+          "--edge": "40px",
+          "--channel-ms": ".9s",
+          "--channel-snow": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.6 -0.55'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E\")",
+          "--channel-bands": "repeating-linear-gradient(to bottom, #000 0 14px, transparent 14px 19px, #000 19px 47px, transparent 47px 49px, #000 49px 83px, transparent 83px 90px)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 0,
+        "fixed": 1,
+        "grid": 4,
+        "flex": 3,
+        "absolute": 39,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            8,
+            9
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            16,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 4,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          500,
+          420,
+          420,
+          420
+        ],
+        "easings": [
+          "ease",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            900,
+            14
+          ],
+          [
+            300,
+            2
+          ],
+          [
+            600,
+            1
+          ],
+          [
+            950,
+            1
+          ],
+          [
+            500,
+            1
+          ]
+        ],
+        "keyframes": [
+          "channel-hover-logo",
+          "channel-hover",
+          "grain-shift",
+          "media-tracking",
+          "media-blink",
+          "pj-zoom-in",
+          "nf-static-flare",
+          "nf-bars-in",
+          "nf-jolt",
+          "nf-tear",
+          "nw-ticker",
+          "crt-roll",
+          "crt-flicker",
+          "swap-out",
+          "swap-in",
+          "cert-in",
+          "cert-out",
+          "sleeve-in",
+          "channel-snow",
+          "channel-blue"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 20,
+      "media": {
+        "canvases": [
+          {
+            "w": 742,
+            "h": 1600,
+            "area": 0.9
+          }
+        ],
+        "videos": [],
+        "svg": 0,
+        "images": 9,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 1,
+          "webgl2": 1
+        },
+        "raf": 251,
+        "io": 1,
+        "ro": 2,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Arc ©'26",
+      "lang": "en",
+      "description": "Arc: a multi-disciplinary designer and Awwwards Juror with over 7 years of experience crafting digital products for agencies, studios and startups."
+    },
+    "featuresBeforeScroll": {
+      "elements": 108,
+      "canvases": 1,
+      "animations": 3,
+      "hidden": 18
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 4726384,
+        "layoutCount": 52,
+        "recalcStyleCount": 149,
+        "scriptDuration": 0.140781,
+        "taskDuration": 0.46897,
+        "nodes": 298
+      },
+      "timing": {
+        "domContentLoaded": 184,
+        "load": 270,
+        "first-paint": 188,
+        "first-contentful-paint": 228
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "swap-in",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-in",
+        "duration": 800,
+        "delay": 140,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-in",
+        "duration": 800,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "crt-roll",
+        "duration": 7000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "crt-flicker",
+        "duration": 120,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "crt-flicker",
+        "duration": 120,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "grain-shift",
+        "duration": 900,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-out",
+        "duration": 420,
+        "delay": 140,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-out",
+        "duration": 420,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "swap-out",
+        "duration": 420,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

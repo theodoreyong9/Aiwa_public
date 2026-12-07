@@ -1,0 +1,4582 @@
+{
+  "url": "https://thesugarcoatedcult.com/",
+  "at": "2026-12-07T15:40:44.231Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 12471,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 350,
+      "typography": {
+        "families": [
+          [
+            "Druk Cond",
+            61
+          ],
+          [
+            "Druk Wide",
+            34
+          ],
+          [
+            "Helvetica Neue",
+            14
+          ]
+        ],
+        "weights": [
+          [
+            "900",
+            61
+          ],
+          [
+            "700",
+            35
+          ],
+          [
+            "400",
+            13
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            90
+          ]
+        ],
+        "sizeMin": 10,
+        "sizeMedian": 28,
+        "sizeMax": 252,
+        "sizeMaxVw": 17.5,
+        "scaleRatio": 9,
+        "letterSpacingMean": 0.051,
+        "loadedFonts": [
+          {
+            "family": "Druk Cond",
+            "weight": "900",
+            "style": "normal"
+          },
+          {
+            "family": "Druk Cond",
+            "weight": "900",
+            "style": "italic"
+          },
+          {
+            "family": "Druk Wide",
+            "weight": "700",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 109
+      },
+      "color": {
+        "background": "rgb(10, 10, 8)",
+        "backgroundLuminance": 0.0029914405390639226,
+        "backgrounds": [
+          [
+            "rgb(10, 10, 8)",
+            9556
+          ],
+          [
+            "rgb(255, 109, 0)",
+            3188
+          ],
+          [
+            "rgb(238, 239, 198)",
+            1225
+          ],
+          [
+            "rgb(6, 6, 5)",
+            1204
+          ],
+          [
+            "rgb(0, 0, 0)",
+            736
+          ],
+          [
+            "rgb(233, 233, 236)",
+            537
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(238, 239, 198)",
+            149
+          ],
+          [
+            "rgb(10, 10, 8)",
+            107
+          ],
+          [
+            "rgb(163, 164, 135)",
+            13
+          ],
+          [
+            "rgb(255, 109, 0)",
+            9
+          ]
+        ],
+        "meanSaturation": 0.26,
+        "rootVars": {
+          "--orange": "#FF6D00",
+          "--cream": "#EEEFC6",
+          "--ink": "#0a0a08",
+          "--ink-2": "#14140f",
+          "--line": "rgba(238, 239, 198, .18)",
+          "--sick": "#1b2410",
+          "--amber": "#2e2206",
+          "--mute": "#a3a487",
+          "--druk": "\"Druk Cond\", \"Druk Cond Fallback\", \"Impact\", \"Haettenschweiler\", \"Arial Narrow Bold\", sans-serif",
+          "--wide": "\"Druk Wide\", \"Druk Wide Fallback\", \"Arial Black\", sans-serif",
+          "--text": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "--hd": "56px",
+          "--dock": "0px",
+          "--pad": "clamp(16px, 4vw, 56px)",
+          "--ease": "cubic-bezier(.2, .7, .1, 1)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 11,
+        "sticky": 1,
+        "fixed": 8,
+        "grid": 34,
+        "flex": 29,
+        "absolute": 55,
+        "asymmetricGrids": 3,
+        "splitScreen": false,
+        "scrollHeight": 9387,
+        "pages": 10.4,
+        "spacing": [
+          [
+            14,
+            22
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            20,
+            6
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 10,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 5,
+        "animationDurations": [
+          350,
+          500,
+          350,
+          500,
+          16000,
+          2600,
+          38000,
+          3200,
+          320,
+          1000
+        ],
+        "easings": [
+          "ease",
+          "cubic-bezier(0.2, 0.7, 0.1, 1)",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            900,
+            15
+          ],
+          [
+            250,
+            14
+          ],
+          [
+            700,
+            14
+          ],
+          [
+            1000,
+            6
+          ],
+          [
+            350,
+            4
+          ]
+        ],
+        "keyframes": [
+          "grain",
+          "bump",
+          "veil-out",
+          "jit",
+          "card",
+          "scratch",
+          "ttl-off",
+          "push",
+          "tick",
+          "sweep",
+          "float",
+          "shopify-rotator",
+          "shopify-dash",
+          "acceleratedCheckoutLoadingSkeleton"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 10,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 836,
+            "area": 1.03
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.33
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.4
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-1.mp4?v=173233932018262569471791831938"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-2.mp4?v=171599167191022812061791831938"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-3.mp4?v=39558023516529267421791831938"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-4.mp4?v=63907818696999771711791831938"
+          }
+        ],
+        "svg": 1,
+        "images": 18,
+        "iframes": 1,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 6
+        },
+        "raf": 191,
+        "io": 4,
+        "ro": 0,
+        "mo": 4,
+        "startViewTransition": 0,
+        "workers": 1,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": true,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "The Sugar Coated Cult | Objects for the unsolvable era",
+      "lang": "en",
+      "description": "Objects for the well-dressed habit: the Meteorite ashtray, The Keys to Success keyring and KIT CRISIS. A shop at the end of the world."
+    },
+    "featuresBeforeScroll": {
+      "elements": 350,
+      "canvases": 3,
+      "animations": 11,
+      "hidden": 27
+    },
+    "scrollReveal": 17,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 6507592,
+        "layoutCount": 191,
+        "recalcStyleCount": 791,
+        "scriptDuration": 0.750593,
+        "taskDuration": 4.431296,
+        "nodes": 13783
+      },
+      "timing": {
+        "domContentLoaded": 557,
+        "load": 1062,
+        "first-paint": 448,
+        "first-contentful-paint": 448
+      }
+    },
+    "network": [
+      {
+        "url": "https://thesugarcoatedcult.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 30055
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/theme.css?v=29067894688395880331791831938",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 9513
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 2215
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/druk-condensed-super.woff2?v=130640534643164135951791831938",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 20978
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/checkouts/internal/preloads.js?locale=en-ES",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4039
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1130
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4103
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1436
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/privacy-banner/privacy-banner.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 22072
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.2.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 28601
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/tscc-logo-one-line-cream.svg?v=57412534212348922331791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 6706
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/tscc-logo-stacked-orange.svg?v=74890481273425363101791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 5872
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-1-poster.jpg?v=158308377347542161281791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 47303
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-2-poster.jpg?v=77269240653643046451791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 31738
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-3-poster.jpg?v=79008197724534689061791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42492
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-4-poster.jpg?v=149035834040113258801791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 59209
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/halftone-maps.js?v=108587365346961548851791831938",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 22741
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/theme.js?v=166797614191006083991791831938",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 7385
+      },
+      {
+        "url": "https://cdn.shopify.com/storefront/standard-actions.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5011
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/storefront/assets/storefront/autosizes-84416378.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1959
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/.well-known/shopify/monorail/unstable/produce_batch",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1135
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/wpm/b517eed15w99d63b05pbbd1414fm5ce255ddl.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 123117
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/.well-known/shopify/monorail/unstable/produce_batch",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1134
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4386
+      },
+      {
+        "url": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB2ZXJzaW9uPSIxLjEiIGlkPSJMYXllcl8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCIKCSB2aWV3Qm94PSIwIDAgMjQgMjQiIHN0eWxlPSJlbmFibGUtYmFja2dyb3VuZDpuZXcgMCAwIDI1NSAyNTU7IiB4bWw6c3BhY2U9InByZXNlcnZlIiBmaWxsPSJXaW5kb3ciPgo8Zz4KCTxjaXJjbGUgY3g9IjEyIiBjeT0iNiIgcj0iMiIvPgoJPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMiIvPgoJPGNpcmNsZSBjeD0iMTIiIGN5PSIxOCIgcj0iMiIvPgo8L2c+Cjwvc3ZnPgo=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/grain.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 18907
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/druk-wide-bold.woff2?v=184460905314169180901791831938",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 22243
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/druk-condensed-super-italic.woff2?v=7849435629167350211791831938",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 21204
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/halftone-block-cream.svg?v=65446517529540876531791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 369813
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/seq-meteorite-1.webp?v=97137439252308287811791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16909
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/seq-meteorite-2.webp?v=139566178216758197121791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19266
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/seq-meteorite-3.webp?v=122965418985008764711791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20596
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/seq-meteorite-4.webp?v=164613356489490117811791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23064
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/seq-meteorite-5.webp?v=176463724124670770991791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 17776
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/seq-meteorite-6.webp?v=21959461177301200091791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16456
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/files/the-meteorite-ashtray-alone.webp?v=1791824999&width=700",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13831
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/files/the-keys-to-success-keyring-red-key.webp?v=1791825017&width=700",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 19497
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/files/kit-crisis-the-whole-range.webp?v=1791826094&width=700",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 53292
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/api/collect",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "",
+        "fromCache": false
+      },
+      {
+        "url": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDE5LjIuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAxOTYgMTk2IiBzdHlsZT0iZW5hYmxlLWJhY2tncm91bmQ6bmV3IDAgMCAxOTYgMTk2OyIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+CjxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik05OCw0OXY0Yy0yNC45LDAtNDUsMjAuMS00NSw0NQoJYzAsMTgsMTAuNiwzMy42LDI1LjksNDAuOGwtMS43LDMuNmMwLjEsMCwwLjIsMC4xLDAuMywwLjFjLTAuMSwwLTAuMi0wLjEtMC4zLTAuMWwwLDBDNjAuNSwxMzQuNSw0OSwxMTcuNiw0OSw5OAoJQzQ5LDcwLjksNzAuOSw0OSw5OCw0OXoiLz4KPC9zdmc+Cg==",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDE5LjIuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAxOTYgMTk2IiBzdHlsZT0iZW5hYmxlLWJhY2tncm91bmQ6bmV3IDAgMCAxOTYgMTk2OyIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+CjxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0xNDcsOThjMCwxOS42LTExLjUsMzYuNS0yOC4yLDQ0LjRsMCwwYy0wLjEsMC0wLjIsMC4xLTAuMywwLjEKCWMwLjEsMCwwLjItMC4xLDAuMy0wLjFsLTEuNy0zLjZDMTMyLjQsMTMxLjYsMTQzLDExNiwxNDMsOThjMC0yNC45LTIwLjEtNDUtNDUtNDV2LTRDMTI1LjEsNDksMTQ3LDcwLjksMTQ3LDk4eiIvPgo8L3N2Zz4K",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml;base64,PHN2ZyBmaWxsPSJXaW5kb3ciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHBhdGggZD0iTTggNXYxNGwxMS03eiIvPgogICAgPHBhdGggZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgo8L3N2Zz4K",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml;base64,PHN2ZyBmaWxsPSJXaW5kb3ciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHBhdGggZD0iTTE2LjUgMTJjMC0xLjc3LTEuMDItMy4yOS0yLjUtNC4wM3YyLjIxbDIuNDUgMi40NWMuMDMtLjIuMDUtLjQxLjA1LS42M3ptMi41IDBjMCAuOTQtLjIgMS44Mi0uNTQgMi42NGwxLjUxIDEuNTFDMjAuNjMgMTQuOTEgMjEgMTMuNSAyMSAxMmMwLTQuMjgtMi45OS03Ljg2LTctOC43N3YyLjA2YzIuODkuODYgNSAzLjU0IDUgNi43MXpNNC4yNyAzTDMgNC4yNyA3LjczIDlIM3Y2aDRsNSA1di02LjczbDQuMjUgNC4yNWMtLjY3LjUyLTEuNDIuOTMtMi4yNSAxLjE4djIuMDZjMS4zOC0uMzEgMi42My0uOTUgMy42OS0xLjgxTDE5LjczIDIxIDIxIDE5LjczbC05LTlMNC4yNyAzek0xMiA0TDkuOTEgNi4wOSAxMiA4LjE4VjR6Ii8+CiAgICA8cGF0aCBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+Cjwvc3ZnPgo=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml;base64,PHN2ZyBmaWxsPSJXaW5kb3ciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHBhdGggZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogICAgPHBhdGggZD0iTTcgMTRINXY1aDV2LTJIN3YtM3ptLTItNGgyVjdoM1Y1SDV2NXptMTIgN2gtM3YyaDV2LTVoLTJ2M3pNMTQgNXYyaDN2M2gyVjVoLTV6Ii8+Cjwvc3ZnPgo=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.init-shop-cart-sync_Dt6WMeGn.en.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1771
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.document_DMcRsBXN.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1079
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.window_CAbVMZox.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1273
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.init_D9SOv4ZB.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1142
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.register_CXRE7NDV.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 16914
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.networkErrorMessages_Du380vAr.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1018
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.shop-cart-sync_AbckRc55.en.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3946
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.defineInitFunction_DyjeAYT_.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 934
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.casing_U_9x-Om3.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5445
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.v4_C3N_0s0v.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1353
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_DutSSBUO.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3940
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useUserRecognitionSignal_DAMpk8wr.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1213
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.storage_n5jjEbMM.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1013
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.hooks_C1fX6yo8.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 855
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.authorize_DINGMyE5.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 948
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useEventListener_CKWEviJ5.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1443
+      },
+      {
+        "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.validators_BbO3UEjF.esm.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1268
+      },
+      {
+        "url": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 204,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/web-pixel-shopify-app-pixel@0540/sandbox/worker.legacy.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/legacy/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 1793
+      },
+      {
+        "url": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 93
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/.well-known/shopify/monorail/unstable/produce_batch",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1130
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/.well-known/shopify/monorail/unstable/produce_batch",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false
+      },
+      {
+        "url": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 204,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://shop.app/pay/hop?analytics_trace_id=fae93ca4-6e89-4f8c-8fb4-1e5eb2ed11c9&target_origin=https%3A%2F%2Fthesugarcoatedcult.com&client_handle=i2cncz-zq.myshopify.com",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "script",
+        "status": 403,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 36
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/wpm/s517eed15w99d63b05pbbd1414fm5ce255ddl.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 48029
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/.well-known/shopify/monorail/unstable/produce_batch",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/polyfills-legacy.Bpbx8b4N.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 128996
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/.well-known/shopify/monorail/unstable/produce_batch",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.pMT2PyUL.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 7913
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/630ba094-legacy.Bs6MaAQS.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 39554
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.CFx7sRG2.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5165
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6-legacy.BAezQQBq.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 8145
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.BD6bFdg3.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1293
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa-legacy.D04nJowS.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 432765
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.AR7MqQTI.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5252
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/918d9927-legacy.D3wiBQoM.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 11513
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7bebfc62-legacy.DqTE7gzg.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1311
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/d7e1a0c4-legacy.BWu1h8DI.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2262
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/e537bcbb-legacy.BRMdibtn.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1058
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/061e3c3e-legacy.IFkff19N.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1142
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/e7b7b3c8-legacy.d2qyryhJ.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2336
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/80fdeeb3-legacy.CyD_do7o.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1183
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/c365963c-legacy.BWnIpQJG.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1106
+      },
+      {
+        "url": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 36
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968-legacy.DvTOGjrM.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 30404
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786-legacy.Bpvjj7dq.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 9361
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54-legacy.sUvnbu4s.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 34132
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/586c71dd-legacy.D5UahowE.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 27904
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/fed1e52e-legacy.CAMAylQS.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3835
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/6b3955c7-legacy.C-4ieOIO.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2357
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/4d1f87e8-legacy.SdcgGC9h.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2136
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7145afb9-legacy.ki8DRZP_.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3853
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/4a7d7708-legacy.aM8KD0ZV.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1786
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/07aa1900-legacy.CQFLeGfZ.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 962
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/915cbc28-legacy.BFIRkEW2.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1007
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/73d07590-legacy.HhN3xi4r.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1196
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/3a3c5f30-legacy.DAOOP0As.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 7842
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/b46ac9a7-legacy.B0_f82eo.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1056
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/a6c9c81d-legacy.pPiZvvUc.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3082
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/490c41db-legacy.DveJHzfT.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1553
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/842fe2e7-legacy.Grz_gkvJ.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1369
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/01bc95fe-legacy.BwH0WbWD.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1178
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/88e607f9-legacy.DYRdCLsE.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1318
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/363db79f-legacy.CU6T1B6w.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1309
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/3ecede2a-legacy.YGKUWIBi.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1511
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/a575d099-legacy.5Wg3XVjd.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2111
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/a64c2725-legacy.-cfzKcwr.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2640
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/ed5f0b66-legacy.B85Nq4go.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1912
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/a250d38b-legacy.Cafv-oAb.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1536
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/d9501cea-legacy.sY_qH0qm.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1199
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/f528c955-legacy.Cg5WIboQ.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2615
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/5b789191-legacy.Ca8C52vC.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1265
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/e7a0145e-legacy.BRIyq4rC.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1822
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/f21744ee-legacy.BPegVdP3.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3899
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/c6d88550-legacy.D7u_nqHW.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2241
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/4e558fa9-legacy.Culx-WsW.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1952
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/2a806362-legacy.ym4siBAL.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3914
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/98c8981c-legacy.DJxcjBa9.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1080
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/a79e3ecd-legacy.DjZ_HpwQ.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1372
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/0bee5d40-legacy.Rf3sK_aD.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1392
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/e7daa8b4-legacy.BTYg_psv.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1697
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/12ae8bba-legacy.Z54X3i1Z.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1664
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/3ac99be0-legacy.B9A5yC55.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1681
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d-legacy.Ds4FdAsk.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2562
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/5f07060a-legacy.D_PUm_Aq.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1345
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/c50e6a56-legacy.DDPEvKlV.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1044
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/6d436bae-legacy.DjaWRDBr.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2399
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/9eae74e8-legacy.BpRKKN-h.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1204
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/249a53d0-legacy.Bk5vI8gQ.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3212
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/0d2135f6-legacy.Ce_bc2wR.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2015
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/4b5957c0-legacy.CXfqY6iE.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1630
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7d18ed55-legacy.D-ksrsJ-.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1780
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/halftone-block-orange.svg?v=113400137307518362851791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 368979
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/tscc-logo-stacked-cream.svg?v=5743115688985682631791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 6298
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5-legacy.B8JE-t0J.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2989
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/3eedc7e7-legacy.Co5KnjtO.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1149
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/8896652d-legacy.BXZTHxdB.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 29727
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/f2281215-legacy.DdFVz-SO.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1107
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/4d6edd3b-legacy.CeUXnNmg.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3831
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/29918b28-legacy.B3sVIydf.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1044
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/3e3e2997-legacy.D80ZKBDU.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4334
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/6c8a0fad-legacy.BQfa4hHf.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1168
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/d6effa8d-legacy.Dbkm3ri8.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1142
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/d044a39a-legacy.CG7f4y5j.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3303
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/1a76187d-legacy.D7LVUkFQ.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1200
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/6d4811f3-legacy.DM-S6Vkp.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4643
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/c7be5a6b-legacy.D1myG4rb.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2424
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/2561c8ea-legacy.BxgWP0uE.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1152
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/55432860-legacy.D40vnKe9.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 41203
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/c1ce8725-legacy.CpTPEW9j.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1042
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/1fe7ac5c-legacy.DCfxfLsz.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1790
+      },
+      {
+        "url": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 36
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/.well-known/shopify/fec/produce",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 768
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/b3ce6b59-legacy.DXAFv0ub.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1319
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/8b5415ac-legacy.e9vEEaKR.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4137
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/post-1.webp?v=62621024907480324871791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 108065
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/post-2.webp?v=44103546132104490691791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 211952
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/post-3.webp?v=171044871331699106501791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 64026
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/182c4855-legacy.uEA8xZKL.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2123
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/2e5cc14a-legacy.C4q04vLn.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1051
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7cff86a6-legacy.DxRW3JB0.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2049
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/aa026cd4-legacy.JQIMTnOq.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1905
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/97d62018-legacy.BkL_q9iP.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2447
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/5bf177e7-legacy.DNHo29dl.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2638
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67-legacy.C-z7e9h9.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1259
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3-legacy.A0b4IKT0.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4195
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/e2681aa3-legacy.D_DcvfBb.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1440
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7ab05b70-legacy.Ds4nAQvf.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1838
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/4c5b1c9e-legacy.HSlrDaaG.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1400
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/a541bc81-legacy.4x0-_A9r.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1204
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/d8e10ddd-legacy.CWkVraLy.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1165
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/9c9e73e7-legacy.2FVO61O7.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1379
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/86db182a-legacy.DmKsKduI.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1512
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/6176fa1a-legacy.BFsVnZ8u.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1434
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/1ceca16a-legacy.xZ7Jk0RM.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5521
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/91c17e55-legacy.BjZsRhiI.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3082
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/25e11426-legacy.46YmKEsZ.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1766
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/53a8b91e-legacy.DgIOSCSX.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 6026
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/35c13dac-legacy.CKTjr7bg.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1810
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7da17407-legacy.D1fTgwPu.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1461
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/tscc-logo-stacked-black.svg?v=78724838560285151841791831938",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 6282
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/0a48db91-legacy.DIbhT5PW.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3745
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/5ff3d22a-legacy.CsvYhqbR.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1189
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/bbe16958-legacy.Bq4SpoIh.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1368
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/40cde38a-legacy.2wTNW4vy.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 6241
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/13790aaa-legacy.g9Stxh_S.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1005
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/be31ec15-legacy.C3-1RE3H.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4307
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/e7f252cb-legacy.2KhpvyZ1.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2998
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/17db3e71-legacy.8WX-ch6_.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1098
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/f0b3b291-legacy.Dm-KYBr3.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 6062
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/74ccacdb-legacy.BvFx2qFg.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1003
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/e7ae9e74-legacy.DrPUpmyi.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4028
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/abe8b5f7-legacy.o4Ipex7v.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1515
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/a222330e-legacy.jenbaynj.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4525
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/91e796b6-legacy.BTaiuqoH.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1703
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/4582eeb2-legacy.C0oIJSdH.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1256
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/62307d0c-legacy.B8ps3Pma.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1244
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/72fde58e-legacy.CkU_kqed.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3516
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/8cad6ded-legacy.CCH9RTay.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1642
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/e6a05f36-legacy.C1wkAh87.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1240
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/api/collect",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "",
+        "fromCache": false
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/8e6bd8e5-legacy.DlLfIwf6.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2452
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7f8a587d-legacy.XehZFLm9.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1137
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-1.mp4?v=173233932018262569471791831938",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-2.mp4?v=171599167191022812061791831938",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-3.mp4?v=39558023516529267421791831938",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-4.mp4?v=63907818696999771711791831938",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/1cb27d03-legacy.C69VJeYX.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1193
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/40012fcf-legacy.Bm7fz9vh.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1171
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7aefefff-legacy.DSDM7Ura.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3169
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/ddcccf92-legacy.BF1bD6Yc.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1827
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/30a07f0a-legacy.Fbywm9BA.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1280
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/496f2aa8-legacy.CIEjX7_z.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1878
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/254e9edd-legacy.BGJk58I-.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2463
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/d6267e8e-legacy.fyCj1-4K.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1717
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/d4079a22-legacy.DBoibHR4.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2066
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/45edf88e-legacy.CpSw8r3M.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2849
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/0512e2bd-legacy.DtxOKD_m.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1062
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7512c8b0-legacy.D_rfLCxG.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3333
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/78002b29-legacy.D8UVSa93.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4446
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/87b7ed98-legacy.DyDh7MWb.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1925
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/14709e78-legacy.CiJPlRmt.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3642
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7061a6e6-legacy.BDwOqbX4.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 43042
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/074d27c1-legacy.BqeeHYnV.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10062
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/a551890f-legacy.rKoU_-Cz.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1981
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/4e1c6983-legacy.CPxTGuig.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1752
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/590e633d-legacy.DI36gfjj.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 974
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/224e397c-legacy.Dazlom4h.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1736
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/26e51916-legacy.DWtZVzFS.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1354
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/fe498f88-legacy.CmPH3fk2.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1224
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7127e4db-legacy.BbIw8mXf.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1275
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7edc8754-legacy.JfjKVaBy.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1131
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/6582283d-legacy.BN_zDUAS.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1458
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/85d3bf08-legacy.Ba8eOJ5T.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4380
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/d089c142-legacy.DYDeMjm5.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1589
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/54413ead-legacy.CGuANXG1.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 7256
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/a2c8ca02-legacy.uW3IXWAR.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1565
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/82f905aa-legacy.1XroifIL.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1194
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/c77c3960-legacy.zDCoPLgh.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 26131
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/12d35d17-legacy.t5wVqPIE.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1092
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/de6d4883-legacy.CH636MpS.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 7366
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/2d25eac9-legacy.C5KLDQIQ.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1106
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/4c3a5c30-legacy.DmcsYcXc.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1243
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/49893b31-legacy.DIAjUpFW.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1138
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/4aa74762-legacy.G4Ap3PVe.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1300
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/e5cf08af-legacy.jWBbmeIn.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1017
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/a7965ea0-legacy.CYI6a5xE.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1236
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/93d3a154-legacy.2dIKu9uf.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1136
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/10824713-legacy.BFhWuUbY.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1358
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/da69fe35-legacy.Bb6fmodJ.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1440
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/94613112-legacy.BHOTaYcS.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3389
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/d40a6c82-legacy.BqfIdAZ2.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1197
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/6bd51c82-legacy._E9AA5Xe.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1322
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/367a7e5f-legacy.D5P3Osdo.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1033
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/028d9e2d-legacy.D0f_42nq.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4749
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/3e956001-legacy.DqWwuS7k.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1120
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7c6f474a-legacy.Dffn7rn9.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1020
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/34ff974f-legacy.CEXszpa-.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1273
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/f7f2bfdf-legacy.CnLOm1m7.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 979
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/9d92bc1d-legacy.BqZghMrn.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1522
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/1051d037-legacy.DqneIBjm.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 976
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/d6e3484e-legacy.DMRA5NJL.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1938
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/7b7cb3dd-legacy.Czg0g96y.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1270
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/c1f7b20a-legacy.CSKaRp2Z.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2892
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/4b605bba-legacy.DR2OCQbT.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2658
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/fa65aabd-legacy.UtMC0Jo_.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2744
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shopifycloud/checkout-web/assets/c1/02b7bfba-legacy.uNwLZMnc.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1563
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/api/collect",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "",
+        "fromCache": false
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "container-rotate",
+        "duration": 1568,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "container-rotate",
+        "duration": 1568,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fill-unfill-rotate",
+        "duration": 5332,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "container-rotate",
+        "duration": 1568,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mask-1-spin",
+        "duration": 1333,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mask-2-spin",
+        "duration": 1333,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "container-rotate",
+        "duration": 1568,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mask-2-spin",
+        "duration": 1333,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mask-1-spin",
+        "duration": 1333,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mask-1-spin",
+        "duration": 1333,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fill-unfill-rotate",
+        "duration": 5332,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fill-unfill-rotate",
+        "duration": 5332,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mask-1-spin",
+        "duration": 1333,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mask-2-spin",
+        "duration": 1333,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fill-unfill-rotate",
+        "duration": 5332,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mask-2-spin",
+        "duration": 1333,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ttl-off",
+        "duration": 400,
+        "delay": 3900,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "sweep",
+        "duration": 3200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "jit",
+        "duration": 320,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "card",
+        "duration": 850,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "card",
+        "duration": 600,
+        "delay": 1050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "grain",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "scratch",
+        "duration": 700,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "scratch",
+        "duration": 1100,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "card",
+        "duration": 800,
+        "delay": 1700,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "push",
+        "duration": 16000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "card",
+        "duration": 1300,
+        "delay": 2550,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "jit",
+        "duration": 2600,
+        "delay": 4200,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "tick",
+        "duration": 38000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 270,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 180,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 180,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 349.567750786057,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 490.33001831187164,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 494.27992946149845,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 180,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "error",
+        "text": "Refused to frame 'https://shop.app/' because an ancestor violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.shopify.com\"."
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 403 ()"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://thesugarcoatedcult.com/api/collect",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/.well-known/shopify/monorail/unstable/produce_batch",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://shop.app/pay/hop?analytics_trace_id=fae93ca4-6e89-4f8c-8fb4-1e5eb2ed11c9&target_origin=https%3A%2F%2Fthesugarcoatedcult.com&client_handle=i2cncz-zq.myshopify.com",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/.well-known/shopify/monorail/unstable/produce_batch",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/.well-known/shopify/monorail/unstable/produce_batch",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/api/collect",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-2.mp4?v=171599167191022812061791831938",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-3.mp4?v=39558023516529267421791831938",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-4.mp4?v=63907818696999771711791831938",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-1.mp4?v=173233932018262569471791831938",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/api/collect",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 3,
+      "workers": 1
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 5821,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 350,
+      "typography": {
+        "families": [
+          [
+            "Druk Cond",
+            60
+          ],
+          [
+            "Druk Wide",
+            31
+          ],
+          [
+            "Helvetica Neue",
+            14
+          ]
+        ],
+        "weights": [
+          [
+            "900",
+            60
+          ],
+          [
+            "700",
+            32
+          ],
+          [
+            "400",
+            13
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            88
+          ]
+        ],
+        "sizeMin": 10.5,
+        "sizeMedian": 26,
+        "sizeMax": 95.94,
+        "sizeMaxVw": 24.6,
+        "scaleRatio": 3.7,
+        "letterSpacingMean": 0.048,
+        "loadedFonts": [
+          {
+            "family": "Druk Cond",
+            "weight": "900",
+            "style": "normal"
+          },
+          {
+            "family": "Druk Cond",
+            "weight": "900",
+            "style": "italic"
+          },
+          {
+            "family": "Druk Wide",
+            "weight": "700",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 105
+      },
+      "color": {
+        "background": "rgb(10, 10, 8)",
+        "backgroundLuminance": 0.0029914405390639226,
+        "backgrounds": [
+          [
+            "rgb(10, 10, 8)",
+            1660
+          ],
+          [
+            "rgb(255, 109, 0)",
+            921
+          ],
+          [
+            "rgb(238, 239, 198)",
+            318
+          ],
+          [
+            "rgb(0, 0, 0)",
+            296
+          ],
+          [
+            "rgb(6, 6, 5)",
+            285
+          ],
+          [
+            "rgb(230, 230, 233)",
+            128
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(238, 239, 198)",
+            141
+          ],
+          [
+            "rgb(10, 10, 8)",
+            106
+          ],
+          [
+            "rgb(163, 164, 135)",
+            10
+          ],
+          [
+            "rgb(255, 109, 0)",
+            9
+          ]
+        ],
+        "meanSaturation": 0.26,
+        "rootVars": {
+          "--orange": "#FF6D00",
+          "--cream": "#EEEFC6",
+          "--ink": "#0a0a08",
+          "--ink-2": "#14140f",
+          "--line": "rgba(238, 239, 198, .18)",
+          "--sick": "#1b2410",
+          "--amber": "#2e2206",
+          "--mute": "#a3a487",
+          "--druk": "\"Druk Cond\", \"Druk Cond Fallback\", \"Impact\", \"Haettenschweiler\", \"Arial Narrow Bold\", sans-serif",
+          "--wide": "\"Druk Wide\", \"Druk Wide Fallback\", \"Arial Black\", sans-serif",
+          "--text": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "--hd": "56px",
+          "--dock": "0px",
+          "--pad": "clamp(16px, 4vw, 56px)",
+          "--ease": "cubic-bezier(.2, .7, .1, 1)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 10,
+        "sticky": 0,
+        "fixed": 8,
+        "grid": 34,
+        "flex": 29,
+        "absolute": 47,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 6688,
+        "pages": 7.9,
+        "spacing": [
+          [
+            3,
+            24
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            28,
+            6
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 10,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 5,
+        "animationDurations": [
+          1000,
+          1000,
+          1000,
+          1000,
+          16000,
+          2600,
+          38000,
+          3200,
+          320,
+          1000
+        ],
+        "easings": [
+          "cubic-bezier(0.2, 0.7, 0.1, 1)",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            900,
+            15
+          ],
+          [
+            700,
+            14
+          ],
+          [
+            250,
+            8
+          ],
+          [
+            1000,
+            6
+          ],
+          [
+            350,
+            4
+          ]
+        ],
+        "keyframes": [
+          "grain",
+          "bump",
+          "veil-out",
+          "jit",
+          "card",
+          "scratch",
+          "ttl-off",
+          "push",
+          "tick",
+          "sweep",
+          "float",
+          "shopify-rotator",
+          "shopify-dash",
+          "acceleratedCheckoutLoadingSkeleton"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 12,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 1460,
+            "area": 0.94
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.17
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.22
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-1.mp4?v=173233932018262569471791831938"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-2.mp4?v=171599167191022812061791831938"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-3.mp4?v=39558023516529267421791831938"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-4.mp4?v=63907818696999771711791831938"
+          }
+        ],
+        "svg": 1,
+        "images": 18,
+        "iframes": 1,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 6
+        },
+        "raf": 182,
+        "io": 5,
+        "ro": 0,
+        "mo": 4,
+        "startViewTransition": 0,
+        "workers": 1,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": true,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "The Sugar Coated Cult | Objects for the unsolvable era",
+      "lang": "en",
+      "description": "Objects for the well-dressed habit: the Meteorite ashtray, The Keys to Success keyring and KIT CRISIS. A shop at the end of the world."
+    },
+    "featuresBeforeScroll": {
+      "elements": 350,
+      "canvases": 3,
+      "animations": 11,
+      "hidden": 27
+    },
+    "scrollReveal": 15,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 6630128,
+        "layoutCount": 34,
+        "recalcStyleCount": 362,
+        "scriptDuration": 0.330113,
+        "taskDuration": 1.52632,
+        "nodes": 13664
+      },
+      "timing": {
+        "domContentLoaded": 458,
+        "load": 775,
+        "first-paint": 292,
+        "first-contentful-paint": 292
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "ttl-off",
+        "duration": 400,
+        "delay": 3900,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "sweep",
+        "duration": 3200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "card",
+        "duration": 850,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "card",
+        "duration": 600,
+        "delay": 1050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "scratch",
+        "duration": 700,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "tick",
+        "duration": 38000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "jit",
+        "duration": 320,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "grain",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "scratch",
+        "duration": 1100,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "card",
+        "duration": 800,
+        "delay": 1700,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "push",
+        "duration": 16000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "card",
+        "duration": 1300,
+        "delay": 2550,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "jit",
+        "duration": 2600,
+        "delay": 4200,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 270,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 180,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 180,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 180,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 140,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 140,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 80,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 180,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 80,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 900,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 180,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 180,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 90,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "error",
+        "text": "Refused to frame 'https://shop.app/' because an ancestor violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.shopify.com\"."
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 403 ()"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://thesugarcoatedcult.com/api/collect",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/.well-known/shopify/monorail/unstable/produce_batch",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://shop.app/pay/hop?analytics_trace_id=021d878d-3104-4b56-8c82-944751af1719&target_origin=https%3A%2F%2Fthesugarcoatedcult.com&client_handle=i2cncz-zq.myshopify.com",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/.well-known/shopify/monorail/unstable/produce_batch",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/.well-known/shopify/monorail/unstable/produce_batch",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/cdn/shop/t/9/assets/reel-1.mp4?v=173233932018262569471791831938",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://thesugarcoatedcult.com/api/collect",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 3,
+      "workers": 1
+    }
+  }
+}

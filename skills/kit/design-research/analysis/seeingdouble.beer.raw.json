@@ -1,0 +1,1937 @@
+{
+  "url": "https://seeingdouble.beer/",
+  "at": "2026-12-07T15:39:55.338Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 8701,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1561,
+      "typography": {
+        "families": [
+          [
+            "Bricolage Grotesque",
+            22
+          ],
+          [
+            "DM Mono",
+            22
+          ],
+          [
+            "Anybody",
+            10
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            22
+          ],
+          [
+            "900",
+            10
+          ],
+          [
+            "800",
+            9
+          ],
+          [
+            "500",
+            7
+          ],
+          [
+            "700",
+            4
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            33
+          ]
+        ],
+        "sizeMin": 12,
+        "sizeMedian": 16.56,
+        "sizeMax": 200,
+        "sizeMaxVw": 13.9,
+        "scaleRatio": 12.1,
+        "letterSpacingMean": 0.07,
+        "loadedFonts": [
+          {
+            "family": "Anybody",
+            "weight": "900",
+            "style": "normal"
+          },
+          {
+            "family": "Bricolage Grotesque",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Bricolage Grotesque",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Bricolage Grotesque",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Bricolage Grotesque",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Bricolage Grotesque",
+            "weight": "800",
+            "style": "normal"
+          },
+          {
+            "family": "DM Mono",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "DM Mono",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 54
+      },
+      "color": {
+        "background": "rgb(239, 228, 205)",
+        "backgroundLuminance": 0.7824530543332913,
+        "backgrounds": [
+          [
+            "rgb(13, 13, 13)",
+            1335
+          ],
+          [
+            "rgb(244, 161, 80)",
+            1296
+          ],
+          [
+            "rgb(255, 253, 246)",
+            390
+          ],
+          [
+            "rgb(239, 228, 205)",
+            6
+          ],
+          [
+            "rgb(42, 36, 32)",
+            0
+          ],
+          [
+            "rgb(143, 137, 124)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(13, 13, 13)",
+            306
+          ],
+          [
+            "rgb(244, 161, 80)",
+            249
+          ],
+          [
+            "rgb(27, 22, 18)",
+            221
+          ],
+          [
+            "rgb(42, 36, 32)",
+            43
+          ],
+          [
+            "rgb(91, 74, 58)",
+            30
+          ]
+        ],
+        "meanSaturation": 0.2,
+        "rootVars": {
+          "--paper": "#efe4cd",
+          "--paper-deep": "#e3d2b1",
+          "--type": "#1b1612",
+          "--type-soft": "#5b4a3a",
+          "--ink-k": "#0d0d0d",
+          "--ink-o": "#f4a150",
+          "--focus": "#1b1612",
+          "--gutter": "clamp(16px, 3vw, 40px)",
+          "--font": "\"Bricolage Grotesque\", ui-sans-serif, system-ui, sans-serif"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 7,
+        "sticky": 0,
+        "fixed": 2,
+        "grid": 23,
+        "flex": 14,
+        "absolute": 39,
+        "asymmetricGrids": 3,
+        "splitScreen": false,
+        "scrollHeight": 4746,
+        "pages": 5.3,
+        "spacing": [
+          [
+            8,
+            17
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            18,
+            4
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 41,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 23,
+        "animationDurations": [
+          700,
+          700,
+          700,
+          700,
+          700,
+          700,
+          700,
+          700,
+          700,
+          700,
+          700,
+          700,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          1800,
+          1800
+        ],
+        "easings": [
+          "ease",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            700,
+            13
+          ],
+          [
+            200,
+            13
+          ],
+          [
+            550,
+            1
+          ],
+          [
+            250,
+            1
+          ],
+          [
+            150,
+            1
+          ]
+        ],
+        "keyframes": [
+          "rock",
+          "dot",
+          "cue",
+          "slosh",
+          "fly-left",
+          "fly-right",
+          "bob",
+          "throb",
+          "twinkle",
+          "drift",
+          "caret",
+          "shove-ipa",
+          "shove-stout"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 2,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 1440,
+            "h": 906,
+            "area": 1.01
+          }
+        ],
+        "videos": [],
+        "svg": 19,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 2
+        },
+        "raf": 1424,
+        "io": 4,
+        "ro": 2,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Seeing Double · A drawing that changes with your beer",
+      "lang": "en",
+      "description": "A two-ink drawing printed on a clear growler. Pour an IPA or a stout and watch half of it disappear. An interactive illustration by Riley Adkisson."
+    },
+    "featuresBeforeScroll": {
+      "elements": 2164,
+      "canvases": 2,
+      "animations": 31,
+      "hidden": 16
+    },
+    "scrollReveal": 14,
+    "hover": {
+      "probed": 6,
+      "changed": 1
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 2927100,
+        "layoutCount": 967,
+        "recalcStyleCount": 999,
+        "scriptDuration": 1.241363,
+        "taskDuration": 4.595643,
+        "nodes": 4490
+      },
+      "timing": {
+        "domContentLoaded": 460,
+        "load": 500,
+        "first-paint": 444,
+        "first-contentful-paint": 444
+      }
+    },
+    "network": [
+      {
+        "url": "https://seeingdouble.beer/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 7100
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75,900&family=DM+Mono:wght@400;500&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 888
+      },
+      {
+        "url": "https://seeingdouble.beer/src/styles.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 12877
+      },
+      {
+        "url": "https://seeingdouble.beer/_vercel/insights/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2342
+      },
+      {
+        "url": "https://seeingdouble.beer/src/main.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 13143
+      },
+      {
+        "url": "https://seeingdouble.beer/src/geometry.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1924
+      },
+      {
+        "url": "https://seeingdouble.beer/src/tilt.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1392
+      },
+      {
+        "url": "https://seeingdouble.beer/src/intro.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 8210
+      },
+      {
+        "url": "https://seeingdouble.beer/src/fizz.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2732
+      },
+      {
+        "url": "https://seeingdouble.beer/src/sections.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4622
+      },
+      {
+        "url": "https://seeingdouble.beer/src/doodle.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2654
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .15  0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='48'%3E%3Cpath fill='%23fbf3e1' d='M0 22Q6 13 14 18Q21 10 30 16Q38 9 46 16Q54 11 62 17Q70 8 80 15Q88 11 96 17Q104 9 114 16Q122 12 130 17Q138 9 148 16Q154 13 160 22V48H0Z'/%3E%3Cg fill='%23f1dfbd'%3E%3Ccircle cx='12' cy='26' r='2'/%3E%3Ccircle cx='38' cy='23' r='1.4'/%3E%3Ccircle cx='57' cy='28' r='2.2'/%3E%3Ccircle cx='84' cy='24' r='1.6'/%3E%3Ccircle cx='108' cy='28' r='1.8'/%3E%3Ccircle cx='131' cy='24' r='1.3'/%3E%3Ccircle cx='150' cy='28' r='2'/%3E%3C/g%3E%3Cpath fill='%23f4a150' d='M0 36Q40 32 80 36T160 36V48H0Z'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/anybody/v13/VuJbdNvK2Ib2ppdWYq311GH32hxIv0tD5grncSUi2F_Wim4JfmfPrg.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 30948
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bricolagegrotesque/v9/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvSniyM0.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 45649
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='48'%3E%3Cpath fill='%23d8b98c' d='M0 22Q6 13 14 18Q21 10 30 16Q38 9 46 16Q54 11 62 17Q70 8 80 15Q88 11 96 17Q104 9 114 16Q122 12 130 17Q138 9 148 16Q154 13 160 22V48H0Z'/%3E%3Cg fill='%23c4a171'%3E%3Ccircle cx='12' cy='26' r='2'/%3E%3Ccircle cx='38' cy='23' r='1.4'/%3E%3Ccircle cx='57' cy='28' r='2.2'/%3E%3Ccircle cx='84' cy='24' r='1.6'/%3E%3Ccircle cx='108' cy='28' r='1.8'/%3E%3Ccircle cx='131' cy='24' r='1.3'/%3E%3Ccircle cx='150' cy='28' r='2'/%3E%3C/g%3E%3Cpath fill='%230d0d0d' d='M0 36Q40 32 80 36T160 36V48H0Z'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bricolagegrotesque/v9/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvZvlyM0.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 44248
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='32'%3E%3Cpath fill='%230d0d0d' d='M0 0H160V12Q140 30 120 14Q100 28 80 14Q60 30 40 14Q20 28 0 12Z'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bricolagegrotesque/v9/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvRviyM0.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 45189
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYhh0.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 24619
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bricolagegrotesque/v9/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvcXlyM0.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 45340
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bricolagegrotesque/v9/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvfzlyM0.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 44988
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/dmmono/v16/aFTR7PB1QTsUX8KYvumzIYQ.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 24800
+      },
+      {
+        "url": "https://seeingdouble.beer/art/eye/eye1.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 33147
+      },
+      {
+        "url": "https://seeingdouble.beer/art/eye/eye2.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 33686
+      },
+      {
+        "url": "https://seeingdouble.beer/src/heads.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 30853
+      },
+      {
+        "url": "https://seeingdouble.beer/src/print.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 26546
+      },
+      {
+        "url": "https://seeingdouble.beer/src/print.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 72
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "slosh",
+        "duration": 7000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "cue",
+        "duration": 1800,
+        "delay": 600,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "caret",
+        "duration": 1060,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fly-right",
+        "duration": 14000,
+        "delay": 5000,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "slosh",
+        "duration": 11000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "cue",
+        "duration": 1800,
+        "delay": 1200,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fly-left",
+        "duration": 12000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "slosh",
+        "duration": 11000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "bob",
+        "duration": 1100,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "cue",
+        "duration": 1800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "drift",
+        "duration": 9000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "bob",
+        "duration": 900,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 560,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 2219.9999999999995,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 930.0000000000001,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 1109.9999999999998,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 1480,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 740,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 370,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 1850,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 189.99999999999994,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "throb",
+        "duration": 1700,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 550,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 5123,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 2164,
+      "typography": {
+        "families": [
+          [
+            "DM Mono",
+            22
+          ],
+          [
+            "Bricolage Grotesque",
+            21
+          ],
+          [
+            "Anybody",
+            14
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            22
+          ],
+          [
+            "900",
+            14
+          ],
+          [
+            "800",
+            9
+          ],
+          [
+            "500",
+            7
+          ],
+          [
+            "700",
+            3
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            33
+          ]
+        ],
+        "sizeMin": 12,
+        "sizeMedian": 16,
+        "sizeMax": 200,
+        "sizeMaxVw": 51.3,
+        "scaleRatio": 12.5,
+        "letterSpacingMean": 0.07,
+        "loadedFonts": [
+          {
+            "family": "Anybody",
+            "weight": "900",
+            "style": "normal"
+          },
+          {
+            "family": "Bricolage Grotesque",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Bricolage Grotesque",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Bricolage Grotesque",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Bricolage Grotesque",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Bricolage Grotesque",
+            "weight": "800",
+            "style": "normal"
+          },
+          {
+            "family": "DM Mono",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "DM Mono",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 57
+      },
+      "color": {
+        "background": "rgb(239, 228, 205)",
+        "backgroundLuminance": 0.7824530543332913,
+        "backgrounds": [
+          [
+            "rgb(13, 13, 13)",
+            397
+          ],
+          [
+            "rgb(244, 161, 80)",
+            329
+          ],
+          [
+            "rgb(255, 253, 246)",
+            309
+          ],
+          [
+            "rgb(239, 228, 205)",
+            5
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(13, 13, 13)",
+            296
+          ],
+          [
+            "rgb(244, 161, 80)",
+            234
+          ],
+          [
+            "rgb(27, 22, 18)",
+            213
+          ],
+          [
+            "rgb(42, 36, 32)",
+            42
+          ],
+          [
+            "rgb(91, 74, 58)",
+            24
+          ]
+        ],
+        "meanSaturation": 0.21,
+        "rootVars": {
+          "--paper": "#efe4cd",
+          "--paper-deep": "#e3d2b1",
+          "--type": "#1b1612",
+          "--type-soft": "#5b4a3a",
+          "--ink-k": "#0d0d0d",
+          "--ink-o": "#f4a150",
+          "--focus": "#1b1612",
+          "--gutter": "clamp(16px, 3vw, 40px)",
+          "--font": "\"Bricolage Grotesque\", ui-sans-serif, system-ui, sans-serif"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 9,
+        "sticky": 0,
+        "fixed": 6,
+        "grid": 21,
+        "flex": 16,
+        "absolute": 38,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 4998,
+        "pages": 5.9,
+        "spacing": [
+          [
+            8,
+            18
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 45,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation",
+          "Animation"
+        ],
+        "infiniteAnimations": 20,
+        "animationDurations": [
+          700,
+          700,
+          700,
+          700,
+          700,
+          700,
+          700,
+          700,
+          700,
+          700,
+          7000,
+          12000,
+          900,
+          14000,
+          1100,
+          11000,
+          9000,
+          2400,
+          2400,
+          2400
+        ],
+        "easings": [
+          "ease",
+          "linear",
+          "cubic-bezier(0.7, 0, 0.2, 1)"
+        ],
+        "transitionDurationsMs": [
+          [
+            700,
+            13
+          ],
+          [
+            200,
+            13
+          ],
+          [
+            550,
+            1
+          ],
+          [
+            250,
+            1
+          ],
+          [
+            150,
+            1
+          ]
+        ],
+        "keyframes": [
+          "rock",
+          "dot",
+          "cue",
+          "slosh",
+          "fly-left",
+          "fly-right",
+          "bob",
+          "throb",
+          "twinkle",
+          "drift",
+          "caret",
+          "shove-ipa",
+          "shove-stout"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 5,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          },
+          {
+            "w": 780,
+            "h": 1864,
+            "area": 1.1
+          }
+        ],
+        "videos": [],
+        "svg": 25,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 2
+        },
+        "raf": 1706,
+        "io": 4,
+        "ro": 2,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Seeing Double · A drawing that changes with your beer",
+      "lang": "en",
+      "description": "A two-ink drawing printed on a clear growler. Pour an IPA or a stout and watch half of it disappear. An interactive illustration by Riley Adkisson."
+    },
+    "featuresBeforeScroll": {
+      "elements": 2164,
+      "canvases": 2,
+      "animations": 28,
+      "hidden": 15
+    },
+    "scrollReveal": 10,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 2933296,
+        "layoutCount": 1070,
+        "recalcStyleCount": 1079,
+        "scriptDuration": 0.840568,
+        "taskDuration": 2.581102,
+        "nodes": 4403
+      },
+      "timing": {
+        "domContentLoaded": 255,
+        "load": 374,
+        "first-paint": 288,
+        "first-contentful-paint": 288
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "slosh",
+        "duration": 7000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "caret",
+        "duration": 1060,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fly-right",
+        "duration": 14000,
+        "delay": 5000,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "slosh",
+        "duration": 11000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fly-left",
+        "duration": 12000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "slosh",
+        "duration": 11000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "bob",
+        "duration": 1100,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "drift",
+        "duration": 9000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "bob",
+        "duration": 900,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 2219.9999999999995,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 1109.9999999999998,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 1480,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 560,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 930.0000000000001,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 740,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 370,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 189.99999999999994,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "twinkle",
+        "duration": 2400,
+        "delay": 1850,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "throb",
+        "duration": 1700,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 1280,
+        "delay": 2050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 550,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

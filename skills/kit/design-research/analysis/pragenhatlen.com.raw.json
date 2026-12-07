@@ -1,0 +1,5481 @@
+{
+  "url": "https://www.pragenhatlen.com/",
+  "at": "2026-12-07T15:33:46.001Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 18466,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 3672,
+      "typography": {
+        "families": [
+          [
+            "Manrope",
+            35
+          ],
+          [
+            "RedHatMono",
+            10
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            23
+          ],
+          [
+            "500",
+            22
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            26
+          ]
+        ],
+        "sizeMin": 12,
+        "sizeMedian": 12,
+        "sizeMax": 48,
+        "sizeMaxVw": 3.3,
+        "scaleRatio": 4,
+        "letterSpacingMean": 0,
+        "loadedFonts": [
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Manrope",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "RedHatMono",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 45
+      },
+      "color": {
+        "background": "rgb(236, 235, 234)",
+        "backgroundLuminance": 0.8319004172327259,
+        "backgrounds": [
+          [
+            "rgb(236, 235, 234)",
+            5718
+          ],
+          [
+            "rgb(12, 17, 20)",
+            5189
+          ],
+          [
+            "rgba(0, 0, 0, 0.75)",
+            4536
+          ],
+          [
+            "rgb(20, 29, 36)",
+            1344
+          ],
+          [
+            "rgb(15, 22, 28)",
+            1296
+          ],
+          [
+            "rgb(33, 44, 54)",
+            1296
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(12, 17, 20)",
+            113
+          ],
+          [
+            "rgb(189, 196, 212)",
+            111
+          ],
+          [
+            "rgb(236, 235, 234)",
+            102
+          ],
+          [
+            "rgb(255, 255, 255)",
+            12
+          ],
+          [
+            "rgba(0, 0, 0, 0.5)",
+            2
+          ]
+        ],
+        "meanSaturation": 0.28,
+        "rootVars": {
+          "--breakpoint-mobile": "320px",
+          "--breakpoint-mobile-horizontal": "500px",
+          "--breakpoint-tablet": "768px",
+          "--breakpoint-tablet-height": "950px",
+          "--breakpoint-laptop": "1024px",
+          "--breakpoint-bigLaptop-min": "1366px",
+          "--breakpoint-bigLaptop": "1440px",
+          "--breakpoint-desktop": "1680px",
+          "--color-white": "#fff",
+          "--color-white--40": "#ffffff66",
+          "--color-white--16": "#ffffff29",
+          "--color-white--4": "#ffffff0a",
+          "--color-black": "#000",
+          "--color-black--50": "#00000080",
+          "--color-black--30": "#0000004d",
+          "--color-black--24": "#0000003d",
+          "--color-black--16": "#00000029",
+          "--color-black--04": "#0000000a",
+          "--color-light": "#ecebea",
+          "--color-light--50": "#ecebea80",
+          "--color-blue-sky": "#bdc4d4",
+          "--color-blue-sky-medium": "#52667e",
+          "--color-blue-sky-medium-deep": "#212c36",
+          "--color-blue-sky-medium-deeper": "#19232b",
+          "--color-blue-sky-deep": "#0d1827",
+          "--color-onyx-blue": "#0c1114",
+          "--color-onyx-blue--50": "#0c111480",
+          "--color-onyx-blue--04": "#0c11140a",
+          "--color-bg": "var(--color-light)",
+          "--color-text": "var(--color-onyx-blue)",
+          "--color-watch-blue": "#636d90",
+          "--color-watch-green": "#265d44",
+          "--color-watch-black": "#262626",
+          "--color-error": "#e10000",
+          "--gradient-primary": "linear-gradient( 180deg, var(--color-blue-sky-medium) 0%, var(--color-onyx-blue) 100% )",
+          "--gradient-secondary": "linear-gradient( 180deg, #f1eee6 0%, var(--color-blue-sky-medium) 50%, var(--color-onyx-blue) 100% )",
+          "--gradient-watch-night": "linear-gradient(180deg, #202020 0%, #060606 100%)",
+          "--grid-number": "4",
+          "--grid-margin": "12rem",
+          "--grid-gutter": "8rem"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 5,
+        "fixed": 17,
+        "grid": 166,
+        "flex": 383,
+        "absolute": 94,
+        "asymmetricGrids": 55,
+        "splitScreen": false,
+        "scrollHeight": 16667,
+        "pages": 18.5,
+        "spacing": [
+          [
+            12,
+            217
+          ],
+          [
+            24,
+            81
+          ],
+          [
+            16,
+            72
+          ],
+          [
+            14,
+            63
+          ],
+          [
+            48,
+            42
+          ],
+          [
+            36,
+            29
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            8,
+            16
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            400,
+            57
+          ],
+          [
+            300,
+            15
+          ],
+          [
+            160,
+            9
+          ],
+          [
+            500,
+            8
+          ],
+          [
+            750,
+            8
+          ]
+        ],
+        "keyframes": [],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 51,
+      "media": {
+        "canvases": [
+          {
+            "w": 800,
+            "h": 800,
+            "area": 0.15
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "area": 0.4
+          },
+          {
+            "w": 600,
+            "h": 600,
+            "area": 0.16
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "area": 0.19
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          }
+        ],
+        "svg": 13,
+        "images": 43,
+        "iframes": 1,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 91
+        },
+        "raf": 2269,
+        "io": 7,
+        "ro": 8,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Prägen Hätlen | Swiss watchmaking for the crypto community.",
+      "lang": "en",
+      "description": "Trust, precision, resilience and uncompromising attention to detail."
+    },
+    "featuresBeforeScroll": {
+      "elements": 3672,
+      "canvases": 4,
+      "animations": 0,
+      "hidden": 49
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 19007424,
+        "layoutCount": 2248,
+        "recalcStyleCount": 3562,
+        "scriptDuration": 1.252866,
+        "taskDuration": 5.676392,
+        "nodes": 15757
+      },
+      "timing": {
+        "domContentLoaded": 1870,
+        "load": 8010,
+        "first-paint": 1784,
+        "first-contentful-paint": 1784
+      }
+    },
+    "network": [
+      {
+        "url": "https://www.pragenhatlen.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 50526
+      },
+      {
+        "url": "https://www.pragenhatlen.com/watch-background-drawing-D_cIL0zr.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 335047
+      },
+      {
+        "url": "https://www.pragenhatlen.com/cart-DdlU5Vpi.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 40683
+      },
+      {
+        "url": "https://www.pragenhatlen.com/engrave_blue-Bx6rooYN.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 1820293
+      },
+      {
+        "url": "https://www.pragenhatlen.com/Manrope-Regular-Crlkh_79.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 31076
+      },
+      {
+        "url": "https://www.pragenhatlen.com/Manrope-Medium-qoKjOh-S.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 30786
+      },
+      {
+        "url": "https://www.pragenhatlen.com/RedHatMono-Regular-BznXnp-g.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 14675
+      },
+      {
+        "url": "https://www.pragenhatlen.com/index-BDfVOev0.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 14782
+      },
+      {
+        "url": "https://www.pragenhatlen.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1089
+      },
+      {
+        "url": "https://www.pragenhatlen.com/index-D57C0Cus.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 183033
+      },
+      {
+        "url": "https://player.mediadelivery.net/embed/675823/2e7eef7a-f9a5-4723-bb90-acd457e0f7c2?autoplay=false&loop=false&muted=false&preload=true&responsive=true",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "parser"
+      },
+      {
+        "url": "https://api.pragenhatlen.com/uploads/About_Us_2_9d5c0b0b20.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 30496
+      },
+      {
+        "url": "https://api.pragenhatlen.com/uploads/About_us_page_675c0e41c0.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 102211
+      },
+      {
+        "url": "https://api.pragenhatlen.com/uploads/Founder_photo_26be33d225.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 259007
+      },
+      {
+        "url": "https://api.pragenhatlen.com/uploads/The_Atelier_foto_About_Us_627accb67c.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34684
+      },
+      {
+        "url": "https://www.pragenhatlen.com/img1-CdJcLq5b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 46350
+      },
+      {
+        "url": "https://www.pragenhatlen.com/img2-DXwo0n5j.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 59600
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-000.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34960
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-001.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34957
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-002.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34955
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-003.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34917
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-004.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34954
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-005.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34956
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-006.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34961
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-007.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35053
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-008.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35208
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-009.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35380
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-010.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35513
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-011.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35776
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-012.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35755
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-013.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35995
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-014.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35970
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-015.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 36359
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-016.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 36409
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-017.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 36695
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-018.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 36606
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-019.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 36681
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-020.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37080
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-021.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37457
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-022.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37466
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-023.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 38009
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-024.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 38523
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-025.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 38823
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-026.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39426
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-027.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39783
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-028.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40251
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-029.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41208
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-030.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41867
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-031.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42452
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-032.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43553
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-033.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 44736
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-034.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45671
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-035.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 46406
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-036.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 47252
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-037.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 48529
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-038.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50715
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-039.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 53201
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-040.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 56539
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-041.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 58149
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-042.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 60614
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-043.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 62958
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-044.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 63641
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-045.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 64447
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-046.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 65884
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-047.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 66637
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-048.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 67697
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-049.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68115
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-050.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 70565
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-051.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 72629
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-052.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 75306
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-053.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 76144
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-054.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 77196
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-055.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 76918
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-056.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 77383
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-057.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 77600
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-058.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 79038
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-059.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 80810
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-060.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 80361
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-061.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 78975
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-062.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 76330
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-063.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 72469
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-064.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 74719
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-065.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 73603
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-066.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 73005
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-067.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 72854
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-068.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 70665
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-069.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 69478
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-070.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68388
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-071.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 67127
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-072.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 65424
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-073.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 64105
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-074.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 62718
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-075.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 61342
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-076.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 59654
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-077.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57710
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-078.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 56499
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-079.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 55715
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-080.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 53683
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-081.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50902
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-082.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 47676
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-083.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42563
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-084.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 38604
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-085.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35327
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-086.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 33294
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-087.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 31706
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-088.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 30407
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-089.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 29597
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-090.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 28197
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-091.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 27244
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-092.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26171
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-093.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25847
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-094.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25300
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-095.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25401
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-096.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26419
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-097.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26549
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-098.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 27585
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-099.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 28161
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-100.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 30435
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-101.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 31472
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-102.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 33519
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-103.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35048
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-104.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35588
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-105.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37379
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-106.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39835
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-107.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41865
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-108.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43199
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-109.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45126
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-110.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 46596
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-111.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 48048
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-112.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49733
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-113.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50946
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-114.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 52489
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-115.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 53891
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-116.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 55052
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-117.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 56253
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-118.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57016
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-119.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 58350
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-120.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 59710
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-121.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 60158
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-122.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 61051
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-123.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 62067
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-124.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 62881
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-125.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 63379
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-126.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 63679
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-127.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 64271
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-128.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 64920
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-129.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 65209
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-130.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 65630
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-131.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 65603
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-132.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 65593
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-133.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 66304
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-134.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 66520
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-135.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 66760
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-136.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 67304
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-137.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 67521
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-138.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 67363
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-139.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 67631
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-140.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 67568
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-141.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 67942
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-142.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 67841
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-143.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68049
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-144.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 67952
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-145.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68129
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-146.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68316
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-147.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68328
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-148.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68372
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-149.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68321
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-150.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68662
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-151.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68560
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-152.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68567
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-153.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68577
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-154.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68574
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-155.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68579
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-156.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68571
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-157.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68581
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-158.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68574
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-159.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68568
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-160.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68573
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-161.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68561
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-162.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68591
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-163.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68568
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-164.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68568
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-165.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68563
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-166.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68575
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-167.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68558
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-168.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68577
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-169.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68567
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/scroll-sequence/frame-170.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68587
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-000.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24908
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-001.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24840
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-002.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24783
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-003.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24760
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-004.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24834
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-005.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24912
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-006.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24954
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-007.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25023
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-008.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24941
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-009.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25056
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-010.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24975
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-011.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24743
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-012.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24512
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-013.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24466
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-014.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24175
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-015.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23902
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-016.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23256
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-017.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 22681
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-018.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 21936
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-019.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 21118
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-020.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20937
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-021.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20469
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-022.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19611
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-023.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18436
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-024.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 17403
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-025.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 15213
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-026.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12992
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-027.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10154
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-028.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7402
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-029.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9507
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-030.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11573
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-031.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13234
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-032.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 15050
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-033.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16860
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-034.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 17688
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-035.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18149
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-036.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18259
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-037.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19308
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-038.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20780
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-039.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 21903
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-040.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23081
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-041.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24539
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-042.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25387
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-043.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25471
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-044.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25488
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-045.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25449
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-046.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26280
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-047.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25788
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-048.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26096
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-049.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25904
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-050.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25793
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-051.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25488
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-052.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25511
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-053.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25413
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-054.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25075
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-055.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24881
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-056.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24885
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-057.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24612
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-058.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24541
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-059.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24502
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-060.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24332
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-061.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24158
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-062.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24184
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-063.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24048
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-064.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23872
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-065.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23694
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-066.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23686
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-067.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23593
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-068.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23451
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-069.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23475
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-070.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23555
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-071.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23638
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-072.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23565
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-073.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23534
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-074.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23501
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-075.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23443
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-076.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23558
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-077.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23576
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-078.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23523
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-079.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23544
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-080.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23468
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-081.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23477
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-082.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23543
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-083.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23546
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-084.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23507
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/layer-sequence/frame-085.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23522
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-000.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35138
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-001.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 36009
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-002.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 36272
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-003.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 36518
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-004.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37163
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-005.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37331
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-006.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37920
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-007.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 38802
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-008.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39627
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-009.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40162
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-010.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40935
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-011.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41823
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-012.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42897
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-013.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43953
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-014.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45145
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-015.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45944
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-016.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 47585
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-017.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 48397
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-018.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49788
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-019.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 51382
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-020.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 52667
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-021.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 53378
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-022.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 55216
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-023.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 56004
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-024.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 56652
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-025.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 56940
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-026.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57134
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-027.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57669
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-028.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 58040
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-029.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57708
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-030.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57018
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-031.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57644
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-032.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57147
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-033.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57278
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-034.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57076
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-035.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 56646
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-036.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 56281
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-037.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 55632
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-038.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 55164
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-039.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 54724
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-040.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 54434
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-041.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 53952
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-042.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 52992
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-043.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 52648
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-044.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 51476
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-045.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 51016
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-046.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50454
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-047.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49875
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-048.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 48582
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-049.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49718
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-050.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 48273
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-051.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 46840
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-052.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45078
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-053.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43621
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-054.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42761
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-055.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41613
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-056.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40765
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-057.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40151
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-058.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39584
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-059.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39251
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-060.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39186
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-061.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39393
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-062.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39515
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-063.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39496
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-064.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40097
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-065.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40500
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-066.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41275
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-067.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42146
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-068.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42170
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-069.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43581
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-070.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43463
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-071.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43552
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-072.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 44220
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-073.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 44848
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-074.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45127
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-075.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 46741
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-076.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 47733
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-077.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 48605
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-078.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49240
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-079.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50546
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-080.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 51576
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-081.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 52483
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-082.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 53186
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-083.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 54503
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-084.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 54870
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-085.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 55824
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-086.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 56844
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-087.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57225
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-088.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57442
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-089.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 58682
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-090.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 59055
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-091.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 59365
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-092.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 59501
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-093.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 60098
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-094.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 60091
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-095.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 60485
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-096.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 60504
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-097.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 60574
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-098.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 60746
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-099.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 60930
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-100.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 61178
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-101.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 61190
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-102.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 60842
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-103.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 60774
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-104.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 61218
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-105.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 61173
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-106.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 60620
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-107.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 60253
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-108.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 59765
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-109.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 58697
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-110.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 56729
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-111.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 54633
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-112.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 51446
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-113.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49368
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-114.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 47103
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-115.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45586
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-116.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43641
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-117.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42054
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-118.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40252
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-119.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 38353
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-120.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37140
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-121.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35383
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-122.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 33811
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-123.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 32661
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-124.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 31711
+      },
+      {
+        "url": "https://www.pragenhatlen.com/images/360-black/frame-125.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 30239
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 750,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 750,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 750,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 750,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 750,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 750,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 750,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 750,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 750,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 750,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 750,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 750,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 476.90505085542185,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 499.99999951000933,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 499.99999951000933,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 476.90505085542185,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 476.90505085542185,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 476.90505085542185,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 499.99999951000933,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 476.90505085542185,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 499.99999951000933,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 499.99999951000933,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 476.90505085542185,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 499.99999951000933,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 361.01513715466166,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 361.01513715466166,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 361.01513715466166,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 361.01513715466166,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 361.01513715466166,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 361.01513715466166,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 750,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 750,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 750,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 750,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Allow attribute will take precedence over 'allowfullscreen'."
+      }
+    ],
+    "exceptions": [
+      "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at Nn (https://www.pragenhatlen.com/index-D57C0Cus.js:41:37874)\n    at Eb (https://www.pragenhatl"
+    ],
+    "failed": [
+      {
+        "url": "https://player.mediadelivery.net/embed/675823/2e7eef7a-f9a5-4723-bb90-acd457e0f7c2?autoplay=false&loop=false&muted=false&preload=true&responsive=true",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://rum-metrics.bunny.net/trackperformance?zone=ar&latency=172",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://rum-metrics.bunny.net/trackperformance?zone=il&latency=80",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.googletagmanager.com/ns.html?id=GTM-WZVVRK2W",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://rum-metrics.bunny.net/trackperformance?zone=ae&latency=376",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 2,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 11652,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 3673,
+      "typography": {
+        "families": [
+          [
+            "Manrope",
+            35
+          ],
+          [
+            "RedHatMono",
+            10
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            23
+          ],
+          [
+            "500",
+            22
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            26
+          ]
+        ],
+        "sizeMin": 11.44,
+        "sizeMedian": 11.44,
+        "sizeMax": 33.28,
+        "sizeMaxVw": 8.5,
+        "scaleRatio": 2.9,
+        "letterSpacingMean": 0,
+        "loadedFonts": [
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Manrope",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "RedHatMono",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 45
+      },
+      "color": {
+        "background": "rgb(236, 235, 234)",
+        "backgroundLuminance": 0.8319004172327259,
+        "backgrounds": [
+          [
+            "rgb(12, 17, 20)",
+            1322
+          ],
+          [
+            "rgb(236, 235, 234)",
+            1228
+          ],
+          [
+            "rgba(0, 0, 0, 0.75)",
+            1152
+          ],
+          [
+            "rgb(20, 29, 36)",
+            386
+          ],
+          [
+            "rgb(15, 22, 28)",
+            329
+          ],
+          [
+            "rgb(33, 44, 54)",
+            329
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(12, 17, 20)",
+            111
+          ],
+          [
+            "rgb(236, 235, 234)",
+            49
+          ],
+          [
+            "rgb(189, 196, 212)",
+            12
+          ],
+          [
+            "rgb(255, 255, 255)",
+            8
+          ],
+          [
+            "rgba(0, 0, 0, 0.5)",
+            2
+          ]
+        ],
+        "meanSaturation": 0.28,
+        "rootVars": {
+          "--breakpoint-mobile": "320px",
+          "--breakpoint-mobile-horizontal": "500px",
+          "--breakpoint-tablet": "768px",
+          "--breakpoint-tablet-height": "950px",
+          "--breakpoint-laptop": "1024px",
+          "--breakpoint-bigLaptop-min": "1366px",
+          "--breakpoint-bigLaptop": "1440px",
+          "--breakpoint-desktop": "1680px",
+          "--color-white": "#fff",
+          "--color-white--40": "#ffffff66",
+          "--color-white--16": "#ffffff29",
+          "--color-white--4": "#ffffff0a",
+          "--color-black": "#000",
+          "--color-black--50": "#00000080",
+          "--color-black--30": "#0000004d",
+          "--color-black--24": "#0000003d",
+          "--color-black--16": "#00000029",
+          "--color-black--04": "#0000000a",
+          "--color-light": "#ecebea",
+          "--color-light--50": "#ecebea80",
+          "--color-blue-sky": "#bdc4d4",
+          "--color-blue-sky-medium": "#52667e",
+          "--color-blue-sky-medium-deep": "#212c36",
+          "--color-blue-sky-medium-deeper": "#19232b",
+          "--color-blue-sky-deep": "#0d1827",
+          "--color-onyx-blue": "#0c1114",
+          "--color-onyx-blue--50": "#0c111480",
+          "--color-onyx-blue--04": "#0c11140a",
+          "--color-bg": "var(--color-light)",
+          "--color-text": "var(--color-onyx-blue)",
+          "--color-watch-blue": "#636d90",
+          "--color-watch-green": "#265d44",
+          "--color-watch-black": "#262626",
+          "--color-error": "#e10000",
+          "--gradient-primary": "linear-gradient( 180deg, var(--color-blue-sky-medium) 0%, var(--color-onyx-blue) 100% )",
+          "--gradient-secondary": "linear-gradient( 180deg, #f1eee6 0%, var(--color-blue-sky-medium) 50%, var(--color-onyx-blue) 100% )",
+          "--gradient-watch-night": "linear-gradient(180deg, #202020 0%, #060606 100%)",
+          "--grid-number": "4",
+          "--grid-margin": "12rem",
+          "--grid-gutter": "8rem"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 2,
+        "fixed": 13,
+        "grid": 159,
+        "flex": 377,
+        "absolute": 93,
+        "asymmetricGrids": 51,
+        "splitScreen": false,
+        "scrollHeight": 13741,
+        "pages": 16.3,
+        "spacing": [
+          [
+            12,
+            234
+          ],
+          [
+            25,
+            78
+          ],
+          [
+            15,
+            63
+          ],
+          [
+            17,
+            59
+          ],
+          [
+            50,
+            30
+          ],
+          [
+            37,
+            29
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            11,
+            15
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 1,
+        "animationKinds": [
+          "CSSTransition"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          300
+        ],
+        "easings": [
+          "ease-out"
+        ],
+        "transitionDurationsMs": [
+          [
+            400,
+            57
+          ],
+          [
+            300,
+            13
+          ],
+          [
+            160,
+            9
+          ],
+          [
+            750,
+            8
+          ],
+          [
+            1000,
+            6
+          ]
+        ],
+        "keyframes": [],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 54,
+      "media": {
+        "canvases": [
+          {
+            "w": 800,
+            "h": 800,
+            "area": 0
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "area": 0.46
+          },
+          {
+            "w": 600,
+            "h": 600,
+            "area": 0.3
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "area": 0.4
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          }
+        ],
+        "svg": 13,
+        "images": 43,
+        "iframes": 1,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 115
+        },
+        "raf": 1591,
+        "io": 7,
+        "ro": 8,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Prägen Hätlen | Swiss watchmaking for the crypto community.",
+      "lang": "en",
+      "description": "Trust, precision, resilience and uncompromising attention to detail."
+    },
+    "featuresBeforeScroll": {
+      "elements": 3673,
+      "canvases": 4,
+      "animations": 0,
+      "hidden": 52
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 21021620,
+        "layoutCount": 1515,
+        "recalcStyleCount": 2556,
+        "scriptDuration": 1.14426,
+        "taskDuration": 4.257796,
+        "nodes": 25411
+      },
+      "timing": {
+        "domContentLoaded": 1463,
+        "load": 4906,
+        "first-paint": 1432,
+        "first-contentful-paint": 1432
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-left-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-right-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-top-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "border-bottom-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Allow attribute will take precedence over 'allowfullscreen'."
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      }
+    ],
+    "exceptions": [
+      "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at Nn (https://www.pragenhatlen.com/index-D57C0Cus.js:41:37874)\n    at Eb (https://www.pragenhatl"
+    ],
+    "failed": [
+      {
+        "url": "https://player.mediadelivery.net/embed/675823/2e7eef7a-f9a5-4723-bb90-acd457e0f7c2?autoplay=false&loop=false&muted=false&preload=true&responsive=true",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.googletagmanager.com/ns.html?id=GTM-WZVVRK2W",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://edgezone-cen.bunnyinfra.net/500b.jpg?s=1796657617479",
+        "error": "net::ERR_NAME_NOT_RESOLVED"
+      },
+      {
+        "url": "https://rum-metrics.bunny.net/trackperformance?zone=rs&latency=168",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://rum-metrics.bunny.net/trackperformance?zone=lu&latency=150",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://rum-metrics.bunny.net/trackperformance?zone=og&latency=18",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://rum-metrics.bunny.net/trackperformance?zone=pa&latency=155",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://rum-metrics.bunny.net/trackperformance?zone=bo&latency=84",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://rum-metrics.bunny.net/trackperformance?zone=ga&latency=85",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://rum-metrics.bunny.net/trackperformance?zone=fr&latency=141",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://rum-metrics.bunny.net/trackperformance?zone=pe&latency=151",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 2,
+      "workers": 0
+    }
+  }
+}

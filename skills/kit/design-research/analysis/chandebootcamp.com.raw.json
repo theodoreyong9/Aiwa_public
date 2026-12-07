@@ -1,0 +1,3830 @@
+{
+  "url": "http://chandebootcamp.com/",
+  "at": "2026-12-07T15:27:16.675Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 25375,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1157,
+      "typography": {
+        "families": [
+          [
+            "Phudu",
+            177
+          ],
+          [
+            "Geist Mono",
+            26
+          ]
+        ],
+        "weights": [
+          [
+            "700",
+            86
+          ],
+          [
+            "600",
+            65
+          ],
+          [
+            "500",
+            52
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            203
+          ]
+        ],
+        "sizeMin": 10.5,
+        "sizeMedian": 14.3647,
+        "sizeMax": 80.0244,
+        "sizeMaxVw": 5.6,
+        "scaleRatio": 5.6,
+        "letterSpacingMean": -0.028,
+        "loadedFonts": [
+          {
+            "family": "Phudu",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Phudu",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Phudu",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Phudu",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Geist Mono",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Google Sans Flex",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Phudu",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Phudu",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Phudu",
+            "weight": "700",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 203
+      },
+      "color": {
+        "background": "rgb(244, 243, 235)",
+        "backgroundLuminance": 0.8933243923119638,
+        "backgrounds": [
+          [
+            "rgb(15, 21, 19)",
+            5921
+          ],
+          [
+            "rgb(0, 0, 0)",
+            5545
+          ],
+          [
+            "rgb(255, 255, 255)",
+            3570
+          ],
+          [
+            "rgb(244, 243, 235)",
+            3337
+          ],
+          [
+            "rgb(74, 53, 32)",
+            1714
+          ],
+          [
+            "rgb(255, 254, 248)",
+            1166
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(36, 85, 53)",
+            200
+          ],
+          [
+            "rgb(255, 255, 255)",
+            94
+          ],
+          [
+            "rgb(131, 139, 137)",
+            92
+          ],
+          [
+            "rgb(0, 0, 0)",
+            90
+          ],
+          [
+            "rgb(17, 32, 32)",
+            59
+          ]
+        ],
+        "meanSaturation": 0.15,
+        "rootVars": {
+          "--cream": "#f4f3eb",
+          "--panel": "#1b2625",
+          "--green": "#245535",
+          "--lime": "#68f12b",
+          "--ink": "#0f1513",
+          "--bar": "5rem"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 7,
+        "sticky": 9,
+        "fixed": 9,
+        "grid": 15,
+        "flex": 80,
+        "absolute": 209,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 15611,
+        "pages": 17.3,
+        "spacing": [
+          [
+            18,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            24,
+            6
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            8,
+            5
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 45,
+        "animationKinds": [
+          "CSSAnimation",
+          "Animation"
+        ],
+        "infiniteAnimations": 10,
+        "animationDurations": [
+          2920,
+          1600,
+          1600,
+          1600,
+          2920,
+          3320,
+          2920,
+          3320,
+          2920,
+          9000,
+          560,
+          900,
+          900,
+          900,
+          630,
+          900,
+          900,
+          720,
+          720,
+          720
+        ],
+        "easings": [
+          "linear",
+          "cubic-bezier(0.76, 0, 0.24, 1)",
+          "cubic-bezier(0.3, 0.7, 0.3, 1)"
+        ],
+        "transitionDurationsMs": [
+          [
+            400,
+            89
+          ],
+          [
+            300,
+            75
+          ],
+          [
+            350,
+            52
+          ],
+          [
+            150,
+            50
+          ],
+          [
+            450,
+            39
+          ]
+        ],
+        "keyframes": [
+          "hero-dot",
+          "cmenu-ln",
+          "hs-pills",
+          "hs-pills-m",
+          "hs-pills-sm",
+          "hs-pills-ag",
+          "hs-dots",
+          "hs-line-grow",
+          "hs-line-in",
+          "hs-line-out",
+          "hs-bar",
+          "ab-journey"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 2,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 988,
+            "area": 1.1
+          },
+          {
+            "w": 176,
+            "h": 225,
+            "area": 0.03
+          },
+          {
+            "w": 176,
+            "h": 225,
+            "area": 0.03
+          },
+          {
+            "w": 176,
+            "h": 225,
+            "area": 0.03
+          },
+          {
+            "w": 177,
+            "h": 226,
+            "area": 0.03
+          },
+          {
+            "w": 760,
+            "h": 112,
+            "area": 0.07
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.1
+          },
+          {
+            "w": 760,
+            "h": 445,
+            "area": 0.26
+          },
+          {
+            "w": 544,
+            "h": 132,
+            "area": 0.06
+          },
+          {
+            "w": 544,
+            "h": 132,
+            "area": 0.06
+          },
+          {
+            "w": 760,
+            "h": 112,
+            "area": 0.07
+          },
+          {
+            "w": 577,
+            "h": 278,
+            "area": 0.12
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 1080,
+            "h": 675,
+            "area": 1
+          },
+          {
+            "w": 384,
+            "h": 384,
+            "area": 0.11
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.chandebootcamp.com/assets/video/preview-1013b.mp4"
+          }
+        ],
+        "svg": 29,
+        "images": 61,
+        "iframes": 0,
+        "customCursor": true
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 43,
+          "webgl2": 4,
+          "webgl": 7
+        },
+        "raf": 1678,
+        "io": 15,
+        "ro": 6,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": true,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Chande Bootcamp 2026 by Mingg Patreon - Design Community in Vietnam",
+      "lang": "en",
+      "description": "Chande Bootcamp by Mingg is a retreat that connects Vietnamese designers: three days to listen, share and show the love at Ke Retreat, Hanoi. Sự kiện kết nối cộng đồng designer Việt Nam."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1150,
+      "canvases": 10,
+      "animations": 43,
+      "hidden": 8
+    },
+    "scrollReveal": 6,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 7849620,
+        "layoutCount": 424,
+        "recalcStyleCount": 1596,
+        "scriptDuration": 0.99209,
+        "taskDuration": 23.261767,
+        "nodes": 2789
+      },
+      "timing": {
+        "domContentLoaded": 2130,
+        "load": 2130,
+        "first-paint": 536,
+        "first-contentful-paint": 740
+      }
+    },
+    "network": [
+      {
+        "url": "https://www.chandebootcamp.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 23084
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/vendor/lenis.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 511
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/fonts/Phudu-Bold-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 11813
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/fonts/Phudu-Medium-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 12314
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/fonts/Phudu-SemiBold-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 12334
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/fonts/GeistMono-Medium-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 10316
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/css/site.css?v=202611300535",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 15554
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/css/home.css?v=202611300535",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 35420
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/css/gallery.css?v=202611300535",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 7052
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/css/form.css?v=202611300535",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 5606
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/dot.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 385
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-1-mv5g9c2c.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 31374
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-2-mv593yex.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37856
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-3-mv59ioeq.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35077
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-21-mv58sh4b.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37411
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/logo-mark.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 803
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/video/preview-1013b-poster.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35496
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/vendor/barba.umd.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 10840
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/vendor/lenis.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5297
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/vendor/gsap.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 29944
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/vendor/CustomEase.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4131
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-settings.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2096
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-film.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6309
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-loading.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 20264
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-textbox.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2054
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-menu.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7813
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-transition.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 14240
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-reveal.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6292
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-hero.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 12163
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-entrance.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2801
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-field.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 15501
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-home.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 20027
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-wall.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3033
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-cursor.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3880
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-bubble.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 23540
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-tilt.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3851
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-imgtiles.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6206
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-parallax.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4461
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-titlefx.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6821
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-eye.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5078
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-chips.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 12153
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-story.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5446
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-circles.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5645
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-steps.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2913
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-members.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3848
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-scramble.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2291
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-sign.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3529
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-form.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4734
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-poster.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7461
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-g3.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 32173
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-koi.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 15267
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-flyer.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 14388
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/chande-devtools.js?v=202611300535",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 24683
+      },
+      {
+        "url": "https://www.chandebootcamp.com/_vercel/insights/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2354
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/field-tile.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 311560
+      },
+      {
+        "url": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAABQBgCdASogABIAPu1mqk2ppaQiMAgBMB2JQBWDat23/ugA2YB5PdlQ3LdfycTmg2Frvb8OICxNt5zOAAD+7qFPAKbgvVlk+8Ea+lGRfQ+8ao/IZuJLKpHIbIUvLdYro8qxXzBDJJd3JakAXi6Bh1RrznDHVaNZBsS+juPco9IGWy9IcGqeaibAyUSwgm7l47fCvDl5/Qgnpni3e8K4i+luP+GT03gMFEv4H5ZNSn1ckM7X8mNNLJC4msrpT/MzrkF4kzQN2zvgdCYj8LIW72z8N8KRX3qaCXCLShN29BwAAA==",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cpath d='M0 .5H96M.5 0V96' stroke='%23212121' stroke-dasharray='4 4'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/fonts/GoogleSansFlex-Bold-copyright.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 1232
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/fonts/Phudu-SemiBold-vietnamese.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 3700
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/story-walk.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 337052
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/story-invite.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 370302
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/land-bg-k2560.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 291132
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/land-receipt-mv75a1na.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 306907
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/land-atom-mv75fbkx.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 78469
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/land-stickers-mv75tq9y.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 345137
+      },
+      {
+        "url": "data:image/png;base64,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",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA3UlEQVR4AYxTbQ6FMAgjOwv3PxF38bVlPtC46Q9DuvJRShxmdpjjU/Tjj/nmDS/44e6oMcsYMwKjq1nDymt48iOQxPSIQCMHmnGDHcVn/iCoSZgA8g1z6Kl4ZCeW9MnApwJFYGgrpYXLg8tkpC52zsngZ7484Bqp5NmDHS8P+k5MpsCclJ7s+PJAu0KBIlt886Q8eNt5wcsDWtI94Bod3/mO5QEFf92ZzXt+ebC4cyphybMn5cG8ayqhSP4juIJ2f8B6D5MHlJWTcIWLksQ7Xh7s7qxiNE1lUHRRGvYDAAD//7MknZ0AAAAGSURBVAMA6THakcRjZDwAAAAASUVORK5CYII=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cursor-mascot.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 17033
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M3.6%202.9C3.2%202.7%202.7%203.2%202.9%203.6L9.3%2020.3C9.5%2020.9%2010.4%2020.9%2010.6%2020.3L12.9%2013.5C13%2013.2%2013.2%2013%2013.5%2012.9L20.3%2010.6C20.9%2010.4%2020.9%209.5%2020.3%209.3Z%22%20transform%3D%22translate(.6%20.9)%22%20fill%3D%22rgba(0%2C0%2C0%2C.25)%22%2F%3E%3Cpath%20d%3D%22M3.6%202.9C3.2%202.7%202.7%203.2%202.9%203.6L9.3%2020.3C9.5%2020.9%2010.4%2020.9%2010.6%2020.3L12.9%2013.5C13%2013.2%2013.2%2013%2013.5%2012.9L20.3%2010.6C20.9%2010.4%2020.9%209.5%2020.3%209.3Z%22%20fill%3D%22%230f1513%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAAAICAYAAABZLnVGAAABaUlEQVR4AeSS0XKFMAgFbf//n9uu052hTIyK5PbhPuB6JJwEzOe2bV9vHD+t/+m/S+vzzqR3gvsFjadan51c4P1lweMjeXZpfTrIMKNPl9bnKRkh5zvyyfmr2nVSf3UH8SA4PzSean12rrzADGXf5PfRpfWZkSHFfFVbJ2kFX/Vqnu2X81e166R9qGckRzAHaNzV1slc7/cpRxeYZmZFOV/V1q0gw4i+VW2dZC74qqs888n5qrauk3gRzAEad7V1Mtf7fcrRBeanzIpyvqqteyUZUtyvS+tzlcyXcxytz/mqtu4VZA+CvqDxVOsz5OgCDxde+MjPiMu6tD4dZJjRp0vrs5rMl/O7T5fW5wY3zhHX8074nXfiqcbjMDovMEONG3VpfWZkSDFf1dZJ+sFX/d/M5+nS+ozIN4I5QKNb63uLVy4wPy2aVrV1K8gwo29VWyfpG191lWc+OV/V1nUSL4I5QKNb63uL3wAAAP//UzQOZgAAAAZJREFUAwC7UonlKQht3gAAAABJRU5ErkJggg==",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAAAICAYAAABZLnVGAAABcUlEQVR4AeSXQW7DMAwE06Bv7Gd67mf6xgJtBsUAhBxLFk0lhwQgxmuKK5HWJdevn4/fV43L7Rd7v8lLhdbnlUnvBPOExlmtj7z6UM3P9++36Fml9akgw4w+VVqfs2R+nG/Pp80f1a6T+qsriAfB+aFxVusjl11ghuImsErr0yNDivmstk7ah3o1R/u1+aPaddI+1D2SI5wvz8SspiZGWx9zvefNBaaZXkGbz2rrVpBhRN+stk4yF3zVWY582nxWW1dJvAjmAI1ZbZ1s630/4uYC81F6RW0+q617JBlS3K9K63OUzJdz7K1v81lt3SPIHgR9QeOs1mePmwu8t3D0no8R11RpfSrIMKNPldZnNZkv53efKq3PHP//43Ae6oxqre8eyy4wQ42bVGl9emRoMZ/V1kn6wVf9bLbnqdL63CPvCOYAjWqt7yyHF5iPFk2z2roVZJjRN6utk/SNrzrLkU+bz2rrKokXwRygUa31neUfAAAA//+8c0IuAAAABklEQVQDAMNg467ecM9mAAAAAElFTkSuQmCC",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALEAAAAICAYAAAC27B54AAABZElEQVR4AeSU227DMAxDs/3/P289A06guc7NoduHPhA0LYuyFSHfy7L8fDAeT//3/pTW55OZtwPmCxZ3tT4rM8SrCC++Gr+U1ifBNLT6pLQ+s5kWc3/rpLQ+d5hcwP1gcVfrs/LMIaaxa6HHIqX12WMaVeOj2jz58Yy/P7f63dzeJ6X16TF7wP6yBmmN5yn0hpgPs5fcxke1eTOYhlbfUW2eTF/wVY/ykU8bH9XmJRkvQB9gkdb6HnJviPkwe4ltfFSb90qm0bVeSutzlukv99g638ZHtXmvYGoA3tVj9oBx1uBIc6aiPb/0hrgmXFnzQer5lNYnwTSg+qS0PrOZ/nJ/66S0PhvM9kJdFltMDJyNcxZ4njVoNXsVT/HkENPYWiyl9dljHlbjs7S+72L6yzutn9L69Jg9QF1YpLW+l/nMENOwajyqzZvBNLT6ztL6ppn+cn99R7V5ScYLcD9YpLW+l/kXAAD//35lwgIAAAAGSURBVAMAhVWO5AT1UpgAAAAASUVORK5CYII=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALEAAAAICAYAAAC27B54AAABaUlEQVR4AeSSS27DMAxE3aBn7GW67mV6xgJN3uIBhBJ/QI+SRQIMXsY0RxKty8/f1/+7arn96tlvdkl4c96ZnB0xT6jOenMqL9Uk/39//n7UvJQ3J0EGWnNS3pzZZL7s33VS3pwzpBexP6jOenMqp11iBlsXSnlztsigar3r7ZOch1z9qznuJ+XNeUSeIeYAVdqbe4R3l5gPs9U41rvevhlkoDW36+2TzIVcfZd7OWO96+1LkizEHKBKe3OP8O4S82G2Gsd619v3TDLoul7Km3OUzJd9rL0/1rvevmeQNRDnekSeIev8R3ued6rG96ndXWIedsQHqX0pb06CDKDmpLw5s8l82b/rpLw561wW1t2qU0Nr71FD1vmP9jzvVI3vU4tdYgZLoEp5c7bIwWp9ljf3VWS2nNP1U96cR+QZYl2o0t7cDncvMQOrwV1v3wwy0Jo7y5ubJvNl/+Z2vX1JkoXYH1Rpb26HVwAAAP//XxEAAgAAAAZJREFUAwC5SfaEAWDdMwAAAABJRU5ErkJggg==",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAAAICAYAAACmjFCkAAABdklEQVR4AeyYQW7DMAwE3f7/z22m7Ri04BYNtbIvOSzGK4NLiY4ued+27eOlX2fwGM3hXcqb8+L37+9sDqwhfp9QzXpz5CGPC+GLNN+GwJQ35woyrNon5c1ZTT4B+7dPypuzkmQj9g/VrDdHHvJWXgg+gk1hypszQ4ZQ67veOuk59Xdz3E/Km9MhNcj584zSnsyn1bkQfOTaqOutk2bqV5Lh1/yut05yBnL1qzj26XrrpPvVryCZiDlBlfbmPsXOhWBotUnXWyfN1N9BPkrtm/LmpMis2Kd5XW+dHPNcv4L0QJzrjKwh3/OMZj0ZuzoXYi8eHhhmXUr5n5ztCjLc2iflzVlN5s/+7ZPy5sgx3/UZUovY/xlZQ77nGc16MnYlLwRD2oMfDylvzgwZWq3veuvk45hf/0Lp7+a4n5Q3R3pO/V/kHXL+PKO0J3Na/7kQHL426nrrpJn6lWT4Nb/rrZOcgVz9Ko59VnlzkyQLMSeo0t7cKX4CAAD//1/FVKkAAAAGSURBVAMA9Jm43Zna4zgAAAAASUVORK5CYII=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAAAICAYAAACmjFCkAAABfUlEQVR4AeyXS2rDQBBEFeMz5jJe5zI5YyDxS3jQDCJG/bE2NhRPNaKrZ1rMwpePr/fvl/ZnsN1/cTZ3u3V4c17cfue5NwfWEPOGqurNkWvexRfdvF0/32JmlzfnGWRYsU+XN2eazJ/926fLmzNJshH7h6rqzZFr3tiF4CPYFHZ5cypkCLE+662TnlN/Ntf9dHlzMqQGOX+eUbcnM6PDF4KPHBtlvXXSTP0kGX7Mz3rrJGcgVz/FtU/WWyfdr36CZCLmBFW3N/coD18IhhabZL110kz9GeSjxL5d3pwuMiv2aV7WWyfXPNefQXogzrVH1pDveUZVT0bU4QsRi+Mzw5zw5t6uf/9JJj3Djfld3pxpMn/2b58ub45c812vkFrE/vfIGvI9z6jqyYhquxAMKQZ3eXMqZGixPuutk5yXXP3ZXPfT5c2RnlP/H3mHmBNU3d7cKh9eCA4fm2S9ddJM/SQZfszPeuskZyBXP8W1z5Q3t5NkIeYEVbc3t8ofAAAA///Mvm0xAAAABklEQVQDAGqClm0UUIOeAAAAAElFTkSuQmCC",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAK4AAAAICAYAAABgScQdAAABW0lEQVR4AeSSQXIDIQwEN/n/n5P0lrtKS20wCGEffJDbY9CAxnwfx/HzwfU3+mX+Kq3PJ5PZKd4XtFb16cPDPb9s+PhqPKu0PhUkxOhTpfVZJRFyP32qtD47iTfF/aG1qk+fnQ+XsM9DHh9VWp8eCSeuZ7V97yLRMYfnV2l9MqSH4l7QmtX2pXj3cAmpZ9auZ7V9O0iI0Ter7asm+XI/fXdpfSuJF8X9oTWr7Uvx7uESZs+sXc9q+15Jwo3nVWl9Rkm+3MP9u7S+ryBnUMwFrVWtz4V3D/eyYULwJ8TtVVqfChJi9KnS+qyS/Ljffz7t+qh2n9RfXUE8KO4PH3Wsan0urHy4hBHNq7Q+PRJOXM9q+yTz4KvezWfnteuj2n3SOdQ9skaRA7RmtX2y7ff3IY48XIaMZllt3w4SQvTNavskc+OrzvKZT7ue1fZVEi+KHKA1q+2Tbb+/D/EXAAD//778qzMAAAAGSURBVAMAgSmD5RTVGiAAAAAASUVORK5CYII=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAK4AAAAICAYAAABgScQdAAABZUlEQVR4AeSXQW4CMQxFKeKMvQzrXqZnrNTyFk+yPOpMxnFgQSXr8XH8k/xmw/Xr5/P3Xevy+It3f8hLh9bnncndKfKE1qzW5+qHbt5v3x/Rs0vr00FCjD5dWp9Zkh/n06dL67OSeFOcH1qzWp9lD5ew3QR2aX32SDixX9XOvYrm5v5dWp8KmaHMl8/UWc3MTG0eLiHtGeZ+VTu3goQYfavauW6SL+fTd5XWt5N4UZwfWme1c1VuHi5h7pnlflU790wSbtyvS+szSvLlHK5fpfV9BtmD4l7QmtX6ZG4ebl4wqvknxLVdWp8OEmL06dL6zJL8ON9/Prk/ql0n9Vd3EA+K80Prfpv7raNPZtvDJYxo3qX12SNhxX5VOye5D77q1TzaL/dHteuk91DvkR5FDtA6q52Ted7vR3n4cLlkNKtq51aQEKJvVTsnuTe+6iqPfHK/qp3rJF4UOUDrrHZO5nm/H+UfAAAA//9r3+7KAAAABklEQVQDAAjay67qqHMNAAAAAElFTkSuQmCC",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALcAAAAICAYAAAC78m4/AAABaklEQVR4AeyV7W7DIBAE3b7/O7dMrakIthAfd8mPRMp5vOBb8Bop38dx/LxxlVd/eP8orY80Y/WHJHAW2Zx353VXny7lyuEuSPl9Na5RWp8IEmTtE6X1kUTBOuootr5RWp9M4k2RC7R2tT5H5uHmA/4vVG6itD49ElA9n6X1fRVLrH//PK4fpfVZIT2U+XNPzWp6turucBNUz7SdX9X2ZZAga98srW80yZ/967uq7ZOtn+ORxIti/9Ca1fYt8+5wE0DPsJ1f1fY9kwTcW6+dH9U+J8mPddSzbPtXtX3SfaifSdaiyAVau1qfC+8O9+WhwQGCqx+N0vpEkCB7Pu38qPY5SQ6sow4itkfty0CE1ieTeFPsF1q7Wp8LIw83H7BeIErr0yMB1fNZWt9XkXx5T9eP0vqskB6KfUFrVtsn237HhzlyuAmyNlzV9mWQIGrfLK1vNMmX/eubpfWNJF4U+4fWrLZPtv2OD/MXAAD///jXYMQAAAAGSURBVAMAOxea4k2LQP8AAAAASUVORK5CYII=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALcAAAAICAYAAAC78m4/AAABcklEQVR4AeySUU7DMBBETcUZuQzfXIYzIkGfrCetnMjE9rr9gEqb14mzs87Et4+vt++/WuX+i+9+lyVD6yP1VP+TBGqRTf1Xr6u6utTrrSL/+v76+RJds7Q+GSTI6JOl9ZHkwBx1FlvfLK3PTuJNkQu0VrU+cNvh5gMywMrS+vRIQHF9l9b3WSRb3tP5WVqfGdJDsS9ojWr7Vng43ATVM2zXZ7V9O0iQ0XeX1jeb5M/+9Z3V9snWz/uZxIti/9Aa1fat8HC4CaBn2K7PavseSQLuzWvXr2qfk+THHPUo2/5ZbZ90H+pHklkUuUBrVetzxsPhPnvoyj2Ci89laX0ySJA9n3b9qvY5SQ7MUWexlFKibztnVtu3k3hT7B9aq1qfM6Ydbj5gHJCl9emRgOL6Lq3vs0i+vKfzs7Q+M6SHYl/QGtX2ybbf+yP89XATZDSc1fbtIEFE311a32ySL/vXd5fWN5N4UewfWqPaPtn2e3+EPwAAAP//J5Ab8AAAAAZJREFUAwDqeSQ/Ew5VdgAAAABJRU5ErkJggg==",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMkAAAAICAYAAABTctsUAAABmElEQVR4AeyT0XKDMAwEaf//n9sszTKqx6YYpNCHzPR6PguvjYg/l2X5emvYg0drftWyshzdb2B++8/vcq8P1BC9w9XVLGdzLskWkgcfDS8ry9HdxpzpNDzysrIcnXdgH3OW/8Vt61lZTqXDRvQNV1eznM0rLwkfetvoMcjKcvQHev0zH3EaGZ+rynLvchrDe472b+tZWU7PmUOcq+fMIeuM0WxmTVS7PtZ2x2cuCQ2P0LPZdbpMc6XTsMivynKznV5xfrlVWW6mw0Kcv+fMIeuM0WxmTVS7PtZ2x2cuCR8mQs9m1+kyzXc4jYz7viq7z1GnV5zT56uy3P/gnAHx3ri6muUM/cwl6cDWKT7YOnj+y8py9Cd+MWc6DY+8V2X3uer0hvOPOG09K8updNiI98PV1Sxn6JmXhA8TN8rKcnT3MB9xGhmfq8py73J6w3uO9m/rWVlOz5lDnKvnzCHrjNFsZk1Uuz7WpsZHLgkNj9CqLLfCaVjkVmW52U7/Ob/cqiw302Ehzt9z5pB1xmg2syaqXR9rU+NvAAAA//9v6itgAAAABklEQVQDAGEtwNxB8mcKAAAAAElFTkSuQmCC",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMkAAAAICAYAAABTctsUAAABmklEQVR4AeyTUWoDMRBDt6Vn7GX63cv0jIU2r/BAGCcbZ2eSfiQgZHkyGluLXz+/33+emGewnX6ZzUluFVofWU/1k7e/nC/lQA2QHSyOan2SX1NUrj/evl7Sr0rrIztDXckEnn5VWh+ZOzBHXcV7vmO9SuvTyXgDcoPFUa1Pctsj4UPnoCqtj+wM9TVMkPm/Lq3vo5hsuOe5+WO9SuszY/YA55oxe8A6a7Cq6UmM/VnbWy8/EgJP01u1fbKe6k4msPTv0vpWM1lxfn27tL6VjBfg/DNmD1hnDVY1PYmxP2t76+VHwodJ01u1fbKe6kcwQebce2nnXMtkxTn9f5fW9z8wZwDcGxZHtT6XePmRzM22jQ+WtSqtj+wMdSUTePrdSzvnKJMN5z/nM9artD6djDfgfrA4qvW5xGWPhA+Tg6q0PrIz1NcwQeb/urS+j2Ky4Z7n5o/1Kq3PjNkDnGvG7AHrrMGqpicx9mdtdb37SAg8Tbu0vh1MYOnbpfWtZvLn/Pp2aX0rGS/A+WfMHrDOGqxqehJjf9ZW178AAAD//7kmUx4AAAAGSURBVAMA4Lu1Q99xcXAAAAAASUVORK5CYII=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALwAAAAICAYAAABDEpXIAAABb0lEQVR4AeSYUW7EIBBD097/zm1epRehEUFJMLuV9sMyZjJm8PK139u2/Xww9qsP71/rKa3PJzN3B7y/HrMHrLMGU5oHj8kKfBXTlNYnwYQ38qn1lNZnlomY+c98aj2l9ZlhegHz95g9YJ01mNIrHzw/AgOKlNZnxITS1ldpfd/FZMs9z86v9ZTWp8fsAeaCRVrre4t7D57wRia1/lTbt4IJt/VdpfVNM/kzv76rtL5JxgswPyzSWt9b3HvwhDwyqfWn2r7/xPwo7Twprc9VJn/m8PtVWt9XMGcA7tVj9oB11mBW43Gg9+CP4s0FP07bktL6vIIJtz3nht7oO/ve/Vkm3/ac6lfrKa3PDNMLmL/H7AHrrMGsxuNA8sET/mG8L1JanxETyp16/f6q9rt38R7r379KZ+fXekrr02P2gPmzBmmN5zSuPHjCbQ96qu2T9VTPMOGO+mv9qbYvzWTB/Pqu0vomGS/A/LBIa32n+BcAAP//QzBBOwAAAAZJREFUAwAxh6fhLMQBbwAAAABJRU5ErkJggg==",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALwAAAAICAYAAABDEpXIAAABd0lEQVR4AeSSUW7DIBBEk6hn7GX63cvkjJXavI8nrTCmwbskkWJpNAwLwzLm8v3z+fuuON2+0d1v5VOsV2l93pm5OyDfHjMHrDMGWX3BZAW+Pq7n6Ful9algwhv5tPUqrU+WyZf+93zaepXWJ8PsBfTfY+aAdcYgq5c9eH4CDYoqrc+ICSXWV2l9n8Vkyz33zm/rVVqfHjMH6AsW1VrfWd48eMIbmbT1o9p9K5hwo+8qrW81kz/967tK61vJeAH6h0W11neWNw+ekEcmbf2odt8rMT8l9lOl9bmXyZ8+XL9K6/sI5gzAvXrMHLDOGGQ1HhGbBx+LM2N+TlxfpfV5BBNuPGdOX897653PMvnS355PW6/S+mSYvYD+e8wcsM4YZDUeEWUPnp8Qjau0PiMmlJl6u/5e7bpnMflyz73z23qV1qfHzAH6gkW11jfL/z54wo2HHNXuk/VUZ5hwR/vb+lHtvmomC/rXd5XWt5LxAvQPi2qtb5b/AAAA//+GwLXYAAAABklEQVQDALNlVxVvnqypAAAAAElFTkSuQmCC",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAAICAYAAAClF5zJAAAA7klEQVR4AbzPQW7EMAxD0bT3v3PbZwwBxZAy3nQWzDdpyYq+r+v6+Uf9PX17P/4TNIPsh0sWXofm87Vlk0/e0bCax5/SL+hPffwJ1ZB+XHpa2JBV9PpMPnmlIZ1PfkqjvZP6+EpnUoeP6hb2eG2afPKOhtc8fqJ56nMff0I1pB8f1S1saG2afPJKQ0986kLz9O0++QnVkHcwuvlu4RQanjNOPjl6HFM/+eQ73/XlvqOMMt+Zbv5pYT+jIZq83KOoFieffOK7/txXOpO5GO1+5RY2fJnXZ/LJO3q85pNPvtNo/cknn7zSmfRjtPuV/wIAAP//km6YtQAAAAZJREFUAwBNmYX9qCaKXgAAAABJRU5ErkJggg==",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAAICAYAAAClF5zJAAAA8ElEQVR4AbyPQY7CMBAEQ8Qb+QxnPsMbkSB1KGk0cWNfYKXecndm3Hh/vG7vX2k7/urdh93w/yAdyD7OaOffSPfr81Lz5M1HpKzm+lXSz77z+hUyg9iHKj6YEodg8uaVlIy8+SrtdV5fyRnZx/mbTg/m8rqQvPmIlNdcn0gf837Xr5AZxD6c6fRgSutS8uaVlK545yR97HVvvkJmEPdA1f3pwQ5S7hkmbw65HDqfvHnnbM/vI5Ih+zmj7uOD+TEsqOTJuRQyC5M3T5zt+72SM6IXqu7Nd8o1MHnzEbm85smbd9prnrx5JWdkP2fUPRn6AAAA///t/c1VAAAABklEQVQDADICAOfRqvjxAAAAAElFTkSuQmCC",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/js/paper-stack.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 29078
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/vendor/three/three.module.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 90006
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/vendor/three/three.core.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 104365
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/circle-2-marble.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 144062
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/circle-3-water.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 123131
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/video/preview-1013b.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 2318551
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-pairs-2-left-mv7q74ue.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 557511
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-pairs-3-left-mv7q7c0d.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 381980
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-pairs-4-left-mv7q7nxf.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 264893
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-pairs-5-left-mv7q7v1r.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 448935
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-pairs-6-left-mv7q81je.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 388605
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-pairs-2-right-mv7q778n.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 379989
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/butterfly-top.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 134849
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/butterfly-lime.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 98615
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-pairs-3-right-mv7q7fqf.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 381818
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-pairs-4-right-mv7q7qmv.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 146048
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-pairs-5-right-mv7q7xmq.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 463021
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-pairs-6-right-mv7q83hm.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 366416
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-day1-2-mv7r2j6n.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 358360
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-day1-3-mv7r2o4d.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 373570
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-day1-4-mv7r2qwi.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 413217
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-day1-5-mv7r2w9i.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 330209
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-day1-6-mv7r2ysl.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 367308
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-day1-7-mv7r31oe.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 373536
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-day1-8-mv7r3aol.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 173028
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/quotes-2-mv8jzw67.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 73213
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/quotes-3-mv8jyaht.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 108198
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/quotes-4-mv8jy6od.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 86697
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/quotes-5-mv8ivlve.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 90201
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/about-butterfly-frame.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 351382
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/circle-1-ring.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 372
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/circle-1-tex.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 2982
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/circle-1-core.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 416
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/circle-2-ring.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 405
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/circle-2-tex.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 3597
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/circle-2-core.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 371
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/circle-3-ring.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 446
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/circle-3-core.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 399
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/circle-3-tex.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4013
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/about-who.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 337313
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/quotes-1-bg-mv8jqpa9.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 421071
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/quotes-6-mv8ixt24.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 165687
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/quotes-7-mv8izsid.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 66323
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/koi-top.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 58099
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/frog-sit.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 64518
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/frog-jump.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 74838
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-25-mv5b5vhc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23664
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/about-pottery.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 83568
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-7-mv5goiid.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16417
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-6-mv5goyou.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 48974
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-16-mv4wvsc6.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 59244
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-12-mv4xyyzr.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 71676
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-31-mv5csxp2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18355
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-32-mv5ct02x.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19389
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-8-mv5gq2zx.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 56725
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-31-mv5gubea.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 38595
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-11-mv5cik3h.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 22645
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-12-mv5ce0jn.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19583
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-10-mv5grddc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18455
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-11-mv5grfgz.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 30226
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-15-mv5axufq.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45842
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-14-mv5bsnf8.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 14454
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-14-mv5grttr.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11910
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-26-mv5gtfoi.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 61379
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-27-mv5gtxrv.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 29423
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-39-mv6de57l.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37477
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/foot-tuyen-n-v2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16718
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-24-mv5gsrbq.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43012
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/foot-duongg-vu.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 33720
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-31-mv5e17dz.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 48059
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-34-mv5d7y20.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 53832
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-46-mv5guobm.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 31033
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-21-mv5cqfeo.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19546
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-11-mv4wvgyt.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 46829
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/foot-nhatminh-p.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50358
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-25-mv5cqjwx.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18245
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-38-mv5cq4jp.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20296
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-48-mv6d6v9u.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16629
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-35-mv5c6xn9.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 47186
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-38-mv3ml50k.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26652
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-17-mv5c21k6.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23929
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/foot-justhiutwokay.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19262
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-22-mv5cqd74.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 27007
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-41-mv5d1thw.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24864
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-41-mv6f2731.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 22447
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-39-mv5cc2f8.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 22894
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-42-mv5gcccg.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 44410
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-44-mv6do4at.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 63183
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/poster.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45063
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-46-mv5cxen9.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 33664
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-33-mv5d96sw.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23327
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-19-mv5gw3om.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 47974
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-20-mv5gvgz6.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 33934
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-37-mv5d3jvp.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16729
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-day1-1-mvayavev.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 241230
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-left-1-muxzvonn.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 149514
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-right-1-muxzxmt3.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 263455
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/ag-stamp.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 8022
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/home/ag-arrow.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 499
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6wo523t3l-d1001.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 170597
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv71ic4bn92-d604.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 130773
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6up9mev68-d579.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 33164
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv70ya2fjaz-d713.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 79514
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv71gltyfbd-d910.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 141900
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6y6f331vc-d400.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37844
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6w5o7j6o2-d600.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 32163
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6xxnpjsen-d636.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 108876
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6xuk65zxj-d609.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 92255
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv752dpyphv-d1119.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 141066
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-tamdo.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 27706
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6x2ox9j9u-d720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 117763
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv70pnxx28d-d400.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34091
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6vzjj5262-d968.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 157327
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-khet.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9769
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6y999m91g-d214.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 28206
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv715vuo3c8-d443.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 70762
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6vpkifmpf-d594.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35203
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-12-mv4xyyzr.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 95
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-6-mv5goyou.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 71
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-7-mv5goiid.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 72
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-8-mv5gq2zx.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 72
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/fonts/Phudu-Bold-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 304,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 105
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/fonts/Phudu-SemiBold-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 304,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 81
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/fonts/Phudu-SemiBold-vietnamese.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 304,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 82
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/fonts/Phudu-Bold-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 304,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 54
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/fonts/Phudu-SemiBold-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 304,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 53
+      },
+      {
+        "url": "https://www.chandebootcamp.com/assets/fonts/Phudu-SemiBold-vietnamese.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 304,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 54
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "hero-dot",
+        "duration": 1600,
+        "delay": 400,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hs-dots",
+        "duration": 3320,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hs-pills-sm",
+        "duration": 2920,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hs-pills",
+        "duration": 2920,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hero-dot",
+        "duration": 1600,
+        "delay": 200,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hs-pills",
+        "duration": 2920,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hs-dots",
+        "duration": 3320,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hs-pills",
+        "duration": 2920,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hero-dot",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 1.45, 0.35, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 1.45, 0.35, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 1.45, 0.35, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.87, 0, 0.13, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 900,
+        "delay": 120,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.87, 0, 0.13, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 650,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.3, 0.7, 0.3, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 260,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in-out"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 420,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 1.45, 0.35, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 1.45, 0.35, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 1.45, 0.35, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 420,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.2, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.2, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 6000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 1.45, 0.35, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 1.45, 0.35, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A070200034330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A0200034330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x29ac014c5800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x29ac014c5800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x29ac014c5800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x29ac014c5800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D0200034330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0802E0934330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0B02E0934330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0E02E0934330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0102F0934330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0C0020934330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A020030934330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0805C0D34330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A050030934330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 10134,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1191,
+      "typography": {
+        "families": [
+          [
+            "Phudu",
+            167
+          ],
+          [
+            "Geist Mono",
+            26
+          ]
+        ],
+        "weights": [
+          [
+            "700",
+            87
+          ],
+          [
+            "600",
+            58
+          ],
+          [
+            "500",
+            48
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            193
+          ]
+        ],
+        "sizeMin": 12,
+        "sizeMedian": 14.56,
+        "sizeMax": 58.24,
+        "sizeMaxVw": 14.9,
+        "scaleRatio": 4,
+        "letterSpacingMean": -0.023,
+        "loadedFonts": [
+          {
+            "family": "Phudu",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Phudu",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Phudu",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Phudu",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Geist Mono",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Google Sans Flex",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Phudu",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Phudu",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Phudu",
+            "weight": "700",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 193
+      },
+      "color": {
+        "background": "rgb(244, 243, 235)",
+        "backgroundLuminance": 0.8933243923119638,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            1965
+          ],
+          [
+            "rgb(244, 243, 235)",
+            1684
+          ],
+          [
+            "rgb(255, 255, 255)",
+            1163
+          ],
+          [
+            "rgb(24, 34, 32)",
+            618
+          ],
+          [
+            "rgb(255, 254, 248)",
+            607
+          ],
+          [
+            "rgb(74, 53, 32)",
+            435
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(36, 85, 53)",
+            156
+          ],
+          [
+            "rgb(0, 0, 0)",
+            125
+          ],
+          [
+            "rgb(131, 139, 137)",
+            95
+          ],
+          [
+            "rgb(255, 255, 255)",
+            54
+          ],
+          [
+            "rgb(17, 32, 32)",
+            53
+          ]
+        ],
+        "meanSaturation": 0.15,
+        "rootVars": {
+          "--cream": "#f4f3eb",
+          "--panel": "#1b2625",
+          "--green": "#245535",
+          "--lime": "#68f12b",
+          "--ink": "#0f1513",
+          "--bar": "5rem"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 7,
+        "sticky": 3,
+        "fixed": 8,
+        "grid": 20,
+        "flex": 82,
+        "absolute": 186,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 19881,
+        "pages": 23.6,
+        "spacing": [
+          [
+            17,
+            12
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            25,
+            9
+          ],
+          [
+            33,
+            9
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            1,
+            6
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 42,
+        "animationKinds": [
+          "CSSAnimation",
+          "Animation"
+        ],
+        "infiniteAnimations": 6,
+        "animationDurations": [
+          2920,
+          3320,
+          2920,
+          3320,
+          2920,
+          9000,
+          560,
+          900,
+          900,
+          900,
+          630,
+          900,
+          900,
+          720,
+          720,
+          720,
+          540,
+          820,
+          790,
+          790
+        ],
+        "easings": [
+          "linear",
+          "cubic-bezier(0.76, 0, 0.24, 1)",
+          "cubic-bezier(0.3, 0.7, 0.3, 1)",
+          "cubic-bezier(0.5, 0, 0.2, 1)"
+        ],
+        "transitionDurationsMs": [
+          [
+            400,
+            89
+          ],
+          [
+            300,
+            77
+          ],
+          [
+            350,
+            52
+          ],
+          [
+            150,
+            50
+          ],
+          [
+            450,
+            39
+          ]
+        ],
+        "keyframes": [
+          "hero-dot",
+          "cmenu-ln",
+          "hs-pills",
+          "hs-pills-m",
+          "hs-pills-sm",
+          "hs-pills-ag",
+          "hs-dots",
+          "hs-line-grow",
+          "hs-line-in",
+          "hs-line-out",
+          "hs-bar",
+          "ab-journey"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 4,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 1910,
+            "area": 1.13
+          },
+          {
+            "w": 390,
+            "h": 452,
+            "area": 0.13
+          },
+          {
+            "w": 390,
+            "h": 452,
+            "area": 0.13
+          },
+          {
+            "w": 390,
+            "h": 452,
+            "area": 0.13
+          },
+          {
+            "w": 390,
+            "h": 452,
+            "area": 0.13
+          },
+          {
+            "w": 780,
+            "h": 196,
+            "area": 0.12
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.4
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.1
+          },
+          {
+            "w": 780,
+            "h": 442,
+            "area": 0.26
+          },
+          {
+            "w": 730,
+            "h": 144,
+            "area": 0.08
+          },
+          {
+            "w": 780,
+            "h": 200,
+            "area": 0.12
+          },
+          {
+            "w": 780,
+            "h": 196,
+            "area": 0.12
+          },
+          {
+            "w": 780,
+            "h": 200,
+            "area": 0.12
+          },
+          {
+            "w": 390,
+            "h": 844,
+            "area": 1
+          },
+          {
+            "w": 293,
+            "h": 633,
+            "area": 1
+          },
+          {
+            "w": 450,
+            "h": 225,
+            "area": 0.31
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.chandebootcamp.com/assets/video/preview-1013b.mp4"
+          }
+        ],
+        "svg": 29,
+        "images": 73,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 45,
+          "webgl2": 2,
+          "webgl": 7
+        },
+        "raf": 1719,
+        "io": 16,
+        "ro": 6,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": true,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Chande Bootcamp 2026 by Mingg Patreon - Design Community in Vietnam",
+      "lang": "en",
+      "description": "Chande Bootcamp by Mingg is a retreat that connects Vietnamese designers: three days to listen, share and show the love at Ke Retreat, Hanoi. Sự kiện kết nối cộng đồng designer Việt Nam."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1184,
+      "canvases": 10,
+      "animations": 39,
+      "hidden": 4
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 5693952,
+        "layoutCount": 276,
+        "recalcStyleCount": 800,
+        "scriptDuration": 0.55569,
+        "taskDuration": 8.531897,
+        "nodes": 2489
+      },
+      "timing": {
+        "domContentLoaded": 1404,
+        "load": 1473,
+        "first-paint": 364,
+        "first-contentful-paint": 524
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "hs-dots",
+        "duration": 3320,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hs-dots",
+        "duration": 3320,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hs-pills-ag",
+        "duration": 2920,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hs-pills-m",
+        "duration": 2920,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hs-pills-m",
+        "duration": 2920,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 1.45, 0.35, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 1.45, 0.35, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 1.45, 0.35, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 6000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.87, 0, 0.13, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 900,
+        "delay": 120,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.87, 0, 0.13, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 650,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.3, 0.7, 0.3, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 260,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in-out"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 420,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.2, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 420,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.2, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.5, 0, 0.2, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A070200034330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A000650F34330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A030650F34330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A090650F34330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A060650F34330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0C0020934330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0F0020934330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A020030934330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A050030934330000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

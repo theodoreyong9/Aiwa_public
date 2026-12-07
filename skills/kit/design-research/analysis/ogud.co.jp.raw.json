@@ -1,0 +1,3378 @@
+{
+  "url": "https://ogud.co.jp/urbanex/shift/",
+  "at": "2026-12-07T15:29:37.795Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 21695,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1625,
+      "typography": {
+        "families": [
+          [
+            "acumin-pro",
+            119
+          ],
+          [
+            "source-han-serif-jp-subset",
+            76
+          ],
+          [
+            "aviano-didone",
+            28
+          ],
+          [
+            "Noto Sans JP",
+            26
+          ],
+          [
+            "neue-haas-grotesk-display",
+            10
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            123
+          ],
+          [
+            "200",
+            56
+          ],
+          [
+            "700",
+            32
+          ],
+          [
+            "300",
+            19
+          ],
+          [
+            "350",
+            15
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 7.5,
+        "sizeMedian": 30,
+        "sizeMax": 118,
+        "sizeMaxVw": 8.2,
+        "scaleRatio": 3.9,
+        "letterSpacingMean": -0.038,
+        "loadedFonts": [
+          {
+            "family": "Noto Sans JP",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "Noto Sans JP",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Noto Sans JP",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Noto Sans JP",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "aviano-didone",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "acumin-pro",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "acumin-pro",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "acumin-pro",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "neue-haas-grotesk-display",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "source-han-serif-jp-subset",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "source-han-serif-jp-subset",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "source-han-serif-jp-subset",
+            "weight": "200",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 259
+      },
+      "color": {
+        "background": "rgb(234, 234, 234)",
+        "backgroundLuminance": 0.8227857543962834,
+        "backgrounds": [
+          [
+            "rgb(234, 234, 234)",
+            9470
+          ],
+          [
+            "rgb(237, 237, 237)",
+            3721
+          ],
+          [
+            "rgb(246, 246, 246)",
+            3358
+          ],
+          [
+            "rgb(16, 9, 100)",
+            2854
+          ],
+          [
+            "rgb(170, 170, 160)",
+            2516
+          ],
+          [
+            "rgb(236, 236, 236)",
+            1445
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(16, 9, 100)",
+            554
+          ],
+          [
+            "rgb(234, 234, 234)",
+            145
+          ],
+          [
+            "rgb(170, 170, 160)",
+            22
+          ],
+          [
+            "color(srgb 0.917647 0.917647 0.917647 / 0.3)",
+            21
+          ],
+          [
+            "color(srgb 0.666667 0.666667 0.627451 / 0.5)",
+            4
+          ]
+        ],
+        "meanSaturation": 0.16,
+        "rootVars": {
+          "--font-sans-ja": "\"Noto Sans JP\", sans-serif",
+          "--font-serif-ja": "\"source-han-serif-jp-subset\", serif",
+          "--font-aviano": "\"aviano-didone\", serif",
+          "--font-acumin": "\"acumin-pro\", sans-serif",
+          "--font-helvetica": "\"helvetica-neue-lt-pro\", sans-serif",
+          "--font-grotesk-display": "\"neue-haas-grotesk-display\", sans-serif",
+          "--font-grotesk-text": "\"neue-haas-grotesk-text\", sans-serif"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 10,
+        "sticky": 0,
+        "fixed": 9,
+        "grid": 26,
+        "flex": 152,
+        "absolute": 139,
+        "asymmetricGrids": 17,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            13,
+            28
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            96,
+            14
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            22,
+            10
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 2,
+        "animationDurations": [
+          20000,
+          20000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            36
+          ],
+          [
+            250,
+            2
+          ]
+        ],
+        "keyframes": [
+          "marquee",
+          "historyDialogMarqueeScroll",
+          "astroFadeInOut",
+          "astroFadeIn",
+          "astroFadeOut",
+          "astroSlideFromRight",
+          "astroSlideFromLeft",
+          "astroSlideToRight",
+          "astroSlideToLeft",
+          "fade-out-scale-down",
+          "slide-in-up"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 6,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/hero.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/building.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/closet.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/steps.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/building.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/closet.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/steps.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/tower.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/green.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/book.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/tower.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/green.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/book.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/cup.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/coffee.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/bicycle.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/cup.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/coffee.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/bicycle.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/pc.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/handsoap.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/game.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/pc.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/handsoap.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/game.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/signboard.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/beaker.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/signboard.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/beaker.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/building.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/closet.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/steps.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/tower.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/green.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/book.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/cup.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/coffee.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/bicycle.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/pc.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/handsoap.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/game.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/signboard.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/beaker.mp4"
+          }
+        ],
+        "svg": 64,
+        "images": 61,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 2,
+          "webgl2": 2
+        },
+        "raf": 194,
+        "io": 7,
+        "ro": 26,
+        "mo": 6,
+        "startViewTransition": 0,
+        "workers": 4,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "URBANEX LIVING SHIFT賃貸の可能性をひらく、新たな選択。｜大阪ガス都市開発株式会社",
+      "lang": "ja",
+      "description": "URBANEX LIVING SHIFT賃貸の可能性をひらく、新たな選択。借りて住む家を、もっと自分らしく、もっと自由にするために。 みなさんの想像力と、 私たち大阪ガス都市開発の実装力をかけ合わせながら、これからの都市の暮らしに、新しい選択肢を提案していきます。"
+    },
+    "featuresBeforeScroll": {
+      "elements": 1625,
+      "canvases": 2,
+      "animations": 2,
+      "hidden": 7
+    },
+    "scrollReveal": 1,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 35694256,
+        "layoutCount": 1432,
+        "recalcStyleCount": 5859,
+        "scriptDuration": 2.846975,
+        "taskDuration": 14.696505,
+        "nodes": 13462
+      },
+      "timing": {
+        "domContentLoaded": 2755,
+        "load": 6899,
+        "first-paint": 992,
+        "first-contentful-paint": 992
+      }
+    },
+    "network": [
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 125756
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 652
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/ClientRouter.astro_astro_type_script_index_0_lang.6Spq5I16.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16472
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/index.ClFQyzWn.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 29420
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/Layout.DD4Bu2wT.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 35124
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtm.js?id=GTM-TTVM3JKJ",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 176358
+      },
+      {
+        "url": "https://use.typekit.net/zvz6jdn.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 119568
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/LoadingScreen.astro_astro_type_script_index_0_lang.CncxtKqn.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3339
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/ThreeCanvas.astro_astro_type_script_index_0_lang.CvRg_zqi.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 508
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/common/logo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3930
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/copy_narrow.svg?ver260305",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 31425
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/common/arrow_down.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 635
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/copy.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 31274
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/hero.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/building.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 203512
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/closet.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 166820
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/steps.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 236918
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-KC0P31T4WP&cx=c&gtm=4e6c21",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 183848
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-8C4BCR6YME&cx=c&gtm=4e6c21",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 183303
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=AW-17973256632&cx=c&gtm=4e6c21",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 157431
+      },
+      {
+        "url": "https://s.yimg.jp/images/listing/tool/cv/ytag.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 12043
+      },
+      {
+        "url": "https://static.ads-twitter.com/uwt.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 17689
+      },
+      {
+        "url": "https://hornet-momentum.akamaized.net/lp.js?id=p4RUn06",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4020
+      },
+      {
+        "url": "https://connect.facebook.net/en_US/fbevents.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/x-javascript",
+        "fromCache": false,
+        "bytes": 101959
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=1&ae=g&auid=1869782441.1796657347&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&en=page_view&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1147625031.1796657347&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6c21v9221570443za200zd9221570443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776796~120385423~123322203~124324574~124324582~124689244&tft=1796657346602&tfd=564&fmt=8",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1869782441.1796657347&gtm=45He6c21v9221570443za200zd9221570443xeaxf1&fmt=8",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/html",
+        "fromCache": false
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/tower.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 192829
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/green.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 216339
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/book.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 228439
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/cup.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 115952
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/coffee.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 110105
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/bicycle.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 262532
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/pc.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 195032
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/handsoap.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 131446
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/game.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 151032
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/signboard.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 209286
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/beaker.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 101540
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/ThreeModalCanvas.astro_astro_type_script_index_0_lang.BofHfAsd.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 30087
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/HistoryModals.astro_astro_type_script_index_0_lang.C1NVTwbh.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2280
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/1996_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 177660
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/1996_2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 72495
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2002_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 67183
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2007_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40338
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2007_2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 78695
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2009_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 372942
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2012_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 276774
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2014_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42750
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2020_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 100704
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2020_2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 81981
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2021_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 116312
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2023_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 67223
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2024-1_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 209386
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/building.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/closet.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/steps.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/tower.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/green.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/book.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/cup.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/coffee.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/bicycle.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/pc.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://t.co/1/i/adsctp",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 780
+      },
+      {
+        "url": "https://analytics.twitter.com/1/i/adsctp",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 1126
+      },
+      {
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17973256632/?random=1796657346728&cv=11&fst=1796657346728&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9244711001za20ozb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=2&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3904
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/17973256632/?random=1796657346728&cv=11&fst=1796657346728&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9244711001za20ozb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=2&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false
+      },
+      {
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17973256632/?random=1796657346782&cv=11&fst=1796657346782&bg=ffffff&guid=ON&async=1&gtm=45be6c21v9244711001z89221570443za20gzb9221570443zd9221570443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=2&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&_tu=CA&ept=9&rfmt=3&fmt=4",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3517
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/17973256632/?random=1796657346782&cv=11&fst=1796657346782&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6c21v9244711001z89221570443za20gzb9221570443zd9221570443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=2&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&_tu=CA&ept=68&gcp=5",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&auid=1869782441.1796657347&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-17973256632&en=page_view&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1147625031.1796657347&navt=n&npa=0&gtm=45be6c21v9244711001za20ozb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&tft=1796657346789&tfd=751&tids=AW-17973256632&fmt=8",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&ae=g&auid=1869782441.1796657347&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-17973256632&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1147625031.1796657347&navt=n&npa=0&_tu=CA&gtm=45be6c21v9244711001z89221570443za20gzb9221570443zd9221570443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&tft=1796657346790&tfd=752&tids=AW-17973256632&fmt=8",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2024-2_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43964
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2024-3_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 30812
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2024-4_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 170338
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2024-4_2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 29584
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2025_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 52472
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/history/2025_2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 102014
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/HistoryAccordion.astro_astro_type_script_index_0_lang.Yxi9c_R3.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2218
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/title_dialog.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 30310
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/dialog_contents_announcement-winner.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57748
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/common/icon_arrow-main.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 642
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/dialog_contents_talksession.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 65132
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/dialog_contents_compe.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 93841
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/dialog_contents_1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 182330
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/title_news.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 37471
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/competition-2026/announcement/mv_winner.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 116630
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/common/footer_logo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3932
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/common/footer_copy.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 79188
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/common/logo_ogud.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 12981
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/common/logo_daigas-group.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 6478
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/Layout.astro_astro_type_script_index_0_lang.DLisRugk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 112526
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/handsoap.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/game.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/signboard.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/beaker.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://taj1.ebis.ne.jp/lJnhUpAN/cmt.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 10622
+      },
+      {
+        "url": "https://hornet.bsveri.com/p4RUn06/collector",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 204,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://hornet.bsveri.com/p4RUn06/collector",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 104
+      },
+      {
+        "url": "https://assets-momentum.akamaized.net/js/axss.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 20214
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8C4BCR6YME&gtm=45je6c21v9244715124za20ozb9221570443zd9221570443xf1&_p=1796657346420&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1812485872.1796657347&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115616985~115938466~115938469~120213116~120385423~124324574~124324582~124334915~124689245&sid=1796657346&sct=1&seg=0&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=817",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/common/noise.gif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 511078
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFE8j75s.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 3270068
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFCMj75s.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 3329929
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFPYk75s.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 3345398
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFBEj75s.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 3310920
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/gsap.C3fpEui4.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 69818
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/ThreeManager.CwTsvbr5.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 592670
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-KC0P31T4WP&gtm=45je6c21v9205521711za20ozb9221570443zd9221570443xf1&_p=1796657346420&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1812485872.1796657347&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115616985~115938466~115938468~119793974~120213116~120385423~123785232~124324574~124324582~124334916&sid=1796657347&sct=1&seg=0&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&en=page_view&_fv=1&_ss=1&tfd=1011",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://connect.facebook.net/signals/config/430437827831440?v=2.9.442&r=stable&domain=ogud.co.jp&hme=c97a47f1e76c62dde8dda24b5deedf53964e725149daf3171ca373767bd2e783&ex_m=119%2C243%2C172%2C27%2C82%2C83%2C163%2C78%2C77%2C11%2C182%2C102%2C20%2C154%2C142%2C46%2C85%2C90%2C184%2C111%2C150%2C177%2C8%2C4%2C5%2C7%2C6%2C3%2C103%2C116%2C162%2C72%2C186%2C110%2C185%2C212%2C264%2C37%2C84%2C285%2C284%2C283%2C14%2C25%2C28%2C40%2C62%2C118%2C68%2C10%2C73%2C112%2C113%2C114%2C120%2C145%2C38%2C36%2C147%2C148%2C149%2C144%2C143%2C173%2C86%2C176%2C174%2C175%2C57%2C69%2C67%2C138%2C19%2C180%2C52%2C336%2C337%2C338%2C335%2C32%2C17%2C31%2C18%2C33%2C34%2C35%2C55%2C164%2C87%2C127%2C22%2C24%2C51%2C47%2C49%2C48%2C95%2C104%2C108%2C125%2C161%2C165%2C53%2C126%2C29%2C26%2C134%2C79%2C43%2C167%2C166%2C168%2C158%2C156%2C30%2C42%2C66%2C124%2C179%2C80%2C21%2C129%2C93%2C76%2C23%2C97%2C98%2C131%2C96%2C152%2C151%2C155%2C109%2C178%2C181%2C41%2C352%2C354%2C375%2C257%2C239%2C70%2C240%2C238%2C378%2C369%2C59%2C258%2C122%2C146%2C92%2C136%2C61%2C54%2C56%2C128%2C135%2C141%2C140%2C65%2C74%2C169%2C88%2C89%2C130%2C44%2C39%2C60%2C63%2C115%2C183%2C1%2C139%2C16%2C137%2C12%2C2%2C64%2C105%2C15%2C75%2C71%2C133%2C101%2C100%2C188%2C189%2C106%2C107%2C9%2C117%2C187%2C58%2C159%2C99%2C91%2C81%2C132%2C121%2C170%2C50%2C160%2C0%2C94%2C153%2C157%2C171%2C45%2C123%2C13%2C190",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/x-javascript",
+        "fromCache": false,
+        "bytes": 98110
+      },
+      {
+        "url": "https://www.google.com/pagead/1p-user-list/17973256632/?random=1796657346728&cv=11&fst=1796655600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9244711001za20ozb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=2&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS1AEAogo4dY9LhtqChRvEiZsV7y6dEQt2UXLybB_jgJbjNHx1BNeLW3XvqtwCeRzutxGWe4RYDCLgmu8B3FfBPC4LaSh1HOIlPnowsqluUW17ERNJQ43mpQC8jmvoYVTl1zKMMrZcgUBtT3VqQXgpap9t6H7m-i3i0C3J7mcNQkZRkhAheHQ9yQ1XC0c1ocMVILI9XmIRzl-BzifXns8FGOdfW86y74fTrTwlxrvkzaLwf8vmdHcy05RZ-VgKrEVMOUdAYW_u-22bvg0s8p80RJ73rPNyUQ&random=710328915&rmt_tld=0&ipr=y",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 64
+      },
+      {
+        "url": "https://www.google.com/pagead/1p-user-list/17973256632/?random=1796657346782&cv=11&fst=1796655600000&bg=ffffff&guid=ON&async=1&gtm=45be6c21v9244711001z89221570443za20gzb9221570443zd9221570443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=2&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&_tu=CA&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS1AEAogo4dXgXtzWIyr7vjnX-Cy4XG0qVmh2soB_EttzCV9RfKUCZArGlw8jqVaMJMjxfEhkBxta-_9RVBIEs8RFST0RN3S3QSbRPYpHLMNniyjEOIhpRk7zH6Gwz4Fe4Av6fEgz2Vj5sUth49UN7EQSGFrQX0rK1R2XRHxkAVsKTlFKEY6njtiOPu8dq60ha9ga0VvThPajT3UmfFC_drwpI1ZqWVswB3e4A8hgUg_54_izjfIFNgZgSIb1be89pei6KJfCrqcL-PD2VpPbrPno9v_z6Zg&random=1929517040&rmt_tld=0&ipr=y",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 64
+      },
+      {
+        "url": "https://p.typekit.net/p.gif?s=1&k=zvz6jdn&ht=tk&h=ogud.co.jp&f=647.26058.26060.26062.39498.56089.56091.56219.60802.60808&a=95214147&js=1.14.0&app=typekit&e=js&_=1796657347213",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 205
+      },
+      {
+        "url": "https://use.typekit.net/af/5a3794/000000000000000077359741/31/l?unicode=AAAHrQAAAAcxc95RygROIIu_UQCDtB9PFNgVqUMwXrYUS17z6mhMlfvtd1K9IjLUJix62m3LJJ81W7G4y95Ens3LA6-eQgpht7Wthfpc7rMP5cZvpRnpM-LrESKNT06-Wkq3j7O9m0sGtnfvlLcQyOS56yzhG1ln6Oz63S0u-jrLjPyfpVxX5vVZoRd3-CkfqeLXb98vwMoiKQ00fvwhCJzRM6sB90K8gG5hYfk9hi7f3vG02I8wWY3A8tXKMURfbDSvAB1tLawSs3Nt2l9DCeizv7NvOaua1MmB0QhkcZIaqJrT1cl0KWcpzfpPuG7OL7kqeC76PoTIu6CYAAAJfA&features=NONE&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 18942
+      },
+      {
+        "url": "https://use.typekit.net/af/69ae2f/00000000000000007735d41c/31/l?unicode=AAAH1AAAAAcRv6_WaG9-OwvDrhn4RB_9i_4V6F8Uy_fJETfgT7pgIAJxtbuqjFtdyS7i9RxigBzkWW6oStRCdF_nmvf2R5gaw4DD-vtwER4g8tGNAhck331emp0srIDUd8tzWS7Adk20giDxJj9fl0_EvRgH9yln87vj-NzBDxYLIs9oIPh9H8Pqm5k575QnvDn8-BMUadv_1E1a0TbBWZDRj4-E_hYdfPKq4TWHraEcE-ilfTf9pnhPwHA6dWL-SZiCveuOgi5uYuyQoCdsUmV3mXI1wHuKsQLGzHvr942wevot_gparEyocj4upnCOy-2oj-o6ZdvaNDxBgGsmHAAP_8E&features=NONE&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 19711
+      },
+      {
+        "url": "https://use.typekit.net/af/aee3f7/00000000000000007735d426/31/l?unicode=AAAH1AAAAAcRv6_WaG9-OwvDrhn4RB_9i_4V6F8Uy_fJETfgT7pgIAJxtbuqjFtdyS7i9RxigBzkWW6oStRCdF_nmvf2R5gaw4DD-vtwER4g8tGNAhck331emp0srIDUd8tzWS7Adk20giDxJj9fl0_EvRgH9yln87vj-NzBDxYLIs9oIPh9H8Pqm5k575QnvDn8-BMUadv_1E1a0TbBWZDRj4-E_hYdfPKq4TWHraEcE-ilfTf9pnhPwHA6dWL-SZiCveuOgi5uYuyQoCdsUmV3mXI1wHuKsQLGzHvr942wevot_gparEyocj4upnCOy-2oj-o6ZdvaNDxBgGsmHAAP_8E&features=NONE&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 19703
+      },
+      {
+        "url": "https://use.typekit.net/af/7cfafa/00000000000000007735d431/31/l?unicode=AAAH1AAAAAcRv6_WaG9-OwvDrhn4RB_9i_4V6F8Uy_fJETfgT7pgIAJxtbuqjFtdyS7i9RxigBzkWW6oStRCdF_nmvf2R5gaw4DD-vtwER4g8tGNAhck331emp0srIDUd8tzWS7Adk20giDxJj9fl0_EvRgH9yln87vj-NzBDxYLIs9oIPh9H8Pqm5k575QnvDn8-BMUadv_1E1a0TbBWZDRj4-E_hYdfPKq4TWHraEcE-ilfTf9pnhPwHA6dWL-SZiCveuOgi5uYuyQoCdsUmV3mXI1wHuKsQLGzHvr942wevot_gparEyocj4upnCOy-2oj-o6ZdvaNDxBgGsmHAAP_8E&features=NONE&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 19851
+      },
+      {
+        "url": "https://use.typekit.net/af/c7a282/00000000000000007735bb62/31/l?unicode=AAAHygAAAAdhg4V2jXrgvTqablOmIuR90xJ6f7oYX7HHszHOhbuHChMcgQn5RM8D_2_09h-EDof5QbhEgbbA63nwPrW_c-fWpSq9I3W2wnPr2mXL5hwU9XCfpfCkLYjBT4lM8H7L4ONWX3ugfaTSwXm4HDcbyteaHuCpkuHywfcZB3Qmfrf-lhmtbmdiEYP1_3wmtwTqUe-84RpPif-WvZba-nEoqF8x54v53DpQrOTj48ldu33mIr3t5_p7J-7EIbKWiAPY-6fOlmzgfKcT52EWvLAE-pP79aefMQlHioFliM5EGken-uDgxR0sm5rfhBd4WUTkH-k-gPs7g-WyugAAAb0&features=NONE&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 18319
+      },
+      {
+        "url": "https://use.typekit.net/af/45d708/0000000000000000775ad3ab/31/l?unicode=AAAHygAAAAdhg4V2jXrgvTqablOmIuR90xJ6f7oYX7HHszHOhbuHChMcgQn5RM8D_2_09h-EDof5QbhEgbbA63nwPrW_c-fWpSq9I3W2wnPr2mXL5hwU9XCfpfCkLYjBT4lM8H7L4ONWX3ugfaTSwXm4HDcbyteaHuCpkuHywfcZB3Qmfrf-lhmtbmdiEYP1_3wmtwTqUe-84RpPif-WvZba-nEoqF8x54v53DpQrOTj48ldu33mIr3t5_p7J-7EIbKWiAPY-6fOlmzgfKcT52EWvLAE-pP79aefMQlHioFliM5EGken-uDgxR0sm5rfhBd4WUTkH-k-gPs7g-WyugAAAb0&features=ALL&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 16899
+      },
+      {
+        "url": "https://use.typekit.net/af/6240b8/0000000000000000775ad3b2/31/l?unicode=AAAHygAAAAdhg4V2jXrgvTqablOmIuR90xJ6f7oYX7HHszHOhbuHChMcgQn5RM8D_2_09h-EDof5QbhEgbbA63nwPrW_c-fWpSq9I3W2wnPr2mXL5hwU9XCfpfCkLYjBT4lM8H7L4ONWX3ugfaTSwXm4HDcbyteaHuCpkuHywfcZB3Qmfrf-lhmtbmdiEYP1_3wmtwTqUe-84RpPif-WvZba-nEoqF8x54v53DpQrOTj48ldu33mIr3t5_p7J-7EIbKWiAPY-6fOlmzgfKcT52EWvLAE-pP79aefMQlHioFliM5EGken-uDgxR0sm5rfhBd4WUTkH-k-gPs7g-WyugAAAb0&features=ALL&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 18103
+      },
+      {
+        "url": "https://use.typekit.net/af/20fd6c/00000000000000007756ad1f/31/m?features=ALL&v=4&chunks=3.170.321.328.334.365.639.641.649.653.672.676.678.691.695.702.708.710.712.713.716.720.739.759&order=0",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "font/opentype",
+        "fromCache": false,
+        "bytes": 2776756
+      },
+      {
+        "url": "https://use.typekit.net/af/15520e/00000000000000007756ad21/31/m?features=ALL&v=4&chunks=3.170.321.328.334.365.639.641.649.653.672.676.678.691.695.702.708.710.712.713.716.720.739.759&order=0",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "font/opentype",
+        "fromCache": false,
+        "bytes": 2811153
+      },
+      {
+        "url": "https://use.typekit.net/af/8bc933/00000000000000007756ad1c/31/m?features=ALL&v=4&chunks=3.170.321.328.334.365.639.641.649.653.672.676.678.691.695.702.708.710.712.713.716.720.739.759&order=0",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "font/opentype",
+        "fromCache": false,
+        "bytes": 2609498
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/ScrollTrigger.DlnJ9FXz.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 42825
+      },
+      {
+        "url": "data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://hornet.bsveri.com/p4RUn06/heron?m0-response=9hlDTi1Q6mw8kmZJmzqzB%2F9ophM2N2FXZ1C%2B6O8tQQqHedOg2UYvMRpIIPhzSrW7QVOJMc%2F8Xs3k30xJj%2BffftsSLOw8%2FGcUQ7Q2SJhcA4b1g4gJphrztgXeNFSk%2BU4x8Fhz%2FH7YhbCmV%2BUre8%2BTF%2F0njMRn0%2B%2FTxiNDIzLo2Rq3q5tgoibvO9M%2FHVSZBjW8ByuNE04uyo00F2Vev7Xv%2BWIo0pBPoqP4TRYgHmfKACEiykyuNRuhU5ycCDSjEJN9X4oaxEuQ56xTgH8ZieRjSofdSW0gxScmUoU2u0a1ODduLedqbOcEL4xonkK9QgHfwwgNdx0uR%2Bv61d2I72CaBQ%3D%3D",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 16
+      },
+      {
+        "url": "https://b99.yahoo.co.jp/pagead/conversion_async.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 66829
+      },
+      {
+        "url": "https://rec.ebis.ne.jp/rec.php?ebisV=6.21&argument=lJnhUpAN&referrer=&pagetitle=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&pageurl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&ebisUA=aiwa-design-research%2F0.1%20(design%20reference%20study%3B%20one%20visit%20per%20site%2C%20respects%20robots.txt)&td=22e7qufbhbb.1796657347&ebisAccessTypes=pv&ebisRand=1796657347474.0&fc=1&pids=&js=cb",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 525
+      },
+      {
+        "url": "https://www.facebook.com/tr/",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 411
+      },
+      {
+        "url": "https://hornet.bsveri.com/p4RUn06/tags?auctionId=4bd1e08bbedc41aa9eb689b28d6b1dee9e6a3aa3",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 7049
+      },
+      {
+        "url": "https://b99.yahoo.co.jp/pagead/conversion/1001390754/?random=1796657348174&cv=9&fst=1796657348174&num=1&fmt=3&guid=ON&disvt=false&eid=466465925&u_h=900&u_w=1440&ig=1&frm=0&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&uaa=x86&uab=64&uam=&uap=Windows&uapv=&uaw=0&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&async=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 715
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=AW-826972456",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 158890
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=AW-826972456&cx=c&gtm=4e6c21",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 158751
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=AW-17973256632",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 157334
+      },
+      {
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17973256632/?random=1796657348273&cv=11&fst=1796657348273&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c21v9244711001za20gzb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=2&label=TKqGCKaHl_8bELjDqPpC&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&value=1&currency_code=JPY&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dconversion&ept=9&rfmt=3&fmt=4",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3741
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/17973256632/?random=1796657348273&cv=11&fst=1796657348273&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c21v9244711001za20gzb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=2&label=TKqGCKaHl_8bELjDqPpC&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&value=1&currency_code=JPY&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dconversion&ept=68&gcp=5",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://connect.facebook.net/signals/config/1978681248850487?v=2.9.442&r=stable&domain=ogud.co.jp&hme=c97a47f1e76c62dde8dda24b5deedf53964e725149daf3171ca373767bd2e783&ex_m=119%2C243%2C172%2C27%2C82%2C83%2C163%2C78%2C77%2C11%2C182%2C102%2C20%2C154%2C142%2C46%2C85%2C90%2C184%2C111%2C150%2C177%2C8%2C4%2C5%2C7%2C6%2C3%2C103%2C116%2C162%2C72%2C186%2C110%2C185%2C212%2C264%2C37%2C84%2C285%2C284%2C283%2C14%2C25%2C28%2C40%2C62%2C118%2C68%2C10%2C73%2C112%2C113%2C114%2C120%2C145%2C38%2C36%2C147%2C148%2C149%2C144%2C143%2C173%2C86%2C176%2C174%2C175%2C57%2C69%2C67%2C138%2C19%2C180%2C52%2C336%2C337%2C338%2C335%2C32%2C17%2C31%2C18%2C33%2C34%2C35%2C55%2C164%2C87%2C127%2C22%2C24%2C51%2C47%2C49%2C48%2C95%2C104%2C108%2C125%2C161%2C165%2C53%2C126%2C29%2C26%2C134%2C79%2C43%2C167%2C166%2C168%2C158%2C156%2C30%2C42%2C66%2C124%2C179%2C80%2C21%2C129%2C93%2C76%2C23%2C97%2C98%2C131%2C96%2C152%2C151%2C155%2C109%2C178%2C181%2C41%2C352%2C354%2C375%2C257%2C239%2C70%2C240%2C238%2C378%2C369%2C59%2C258%2C122%2C146%2C92%2C136%2C61%2C54%2C56%2C128%2C135%2C141%2C140%2C65%2C74%2C169%2C88%2C89%2C130%2C44%2C39%2C60%2C63%2C115%2C183%2C1%2C139%2C16%2C137%2C12%2C2%2C64%2C105%2C15%2C75%2C71%2C133%2C101%2C100%2C188%2C189%2C106%2C107%2C9%2C117%2C187%2C58%2C159%2C99%2C91%2C81%2C132%2C121%2C170%2C50%2C160%2C0%2C94%2C153%2C157%2C171%2C45%2C123%2C13%2C190%2C278%2C275%2C270%2C272%2C273%2C274%2C271%2C269%2C256%2C276%2C277%2C279%2C268%2C219%2C220%2C281%2C280%2C282%2C267%2C266%2C232%2C227%2C230%2C231%2C209%2C225%2C403%2C208%2C228%2C229%2C260%2C226%2C224%2C289%2C244%2C217%2C218%2C214%2C215%2C216%2C213%2C211%2C222%2C223%2C221%2C339%2C396%2C348%2C347%2C345%2C346%2C350%2C349%2C344%2C233%2C292%2C299%2C300%2C293%2C295%2C298%2C296%2C297%2C294%2C291%2C310%2C304%2C307%2C303%2C311%2C308%2C302%2C306%2C309%2C305%2C301%2C372",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/x-javascript",
+        "fromCache": false,
+        "bytes": 35828
+      },
+      {
+        "url": "https://t.co/1/i/adsctp",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 160
+      },
+      {
+        "url": "https://analytics.twitter.com/1/i/adsctp",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 160
+      },
+      {
+        "url": "https://d.line-scdn.net/n/line_tag/public/release/v1/lt.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 10675
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&auid=1869782441.1796657347&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-17973256632&en=conversion&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1147625031.1796657347&navt=n&npa=0&epn.value=1&ep.currency=JPY&gtm=45be6c21v9244711001za20gzb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&tft=1796657348299&tfd=2261&tids=AW-17973256632&fmt=8",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://t.co/1/i/adsctp",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 133
+      },
+      {
+        "url": "https://analytics.twitter.com/1/i/adsctp",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 133
+      },
+      {
+        "url": "https://apm.yahoo.co.jp/rt/?p=WYR6RLUSOY&label=hornet&ref=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rref=&pt=&item=&cat=&price=&quantity=&et_optout=false&r=1796657348.62261&pvid=8ym7jh4kil9mxdfeabj&su=4d3df9c3-7fba-453c-a7ab-16f53401d7b6&__lt__cid_valid=false&_impl=ytag",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.google.com/pagead/1p-user-list/17973256632/?random=1796657348273&cv=11&fst=1796655600000&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c21v9244711001za20gzb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=2&label=TKqGCKaHl_8bELjDqPpC&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&value=1&currency_code=JPY&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dconversion&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dWTLkeRV9F0wIoLaL739dzrUSCdr7URtWO_oSQ-W7l_dFq_vcL-tIJQP5m7uOZmRtPOAhAaLYYe-UkVLRcfV486fXcDGt2PYExsOrGOQOVpkZuv_ROCxjG7L5UBbRDr1wrArMfpQ3P5aV1KMzdyCpGbhANWQQjwkyNipMeHzCwFZ043uUZjpeH3e_AWRcZTudAelkFAPutIc-t6x4jPVvJt5zpV5vesE623qvJ2vQZtJ8cjBZNAkROVBYlBGp2xQCtujuoJzrB64npEP9FlDdq5II-X1QebLlu12RR-6&random=3853568939&rmt_tld=0&ipr=y",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 64
+      },
+      {
+        "url": "https://tag.flvcdn.net/ltag.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 12423
+      },
+      {
+        "url": "https://tr.line.me/tag.gif?b_id=5e03bde7-ad51-47a2-8879-6aaae4a1fab2&b_u=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&b_d=ogud.co.jp&b_p=%2Furbanex%2Fshift%2F&b_t=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&c_t=lap&t_id=d69edf39-0b99-4577-9177-4737e5c9a64f&s_id=e211d7c2-87944f72&x4=100&e=pv&v=3.7.0&_t=1796657348361",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 425
+      },
+      {
+        "url": "https://tr.line.me/tag.gif?b_id=5e03bde7-ad51-47a2-8879-6aaae4a1fab2&b_u=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&b_d=ogud.co.jp&b_p=%2Furbanex%2Fshift%2F&b_t=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&c_t=lap&t_id=d69edf39-0b99-4577-9177-4737e5c9a64f&s_id=e211d7c2-87944f72&d0=hornet&x4=100&e=cv&v=3.7.0&_t=1796657348362",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 425
+      },
+      {
+        "url": "https://tr.line.me/tag.gif?b_id=5e03bde7-ad51-47a2-8879-6aaae4a1fab2&b_u=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&b_d=ogud.co.jp&b_p=%2Furbanex%2Fshift%2F&b_t=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&c_t=lap&t_id=fd0b5ade-5d76-40a7-9b98-ba534303ce79&s_id=e211d7c2-87944f72&x4=400&e=pv&v=3.7.0&_t=1796657348371",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 425
+      },
+      {
+        "url": "https://tr.line.me/tag.gif?b_id=5e03bde7-ad51-47a2-8879-6aaae4a1fab2&b_u=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&b_d=ogud.co.jp&b_p=%2Furbanex%2Fshift%2F&b_t=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&c_t=lap&t_id=fd0b5ade-5d76-40a7-9b98-ba534303ce79&s_id=e211d7c2-87944f72&d0=hornet&x4=400&e=cv&v=3.7.0&_t=1796657348372",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 425
+      },
+      {
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/826972456/?random=1796657348419&cv=11&fst=1796657348419&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9225211459za208zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~117776796~119404697~120213116~120385423~123322203~123785232~124324574~124324582~124334915~124411064~124706729~124706737&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=15&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3417
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/826972456/?random=1796657348419&cv=11&fst=1796657348419&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9225211459za208zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~117776796~119404697~120213116~120385423~123322203~123785232~124324574~124324582~124334915~124411064~124706729~124706737&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=15&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false
+      },
+      {
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/826972456/?random=1796657348480&cv=11&fst=1796657348480&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c21v9225211459za200zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~117776796~119404697~120213116~120385423~123322203~123785232~124324574~124324582~124334915~124411064~124706729~124706737&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=15&label=HaqDCIO40uIbEKiyqooD&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&value=1&currency_code=JPY&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dconversion&ept=9&rfmt=3&fmt=4",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3479
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/826972456/?random=1796657348480&cv=11&fst=1796657348480&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c21v9225211459za200zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~117776796~119404697~120213116~120385423~123322203~123785232~124324574~124324582~124334915~124411064~124706729~124706737&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=15&label=HaqDCIO40uIbEKiyqooD&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&value=1&currency_code=JPY&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dconversion&ept=68&gcp=5",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=0&auid=1869782441.1796657347&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-826972456&en=page_view&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1147625031.1796657347&navt=n&npa=0&gtm=45be6c21v9225211459za208zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~117776796~119404697~120213116~120385423~123322203~123785232~124324574~124324582~124334915~124411064~124706729~124706737&tft=1796657348495&tfd=2457&tids=AW-826972456&fmt=8",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=0&auid=1869782441.1796657347&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-826972456&en=conversion&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1147625031.1796657347&navt=n&npa=0&epn.value=1&ep.currency=JPY&gtm=45be6c21v9225211459za200zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~117776796~119404697~120213116~120385423~123322203~123785232~124324574~124324582~124334915~124411064~124706729~124706737&tft=1796657348496&tfd=2458&tids=AW-826972456&fmt=8",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/draco/draco_wasm_wrapper.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 58862
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/draco/draco_decoder.wasm",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 192790
+      },
+      {
+        "url": "https://dm.slim02.jp/tppa/v2/vs?adv_id=5000000244218781&cnropq=eyJ0YWdfaWQiOiJXWVI2UkxVU09ZIiwibGFiZWwiOiJob3JuZXQiLCJldmVudCI6IiIsInJlZiI6Imh0dHBzOi8vb2d1ZC5jby5qcC91cmJhbmV4L3NoaWZ0LyIsInJlcV90eXBlIjoicmV0YXJnZXRpbmcifQ&evt=5&pid=5000000244218780&xci=4d3df9c3-7fba-453c-a7ab-16f53401d7b6",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8C4BCR6YME&gtm=45je6c21v9244715124za20gzb9221570443zd9221570443xf1&_p=1796657346420&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=1812485872.1796657347&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=2&tag_exp=115616985~115938466~115938469~120213116~120385423~124324574~124324582~124334915~124689245&sid=1796657346&sct=1&seg=0&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&en=scroll&epn.percent_scrolled=90&_et=126&tfd=6675",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-KC0P31T4WP&gtm=45je6c21v9205521711za20gzb9221570443zd9221570443xf1&_p=1796657346420&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=1812485872.1796657347&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=2&tag_exp=115616985~115938466~115938468~119793974~120213116~120385423~123785232~124324574~124324582~124334916&sid=1796657347&sct=1&seg=0&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&en=scroll&epn.percent_scrolled=90&_et=51&tfd=6676",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.google.com/pagead/1p-user-list/826972456/?random=1796657348419&cv=11&fst=1796655600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9225211459za208zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~117776796~119404697~120213116~120385423~123322203~123785232~124324574~124324582~124334915~124411064~124706729~124706737&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=15&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dRCdjZSXeFTRKiClpF6HCKBEHLS0PhXP88GG0u9ZSnUTzq3eoyah42BoqMWfy7xHIVKqBqwOZsGeyg_rHrD0ufp_n2zsdW3VXPJYBgFCr2F9WJBXe0_sRt8hhJay9zKs5nsRRFEVYfa1yLjFxR7vSoDRravjNYRNueHdxBDMH7pKgb1sBJVRwpJ_y0iemNHvIRx2FA_lOsG9cKqE7Kuc-IkIK3QhgVXjXlrzpOO8rjQgl2Z4Fb75t68s73kmbjzjkVEes4ILQKv9N_iEgykhB3o-Y9-lmyyS7Z3d7cak&random=238334370&rmt_tld=0&ipr=y",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 64
+      },
+      {
+        "url": "https://www.facebook.com/tr/",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 249
+      },
+      {
+        "url": "https://www.google.com/pagead/1p-user-list/826972456/?random=1796657348480&cv=11&fst=1796655600000&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c21v9225211459za200zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~117776796~119404697~120213116~120385423~123322203~123785232~124324574~124324582~124334915~124411064~124706729~124706737&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=15&label=HaqDCIO40uIbEKiyqooD&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&value=1&currency_code=JPY&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dconversion&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dU8Iw0pgT_WZkz-oZi_TUBux5iihX-J6sB6nffZjPvd-UduqHDyGmI9p8RDBdfe8zU4xdM3UaB9x8jl--rWz1nli2OOQRIVtnmZ9rNZ8I17riBY475di-41eLS11-heysVNSwtqCYwRspEMlBOt7MErNqxYnSIlN94MzQmn5d0URJgSbZPfP8qQoUsicQ5Ofx7vIr8Z_PvZ5GaICELYT2F8Qas7RswIIois7Bz4v3QqZAfZnnIromaBIz_4eReIRqILauLzIzFXb3r6cl-ifTzMdS4fWc2JZszooplQ6&random=978683873&rmt_tld=0&ipr=y",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 64
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/building.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 153730
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/HistoryController.BHY797Z_.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 19123
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/DialogStackController.BanojgKv.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2412
+      },
+      {
+        "url": "blob:https://ogud.co.jp/c13c4162-945b-4a67-a3c1-79ebbc850a28",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://ogud.co.jp/c13c4162-945b-4a67-a3c1-79ebbc850a28",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://ogud.co.jp/c13c4162-945b-4a67-a3c1-79ebbc850a28",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://ogud.co.jp/c13c4162-945b-4a67-a3c1-79ebbc850a28",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/MessageBackgroundController.DzfaVBVf.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 13145
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/RotateAnimController.CrN6QUMr.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3537
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/image/home/bg_message_light.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 209164
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/_astro/FooterController.bjpcRnt_.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2544
+      },
+      {
+        "url": "https://t.co/i/adsctp",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 157
+      },
+      {
+        "url": "https://analytics.twitter.com/i/adsctp",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 156
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/beaker.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 110666
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/bicycle.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 316082
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/book.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 250074
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/closet.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 252402
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/coffee.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 217938
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/cup.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 332062
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/game.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 74757
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/handsoap.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 414870
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/pc.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 9383
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/signboard.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 43016
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/steps.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 66009
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/tower.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 47812
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/model/green.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 299574
+      },
+      {
+        "url": "blob:https://ogud.co.jp/d054998e-a704-4f29-a53c-693ab7c60616",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/hero.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "marquee",
+        "duration": 20000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "marquee",
+        "duration": 20000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000EC2E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1d2c0321ae00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "error",
+        "text": "Refused to execute script from 'https://ogud.co.jp/urbanex/shift/' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled."
+      },
+      {
+        "level": "error",
+        "text": "Refused to execute script from 'https://ogud.co.jp/urbanex/shift/' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled."
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1d2c0321ae00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1d2c0321ae00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1d2c0321ae00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0704307EC2E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [
+      "SyntaxError: Failed to execute 'appendChild' on 'Node': Unexpected identifier 'type'\n    at https://hornet-momentum.akamaized.net/lp.js?id=p4RUn06:1:2147\n    at NodeList.forEach (<anonymous>)\n    at L (https://hornet-momentum.akamaized.net/lp.js?id=p4RUn06:1:2033)\n    at https://hornet-momentum.akam",
+      "SyntaxError: Failed to execute 'appendChild' on 'Node': Unexpected identifier 'type'\n    at https://hornet-momentum.akamaized.net/lp.js?id=p4RUn06:1:2147\n    at NodeList.forEach (<anonymous>)\n    at L (https://hornet-momentum.akamaized.net/lp.js?id=p4RUn06:1:2033)\n    at https://hornet-momentum.akam"
+    ],
+    "failed": [
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=1&ae=g&auid=1869782441.1796657347&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&en=page_view&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1147625031.1796657347&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6c21v9221570443za200zd9221570443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776796~120385423~123322203~124324574~124324582~124689244&tft=1796657346602&tfd=564&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1869782441.1796657347&gtm=45He6c21v9221570443za200zd9221570443xeaxf1&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/17973256632/?random=1796657346728&cv=11&fst=1796657346728&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9244711001za20ozb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=2&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&auid=1869782441.1796657347&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-17973256632&en=page_view&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1147625031.1796657347&navt=n&npa=0&gtm=45be6c21v9244711001za20ozb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&tft=1796657346789&tfd=751&tids=AW-17973256632&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&ae=g&auid=1869782441.1796657347&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-17973256632&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1147625031.1796657347&navt=n&npa=0&_tu=CA&gtm=45be6c21v9244711001z89221570443za20gzb9221570443zd9221570443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&tft=1796657346790&tfd=752&tids=AW-17973256632&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/17973256632/?random=1796657346782&cv=11&fst=1796657346782&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6c21v9244711001z89221570443za20gzb9221570443zd9221570443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=2&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&_tu=CA&ept=68&gcp=5",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8C4BCR6YME&gtm=45je6c21v9244715124za20ozb9221570443zd9221570443xf1&_p=1796657346420&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1812485872.1796657347&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115616985~115938466~115938469~120213116~120385423~124324574~124324582~124334915~124689245&sid=1796657346&sct=1&seg=0&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=817",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-KC0P31T4WP&gtm=45je6c21v9205521711za20ozb9221570443zd9221570443xf1&_p=1796657346420&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1812485872.1796657347&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115616985~115938466~115938468~119793974~120213116~120385423~123785232~124324574~124324582~124334916&sid=1796657347&sct=1&seg=0&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&en=page_view&_fv=1&_ss=1&tfd=1011",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/17973256632/?random=1796657348273&cv=11&fst=1796657348273&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c21v9244711001za20gzb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=2&label=TKqGCKaHl_8bELjDqPpC&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&value=1&currency_code=JPY&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dconversion&ept=68&gcp=5",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/hero.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&auid=1869782441.1796657347&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-17973256632&en=conversion&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1147625031.1796657347&navt=n&npa=0&epn.value=1&ep.currency=JPY&gtm=45be6c21v9244711001za20gzb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117776796~119793974~120213116~120385422~123322203~123785232~124324574~124324582~124334914&tft=1796657348299&tfd=2261&tids=AW-17973256632&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/826972456/?random=1796657348419&cv=11&fst=1796657348419&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9225211459za208zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~117776796~119404697~120213116~120385423~123322203~123785232~124324574~124324582~124334915~124411064~124706729~124706737&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=15&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=0&auid=1869782441.1796657347&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-826972456&en=page_view&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1147625031.1796657347&navt=n&npa=0&gtm=45be6c21v9225211459za208zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~117776796~119404697~120213116~120385423~123322203~123785232~124324574~124324582~124334915~124411064~124706729~124706737&tft=1796657348495&tfd=2457&tids=AW-826972456&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=0&auid=1869782441.1796657347&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-826972456&en=conversion&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1147625031.1796657347&navt=n&npa=0&epn.value=1&ep.currency=JPY&gtm=45be6c21v9225211459za200zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~117776796~119404697~120213116~120385423~123322203~123785232~124324574~124324582~124334915~124411064~124706729~124706737&tft=1796657348496&tfd=2458&tids=AW-826972456&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/826972456/?random=1796657348480&cv=11&fst=1796657348480&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c21v9225211459za200zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~117776796~119404697~120213116~120385423~123322203~123785232~124324574~124324582~124334915~124411064~124706729~124706737&u_w=1440&u_h=900&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=15&label=HaqDCIO40uIbEKiyqooD&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&value=1&currency_code=JPY&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1869782441.1796657347&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dconversion&ept=68&gcp=5",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://apm.yahoo.co.jp/rt/?p=WYR6RLUSOY&label=hornet&ref=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rref=&pt=&item=&cat=&price=&quantity=&et_optout=false&r=1796657348.62261&pvid=8ym7jh4kil9mxdfeabj&su=4d3df9c3-7fba-453c-a7ab-16f53401d7b6&__lt__cid_valid=false&_impl=ytag",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8C4BCR6YME&gtm=45je6c21v9244715124za20gzb9221570443zd9221570443xf1&_p=1796657346420&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=1812485872.1796657347&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=2&tag_exp=115616985~115938466~115938469~120213116~120385423~124324574~124324582~124334915~124689245&sid=1796657346&sct=1&seg=0&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&en=scroll&epn.percent_scrolled=90&_et=126&tfd=6675",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-KC0P31T4WP&gtm=45je6c21v9205521711za20gzb9221570443zd9221570443xf1&_p=1796657346420&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=1812485872.1796657347&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=2&tag_exp=115616985~115938466~115938468~119793974~120213116~120385423~123785232~124324574~124324582~124334916&sid=1796657347&sct=1&seg=0&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&en=scroll&epn.percent_scrolled=90&_et=51&tfd=6676",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://dm.slim02.jp/tppa/v2/vs?adv_id=5000000244218781&cnropq=eyJ0YWdfaWQiOiJXWVI2UkxVU09ZIiwibGFiZWwiOiJob3JuZXQiLCJldmVudCI6IiIsInJlZiI6Imh0dHBzOi8vb2d1ZC5jby5qcC91cmJhbmV4L3NoaWZ0LyIsInJlcV90eXBlIjoicmV0YXJnZXRpbmcifQ&evt=5&pid=5000000244218780&xci=4d3df9c3-7fba-453c-a7ab-16f53401d7b6",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/hero.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 4
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 9996,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1371,
+      "typography": {
+        "families": [
+          [
+            "acumin-pro",
+            124
+          ],
+          [
+            "Noto Sans JP",
+            62
+          ],
+          [
+            "source-han-serif-jp-subset",
+            34
+          ],
+          [
+            "aviano-didone",
+            14
+          ],
+          [
+            "neue-haas-grotesk-display",
+            10
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            126
+          ],
+          [
+            "700",
+            36
+          ],
+          [
+            "350",
+            33
+          ],
+          [
+            "400",
+            30
+          ],
+          [
+            "300",
+            19
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 10,
+        "sizeMedian": 23,
+        "sizeMax": 40,
+        "sizeMaxVw": 10.3,
+        "scaleRatio": 1.7,
+        "letterSpacingMean": -0.036,
+        "loadedFonts": [
+          {
+            "family": "Noto Sans JP",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "Noto Sans JP",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Noto Sans JP",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Noto Sans JP",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "aviano-didone",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "acumin-pro",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "acumin-pro",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "acumin-pro",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "neue-haas-grotesk-display",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "source-han-serif-jp-subset",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "source-han-serif-jp-subset",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "source-han-serif-jp-subset",
+            "weight": "200",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 244
+      },
+      "color": {
+        "background": "rgb(234, 234, 234)",
+        "backgroundLuminance": 0.8227857543962834,
+        "backgrounds": [
+          [
+            "rgb(234, 234, 234)",
+            2672
+          ],
+          [
+            "rgb(236, 236, 236)",
+            1399
+          ],
+          [
+            "rgb(246, 246, 246)",
+            920
+          ],
+          [
+            "rgb(170, 170, 160)",
+            844
+          ],
+          [
+            "rgb(16, 9, 100)",
+            816
+          ],
+          [
+            "rgb(31, 22, 37)",
+            329
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(16, 9, 100)",
+            442
+          ],
+          [
+            "rgb(234, 234, 234)",
+            150
+          ],
+          [
+            "rgb(246, 246, 246)",
+            22
+          ],
+          [
+            "rgb(170, 170, 160)",
+            22
+          ],
+          [
+            "color(srgb 0.917647 0.917647 0.917647 / 0.3)",
+            21
+          ]
+        ],
+        "meanSaturation": 0.23,
+        "rootVars": {
+          "--font-sans-ja": "\"Noto Sans JP\", sans-serif",
+          "--font-serif-ja": "\"source-han-serif-jp-subset\", serif",
+          "--font-aviano": "\"aviano-didone\", serif",
+          "--font-acumin": "\"acumin-pro\", sans-serif",
+          "--font-helvetica": "\"helvetica-neue-lt-pro\", sans-serif",
+          "--font-grotesk-display": "\"neue-haas-grotesk-display\", sans-serif",
+          "--font-grotesk-text": "\"neue-haas-grotesk-text\", sans-serif"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 10,
+        "sticky": 0,
+        "fixed": 9,
+        "grid": 26,
+        "flex": 90,
+        "absolute": 131,
+        "asymmetricGrids": 14,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            5,
+            22
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            26,
+            14
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 3,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 3,
+        "animationDurations": [
+          20000,
+          20000,
+          20000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            22
+          ],
+          [
+            250,
+            2
+          ]
+        ],
+        "keyframes": [
+          "marquee",
+          "historyDialogMarqueeScroll",
+          "astroFadeInOut",
+          "astroFadeIn",
+          "astroFadeOut",
+          "astroSlideFromRight",
+          "astroSlideFromLeft",
+          "astroSlideToRight",
+          "astroSlideToLeft",
+          "fade-out-scale-down",
+          "slide-in-up"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 16,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          },
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/hero.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/building.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/closet.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/steps.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/tower.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/green.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/book.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/cup.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/coffee.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/bicycle.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/pc.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/handsoap.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/game.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/signboard.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/beaker.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/building.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/closet.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/steps.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/tower.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/green.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/book.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/cup.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/coffee.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/bicycle.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/pc.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/handsoap.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/game.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/signboard.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://ogud.co.jp/urbanex/shift/video/beaker.mp4"
+          }
+        ],
+        "svg": 64,
+        "images": 61,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 2,
+          "webgl2": 2
+        },
+        "raf": 352,
+        "io": 2,
+        "ro": 25,
+        "mo": 6,
+        "startViewTransition": 0,
+        "workers": 4,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "URBANEX LIVING SHIFT賃貸の可能性をひらく、新たな選択。｜大阪ガス都市開発株式会社",
+      "lang": "ja",
+      "description": "URBANEX LIVING SHIFT賃貸の可能性をひらく、新たな選択。借りて住む家を、もっと自分らしく、もっと自由にするために。 みなさんの想像力と、 私たち大阪ガス都市開発の実装力をかけ合わせながら、これからの都市の暮らしに、新しい選択肢を提案していきます。"
+    },
+    "featuresBeforeScroll": {
+      "elements": 1371,
+      "canvases": 2,
+      "animations": 3,
+      "hidden": 16
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 33972900,
+        "layoutCount": 1761,
+        "recalcStyleCount": 5001,
+        "scriptDuration": 1.556842,
+        "taskDuration": 8.313116,
+        "nodes": 12314
+      },
+      "timing": {
+        "domContentLoaded": 2668,
+        "load": 7279,
+        "first-paint": 868,
+        "first-contentful-paint": 868
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "marquee",
+        "duration": 20000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "marquee",
+        "duration": 20000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "marquee",
+        "duration": 20000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D02000EC2E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "error",
+        "text": "Refused to execute script from 'https://ogud.co.jp/urbanex/shift/' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled."
+      },
+      {
+        "level": "error",
+        "text": "Refused to execute script from 'https://ogud.co.jp/urbanex/shift/' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled."
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A000D00DEC2E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [
+      "SyntaxError: Failed to execute 'appendChild' on 'Node': Unexpected identifier 'type'\n    at https://hornet-momentum.akamaized.net/lp.js?id=p4RUn06:1:2147\n    at NodeList.forEach (<anonymous>)\n    at L (https://hornet-momentum.akamaized.net/lp.js?id=p4RUn06:1:2033)\n    at https://hornet-momentum.akam",
+      "SyntaxError: Failed to execute 'appendChild' on 'Node': Unexpected identifier 'type'\n    at https://hornet-momentum.akamaized.net/lp.js?id=p4RUn06:1:2147\n    at NodeList.forEach (<anonymous>)\n    at L (https://hornet-momentum.akamaized.net/lp.js?id=p4RUn06:1:2033)\n    at https://hornet-momentum.akam"
+    ],
+    "failed": [
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=1&ae=g&auid=1864875741.1796657368&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&en=page_view&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1284510516.1796657368&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6c21v9221570443za200zd9221570443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~117776796~119404696~120385422~123322201~123785232~124324574~124324582~124706730~124706738&tft=1796657368319&tfd=519&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/17973256632/?random=1796657368471&cv=11&fst=1796657368471&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9244711001za20ozb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117776796~119404696~120213116~120385423~123322201~123785233~124324574~124324582~124689245~124760741&u_w=390&u_h=844&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=5&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1864875741.1796657368&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=1&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&apvc=0&auid=1864875741.1796657368&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-17973256632&en=page_view&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1284510516.1796657368&navt=n&npa=0&gtm=45be6c21v9244711001za20ozb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117776796~119404696~120213116~120385423~123322201~123785233~124324574~124324582~124689245~124760741&tft=1796657368525&tfd=725&tids=AW-17973256632&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&apvc=0&ae=g&auid=1864875741.1796657368&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-17973256632&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1284510516.1796657368&navt=n&npa=0&_tu=CA&gtm=45be6c21v9244711001z89221570443za20gzb9221570443zd9221570443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117776796~119404696~120213116~120385423~123322201~123785233~124324574~124324582~124689245~124760741&tft=1796657368526&tfd=726&tids=AW-17973256632&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/17973256632/?random=1796657368519&cv=11&fst=1796657368519&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6c21v9244711001z89221570443za20gzb9221570443zd9221570443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117776796~119404696~120213116~120385423~123322201~123785233~124324574~124324582~124689245~124760741&u_w=390&u_h=844&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=5&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1864875741.1796657368&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=1&uam=&uap=Windows&uapv=&uaw=0&_tu=CA&ept=68&gcp=5",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1864875741.1796657368&gtm=45He6c21v9221570443za200zd9221570443xeaxf1&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-KC0P31T4WP&gtm=45je6c21v9205521711za20ozb9221570443zd9221570443xf1&_p=1796657368140&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1244503881.1796657369&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=390x844&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=1&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938465~115938469~120213116~120385423~124324574~124324582&sid=1796657368&sct=1&seg=0&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=916",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8C4BCR6YME&gtm=45je6c21v9244715124za20ozb9221570443zd9221570443xf1&_p=1796657368140&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1244503881.1796657369&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=390x844&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=1&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938465~115938469~120213116~120385422~124324574~124324582~124334916~124664542~124689246&sid=1796657368&sct=1&seg=0&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&en=page_view&_fv=1&_ss=1&tfd=1034",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://ogud.co.jp/urbanex/shift/video/hero.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/17973256632/?random=1796657370022&cv=11&fst=1796657370022&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c21v9244711001za20gzb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117776796~119404696~120213116~120385423~123322201~123785233~124324574~124324582~124689245~124760741&u_w=390&u_h=844&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=5&label=TKqGCKaHl_8bELjDqPpC&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&value=1&currency_code=JPY&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1864875741.1796657368&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=1&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dconversion&ept=68&gcp=5",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&apvc=0&auid=1864875741.1796657368&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-17973256632&en=conversion&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1284510516.1796657368&navt=n&npa=0&epn.value=1&ep.currency=JPY&gtm=45be6c21v9244711001za20gzb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117776796~119404696~120213116~120385423~123322201~123785233~124324574~124324582~124689245~124760741&tft=1796657370045&tfd=2245&tids=AW-17973256632&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/826972456/?random=1796657370128&cv=11&fst=1796657370128&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9225211459za208zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~117776796~119793972~120213116~120385423~123322201~124324574~124324582&u_w=390&u_h=844&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=7&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1864875741.1796657368&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=1&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/826972456/?random=1796657370182&cv=11&fst=1796657370182&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c21v9225211459za200zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~117776796~119793972~120213116~120385423~123322201~124324574~124324582&u_w=390&u_h=844&url=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rcb=7&label=HaqDCIO40uIbEKiyqooD&frm=0&tiba=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&value=1&currency_code=JPY&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1864875741.1796657368&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uamb=1&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dconversion&ept=68&gcp=5",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=0&auid=1864875741.1796657368&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-826972456&en=page_view&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1284510516.1796657368&navt=n&npa=0&gtm=45be6c21v9225211459za208zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~117776796~119793972~120213116~120385423~123322201~124324574~124324582&tft=1796657370196&tfd=2397&tids=AW-826972456&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=0&auid=1864875741.1796657368&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B&tid=AW-826972456&en=conversion&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&scrsrc=www.googletagmanager.com&rnd=1284510516.1796657368&navt=n&npa=0&epn.value=1&ep.currency=JPY&gtm=45be6c21v9225211459za200zb9221570443zd9221570443xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~117776796~119793972~120213116~120385423~123322201~124324574~124324582&tft=1796657370197&tfd=2397&tids=AW-826972456&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://apm.yahoo.co.jp/rt/?p=WYR6RLUSOY&label=hornet&ref=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&rref=&pt=&item=&cat=&price=&quantity=&et_optout=false&r=1796657370.4281647&pvid=ji8nje8rhumxdfer3m&su=bae81e53-0003-475f-bd4b-68b0848f1dcc&__lt__cid_valid=false&_impl=ytag",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-KC0P31T4WP&gtm=45je6c21v9205521711za20gzb9221570443zd9221570443xf1&_p=1796657368140&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=1244503881.1796657369&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=390x844&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=1&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=2&tag_exp=115938465~115938469~120213116~120385423~124324574~124324582&sid=1796657368&sct=1&seg=0&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&en=scroll&epn.percent_scrolled=90&_et=55&tfd=6609",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8C4BCR6YME&gtm=45je6c21v9244715124za20gzb9221570443zd9221570443xf1&_p=1796657368140&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=1244503881.1796657369&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=390x844&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=1&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=2&tag_exp=115938465~115938469~120213116~120385422~124324574~124324582~124334916~124664542~124689246&sid=1796657368&sct=1&seg=0&dl=https%3A%2F%2Fogud.co.jp%2Furbanex%2Fshift%2F&dt=URBANEX%20LIVING%20SHIFT%E8%B3%83%E8%B2%B8%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%80%81%E6%96%B0%E3%81%9F%E3%81%AA%E9%81%B8%E6%8A%9E%E3%80%82%EF%BD%9C%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9%E9%83%BD%E5%B8%82%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&en=scroll&epn.percent_scrolled=90&_et=54&tfd=6610",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://dm.slim02.jp/tppa/v2/vs?adv_id=5000000244218781&cnropq=eyJ0YWdfaWQiOiJXWVI2UkxVU09ZIiwibGFiZWwiOiJob3JuZXQiLCJldmVudCI6IiIsInJlZiI6Imh0dHBzOi8vb2d1ZC5jby5qcC91cmJhbmV4L3NoaWZ0LyIsInJlcV90eXBlIjoicmV0YXJnZXRpbmcifQ&evt=5&pid=5000000244218780&xci=bae81e53-0003-475f-bd4b-68b0848f1dcc",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 4
+    }
+  }
+}

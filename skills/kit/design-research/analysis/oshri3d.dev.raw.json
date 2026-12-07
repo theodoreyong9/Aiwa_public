@@ -1,0 +1,2399 @@
+{
+  "url": "https://www.oshri3d.dev/",
+  "at": "2026-12-07T15:31:29.376Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 59665,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 59,
+      "typography": {
+        "families": [
+          [
+            "Times New Roman",
+            5
+          ],
+          [
+            "Splash Name",
+            1
+          ],
+          [
+            "Splash Role",
+            1
+          ],
+          [
+            "ui-rounded",
+            1
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            6
+          ],
+          [
+            "700",
+            1
+          ],
+          [
+            "600",
+            1
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 14,
+        "sizeMedian": 16,
+        "sizeMax": 135,
+        "sizeMaxVw": 9.4,
+        "scaleRatio": 8.4,
+        "letterSpacingMean": 0.1,
+        "loadedFonts": [
+          {
+            "family": "Splash Name",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Splash Role",
+            "weight": "700",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 8
+      },
+      "color": {
+        "background": "rgb(5, 6, 14)",
+        "backgroundLuminance": 0.0019422062904182087,
+        "backgrounds": [
+          [
+            "rgb(5, 6, 14)",
+            1296
+          ],
+          [
+            "rgba(255, 226, 170, 0.14)",
+            1
+          ],
+          [
+            "rgb(255, 184, 61)",
+            1
+          ],
+          [
+            "rgb(255, 225, 161)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(0, 0, 0)",
+            10
+          ],
+          [
+            "rgb(0, 0, 238)",
+            5
+          ],
+          [
+            "rgba(255, 226, 170, 0.66)",
+            4
+          ],
+          [
+            "rgba(255, 226, 140, 0.15)",
+            1
+          ],
+          [
+            "rgba(255, 150, 130, 0.16)",
+            1
+          ]
+        ],
+        "meanSaturation": 0.53,
+        "rootVars": {}
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 0,
+        "fixed": 2,
+        "grid": 1,
+        "flex": 5,
+        "absolute": 8,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            9,
+            2
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            135,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          350,
+          2600
+        ],
+        "easings": [
+          "ease",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            800,
+            2
+          ],
+          [
+            350,
+            1
+          ]
+        ],
+        "keyframes": [
+          "splash-out",
+          "room-late-in",
+          "splash-breathe"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 2,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.03
+          }
+        ],
+        "videos": [],
+        "svg": 0,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 2
+        },
+        "raf": 0,
+        "io": 1,
+        "ro": 0,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 4,
+        "wasm": 2
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Oshri Shekuri — Full Stack Developer",
+      "lang": "en",
+      "description": "Open to full-stack roles. Walk around Oshri's isometric 3D office: read the resume, open the projects on the desk computer and play a few games on the way."
+    },
+    "featuresBeforeScroll": {
+      "elements": 59,
+      "canvases": 1,
+      "animations": 2,
+      "hidden": 2
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 5,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 41906020,
+        "layoutCount": 133,
+        "recalcStyleCount": 183,
+        "scriptDuration": 1.790128,
+        "taskDuration": 55.916936,
+        "nodes": 1667
+      },
+      "timing": {
+        "domContentLoaded": 448,
+        "load": 619,
+        "first-paint": 436,
+        "first-contentful-paint": 436
+      }
+    },
+    "network": [
+      {
+        "url": "https://www.oshri3d.dev/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 10667
+      },
+      {
+        "url": "https://www.oshri3d.dev/_next/static/chunks/0rg50yxn_bbwm.css?dpl=dpl_3rLGuYnAZoTfRHhwjRCJSUWJQqLr",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 6496
+      },
+      {
+        "url": "https://www.oshri3d.dev/_next/static/chunks/09ztkv.hcjzrf.js?dpl=dpl_3rLGuYnAZoTfRHhwjRCJSUWJQqLr",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6533
+      },
+      {
+        "url": "https://www.oshri3d.dev/_next/static/chunks/02i7dfk78~t~2.js?dpl=dpl_3rLGuYnAZoTfRHhwjRCJSUWJQqLr",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 11817
+      },
+      {
+        "url": "https://www.oshri3d.dev/_next/static/chunks/0n~dq4kpx9xxx.js?dpl=dpl_3rLGuYnAZoTfRHhwjRCJSUWJQqLr",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 72846
+      },
+      {
+        "url": "https://www.oshri3d.dev/_next/static/chunks/0t_54x-abv5he.js?dpl=dpl_3rLGuYnAZoTfRHhwjRCJSUWJQqLr",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 40957
+      },
+      {
+        "url": "https://www.oshri3d.dev/_next/static/chunks/turbopack-0zsva2yz2ltgi.js?dpl=dpl_3rLGuYnAZoTfRHhwjRCJSUWJQqLr",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4735
+      },
+      {
+        "url": "https://www.oshri3d.dev/_next/static/chunks/0dbhjjzl8qfwv.js?dpl=dpl_3rLGuYnAZoTfRHhwjRCJSUWJQqLr",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 14584
+      },
+      {
+        "url": "https://www.oshri3d.dev/_next/static/chunks/0b88j3gyp0no8.js?dpl=dpl_3rLGuYnAZoTfRHhwjRCJSUWJQqLr",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1957
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 37712
+      },
+      {
+        "url": "https://www.oshri3d.dev/room/scene.splinecode",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1266328
+      },
+      {
+        "url": "data:font/woff2;base64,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",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 2324
+      },
+      {
+        "url": "data:font/woff2;base64,d09GMgABAAAAAAU0AAwAAAAACOwAAATjAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGx4cLgZgAIEECogohlALIgABNgIkA0AEIAWDRAcgGx0HEdWkHsg0UhbO38+H8nrfTLKayZbmh3nLtk4q8yQGhXhsxod/T/8kk1AOTpE7AemIdnsw86hf2L/i/1xOr01T4JOHeGP/9rZB19FZY4tuH8vuRcPuMOqFiQaMgTaMXZiABgQAQz1KhwwbMS4IXsgg4kKYXI7UDqMElbWSkku6oBom4pncrpL6spROz8EFUI2G4eBYu43EoAuZgDJeKIEeGB4dNGIiNqERSuQ6zhYkybm0sBGwFNZoB3oZY6NeJIokCRaqQRpXoxpk5MHnaqESJHjRCMMwAlMRj0QkIwt5KECJ2CPVn4lcosikeCUuiPPisNgmtootYr1YK9aI1e0OqGAlhI36zIL0hm5y0iaja5QFAmLyLkuR8BcRWZIkiftY26pKndoeLldSqir+atU9Lr+sZCrBYaEhyVJQeEjQF9OEahhMcfmf2SRgMUZ5KRRwMMpcpmWF8PXnuX6RBC5c72FZFgnYXDeD2YYLTDsH9VawaZpQDYM9sW2um+0JlxnZZzDNssgbi2kGVJPrNnli10kdYdFiV26UaP6ppWy+J4U2kfGAXcykiZDAfabdrecPAXNxGsrDwmPl4Qi59KDRZtgGJ74kndasDpR5OMz+jX+wOZh2F5S5OBLBNIsQRjjhM92AupuXjvtNEqfqPa4/IFJiJI9iMfzc33N/t84N2u1cabvb2e0s/O/sdnTv34Wj57eHRmxIS43YuCM0x3PBE9w6Mz0+PjMzfvKqyXCfn9tgmTXTqrf3Ar67yzuPiifDTvR42LzFkYZ1Gjf/NrRacOv+k4ckzM8pKJqfIyecrmw1azipYZN/Q6sPrRH0YUBcZkJsbHV3VCac2hk1x7IxRYK+TD6Uz5xeJIhRcoTRFGyKJ8kSCUliGJIikZBkBk7tRD3G5jTPbbepPcbJBRFJSmVEkkDOHbOpnsc15YyxRF2IVL2AScn2IGbasXtJhe0iZc44m6guLCTqcTY3e1RBRvP2BQcfDgna1I4luz5+4t/wq3a+uv3e7qMNPrx+w7/BRz0Nm6IuLEjVTLI5OZNsqqagIE0zxeYIlygTFQp5okgsI0oFkygCpVMoiGE5llEXFDAajrDRRYJpRXwkn/l5OkmSSkgyw5BkiSQxhYHuv2JpxFEB843V4kP5cvQsXFRY3ljS+Ew5XzmTn6mar3rh0OuMupBQPm1pUXA4Ux0Z1ppMdgsi14nE6yIFiNwwMO/Y2ZDbZ0OOA3hd7mlTunVRhiWVZrFf9bW0Plyf+oOtuy7YDx/bhl/8e+3vZoO92nmgoHf7mRrsK3Gxwbq/137aG+y9rX5z6gtx52P0fcTTXoinGxFI74AzXQ5nugnOdAviKT/E06NwpncgntqDeGo5bOjNiKK7YNDaZeZYCGP0QLdt1BpDXh8Nb1BM24AubcYZHyiYYh/Q0Md20EI4VKANexSBDgyRAbqwR7hkSt0GmtCDHqjQjWgIIKC0tehCM1ToEf2h6JbaIP2Wva4RAmSCIA1Z4KCCCs3oQDdCIAeHNtRBilAIIYQ9cl3u35aMPBBkIgbuNJ3e0UqlBpFCj9KoCOHgWLFxFi13iCHUt3NHHppQ34OUhdQcWlCP2tJqGXrRg6bZ0Xmz/dej0Ihm8XovahCKWnBohyCeawBHKztQhy4Mwh79YMA/QrFz/x+F+KUHAAAA",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 1332
+      },
+      {
+        "url": "https://www.oshri3d.dev/4aad682b98911589/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2352
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-WTYAEPJU.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4595
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-TUZHHHFQ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 19249
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-BRNU2JPT.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1687
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-HD7WF3XN.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 787
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-D5NIOCQL.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1183
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-CNBU2VJN.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1853
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-GGSUJEGZ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1156
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-OX33WDZU.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 943
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-NBYTQLIB.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1161
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-DZNU62CT.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 791
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-UGUJ3OJE.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 702
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-T53JMQSH.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 688
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-FTVQTRM7.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 689
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-PDHIM5V3.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 14178
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-N2ZRGNPR.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 580
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-VAVYZ35B.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 964
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-FQNSP44B.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 924
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-USGASNQD.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3656
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-PUHAJQ5A.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1612
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-54NF7CBY.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5569
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-TU4KDRKR.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1099
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-RAJDECTQ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 819
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-XVJ4OMCG.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2028
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-WSKKFSSZ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1228
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-L5RTZUO2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1183
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-Q4L47XQ3.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1514
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-IVTWJ52W.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 54087
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-4YV3EXSU.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 641
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-NSD7DU3P.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1517
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-CV7H3XSA.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 6542
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-S2CL763U.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10089
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-RTLL6WIB.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1690
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-2PT2WH66.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1025
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-KKBQPJ6Q.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3298
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-TZCHGFVF.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1074
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-X6EIDOWS.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 42491
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-ZN6QXVA2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1339
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-KPOUV3HD.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 70740
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-ML3Z74BL.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1146
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVQYV2NgYAAAAAMAAWgmWQ0AAAAASUVORK5CYII=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-updater-OTILVA6F.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 838
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-webgpu-5WYAISP2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 122857
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-miscActions-ZGI4WGU7.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3719
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-variables-XORG37VY.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3514
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-tracking-XTY2WWEP.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4064
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-transitions-QQ2XHWPP.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3419
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-timeline-LMIR3P3H.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5064
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-gameControls-NP5RWENJ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 19803
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-text-262SHSUM.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4459
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-collisionBVH-JA4BEOA7.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 14501
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-DRACOLoader-SDMMLQLV.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3310
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/process.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 22426
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/process.wasm",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/wasm",
+        "fromCache": false,
+        "bytes": 111819
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/physics.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 23804
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/physics.wasm",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/wasm",
+        "fromCache": false,
+        "bytes": 536483
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/opentype.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 47776
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-DETFM2FE.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 7226
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-I5ZSFST6.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 17863
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-NTUTXO7Q.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 830
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-5Z7YGRZV.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1076
+      },
+      {
+        "url": "https://www.oshri3d.dev/room/google/draco/versioned/decoders/1.5.2/draco_wasm_wrapper.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 12149
+      },
+      {
+        "url": "https://www.oshri3d.dev/room/google/draco/versioned/decoders/1.5.2/draco_decoder.wasm",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/wasm",
+        "fromCache": false,
+        "bytes": 87079
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-XC36UMKD.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 8422
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-7H73KXDX.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2195
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-KMY5UB62.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 13663
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-CVUJ3GMH.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 663
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-NYOF3PNR.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 873
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-YEHLK4BX.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 168580
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-GFTBNL2W.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 914
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-O7CJY22R.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 6110
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-UIRA2CWJ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 789
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/3eece0e6-a7a1-4375-ac4f-f822adbd8af4",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/3eece0e6-a7a1-4375-ac4f-f822adbd8af4",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/3eece0e6-a7a1-4375-ac4f-f822adbd8af4",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/3eece0e6-a7a1-4375-ac4f-f822adbd8af4",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-classicRuntime-Q2EAGRCL.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 138533
+      },
+      {
+        "url": "https://cdn.spline.design/@splinetool/runtime@2.0.225/build/runtime-chunk-WKX2TIAE.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 13973
+      },
+      {
+        "url": "https://www.oshri3d.dev/room/google/fonts/pacifico/v23/FwZY7-Qmy14u9lezJ96A4sijpFu_.ttf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 45590
+      },
+      {
+        "url": "https://www.oshri3d.dev/room/google/fonts/poppins/v24/pxiByp8kv8JHgFVrLCz7V1tvFP-KUEg.ttf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 71014
+      },
+      {
+        "url": "https://www.oshri3d.dev/room/google/fonts/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8L6tjPVmUsaaDhw.ttf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 56035
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVQYV2NgYAAAAAMAAWgmWQ0AAAAASUVORK5CYII=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/be353d87-862f-4f08-851e-3ba501355122",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/403d0c3b-87b9-457b-af5b-ab65c5937cf9",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/97e3c175-d1b0-4976-974b-59c9d5a63d43",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/db5cb2a2-9dd1-4643-afb3-9b81ee98ed6d",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/4ddf9c08-b59e-410a-8e2a-d22c5af7608a",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/018e7c16-283e-4f47-8e38-22a4d27fba2b",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/5a561a4d-221e-4fbb-adec-b1ea5100afba",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/a2f6770d-61b8-424e-aa50-cbb133f38159",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/7b8146ee-41da-46ea-aca1-b43d3e038dce",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/837a7164-6939-4a1e-b3dc-39d1e36d9b20",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/b554ba22-8162-4f4f-bacb-58578646a8ea",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/e10d0f89-87ab-41f2-8773-c5b3bebdab2c",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/57c1d7be-27ff-477a-9c49-a3dd7a5a5e85",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/8226e8c6-a6ac-4827-a399-a949a76289ff",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/f496f992-655c-4f94-a07c-52eb09ec59f5",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://www.oshri3d.dev/2db86516-0df9-4124-a936-f251745b8b5d",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&family=Fredoka:wght@400..700&family=JetBrains+Mono:wght@400..700&display=swap",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 771
+      },
+      {
+        "url": "https://www.oshri3d.dev/fonts/fredoka.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 29948
+      },
+      {
+        "url": "https://www.oshri3d.dev/fonts/jetbrains-mono.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 31519
+      },
+      {
+        "url": "https://www.oshri3d.dev/fonts/carlito-400.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 18968
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/carlito/v4/3Jn9SDPw3m-pk039PDA.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 245574
+      },
+      {
+        "url": "https://www.oshri3d.dev/fonts/carlito-700.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 19427
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/carlito/v4/3Jn4SDPw3m-pk039BIykaX0.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 256225
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "splash-breathe",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-adjust",
+        "duration": 1500,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-breathe",
+        "duration": 2600,
+        "delay": 1300,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-fade",
+        "duration": 900,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-rise",
+        "duration": 450,
+        "delay": 800,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-fade",
+        "duration": 300,
+        "delay": 100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-strike-role",
+        "duration": 700,
+        "delay": 450,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-strike-name",
+        "duration": 600,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-fade",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "splash-out",
+        "duration": 1500,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-fade",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-out",
+        "duration": 800,
+        "delay": 320,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 160,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-warm",
+        "duration": 1150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-bloom",
+        "duration": 800,
+        "delay": 320,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 180,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.9, 0.3, 1.35)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-leave",
+        "duration": 500,
+        "delay": 350,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "box-shadow",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-spill-out",
+        "duration": 450,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rm-skip-in",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rm-in",
+        "duration": 340,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Failed to create WebGPU Context Provider"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A07020006C3D0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xa840479dc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xa840479dc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xa840479dc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xa840479dc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 4
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 25047,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 907,
+      "typography": {
+        "families": [
+          [
+            "Fredoka",
+            8
+          ],
+          [
+            "Times New Roman",
+            5
+          ],
+          [
+            "JetBrains Mono",
+            1
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            6
+          ],
+          [
+            "600",
+            6
+          ],
+          [
+            "500",
+            2
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 12,
+        "sizeMedian": 16,
+        "sizeMax": 20,
+        "sizeMaxVw": 5.1,
+        "scaleRatio": 1.3,
+        "letterSpacingMean": 0,
+        "loadedFonts": [
+          {
+            "family": "Splash Name",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Splash Role",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Carlito",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Carlito",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Fredoka",
+            "weight": "400 700",
+            "style": "normal"
+          },
+          {
+            "family": "JetBrains Mono",
+            "weight": "400 700",
+            "style": "normal"
+          },
+          {
+            "family": "Carlito",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Carlito",
+            "weight": "700",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 14
+      },
+      "color": {
+        "background": "rgb(5, 6, 14)",
+        "backgroundLuminance": 0.0019422062904182087,
+        "backgrounds": [
+          [
+            "rgb(255, 253, 248)",
+            64
+          ],
+          [
+            "rgb(244, 236, 223)",
+            8
+          ],
+          [
+            "rgb(29, 34, 53)",
+            6
+          ],
+          [
+            "rgb(255, 184, 61)",
+            3
+          ],
+          [
+            "rgb(95, 211, 141)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(0, 0, 0)",
+            47
+          ],
+          [
+            "rgb(29, 34, 53)",
+            37
+          ],
+          [
+            "rgb(0, 0, 238)",
+            5
+          ],
+          [
+            "rgb(95, 211, 141)",
+            3
+          ],
+          [
+            "rgb(74, 80, 104)",
+            2
+          ]
+        ],
+        "meanSaturation": 0.38,
+        "rootVars": {
+          "--sa-t": "env(safe-area-inset-top,0px)",
+          "--sa-r": "env(safe-area-inset-right,0px)",
+          "--sa-b": "env(safe-area-inset-bottom,0px)",
+          "--sa-l": "env(safe-area-inset-left,0px)",
+          "--rm-ink": "#1d2235",
+          "--rm-ink-2": "#4a5068",
+          "--rm-paper": "#fffdf8",
+          "--rm-paper-2": "#f4ecdf",
+          "--rm-cream": "#fbf5ea",
+          "--rm-mustard": "#ffb83d",
+          "--rm-coral": "#ff6b5a",
+          "--rm-mint": "#5fd38d",
+          "--rm-teal": "#2a9d9f",
+          "--rm-line": "2px",
+          "--rm-lift": "4px",
+          "--rm-lift-s": "3px",
+          "--rm-radius": "14px",
+          "--rm-font": "Fredoka,ui-rounded,system-ui,-apple-system,'Segoe UI',sans-serif",
+          "--rm-mono": "'JetBrains Mono',ui-monospace,Menlo,monospace",
+          "--rm-out": "cubic-bezier(.2,.8,.2,1)",
+          "--rm-pop": "cubic-bezier(.2,.9,.3,1.35)",
+          "--rm-rise": "cubic-bezier(.2,.9,.3,1.3)",
+          "--rm-expo": "cubic-bezier(.16,1,.3,1)",
+          "--rm-in": "cubic-bezier(.5,0,.75,0)",
+          "--rm-io": "cubic-bezier(.65,0,.35,1)",
+          "--rm-surface": "var(--rm-paper)",
+          "--rm-stroke": "var(--rm-ink)",
+          "--rm-drop": "var(--rm-ink)",
+          "--rm-well": "var(--rm-paper-2)",
+          "--rm-text": "var(--rm-ink)",
+          "--rm-edge-t": "max(12px,calc(var(--sa-t) + 8px))",
+          "--rm-edge-r": "max(16px,calc(var(--sa-r) + 8px))",
+          "--rm-edge-b": "max(16px,calc(var(--sa-b) + 8px))",
+          "--rm-edge-l": "max(16px,calc(var(--sa-l) + 8px))",
+          "--rm-base": "128px",
+          "--rm-knob": "56px",
+          "--rm-travel": "40px",
+          "--rm-dock": ".9",
+          "--rm-h": "64px",
+          "--rm-c": "52px"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 2,
+        "fixed": 51,
+        "grid": 36,
+        "flex": 82,
+        "absolute": 69,
+        "asymmetricGrids": 14,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            4,
+            32
+          ],
+          [
+            10,
+            32
+          ],
+          [
+            8,
+            28
+          ],
+          [
+            3,
+            22
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            1,
+            19
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            12,
+            13
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 3,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          1500,
+          2600,
+          240
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            160,
+            25
+          ],
+          [
+            80,
+            11
+          ],
+          [
+            220,
+            6
+          ],
+          [
+            180,
+            6
+          ],
+          [
+            320,
+            5
+          ]
+        ],
+        "keyframes": [
+          "splash-out",
+          "room-late-in",
+          "splash-breathe",
+          "rm-help-in",
+          "rm-blink",
+          "rm-frame",
+          "rm-bounce",
+          "rm-flag",
+          "rm-ring",
+          "rm-in",
+          "rm-fade",
+          "rmi-adjust",
+          "rmi-nudge",
+          "rmi-fade",
+          "rmi-rise",
+          "rmi-breathe",
+          "rmi-strike-name",
+          "rmi-strike-role",
+          "rmi-warm",
+          "rmi-ramp"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 9,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 864,
+            "h": 564,
+            "area": 0
+          }
+        ],
+        "videos": [],
+        "svg": 56,
+        "images": 1,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 2,
+          "2d": 2
+        },
+        "raf": 304,
+        "io": 1,
+        "ro": 3,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 4,
+        "wasm": 2
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Oshri Shekuri — Full Stack Developer",
+      "lang": "en",
+      "description": "Open to full-stack roles. Walk around Oshri's isometric 3D office: read the resume, open the projects on the desk computer and play a few games on the way."
+    },
+    "featuresBeforeScroll": {
+      "elements": 907,
+      "canvases": 3,
+      "animations": 3,
+      "hidden": 8
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 83058128,
+        "layoutCount": 59,
+        "recalcStyleCount": 79,
+        "scriptDuration": 0.631747,
+        "taskDuration": 23.668854,
+        "nodes": 1682
+      },
+      "timing": {
+        "domContentLoaded": 288,
+        "load": 414,
+        "first-paint": 272,
+        "first-contentful-paint": 272
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "splash-breathe",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-adjust",
+        "duration": 1500,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-fade",
+        "duration": 300,
+        "delay": 100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-breathe",
+        "duration": 2600,
+        "delay": 1300,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-fade",
+        "duration": 900,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-strike-name",
+        "duration": 600,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-strike-role",
+        "duration": 700,
+        "delay": 450,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-rise",
+        "duration": 450,
+        "delay": 800,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-fade",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "splash-out",
+        "duration": 1500,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 160,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "box-shadow",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-out",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-out",
+        "duration": 800,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-out",
+        "duration": 800,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 180,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.9, 0.3, 1.35)"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rmi-leave",
+        "duration": 500,
+        "delay": 240,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rm-skip-in",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rm-fade",
+        "duration": 240,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rm-in",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Failed to create WebGPU Context Provider"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A07020006C3D0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 4
+    }
+  }
+}

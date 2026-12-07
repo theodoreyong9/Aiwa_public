@@ -1,0 +1,2086 @@
+{
+  "url": "https://www.spykercars.com/",
+  "at": "2026-12-07T15:40:25.755Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 20948,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1847,
+      "typography": {
+        "families": [
+          [
+            "swiss721",
+            73
+          ],
+          [
+            "futura-pt-condensed",
+            14
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            75
+          ],
+          [
+            "450",
+            12
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            14
+          ]
+        ],
+        "sizeMin": 12,
+        "sizeMedian": 14,
+        "sizeMax": 38,
+        "sizeMaxVw": 2.6,
+        "scaleRatio": 2.7,
+        "letterSpacingMean": 0.001,
+        "loadedFonts": [
+          {
+            "family": "swiss721",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "swiss721",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "PT Serif",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "futura-pt-condensed",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "futura-pt-condensed",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 87
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            4694
+          ],
+          [
+            "rgb(0, 0, 0)",
+            2554
+          ],
+          [
+            "rgb(240, 240, 240)",
+            747
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            508
+          ],
+          [
+            "rgb(0, 0, 0)",
+            388
+          ],
+          [
+            "oklch(0.145 0 0)",
+            156
+          ],
+          [
+            "rgb(16, 16, 16)",
+            112
+          ],
+          [
+            "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+            38
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--background": "oklch(100% 0 0)",
+          "--foreground": "oklch(14.5% 0 0)",
+          "--card": "oklch(96.5% .005 265)",
+          "--card-foreground": "oklch(14.5% 0 0)",
+          "--popover": "oklch(100% 0 0)",
+          "--popover-foreground": "oklch(14.5% 0 0)",
+          "--primary": "oklch(20.5% 0 0)",
+          "--primary-foreground": "oklch(98.5% 0 0)",
+          "--secondary": "oklch(97% 0 0)",
+          "--secondary-foreground": "oklch(20.5% 0 0)",
+          "--muted": "oklch(97% 0 0)",
+          "--muted-foreground": "oklch(55.6% 0 0)",
+          "--accent": "oklch(97% 0 0)",
+          "--accent-foreground": "oklch(20.5% 0 0)",
+          "--destructive": "oklch(57.7% .245 27.325)",
+          "--destructive-foreground": "oklch(57.7% .245 27.325)",
+          "--border": "oklch(92.2% 0 0)",
+          "--input": "oklch(92.2% 0 0)",
+          "--ring": "oklch(70.8% 0 0)",
+          "--chart-1": "oklch(64.6% .222 41.116)",
+          "--chart-2": "oklch(60% .118 184.704)",
+          "--chart-3": "oklch(39.8% .07 227.392)",
+          "--chart-4": "oklch(82.8% .189 84.429)",
+          "--chart-5": "oklch(76.9% .188 70.08)",
+          "--radius": ".625rem",
+          "--sidebar": "oklch(98.5% 0 0)",
+          "--sidebar-foreground": "oklch(14.5% 0 0)",
+          "--sidebar-primary": "oklch(20.5% 0 0)",
+          "--sidebar-primary-foreground": "oklch(98.5% 0 0)",
+          "--sidebar-accent": "oklch(97% 0 0)",
+          "--sidebar-accent-foreground": "oklch(20.5% 0 0)",
+          "--sidebar-border": "oklch(92.2% 0 0)",
+          "--sidebar-ring": "oklch(70.8% 0 0)",
+          "--success": "oklch(78% .08 200)",
+          "--warning": "oklch(89% .1 75)",
+          "--error": "oklch(75% .15 25)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 0,
+        "fixed": 8,
+        "grid": 14,
+        "flex": 167,
+        "absolute": 190,
+        "asymmetricGrids": 4,
+        "splitScreen": false,
+        "scrollHeight": 10047,
+        "pages": 11.2,
+        "spacing": [
+          [
+            8,
+            41
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            24,
+            10
+          ],
+          [
+            40,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            80,
+            4
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 4,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 4,
+        "animationDurations": [
+          1000,
+          1000,
+          1000,
+          1000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            150,
+            24
+          ],
+          [
+            300,
+            22
+          ],
+          [
+            500,
+            6
+          ],
+          [
+            200,
+            2
+          ],
+          [
+            400,
+            2
+          ]
+        ],
+        "keyframes": [
+          "spin",
+          "ping",
+          "pulse",
+          "enter",
+          "exit",
+          "accordion-down",
+          "accordion-up",
+          "shimmer",
+          "swipe-out-left",
+          "swipe-out-right",
+          "swipe-out-up",
+          "swipe-out-down",
+          "sonner-fade-in",
+          "sonner-fade-out",
+          "sonner-spin"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 14,
+      "media": {
+        "canvases": [],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "blob:https://spykercars.com/3e421808-6f80-47c8-85ea-d8fed4c81ce1"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "blob:https://spykercars.com/2768494b-7bb1-4881-9576-b35b90f53709"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "blob:https://spykercars.com/7a7876e6-c6c0-44ed-b918-fc0908673615"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "blob:https://spykercars.com/d853e482-b0fd-4130-9b1b-c58778463796"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": false,
+            "src": "blob:https://spykercars.com/e8994802-a603-4dc0-b88c-7ffa09b8ef48"
+          }
+        ],
+        "svg": 32,
+        "images": 39,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 2
+        },
+        "raf": 856,
+        "io": 13,
+        "ro": 44,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Hand-Built Super Sports Cars Since 1880 | Spyker Cars",
+      "lang": "en",
+      "description": "Spyker builds highly exclusive, hand-built super sports cars in the Netherlands. Discover the C8 Preliator XXV Coupé and the marque's story since 1880."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1521,
+      "canvases": 0,
+      "animations": 4,
+      "hidden": 46
+    },
+    "scrollReveal": 32,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 33029276,
+        "layoutCount": 626,
+        "recalcStyleCount": 2951,
+        "scriptDuration": 1.821883,
+        "taskDuration": 6.392849,
+        "nodes": 7072
+      },
+      "timing": {
+        "domContentLoaded": 1767,
+        "load": 3192,
+        "first-paint": 1708,
+        "first-contentful-paint": 1708
+      }
+    },
+    "network": [
+      {
+        "url": "https://spykercars.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 63186
+      },
+      {
+        "url": "https://spykercars.com/_next/static/media/886f446b96dc7734-s.p.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 13879
+      },
+      {
+        "url": "https://spykercars.com/logo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2492
+      },
+      {
+        "url": "https://spykercars.com/_next/static/css/f13a7bda184fa931.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1238
+      },
+      {
+        "url": "https://spykercars.com/_next/static/css/c6694b2535ce1624.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 33169
+      },
+      {
+        "url": "https://spykercars.com/_next/static/css/3c4afd8b2a3df79a.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 708
+      },
+      {
+        "url": "https://spykercars.com/_next/static/css/cdb4fb19178d4946.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 543
+      },
+      {
+        "url": "https://spykercars.com/_next/static/css/04cc2492dfa09603.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 636
+      },
+      {
+        "url": "https://spykercars.com/_next/static/css/1c9bcb8763e8e317.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 684
+      },
+      {
+        "url": "https://spykercars.com/_next/static/css/226f4571965e8b3e.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 695
+      },
+      {
+        "url": "https://spykercars.com/_next/static/css/131f0a8bf7f31b07.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 595
+      },
+      {
+        "url": "https://spykercars.com/_next/static/css/b7584c31d4598915.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 542
+      },
+      {
+        "url": "https://spyker.b-cdn.net/media/Scherm_afbeelding%202026-08-06%20om%2014.22.19.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 2755
+      },
+      {
+        "url": "https://spyker.b-cdn.net/media/02%20Grill.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 204218
+      },
+      {
+        "url": "https://spyker.b-cdn.net/media/01%20TailLights.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 193501
+      },
+      {
+        "url": "https://spyker.b-cdn.net/media/03%20Switch.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 108934
+      },
+      {
+        "url": "https://spyker.b-cdn.net/media/7e991c740f57ca010df1a4be5d11a8236e545ad9.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 68355
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2FSpykerHerritageImage-3x4-07.webp&w=750&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 121871
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2Fimage00003.jpeg&w=750&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 54686
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2Fnewsletter-background-2160.webp&w=1920&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 125935
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2F1903%2520The%2520Spyker%252060HP%2520Grand%2520Prix%2520Racer-1-cropped.jpg&w=750&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 106787
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/webpack-f137f52ceabef626.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4436
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/06e4876f-ce7b259792f0453a.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 54781
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/8109-321cf3627b5e2df9.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 46412
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/main-app-8512b38080cb43da.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 716
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/04763798-97e1a7b9d3538ae3.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 20293
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/8103-e1018861fa75a703.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3888
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/9957-d8b4f73db228fc91.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 9098
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/9931-5295032ed6f4383b.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 8481
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/7131-da1173542e9478ca.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 22627
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/2565-34d4201bc57264d7.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7303
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/6647-88e1f8f1ccad09ad.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5761
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/3520-0b35fbaf441fce8f.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5622
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/6091-14b321174ec9c16e.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6525
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/6644-a05f2381fb5c1d3d.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7933
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/7719-1b4f5d6950bdd6e2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 9741
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/9624-7d2df8269c9064d3.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5340
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/8028-a4ef40a7ffb0af58.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 8606
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/1865-30ec7f0f3f8998da.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5025
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/5756-bfe6a7ae434297b7.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2967
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/3212-567e0a448671cbbc.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4757
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/5971-1d202e0be5f01ed1.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4310
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/app/(app)/layout-cdeedcd8699e5d84.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 29766
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/9425-f564d0ed5f57e8ff.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 9405
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/5452-48ab9515b0a11139.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7775
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/4190-f44ec0bca675effd.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16973
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/4527-b5c10ed41c038f1c.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 9833
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/2412-7a1e2c777a76788c.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 15398
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/3536-7c171b9663cf4a1e.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 8892
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/1974-297e2010c3d27646.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7830
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/4347-45b6b1061c24ced5.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 29390
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/4096-bac25dd8fdc251ac.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7338
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/7027-d1c7f7abd66f4c51.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6939
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/5551-c3d309db238d8d5c.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 40514
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/app/(app)/%5B...slug%5D/page-14483af25e58f5cd.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5114
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/app/(app)/error-81f3f6e196c486c7.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1049
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/app/(app)/template-ff90d6d9a2854887.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 12577
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/4918.9f45a4e6f0c61555.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3392
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/6790.4f2d54e0b3a077ee.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4698
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/8238.18037b3a86b14290.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2496
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/8581.c6a011d0704351ed.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3740
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/834.b5e5b1a171b4f505.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4264
+      },
+      {
+        "url": "https://spykercars.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 726
+      },
+      {
+        "url": "https://use.typekit.net/tlc3auc.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 899
+      },
+      {
+        "url": "https://spykercars.com/_next/static/media/81a888d17bece859-s.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 12400
+      },
+      {
+        "url": "https://spykercars.com/_next/static/media/c2fa934218bdbba0-s.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 12224
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/eef9e134.7082b2aea24c2e3a.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 77500
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/7673.84af0473eae8b313.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3717
+      },
+      {
+        "url": "https://p.typekit.net/p.css?s=1&k=tlc3auc&ht=tk&f=15357.15359&a=161505258&app=typekit&e=css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 172
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/7770.c349e56f6856ff6d.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1020
+      },
+      {
+        "url": "https://spykercars.com/next/currency",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 563
+      },
+      {
+        "url": "https://spykercars.com/api/users/me?depth=0&select%5Bid%5D=true&select%5Bcart%5D=true",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 666
+      },
+      {
+        "url": "https://spykercars.com/api/users/me",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 666
+      },
+      {
+        "url": "https://use.typekit.net/af/bc858a/00000000000000007758da48/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n5&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 49749
+      },
+      {
+        "url": "https://use.typekit.net/af/a04fc5/00000000000000007758da46/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 61773
+      },
+      {
+        "url": "https://spykercars.com/_next/static/chunks/e217e3ef.86b60c34d6427d1b.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 157639
+      },
+      {
+        "url": "https://spykercars.com/lottie/logo-reveal.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 3409
+      },
+      {
+        "url": "https://spykercars.com/lottie/icon-navigation.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1392
+      },
+      {
+        "url": "https://spykercars.com/lottie/icon-boutique.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1843
+      },
+      {
+        "url": "https://vz-04c58921-8ce.b-cdn.net/8ffcced4-6529-495b-bcb9-d299416fef3e/playlist.m3u8",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/vnd.apple.mpegurl",
+        "fromCache": false,
+        "bytes": 965
+      },
+      {
+        "url": "https://vz-04c58921-8ce.b-cdn.net/7497f2d0-3b59-4f99-885a-9766386a513f/playlist.m3u8",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/vnd.apple.mpegurl",
+        "fromCache": false,
+        "bytes": 996
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtm.js?id=GTM-PWCN6778",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 129192
+      },
+      {
+        "url": "https://spykercars.com/cookies-policy?_rsc=7g11u",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 673
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-YQQ9ZEHEK6&cx=c&gtm=4e6c30h2",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 198335
+      },
+      {
+        "url": "https://vz-04c58921-8ce.b-cdn.net/587cd1b5-d8c9-48cc-944c-99cb01353166/playlist.m3u8",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/vnd.apple.mpegurl",
+        "fromCache": false,
+        "bytes": 999
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2Fmih-front.png&w=640&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 53799
+      },
+      {
+        "url": "https://vz-04c58921-8ce.b-cdn.net/6da85c95-8013-469e-be43-2fadd1f10cd8/playlist.m3u8",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/vnd.apple.mpegurl",
+        "fromCache": false,
+        "bytes": 991
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-YQQ9ZEHEK6&gtm=45je6c30h2v9242563065za20ozb9257091548zd9257091548xf1&_p=1796658000813&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAACAC&are=1&cid=1933709730.1796658002&frm=0&ibt=1&ngs=1&pscdl=denied&rcb=0&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938466~115938468~120213116~120385423~123785232~124324574~124324582~124664543&sid=1796658001&sct=1&seg=0&dl=https%3A%2F%2Fspykercars.com%2F&dt=Hand-Built%20Super%20Sports%20Cars%20Since%201880%20%7C%20Spyker%20Cars&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=6107",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2Fimage00002.jpeg&w=750&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 63306
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2FA7304450-1.jpg&w=750&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 243695
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2FThe%2520international%2520Historic%2520Motoring%2520Awards%25202026&w=750&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 14128
+      },
+      {
+        "url": "https://vz-04c58921-8ce.b-cdn.net/bd567e38-f738-49fc-af6c-a28fa0cf688c/playlist.m3u8",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/vnd.apple.mpegurl",
+        "fromCache": false,
+        "bytes": 996
+      },
+      {
+        "url": "https://spykercars.com/products/spyker-made-in-holland?_rsc=7g11u",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 687
+      },
+      {
+        "url": "https://spykercars.com/news/spyker-x-naked-espresso-the-art-of-analogue-perfection?_rsc=7g11u",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 705
+      },
+      {
+        "url": "https://spykercars.com/news/introducing-spyker-heritage-a-legacy-of-dutch-craftsmanship-and-innovation-since-1880?_rsc=7g11u",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 732
+      },
+      {
+        "url": "https://spykercars.com/news/spyker-c8-preliator-xxv-coup-shortlisted-for-bespoke-car-of-the-year-at-the-prestigious-international-historic-motoring-awards?_rsc=7g11u",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2FRacingHerritageImage-3x4-40.webp&w=750&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 139890
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2FC12.webp&w=750&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 183802
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2F_DSC2366re%2520(1).webp&w=750&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 63785
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2Fattachment.png&w=750&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 144893
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2F2009%2520Le%2520Mans%2520Celebration.jpg&w=750&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 122364
+      },
+      {
+        "url": "https://spykercars.com/_next/image?url=https%3A%2F%2Fspyker.b-cdn.net%2Fmedia%2F1914%2520Nulla%2520Tenaci%2520Invia%2520Est%2520Via.jpg&w=750&q=90",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 66742
+      },
+      {
+        "url": "https://spykercars.com/events/european-premiere-at-interclassics-maastricht-2027?_rsc=7g11u",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 702
+      },
+      {
+        "url": "https://spykercars.com/events/spyker-at-arte-veloce-miami-2026?_rsc=7g11u",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 695
+      },
+      {
+        "url": "https://spykercars.com/events/spyker-at-the-inaugural-retromobile-new-york?_rsc=7g11u",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 703
+      },
+      {
+        "url": "https://spykercars.com/c8-preliator?_rsc=7g11u",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "overflow-x",
+        "duration": 1,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "overflow-y",
+        "duration": 1,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      }
+    ],
+    "console": [],
+    "exceptions": [
+      "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at rD (https://spykercars.com/_next/static/chunks/06e4876f-ce7b259792f0453a.js:1:35062)\n    at rO"
+    ],
+    "failed": [
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-YQQ9ZEHEK6&gtm=45je6c30h2v9242563065za20ozb9257091548zd9257091548xf1&_p=1796658000813&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAACAC&are=1&cid=1933709730.1796658002&frm=0&ibt=1&ngs=1&pscdl=denied&rcb=0&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938466~115938468~120213116~120385423~123785232~124324574~124324582~124664543&sid=1796658001&sct=1&seg=0&dl=https%3A%2F%2Fspykercars.com%2F&dt=Hand-Built%20Super%20Sports%20Cars%20Since%201880%20%7C%20Spyker%20Cars&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=6107",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://spykercars.com/news/spyker-c8-preliator-xxv-coup-shortlisted-for-bespoke-car-of-the-year-at-the-prestigious-international-historic-motoring-awards?_rsc=7g11u",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://spykercars.com/c8-preliator?_rsc=7g11u",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 9271,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1854,
+      "typography": {
+        "families": [
+          [
+            "swiss721",
+            58
+          ],
+          [
+            "futura-pt-condensed",
+            8
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            60
+          ],
+          [
+            "450",
+            6
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            8
+          ]
+        ],
+        "sizeMin": 12,
+        "sizeMedian": 14,
+        "sizeMax": 32,
+        "sizeMaxVw": 8.2,
+        "scaleRatio": 2.3,
+        "letterSpacingMean": -0.003,
+        "loadedFonts": [
+          {
+            "family": "swiss721",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "swiss721",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "PT Serif",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "futura-pt-condensed",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "futura-pt-condensed",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 66
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            1518
+          ],
+          [
+            "rgb(0, 0, 0)",
+            541
+          ],
+          [
+            "rgb(240, 240, 240)",
+            381
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            505
+          ],
+          [
+            "rgb(0, 0, 0)",
+            368
+          ],
+          [
+            "oklch(0.145 0 0)",
+            140
+          ],
+          [
+            "rgb(16, 16, 16)",
+            112
+          ],
+          [
+            "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+            38
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--background": "oklch(100% 0 0)",
+          "--foreground": "oklch(14.5% 0 0)",
+          "--card": "oklch(96.5% .005 265)",
+          "--card-foreground": "oklch(14.5% 0 0)",
+          "--popover": "oklch(100% 0 0)",
+          "--popover-foreground": "oklch(14.5% 0 0)",
+          "--primary": "oklch(20.5% 0 0)",
+          "--primary-foreground": "oklch(98.5% 0 0)",
+          "--secondary": "oklch(97% 0 0)",
+          "--secondary-foreground": "oklch(20.5% 0 0)",
+          "--muted": "oklch(97% 0 0)",
+          "--muted-foreground": "oklch(55.6% 0 0)",
+          "--accent": "oklch(97% 0 0)",
+          "--accent-foreground": "oklch(20.5% 0 0)",
+          "--destructive": "oklch(57.7% .245 27.325)",
+          "--destructive-foreground": "oklch(57.7% .245 27.325)",
+          "--border": "oklch(92.2% 0 0)",
+          "--input": "oklch(92.2% 0 0)",
+          "--ring": "oklch(70.8% 0 0)",
+          "--chart-1": "oklch(64.6% .222 41.116)",
+          "--chart-2": "oklch(60% .118 184.704)",
+          "--chart-3": "oklch(39.8% .07 227.392)",
+          "--chart-4": "oklch(82.8% .189 84.429)",
+          "--chart-5": "oklch(76.9% .188 70.08)",
+          "--radius": ".625rem",
+          "--sidebar": "oklch(98.5% 0 0)",
+          "--sidebar-foreground": "oklch(14.5% 0 0)",
+          "--sidebar-primary": "oklch(20.5% 0 0)",
+          "--sidebar-primary-foreground": "oklch(98.5% 0 0)",
+          "--sidebar-accent": "oklch(97% 0 0)",
+          "--sidebar-accent-foreground": "oklch(20.5% 0 0)",
+          "--sidebar-border": "oklch(92.2% 0 0)",
+          "--sidebar-ring": "oklch(70.8% 0 0)",
+          "--success": "oklch(78% .08 200)",
+          "--warning": "oklch(89% .1 75)",
+          "--error": "oklch(75% .15 25)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 4,
+        "sticky": 0,
+        "fixed": 8,
+        "grid": 6,
+        "flex": 180,
+        "absolute": 190,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 9461,
+        "pages": 11.2,
+        "spacing": [
+          [
+            8,
+            41
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            40,
+            13
+          ],
+          [
+            24,
+            10
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            32,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 4,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 4,
+        "animationDurations": [
+          1000,
+          1000,
+          1000,
+          1000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            150,
+            24
+          ],
+          [
+            300,
+            22
+          ],
+          [
+            500,
+            6
+          ],
+          [
+            200,
+            2
+          ],
+          [
+            400,
+            2
+          ]
+        ],
+        "keyframes": [
+          "spin",
+          "ping",
+          "pulse",
+          "enter",
+          "exit",
+          "accordion-down",
+          "accordion-up",
+          "shimmer",
+          "swipe-out-left",
+          "swipe-out-right",
+          "swipe-out-up",
+          "swipe-out-down",
+          "sonner-fade-in",
+          "sonner-fade-out",
+          "sonner-spin"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 30,
+      "media": {
+        "canvases": [],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "blob:https://spykercars.com/5cf96538-d6c9-4ff4-9205-033f47178ecc"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "blob:https://spykercars.com/4640e0a1-4b6d-446f-ab9f-4fdd975af63a"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "blob:https://spykercars.com/61b83d1e-db6a-4a4d-86dc-141be73a24f6"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "blob:https://spykercars.com/c46ded60-682f-4f17-a25e-d7a5e1c4a26a"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": false,
+            "src": "blob:https://spykercars.com/c3c5e48e-d783-4e9f-9a8b-4d4dddd31e3e"
+          }
+        ],
+        "svg": 32,
+        "images": 39,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 2
+        },
+        "raf": 797,
+        "io": 13,
+        "ro": 47,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Hand-Built Super Sports Cars Since 1880 | Spyker Cars",
+      "lang": "en",
+      "description": "Spyker builds highly exclusive, hand-built super sports cars in the Netherlands. Discover the C8 Preliator XXV Coupé and the marque's story since 1880."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1561,
+      "canvases": 0,
+      "animations": 4,
+      "hidden": 46
+    },
+    "scrollReveal": 16,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 32654112,
+        "layoutCount": 458,
+        "recalcStyleCount": 2096,
+        "scriptDuration": 1.243683,
+        "taskDuration": 4.119931,
+        "nodes": 6110
+      },
+      "timing": {
+        "domContentLoaded": 1327,
+        "load": 2436,
+        "first-paint": 1312,
+        "first-contentful-paint": 1312
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "overflow-x",
+        "duration": 1,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "overflow-y",
+        "duration": 1,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      }
+    ],
+    "console": [],
+    "exceptions": [
+      "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at rD (https://spykercars.com/_next/static/chunks/06e4876f-ce7b259792f0453a.js:1:35062)\n    at rO"
+    ],
+    "failed": [
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-YQQ9ZEHEK6&gtm=45je6c21v9242563065za20ozb9257091548zd9257091548xf1&_p=1796658021578&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAACAC&are=1&cid=393342112.1796658022&frm=0&ibt=1&ngs=1&pscdl=denied&rcb=10&sr=390x844&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=1&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385423~123785232~124324574~124324582~124706730~124706738&sid=1796658021&sct=1&seg=0&dl=https%3A%2F%2Fspykercars.com%2F&dt=Hand-Built%20Super%20Sports%20Cars%20Since%201880%20%7C%20Spyker%20Cars&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=5839",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

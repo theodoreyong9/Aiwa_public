@@ -1,0 +1,1167 @@
+{
+  "url": "https://aday.daikifujita.com/",
+  "at": "2026-12-07T15:26:25.772Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 104568,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 72,
+      "typography": {
+        "families": [
+          [
+            "Inter Tight",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            2
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 12,
+        "sizeMedian": 12,
+        "sizeMax": 12,
+        "sizeMaxVw": 0.8,
+        "scaleRatio": 1,
+        "letterSpacingMean": 0.083,
+        "loadedFonts": [
+          {
+            "family": "Inter Tight",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 2
+      },
+      "color": {
+        "background": "rgb(0, 0, 0)",
+        "backgroundLuminance": 0,
+        "backgrounds": [
+          [
+            "rgb(247, 246, 241)",
+            1296
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(36, 35, 31)",
+            7
+          ],
+          [
+            "rgb(0, 0, 0)",
+            1
+          ]
+        ],
+        "meanSaturation": 0.02,
+        "rootVars": {
+          "--corner-space": "20px",
+          "--dial-gap": "8px",
+          "--corner-inset": "max(var(--corner-space), env(safe-area-inset-top), env(safe-area-inset-right))"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 0,
+        "fixed": 5,
+        "grid": 7,
+        "flex": 8,
+        "absolute": 3,
+        "asymmetricGrids": 3,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            4,
+            11
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 3,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          480,
+          480,
+          4480
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            420,
+            3
+          ],
+          [
+            480,
+            1
+          ],
+          [
+            720,
+            1
+          ]
+        ],
+        "keyframes": [
+          "caption-in",
+          "photo-in",
+          "photo-out",
+          "caption-out",
+          "loading-out",
+          "loading-frames",
+          "guide-in",
+          "guide-turn",
+          "guide-scroll",
+          "guide-first",
+          "guide-second",
+          "clock-blink"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 0,
+      "media": {
+        "canvases": [
+          {
+            "w": 128,
+            "h": 80,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 8,
+        "images": 1,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 1
+        },
+        "raf": 96,
+        "io": 0,
+        "ro": 0,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "A DAY — Seasons of Youth",
+      "lang": "ja",
+      "description": "One day in the lives of two young people. The same road, from dawn to dusk, through all four seasons."
+    },
+    "featuresBeforeScroll": {
+      "elements": 72,
+      "canvases": 1,
+      "animations": 3,
+      "hidden": 0
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 1,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 43145452,
+        "layoutCount": 31,
+        "recalcStyleCount": 152,
+        "scriptDuration": 0.160607,
+        "taskDuration": 103.616124,
+        "nodes": 207
+      },
+      "timing": {
+        "domContentLoaded": 389,
+        "load": 555,
+        "first-paint": 376,
+        "first-contentful-paint": 456
+      }
+    },
+    "network": [
+      {
+        "url": "https://aday.daikifujita.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 3473
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/index-CPfIKiVT.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7326
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/index-tyBTcj-V.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 2379
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/loading-scenes-DgUDk9PP.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 91654
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/inter-tight-latin-400-normal-iW8qmuJY.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 22556
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-79JVH54MM2",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 184708
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/stage-Cd8n3C4g.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 44457
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/shared-CG1KtuZ2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 154498
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/three.tsl-DCF6q0W7.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 127812
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/stage-BGNkDmW3.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1843
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-79JVH54MM2&gtm=45je6c21v9287939649za208zd9287939649xf1&_p=1796656976039&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=376241209.1796656976&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938465~115938468~120385422~121049589~124324574~124324582~124334916&sid=1796656976&sct=1&seg=0&dl=https%3A%2F%2Faday.daikifujita.com%2F&dt=A%20DAY%20%E2%80%94%20Seasons%20of%20Youth&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=548",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://aday.daikifujita.com/scenes/presets.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 18432
+      },
+      {
+        "url": "https://aday.daikifujita.com/look/agx_blender_65.rgba16f.bin.gzdata",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 460758
+      },
+      {
+        "url": "https://aday.daikifujita.com/scenes/materials.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 16943
+      },
+      {
+        "url": "https://aday.daikifujita.com/scenes/instances.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 3504
+      },
+      {
+        "url": "https://aday.daikifujita.com/models/bike.glb.gzdata",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 484189
+      },
+      {
+        "url": "https://aday.daikifujita.com/textures/cherry-tissue.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 256012
+      },
+      {
+        "url": "https://aday.daikifujita.com/textures/road-litter.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 243850
+      },
+      {
+        "url": "https://aday.daikifujita.com/scenes/riders.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 12891
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/riderSystem-zsaUa3D_.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6873
+      },
+      {
+        "url": "https://aday.daikifujita.com/models/boy.glb.gzdata",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 1351684
+      },
+      {
+        "url": "https://aday.daikifujita.com/models/girl.glb.gzdata",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 1222065
+      },
+      {
+        "url": "blob:https://aday.daikifujita.com/32f7a496-9396-4ee5-ab7a-acf1bbf886f3",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://aday.daikifujita.com/ec2781f1-aafc-478c-83af-c18cc98b2cb7",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://aday.daikifujita.com/9c4e258c-798e-4c94-8f18-cd7ce44e5afa",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://aday.daikifujita.com/9716c058-bcbe-4079-80a8-094ff04116c7",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://aday.daikifujita.com/1c7cc544-1968-4187-b7f9-fd73e12fb976",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://aday.daikifujita.com/c3dcf2bb-d7b6-471c-b140-3eca537d10a8",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://aday.daikifujita.com/98635e2b-20f7-4f25-9212-0db51c197d72",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://aday.daikifujita.com/60172fca-791d-4546-b332-b1deb2580e8d",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://aday.daikifujita.com/eb67712a-7701-41cf-bc13-9bdde4ea597a",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://aday.daikifujita.com/e430d41c-6607-41f2-aaca-ab3db340748b",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://aday.daikifujita.com/6eeccd13-ae28-40c5-bc06-dd159bbfdd69",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/s01-DA48QX0x.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5940
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/meadow-DObVqzLq.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1888
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/crossing-6YTMPTmz.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5173
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/bake-BjrmSJQz.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3839
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/tram-DOvdF85f.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 10062
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/sakura-DzC_Y-hR.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4957
+      },
+      {
+        "url": "https://aday.daikifujita.com/assets/trackMeadow-C571SSZX.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2078
+      },
+      {
+        "url": "https://aday.daikifujita.com/sky/sky_rm56.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1028
+      },
+      {
+        "url": "https://aday.daikifujita.com/models/env.glb.gzdata",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 555620
+      },
+      {
+        "url": "https://aday.daikifujita.com/models/s01_props.glb.gzdata",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 233690
+      },
+      {
+        "url": "https://aday.daikifujita.com/scenes/tide.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1095
+      },
+      {
+        "url": "https://aday.daikifujita.com/scenes/crossing.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 6845
+      },
+      {
+        "url": "https://aday.daikifujita.com/models/crossing.glb.gzdata",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 116404
+      },
+      {
+        "url": "https://aday.daikifujita.com/sky/env_rm56.rgba16f.bin.gzdata",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 483749
+      },
+      {
+        "url": "https://aday.daikifujita.com/scenes/instances_env.bin.gzdata",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 138895
+      },
+      {
+        "url": "https://aday.daikifujita.com/models/tram.glb.gzdata",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 316830
+      },
+      {
+        "url": "https://aday.daikifujita.com/models/tram_cabin.glb.gzdata",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 113190
+      },
+      {
+        "url": "https://aday.daikifujita.com/scenes/contact_s01.r16f.bin.gzdata",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 61325
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-79JVH54MM2&gtm=45je6c21v9287939649za200zd9287939649xf1&_p=1796656976039&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=376241209.1796656976&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=2&tag_exp=115938465~115938468~120385422~121049589~124324574~124324582~124334916&sid=1796656976&sct=1&seg=0&dl=https%3A%2F%2Faday.daikifujita.com%2F&dt=A%20DAY%20%E2%80%94%20Seasons%20of%20Youth&_tu=AAAAABg&en=scroll&epn.percent_scrolled=90&_et=13&tfd=102205",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "caption-in",
+        "duration": 480,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "caption-in",
+        "duration": 480,
+        "delay": 160,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "loading-frames",
+        "duration": 4480,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "photo-in",
+        "duration": 960,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Failed to create WebGPU Context Provider"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000EC2E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xf9400112000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xf9400112000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-79JVH54MM2&gtm=45je6c21v9287939649za208zd9287939649xf1&_p=1796656976039&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=376241209.1796656976&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938465~115938468~120385422~121049589~124324574~124324582~124334916&sid=1796656976&sct=1&seg=0&dl=https%3A%2F%2Faday.daikifujita.com%2F&dt=A%20DAY%20%E2%80%94%20Seasons%20of%20Youth&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=548",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-79JVH54MM2&gtm=45je6c21v9287939649za200zd9287939649xf1&_p=1796656976039&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=376241209.1796656976&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=2&tag_exp=115938465~115938468~120385422~121049589~124324574~124324582~124334916&sid=1796656976&sct=1&seg=0&dl=https%3A%2F%2Faday.daikifujita.com%2F&dt=A%20DAY%20%E2%80%94%20Seasons%20of%20Youth&_tu=AAAAABg&en=scroll&epn.percent_scrolled=90&_et=13&tfd=102205",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 105445,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 72,
+      "typography": {
+        "families": [
+          [
+            "Inter Tight",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            2
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 12,
+        "sizeMedian": 12,
+        "sizeMax": 12,
+        "sizeMaxVw": 3.1,
+        "scaleRatio": 1,
+        "letterSpacingMean": 0.083,
+        "loadedFonts": [
+          {
+            "family": "Inter Tight",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 2
+      },
+      "color": {
+        "background": "rgb(0, 0, 0)",
+        "backgroundLuminance": 0,
+        "backgrounds": [
+          [
+            "rgb(247, 246, 241)",
+            329
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(36, 35, 31)",
+            7
+          ],
+          [
+            "rgb(0, 0, 0)",
+            1
+          ]
+        ],
+        "meanSaturation": 0.02,
+        "rootVars": {
+          "--corner-space": "20px",
+          "--dial-gap": "8px",
+          "--corner-inset": "max(var(--corner-space), env(safe-area-inset-top), env(safe-area-inset-right))"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 0,
+        "fixed": 5,
+        "grid": 7,
+        "flex": 8,
+        "absolute": 3,
+        "asymmetricGrids": 3,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            4,
+            11
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 3,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          480,
+          480,
+          4480
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            420,
+            3
+          ],
+          [
+            720,
+            1
+          ]
+        ],
+        "keyframes": [
+          "caption-in",
+          "photo-in",
+          "photo-out",
+          "caption-out",
+          "loading-out",
+          "loading-frames",
+          "guide-in",
+          "guide-turn",
+          "guide-scroll",
+          "guide-first",
+          "guide-second",
+          "clock-blink"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 0,
+      "media": {
+        "canvases": [
+          {
+            "w": 59,
+            "h": 128,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 8,
+        "images": 1,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 1
+        },
+        "raf": 231,
+        "io": 0,
+        "ro": 0,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "A DAY — Seasons of Youth",
+      "lang": "ja",
+      "description": "One day in the lives of two young people. The same road, from dawn to dusk, through all four seasons."
+    },
+    "featuresBeforeScroll": {
+      "elements": 72,
+      "canvases": 1,
+      "animations": 3,
+      "hidden": 0
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 30945324,
+        "layoutCount": 30,
+        "recalcStyleCount": 114,
+        "scriptDuration": 0.230706,
+        "taskDuration": 104.788308,
+        "nodes": 190
+      },
+      "timing": {
+        "domContentLoaded": 265,
+        "load": 2247,
+        "first-paint": 244,
+        "first-contentful-paint": 2228
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "loading-frames",
+        "duration": 4480,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "photo-in",
+        "duration": 960,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "caption-in",
+        "duration": 480,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "caption-in",
+        "duration": 480,
+        "delay": 160,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Failed to create WebGPU Context Provider"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000EC2E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xf940013e600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xf940013e600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-79JVH54MM2&gtm=45je6c21v9287939649za208zd9287939649xf1&_p=1796657080578&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=377776952.1796657083&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=390x844&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=1&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938465~115938468~119404696~119860442~120385423~121049589~124324574~124324582~124334914&sid=1796657082&sct=1&seg=0&dl=https%3A%2F%2Faday.daikifujita.com%2F&dt=A%20DAY%20%E2%80%94%20Seasons%20of%20Youth&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2241",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-79JVH54MM2&gtm=45je6c21v9287939649za200zd9287939649xf1&_p=1796657080578&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=377776952.1796657083&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=390x844&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=1&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=2&tag_exp=115938465~115938468~119404696~119860442~120385423~121049589~124324574~124324582~124334914&sid=1796657082&sct=1&seg=0&dl=https%3A%2F%2Faday.daikifujita.com%2F&dt=A%20DAY%20%E2%80%94%20Seasons%20of%20Youth&_tu=AAAAABg&en=scroll&epn.percent_scrolled=90&_et=12&tfd=104341",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}
