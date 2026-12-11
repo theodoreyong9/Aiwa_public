@@ -7,6 +7,12 @@
         <string>GITHUB</string>
         <string>WALLET</string>
         <string>PROFILE_REPOSITORY</string>
+        <string>DATA_REPOSITORY</string>
+        <string>ELEVENLABS</string>
+        <string>DEVICE</string>
+        <string>WALLPAPER</string>
+        <string>FULL</string>
+        <string>PROFILE_PAGE</string>
     </set>
     <boolean name="claude.connected" value="true" />
 </map>
