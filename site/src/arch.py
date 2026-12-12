@@ -1,0 +1,64 @@
+from build import *
+B=phero(('The architecture','L\'architecture'),('How it is','Comment c\'est'),('built.','construit.'),('One AI per person, contexts that travel sealed, your own GitHub as the only storage, and a protocol for value with no global state.','Une IA par personne, des contextes qui voyagent scellés, ton propre GitHub comme seul stockage, et un protocole de valeur sans état global.'))
+def layer(c,b,bf,s,sf): return '<div class="layer %s">%s%s</div>'%(c,e('b',b,bf),e('span',s,sf))
+layers='<div class="layers">%s%s%s%s</div>'%(
+ layer('l1','Yours first','Le tien d\'abord','what you said of yourself, your files, your offers and requests','ce que tu as dit de toi, tes fichiers, tes offres et demandes'),
+ layer('l2','The situation, on top','La situation, par-dessus','a page, an offer, a tag attached to what you send: it never replaces yours','une page, une offre, un tag attaché à ce que tu envoies : il ne remplace jamais le tien'),
+ layer('l3','Worked by one AI','Travaillé par une IA','the AI of whoever receives it, with themselves, in their own time','l\'IA de qui le reçoit, avec lui-même, quand il veut'),
+ layer('l4','Sealed for its owner','Scellé pour son propriétaire','a key made for one exchange; left in their GitHub; no server holds it','une clé faite pour un seul échange ; laissé dans leur GitHub ; aucun serveur ne le détient'))
+S1=scene('idea',280,headb(('The idea','L\'idée'),('One AI per person. <em class="g">Never one against another.</em>','Une IA par personne. <em class="g">Jamais l\'une contre l\'autre.</em>')),layers,
+ cap('<b>A stack of contexts.</b> What two people pass each other is context, and each activates their own AI on it, with themselves.','<b>Une pile de contextes.</b> Ce que deux personnes se passent, c\'est du contexte, et chacune active sa propre IA dessus, avec elle-même.')+
+ cap('<b>So an exchange needs no network between them,</b> and no need for the other to be there.','<b>Un échange n\'a donc besoin d\'aucun réseau entre eux,</b> ni que l\'autre soit là.')+
+ cap('<b>Delete the key and a result can never be read again.</b> Any AI can be the brain, any service a tool.','<b>Supprime la clé et un résultat ne pourra plus jamais être lu.</b> N\'importe quelle IA peut être le cerveau, n\'importe quel service un outil.'))
+# access: same mechanism as the home, with the four doors as rows
+access=sec(('Access','Accès'),('Tags decide <em class="g">who sees what.</em>','Les tags décident <em class="g">de qui voit quoi.</em>'),
+ ('Every file, offer and relation carries tags, and tags are the only door.','Chaque fichier, offre et relation porte des tags, et les tags sont la seule porte.'),
+ rows([
+ (('Candidate, Support & Sales','Candidat, Support & Ventes'),('Open to a visitor\'s AI.','Ouvert à l\'IA d\'un visiteur.'),('A file with a tag in one of these categories can be read and worked by the AI of whoever visits your page. The visitor never opens the file themselves: their AI reads it and answers.','Un fichier avec un tag dans l\'une de ces catégories peut être lu et travaillé par l\'IA de qui visite ta page. Le visiteur n\'ouvre jamais le fichier lui-même : son IA le lit et répond.')),
+ (('Personal','Perso'),('Only through a link you build.','Seulement par un lien que tu construis.'),('What is Personal never shows on the page. It leaves only in a link you make with a tag of yours, for one person, for a limited time.','Ce qui est Perso n\'apparaît jamais sur la page. Cela ne sort que dans un lien que tu fabriques avec un tag à toi, pour une personne, pour un temps limité.')),
+ (('Public repositories','Dépôts publics'),('Read by the visitor\'s own AI.','Lus par l\'IA propre du visiteur.'),('Without portage, the visitor\'s AI reads on its own engine with no access of yours: only what is public can be worked.','Sans portage, l\'IA du visiteur lit sur son propre moteur sans aucun accès à toi : seul ce qui est public peut être travaillé.')),
+ (('Private repositories','Dépôts privés'),('Read by your phone, with portage.','Lus par ton téléphone, avec portage.'),('With portage your phone reads with your own access and answers. The guest receives only the answers, in a conversation that is limited in length and in days.','Avec portage, ton téléphone lit avec ton propre accès et répond. L\'invité ne reçoit que des réponses, dans une conversation limitée en durée et en jours.')),
+ ]),'access')
+def repo(code,vis,visf,cls,p,pf): return '<div class="repo spot"><span class="vis %s" %s>%s</span><code>%s</code>%s</div>'%(cls,a(visf),vis,code,e('p',p,pf))
+repos='<div class="repos">%s%s%s%s%s%s</div>'%(
+ repo('Profile','public','public','pub','Your page, your offers, how it adapts, the interview keys it shows.','Ta page, tes offres, comment elle s\'adapte, les clés d\'entretien qu\'elle montre.'),
+ repo('Data','private','privé','prv','Your tags with their links and categories (one file, because a tag crosses repositories), your notes, the memory of your agent. No key is ever written there.','Tes tags avec leurs liens et catégories (un seul fichier, car un tag traverse les dépôts), tes notes, la mémoire de ton agent. Aucune clé n\'y est jamais écrite.'),
+ repo('aiwa-interviews','public','public','pub','The interview offers you publish, one file each.','Les offres d\'entretien que tu publies, un fichier chacune.'),
+ repo('aiwa-candidates','private','privé','prv','The sealed results that come back, which only you can open.','Les résultats scellés qui reviennent, que toi seul peux ouvrir.'),
+ repo('aiwa-portage','public','public','pub','The public door of the portage: a public key and whether it is open, nothing else.','La porte publique du portage : une clé publique et si elle est ouverte, rien d\'autre.'),
+ repo('aiwa-clients','private','privé','prv','The conversations of your guests, one file each, erased after the days you chose.','Les conversations de tes invités, un fichier chacune, effacées après les jours que tu as choisis.'))
+where=sec(('Where things live','Où vivent les choses'),('Your repositories. <em class="g">Nothing of ours.</em>','Tes dépôts. <em class="g">Rien chez nous.</em>'),
+ ('Aiwa keeps what you make in your own GitHub account, in a few repositories with one job each.','Aiwa garde ce que tu fais dans ton propre compte GitHub, dans quelques dépôts qui ont chacun un rôle.'),repos,'where')
+# portage scene: the same mechanism as the home
+import importlib.util,re
+src=open(os.path.join(here,'index.py')).read()
+m=re.search(r"svgE='''(.*?)'''%dict\(cx='428'\)",src,re.S)
+svgE=m.group(1)%dict(cx='428')
+cssE=re.search(r"cssE='''(.*?)'''",src,re.S).group(1)
+S2=scene('portage',280,headb(('Portage','Portage'),('A door on your phone. <em class="g">One link, one guest.</em>','Une porte sur ton téléphone. <em class="g">Un lien, un invité.</em>')),svgE,
+ cap('<b>The guest opens a personal link.</b> Its secret comes after the « # »: no server ever sees it. The first browser that starts with it is bound to it.','<b>L\'invité ouvre un lien personnel.</b> Son secret vient après le « # » : aucun serveur ne le voit jamais. Le premier navigateur qui démarre avec lui y est lié.')+
+ cap('<b>Sealed messages cross a public relay.</b> Your phone checks the invitation, the browser and the time left, asks the model with no tool at all, and answers.','<b>Des messages scellés traversent un relais public.</b> Ton téléphone vérifie l\'invitation, le navigateur et le temps restant, interroge le modèle sans aucun outil, et répond.')+
+ cap('<b>Kept, then erased.</b> One file per guest in your private repository, erased after the days you chose. Cut the portage at any moment.','<b>Gardé, puis effacé.</b> Un fichier par invité dans ton dépôt privé, effacé après les jours que tu as choisis. Coupe le portage à tout moment.'))
+def coord(b,bf): return e('span',b,bf,'coord')
+tuple_='<div class="tuple">%s%s%s%s%s%s</div>'%(coord('for whom','pour qui'),coord('facing','face à qui'),coord('context','contexte'),coord('rights','droits'),coord('tempo','tempo'),coord('answers to','répond à'))
+S3=scene('tuple',260,headb(('The agent','L\'agent'),('A situation <em class="g">is a tuple.</em>','Une situation <em class="g">est un tuple.</em>')),tuple_,
+ cap('<b>One agent, three characters, many situations.</b> Each situation it works in is described by six coordinates.','<b>Un agent, trois personnages, de nombreuses situations.</b> Chaque situation où il travaille se décrit par six coordonnées.')+
+ cap('<b>Five rules say which situations can exist,</b> so a new one is placed before anything is built.','<b>Cinq règles disent quelles situations peuvent exister,</b> donc une nouvelle se place avant que rien ne soit construit.'))
+rules=sec(('The five rules','Les cinq règles'),('What it may <em class="g">and may not do.</em>','Ce qu\'il peut <em class="g">et ne peut pas faire.</em>'),None,rows([
+ (('Rule 1','Règle 1'),('Responsibility.','Responsabilité.'),('Whoever it acts for answers for it. Owner for owner, each speaker for both speakers, each party for its own.','Celui pour qui il agit en répond. Propriétaire pour propriétaire, chaque interlocuteur pour les deux, chaque partie pour la sienne.')),
+ (('Rule 2','Règle 2'),('At least one right.','Au moins un droit.'),('A situation gives something to do. No right, no situation.','Une situation donne quelque chose à faire. Pas de droit, pas de situation.')),
+ (('Rule 3','Règle 3'),('Least privilege.','Moindre privilège.'),('It reads no more than its widest right needs. Acting reads everything. Suggesting reads the momentum and the conversation. Translating reads only the words.','Il ne lit pas plus que son droit le plus large ne l\'exige. Agir lit tout. Suggérer lit l\'élan et la conversation. Traduire ne lit que les mots.')),
+ (('Rule 4','Règle 4'),('Every right goes toward its target.','Chaque droit va vers sa cible.'),('Acting is on the world, never on a person. A person across is spoken to, translated, or watched for you.','Agir se fait sur le monde, jamais sur une personne. Une personne en face, on lui parle, on la traduit, ou on veille pour toi.')),
+ (('Rule 5','Règle 5'),('A tempo is the tempo of something.','Un tempo est le tempo de quelque chose.'),('On demand keeps time with you, live with a person, time-boxed with an agent, standing with a guest.','À la demande suit ton rythme, en direct avec une personne, borné dans le temps avec un agent, permanent avec un invité.')),
+ ]),'rules')
+proto=sec(('Protocol','Protocole'),('Value moves. <em class="g">No global state.</em>','La valeur circule. <em class="g">Pas d\'état global.</em>'),
+ ('A transfer and accrual system with no chain everyone must agree on and no server that holds the truth: each agent is its own node. Three mechanisms carry it.','Un système de transfert et d\'accumulation sans chaîne sur laquelle tout le monde doive s\'accorder et sans serveur qui détienne la vérité : chaque agent est son propre nœud. Trois mécanismes le portent.'),
+ cols([
+ (('Progression','Progression'),('How a domain shows that work has passed, without a clock: sequential computation that anyone can verify.','Comment un domaine montre que du travail s\'est écoulé, sans horloge : un calcul séquentiel que chacun peut vérifier.')),
+ (('Conservation','Conservation'),('Who owns what, and how it moves without being spent twice: signed actions you replay, not a ledger.','Qui possède quoi, et comment cela circule sans être dépensé deux fois : des actions signées qu\'on rejoue, pas un registre.')),
+ (('Mirror','Miroir'),('What a domain has seen of the others, verifiably, so that two histories that never met can still be compared.','Ce qu\'un domaine a vu des autres, de façon vérifiable, pour que deux histoires qui ne se sont jamais croisées puissent quand même se comparer.')),
+ ])+e('p','Contracts are plain reducers in one agnostic JavaScript runtime: the same contract runs on a phone, a computer, a browser, or inside an agent. Tokenisation makes what is hard to sell easy to exchange; the legal layer stays outside the protocol.','Les contrats sont de simples réducteurs dans un seul runtime JavaScript agnostique : le même contrat tourne sur un téléphone, un ordinateur, un navigateur, ou dans un agent. La tokenisation rend facile à échanger ce qui est difficile à vendre ; la couche juridique reste hors du protocole.','lead rv')+
+ '<a class="link" href="https://github.com/theodoreyong9/Aiwa_public/blob/main/docs/yellow-paper.md" %s>Read the yellow paper</a>'%a('Lire le yellow paper'),'protocol')
+body=B+S1+'<main>'+access+where+'</main>'+S2+S3+'<main>'+rules+proto+'</main>'+footer()
+page('architecture.html',('Aiwa — how it is built','Aiwa — comment c\'est construit'),'How Aiwa is built: one AI per person, sealed contexts, tags as the only door, your own GitHub, and a value protocol with no global state.','arch',body,head_extra='')
+print('arch built')
