@@ -13,11 +13,11 @@ GRADE_NIGHT = 'eq=contrast=1.25:brightness=0.03:gamma=0.9,colorbalance=bs=.07:bm
 for name in sys.argv[1:]:
     out = f'base/{name}'; shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
     n = nframes(name)
-    if name in ('hook', 'give', 'aiwa', 'want'):
-        mi = "mi_mode=mci:mc_mode=aobmc:vsbmc=1:me_mode=bidir" if name in ("hook", "aiwa") else "mi_mode=blend"
+    if name in ('hook', 'give', 'aiwa', 'want', 'recruit', 'sell', 'notbot', 'each'):
+        mi = "mi_mode=mci:mc_mode=aobmc:vsbmc=1:me_mode=bidir" if name in ("hook", "aiwa", "recruit", "sell", "notbot", "each") else "mi_mode=blend"
         vf = f"minterpolate=fps=30:{mi},scale=1920:1080:flags=lanczos,curves=all='0/0 0.36/0 0.64/0.56 1/1',eq=saturation=1.25"
         cmd = ['ffmpeg', '-loglevel', 'error', '-y', '-framerate', '12', '-i', f'shots3d/{name}/%05d.png', '-vf', vf, '-frames:v', str(n), '-q:v', '2', f'{out}/%05d.jpg']
     else:
-        src, ss, g = ('footage/iss-city-night.webm', 4.0, GRADE_EARTH) if name == 'each' else ('footage/chicago-night.webm', 3.0, GRADE_NIGHT)
+        src, ss, g = 'footage/chicago-night.webm', 3.0, GRADE_NIGHT
         cmd = ['ffmpeg', '-loglevel', 'error', '-y', '-ss', str(ss), '-i', src, '-vf', f'fps=30,scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,{g}', '-frames:v', str(n), '-q:v', '2', f'{out}/%05d.jpg']
     r = subprocess.run(cmd, capture_output=True, text=True); print(name, n, 'frames', r.returncode, r.stderr[-200:])
