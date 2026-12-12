@@ -69,9 +69,10 @@
   /* intro: a counter, once per visit (never with reduced motion) */
   var hero=document.querySelector('.hero');
   var seen=false; try{ seen=sessionStorage.getItem('aiwa.intro')==='1'; }catch(e){}
-  if(hero&&!seen&&!reduce){
+  if(hero&&!seen&&!reduce&&window.top===window){
     var iv=document.createElement('div'); iv.id='intro'; iv.innerHTML='<span class="n">000</span><span class="l">'+(document.documentElement.lang==='fr'?'contextes · scellés · à toi':'contexts · sealed · yours')+'</span>'; document.body.appendChild(iv);
     var n=iv.querySelector('.n'),t0=performance.now();
+    setTimeout(function(){ if(iv.parentNode){ iv.classList.add('gone'); setTimeout(function(){ if(iv.parentNode){ iv.remove(); kin(); } },900); } },2400); /* never keeps the screen: a page that is not drawn yet (a pager, a hidden view) must not stay covered */
     (function step(now){ var p=Math.min(1,(now-t0)/1100); n.textContent=String(Math.round(p*100)).padStart(3,'0'); if(p<1) requestAnimationFrame(step); else { iv.classList.add('gone'); setTimeout(function(){ iv.remove(); kin(); },850); try{ sessionStorage.setItem('aiwa.intro','1'); }catch(e){} } })(t0);
   }
   /* kinetic letters on the headline */
