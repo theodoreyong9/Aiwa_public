@@ -41,7 +41,7 @@ def footer():
     return '''<footer>
   <p class="huge" %s>Contexting is the new <em class="g">messaging.</em></p>
   %s
-  <nav><a href="index.html">Home</a><a href="product.html">Product</a><a href="architecture.html">Architecture</a><a href="https://github.com/theodoreyong9/Aiwa_public" %s>Source and releases</a></nav>
+  <nav><a href="index.html">Home</a><a href="product.html">Product</a><a href="architecture.html">Architecture</a><a href="https://github.com/theodoreyong9/Aiwa_public" %s>Source and releases</a><a href="https://www.linkedin.com/in/jeandacunha/" target="_blank" rel="noopener">LinkedIn</a></nav>
 </footer>'''%(a('Contexting is the new <em class="g">messaging.</em>'),e('p','Your agent, your GitHub, your authority.','Ton agent, ton GitHub, ton autorité.'),a('Code et versions'))
 
 def scene(id,h,head_html,viz,caps,extra=''):
