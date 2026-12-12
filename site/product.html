@@ -6,7 +6,7 @@
 <title>Aiwa — what it does</title>
 <meta name="description" content="What Aiwa does today: interviews, support and sales with everyone&#x27;s own AI, a prompter in your calls, an interpreter, a profile that adapts, and value without a chain.">
 <meta name="theme-color" content="#050408">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;500;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;500;700;800&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{--ground:#050408;--ink:#f4efe6;--dim:#a79fb8;--faint:#5d5473;--violet:#8b50d8;--pink:#f47bcb;--cyan:#55d9ed;--line:#2c2347;--pad:clamp(20px,5vw,72px);--sans:'Geist',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--mono:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;--ease:cubic-bezier(.2,.7,.1,1);--mx:0;--my:0;--grad:linear-gradient(100deg,var(--pink),var(--violet) 55%,var(--cyan))}
 *{box-sizing:border-box}
@@ -273,46 +273,112 @@ footer nav a{text-decoration:none;color:var(--dim)}footer nav a:hover{color:var(
 
 #cutdot{transform:translateX(calc(clamp(0,(var(--p) - .8)*9,1)*144px));fill:var(--pink)}
 @media(max-width:760px){.char{padding:14px 16px;gap:12px;grid-template-columns:72px 1fr}.char img{width:72px;height:84px}.char h3{font-size:22px}.char p{font-size:13px;line-height:1.35;margin-top:4px}.chars{gap:8px}.layer{padding:14px 18px}}
+/* ===== second design pass: serif accents, WebGL ground, ring, intro, cursor ===== */
+.s{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.025em}
+h2 .s,.big .s{font-size:1.12em;line-height:.9}
+#gl{position:absolute;inset:0;width:100%;height:100%;z-index:0;display:block}
+.hero .bg{opacity:1}
+.js .hero .bg i{display:none}
+.mega .w2{font-size:1.18em;line-height:.74;letter-spacing:-.035em;text-transform:none;font-weight:400;margin-top:.02em}
+.pills{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.pills i{position:absolute;display:block;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:linear-gradient(90deg,rgba(244,123,203,.10),rgba(139,80,216,.06))}
+.pills i:nth-child(1){width:34vw;height:9vw;left:-6vw;top:18%;animation:pl1 14s ease-in-out infinite alternate}
+.pills i:nth-child(2){width:26vw;height:7vw;right:8vw;top:12%;animation:pl2 17s ease-in-out infinite alternate}
+.pills i:nth-child(3){width:40vw;height:10vw;left:20vw;bottom:8%;animation:pl1 19s ease-in-out infinite alternate-reverse}
+@keyframes pl1{to{transform:translateX(7vw)}}@keyframes pl2{to{transform:translateX(-6vw)}}
+.sub{position:absolute;left:var(--pad);bottom:clamp(110px,16vh,170px);z-index:5;max-width:min(560px,46vw);margin:0;font-size:clamp(17px,1.9vw,24px);line-height:1.3;color:#e6dff2}
+.sub b{font-weight:500;color:var(--ink)}
+.sub small{display:block;margin-top:10px;font:400 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+@media(max-width:760px){.sub{max-width:62vw;bottom:150px;font-size:17px}}
+.ln{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.ln>span{display:inline-block}
+.js .kin .ch{display:inline-block;transform:translateY(105%);opacity:0;transition:transform .9s var(--ease),opacity .6s}
+.js .kin.in .ch{transform:none;opacity:1}
+#intro{position:fixed;inset:0;z-index:200;background:var(--ground);display:grid;place-items:center;transition:transform .9s var(--ease)}
+#intro.gone{transform:translateY(-101%)}
+#intro .n{font:800 clamp(80px,22vw,300px)/1 var(--sans);letter-spacing:-.06em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+#intro .l{position:absolute;left:var(--pad);bottom:var(--pad);font:400 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.cur{position:fixed;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--pink);pointer-events:none;z-index:95;opacity:0;mix-blend-mode:difference;transition:width .25s var(--ease),height .25s var(--ease),margin .25s var(--ease),opacity .3s}
+.cur.on{opacity:1}.cur.big{width:64px;height:64px;margin:-32px 0 0 -32px}
+@media(hover:none){.cur{display:none}}
+/* the exchange: two spaces, two AIs, one link, one sealed result */
+.ex2{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:18px;align-items:stretch;width:100%}
+@media(max-width:900px){.ex2{grid-template-columns:1fr;gap:10px}}
+.room{--k:0;position:relative;border:1px solid rgba(244,123,203,calc(.18 + var(--k)*.5));border-radius:28px;padding:22px 24px;background:rgba(255,255,255,.02);min-height:230px;overflow:hidden}
+.room h4{margin:0 0 4px;font-size:clamp(20px,2.2vw,30px);letter-spacing:-.03em;font-weight:600}
+.room .own{font:400 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim);display:block;margin-bottom:16px}
+.room .ai{display:flex;align-items:center;gap:12px;margin:10px 0}
+.room .orb{width:40px;height:40px;border-radius:50%;background:var(--grad);box-shadow:0 0 calc(var(--k)*40px) rgba(244,123,203,calc(var(--k)*.7));opacity:calc(.35 + var(--k)*.65)}
+.room p{margin:0;font:400 14px/1.5 var(--mono);color:#ffd6f0}
+.room .chip{display:inline-block;margin:4px 6px 0 0;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font:400 11px var(--mono);letter-spacing:.08em;color:var(--dim)}
+.room.a{--k:clamp(0,var(--p)*6,1)}.room.b{--k:clamp(0,(var(--p) - .25)*5,1)}
+.mid{position:relative;display:grid;place-items:center;min-height:230px}
+.link3d{perspective:900px;width:230px;height:150px}
+.slab{--r:calc(var(--p)*540deg);position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateY(var(--r)) rotateX(-10deg)}
+.slab .f{position:absolute;inset:0;border-radius:20px;border:2px solid #f47bcb;background:linear-gradient(135deg,#1a0f2a,#0d0814);display:grid;place-items:center;backface-visibility:hidden;font:400 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#ffd6f0;text-align:center;padding:14px}
+.slab .f.back{transform:rotateY(180deg);background:var(--grad);color:#050408;border-color:transparent;font-weight:700}
+.lock{display:block;width:34px;height:26px;margin:0 auto 10px;border-radius:6px;background:#f47bcb;position:relative}
+.lock::before{content:"";position:absolute;left:5px;top:-14px;width:14px;height:16px;border:5px solid #f47bcb;border-bottom:0;border-radius:12px 12px 0 0;transition:transform .5s}
+.mid .lab{position:absolute;bottom:0;left:0;right:0;text-align:center;font:400 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.steps4{display:flex;gap:8px;margin-top:6px}.steps4 i{flex:1;height:3px;border-radius:2px;background:#2c2347}.steps4 i.on{background:var(--grad)}
+.js .stage .viz>.ex2{width:100%}
+/* tech grid sections */
+.tgrid{display:grid;grid-template-columns:repeat(12,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:clamp(30px,4vw,60px)}
+.tgrid>div{background:var(--ground);padding:26px 26px 30px;grid-column:span 4;position:relative;min-height:210px}
+@media(max-width:900px){.tgrid>div{grid-column:span 12;min-height:0}}
+.tgrid .no{font:400 12px var(--mono);letter-spacing:.14em;color:var(--pink)}
+.tgrid h3{margin:14px 0 8px;font-size:clamp(22px,2.4vw,32px);letter-spacing:-.035em;font-weight:600}
+.tgrid p{margin:0;color:var(--dim);font-size:15.5px}
+.tgrid .big{font-size:clamp(40px,5vw,72px);letter-spacing:-.05em;font-weight:300;margin:12px 0 4px;line-height:1}
+.tgrid>div.w{grid-column:span 6}@media(max-width:900px){.tgrid>div.w{grid-column:span 12}}
+.floors{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 0}
+.floors a{border:1px solid var(--line);border-radius:999px;padding:9px 18px;font:400 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--dim)}
+.floors a:hover{border-color:var(--pink);color:var(--ink)}
+
+.g .ch{-webkit-text-fill-color:currentColor}
+.room .res{opacity:clamp(0,(var(--p) - .78)*10,1);margin-top:12px;border:1px solid #f47bcb;border-radius:14px;padding:10px 14px;font:400 13px var(--mono);color:#ffd6f0;background:rgba(244,123,203,.08)}
+.room .q1{opacity:clamp(0,(var(--p) - .3)*10,1)}.room .q2{opacity:clamp(0,(var(--p) - .45)*10,1)}.room .q3{opacity:clamp(0,(var(--p) - .58)*10,1)}
+.room .brief{opacity:clamp(0,var(--p)*12,1)}
+.hud{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.hud line,.hud path{stroke:rgba(244,123,203,.7);stroke-width:1.5;fill:none}
+.hud circle{fill:#f47bcb}
+.hud text{font:400 22px var(--mono);letter-spacing:.14em;text-transform:uppercase;fill:#ffd6f0}
+.hud .sm{font-size:17px;fill:#a79fb8}
+.js .hud line,.js .hud path{stroke-dasharray:300;stroke-dashoffset:300;animation:hd 1.4s var(--ease) 1.2s forwards}
+.js .hud text,.js .hud circle{opacity:0;animation:hf .8s ease 1.8s forwards}
+@keyframes hd{to{stroke-dashoffset:0}}@keyframes hf{to{opacity:1}}
+@media(max-width:760px){.hud{display:none}}
+
+.mega{justify-content:flex-start;padding-top:clamp(120px,19vh,210px)}
+.slab{--r:calc(clamp(0,(var(--p) - .35)*4,1)*180deg)}
+.js .stagehero{align-items:flex-start}
+@media(max-width:760px){.mega{padding-top:clamp(110px,16vh,160px)}}
+@media(max-width:760px){
+.mega .w2{font-size:1.5em}
+.ex2{gap:6px}.room{min-height:0;padding:12px 14px;border-radius:20px}.room h4{font-size:18px}.room .own,.room .chip{display:none}.room .ai{margin:4px 0}.room .orb{width:28px;height:28px}.room p{font-size:12px;line-height:1.35}.room .res{margin-top:6px;padding:7px 10px;font-size:11px}
+.link3d{width:140px;height:80px;margin:0 auto}.mid{min-height:84px}.mid .lab{display:none}.slab .f{font-size:10px;padding:6px}.lock{width:22px;height:17px;margin-bottom:5px}.lock::before{left:3px;top:-10px;width:10px;height:11px;border-width:4px}
+}
+.phero .mega2 .s{font-size:1.2em;line-height:.8;text-transform:none;letter-spacing:-.035em}
+section,.scene{scroll-margin-top:84px}
+.sub{bottom:clamp(40px,6vh,80px)}@media(max-width:760px){.sub{bottom:110px}}
+@media(max-width:760px){.mega{font-size:17.5vw}.face{height:56%}}
 </style>
 <script>document.documentElement.className+=' js';
 </script>
 </head>
 <body>
 <div class="bar" id="bar"></div>
+<div class="cur" id="cur" aria-hidden="true"></div>
 <header>
   <a class="logo" href="index.html">AIWA</a>
   <nav class="hn"><a href="product.html" class="on">Product</a><a href="architecture.html">Architecture</a></nav>
   <span class="hr"><button class="pill" id="lang" type="button" aria-label="Français / English">FR</button><a class="pill" data-fr="Gratuit" href="index.html#get">Get it free</a></span>
 </header>
-<main><div class="phero"><div class="pglow" aria-hidden="true"></div><p class="mono" data-fr="Le produit">The product</p><h1 class="mega2"><span data-fr="Ce que">What it</span><span class="g" data-fr="ça fait.">does.</span></h1><p class="lead" data-fr="Aiwa est un agent vocal qui travaille pour toi dans ton propre GitHub, et laisse chaque personne qui te rencontre travailler avec sa propre IA. Voici ce qui est construit et marche aujourd&#x27;hui.">Aiwa is a voice agent that works for you across your own GitHub, and lets everyone who meets you work with their own AI. This is what is built and working today.</p></div></main>
-<section class="scene full" id="characters" data-h="260"><div class="stage"><div class="head"><p class="mono" data-fr="Trois personnages">Three characters</p><h2 data-fr="Un agent. &lt;em class=&quot;g&quot;&gt;Trois façons d&#x27;être là.&lt;/em&gt;">One agent. <em class="g">Three ways to be there.</em></h2></div><div class="viz"><div class="chars"><div class="char c1"><img src="faces/mohawk.webp" alt="" width="240" height="280"><div><h3 data-fr="Aiwa répond.">Aiwa answers.</h3><p data-fr="Dis-le ou écris-le : elle l&#x27;exécute, dit ce qu&#x27;elle fait, et peut l&#x27;annuler. Tout ce qu&#x27;elle fait est dans un journal.">Say it or write it: she carries it out, says what she is doing, and can undo it. Everything she does is in a journal.</p></div></div><div class="char c2"><img src="faces/sunglasses.webp" alt="" width="240" height="280"><div><h3 data-fr="Le Soldat t&#x27;accompagne.">The Soldier accompanies.</h3><p data-fr="Dans tes appels (normal, WhatsApp, Telegram) il te souffle la réponse, en puisant seulement dans les tags que tu as choisis.">In your calls (normal, WhatsApp, Telegram) it whispers the answer, drawing only on the tags you chose.</p></div></div><div class="char c3"><img src="faces/plain.webp" alt="" width="240" height="280"><div><h3 data-fr="L&#x27;Ange te pousse.">The Angel pushes.</h3><p data-fr="Il surveille tes relations, te dit le prochain pas, et demande avant d&#x27;agir. Il ne fait que ce que tu as permis.">It watches your relationships, tells you the next move, and asks before it acts. It does only what you allowed.</p></div></div></div></div><div class="caps"><p class="cap" data-fr="&lt;b&gt;Tu choisis qui est là,&lt;/b&gt; dans le Visage. Cela ne dépend jamais de la page où tu es."><b>You choose who is there,</b> in the Face. It never depends on the page you are on.</p></div></div></section>
-<main><section id="meet">
-  <p class="mono" data-fr="Rencontrer">Meet</p>
-  <h2 data-fr="Entretiens, support, ventes. &lt;em class=&quot;g&quot;&gt;Sans plateforme.&lt;/em&gt;">Interviews, support, sales. <em class="g">No platform.</em></h2>
-  <p class="lead rv" data-fr="Tu fais une clé ou un lien. Qui l&#x27;ouvre travaille ton contexte avec sa propre IA, et seul un résultat scellé te revient.">You make a key or a link. Whoever opens it works your context with their own AI, and only a sealed result comes back to you.</p>
-<div class="rows">
-<div class="row spot rv"><p class="mono" data-fr="Recruter">Recruit</p><h3 data-fr="Interviewer chaque candidat.">Interview every candidate.</h3><p data-fr="Publie une clé d&#x27;entretien sur ta page. L&#x27;IA du candidat l&#x27;interviewe avec ton brief et te rend un résultat classé et scellé : score, points forts, réserves, son dossier. Il arrive dans ton dépôt privé.">Publish an interview key on your page. The candidate's own AI interviews them with your brief and hands you a ranked, sealed result: score, strengths, reservations, their file. It lands in your private repository.</p></div>
-<div class="row spot rv"><p class="mono" data-fr="Support">Support</p><h3 data-fr="Répondre à chaque client.">Answer every customer.</h3><p data-fr="Envoie un lien qui porte un contexte, seulement les fichiers que tu as choisis, une durée de conversation et un nombre de jours. Le client l&#x27;ouvre dans un navigateur et parle à un agent qui sait exactement ce que tu as décidé de partager.">Send a link that carries a context, only the files you chose, a length of conversation and a number of days. The customer opens it in a browser and talks to an agent that knows exactly what you decided to share.</p></div>
-<div class="row spot rv"><p class="mono" data-fr="Vendre">Sell</p><h3 data-fr="Répondre à chaque question.">Answer every question.</h3><p data-fr="Tes offres sont un contexte. Les IA des visiteurs les travaillent et rapportent les propositions qui valent ton temps, classées selon les tags que tu as choisis.">Your offers are context. Visitors' AIs work them and bring back the proposals worth your time, ranked by the tags you chose.</p></div>
-<div class="row spot rv"><p class="mono" data-fr="Qui paie">Who pays</p><h3 data-fr="Gratuit, ou porté par toi.">Free, or carried by you.</h3><p data-fr="Gratuit : le visiteur utilise sa propre IA sur son propre moteur et ne lit que ce qui est public. Portage : ton téléphone répond sur ton moteur, donc même des dépôts privés peuvent être lus, et l&#x27;invité ne reçoit jamais que des réponses, jamais les fichiers.">Free: the visitor uses their own AI on their own engine and reads only what is public. Portage: your phone answers on your engine, so even private repositories can be read, and the guest only ever gets answers, never the files.</p></div>
-</div>
-</section>
-</main><section class="scene full" id="interpreter" data-h="240"><div class="stage"><div class="head"><p class="mono" data-fr="Interprète">Interpreter</p><h2 data-fr="Parle n&#x27;importe quelle langue. &lt;em class=&quot;g&quot;&gt;Sois compris.&lt;/em&gt;">Speak any language. <em class="g">Be understood.</em></h2></div><div class="viz"><div class="trp"><div class="bub a"><small data-fr="L&#x27;invité parle français">The guest speaks French</small><span data-fr="Bonjour, je voudrais un devis pour deux sites.">Bonjour, je voudrais un devis pour deux sites.</span></div><div class="bub b"><small data-fr="Tu entends, en anglais">You hear, in English</small><span data-fr="Hello, I would like a quote for two websites.">Hello, I would like a quote for two websites.</span></div><div class="bub a"><small data-fr="Tu réponds en anglais">You answer in English</small><span data-fr="Sure. What is your budget?">Sure. What is your budget?</span></div><div class="bub b"><small data-fr="Ils entendent, en français">They hear, in French</small><span data-fr="Bien sûr. Quel est votre budget ?">Bien sûr. Quel est votre budget ?</span></div></div></div><div class="caps"><p class="cap" data-fr="&lt;b&gt;Un lien : l&#x27;autre parle sa langue&lt;/b&gt; et entend ta voix traduite ; tu entends la sienne dans la tienne."><b>A link: the other person speaks their language</b> and hears your voice translated; you hear theirs in yours.</p><p class="cap" data-fr="&lt;b&gt;Avec ton téléphone comme interprète&lt;/b&gt; (portage), ou gratuitement, avec leur propre IA en mode interprète."><b>With your phone as the interpreter</b> (portage), or free, with their own AI in interpreter mode.</p></div></div></section>
-<main><section id="people">
-  <p class="mono" data-fr="Tes gens">Your people</p>
-  <h2 data-fr="Une page, des tags, &lt;em class=&quot;g&quot;&gt;des relations.&lt;/em&gt;">A page, tags, <em class="g">relations.</em></h2>
-  
-<div class="rows">
-<div class="row spot rv"><p class="mono" data-fr="Page">Page</p><h3 data-fr="Un profil qui s&#x27;adapte à qui regarde.">A profile that adapts to who looks.</h3><p data-fr="Ton profil est un site qui porte ton contexte. L&#x27;IA du visiteur l&#x27;adapte sur son propre téléphone ; tu ne sais jamais qui a regardé. Un interrupteur le cache.">Your profile is a website that carries your context. A visitor's AI adapts it on their own phone; you never learn who looked. One switch hides it.</p></div>
-<div class="row spot rv"><p class="mono" data-fr="Tags">Tags</p><h3 data-fr="Un mot décide de ce qui se voit.">One word decides what is seen.</h3><p data-fr="Tout ce que tu fais porte des tags. Ce qui a un tag dans Candidat ou Support &amp; Ventes peut être travaillé par l&#x27;IA d&#x27;un visiteur. Ce qui est Perso ne sort que par un lien que tu construis, avec un tag à toi.">Everything you make carries tags. What has a tag in Candidate or in Support & Sales can be worked by a visitor's AI. What is Personal leaves only through a link you build, with a tag of yours.</p></div>
-<div class="row spot rv"><p class="mono" data-fr="Relations">Relations</p><h3 data-fr="Les gens que tu gardes.">The people you keep.</h3><p data-fr="Qui tu scannes ou choisis devient une relation, et son nom GitHub est un tag. Tu vois son score professionnel et personnel, ses propositions et candidatures, et tu décides qui est sur liste noire.">Someone you scan or choose becomes a relation, and their GitHub name is a tag. You see their professional and personal score, their proposals and candidacies, and you decide who is blacklisted.</p></div>
-<div class="row spot rv"><p class="mono" data-fr="World">World</p><h3 data-fr="Découvrir.">Discover.</h3><p data-fr="Parcours les profils autour de toi ou dans ton réseau, et travaille-les avec les tags que tu mets à leur disposition.">Browse the profiles around you or in your network, and work them with the tags you put at their disposal.</p></div>
-</div>
-</section>
-</main><section class="scene full" id="value" data-h="260"><div class="stage"><div class="head"><p class="mono" data-fr="Valeur">Value</p><h2 data-fr="La créer. &lt;em class=&quot;g&quot;&gt;La déplacer.&lt;/em&gt;">Create it. <em class="g">Move it.</em></h2></div><div class="viz"><div class="flow"><div class="node n1"><b data-fr="Wallet">Wallet</b><p data-fr="Une valeur issue d&#x27;un vrai travail : un calcul séquentiel que chacun peut vérifier en le rejouant.">Value from real work: sequential computation anyone can check by replaying it.</p></div><div class="node n2"><b data-fr="Parts">Shares</b><p data-fr="Une part de chaque réclamation, offerte à tes relations : divise-la, envoie-la.">A part of each claim, offered to your relations: split it, send it on.</p></div><div class="node n3"><b data-fr="Transferts">Transfers</b><p data-fr="Des actions signées, de personne à personne, même hors ligne.">Signed actions, person to person, even offline.</p></div><div class="node n4"><b data-fr="Contrats">Contracts</b><p data-fr="Des smart contracts comme règles simples, créés depuis ton téléphone.">Smart contracts as plain rules, created from your phone.</p></div></div></div><div style="width:100%;padding:0 var(--pad);max-width:1320px;margin:0 auto"><a class="link" href="https://github.com/theodoreyong9/Aiwa_public/blob/main/docs/yellow-paper.md" data-fr="Lire le yellow paper">Read the yellow paper</a></div><div class="caps"><p class="cap" data-fr="&lt;b&gt;Pas de chaîne sur laquelle tout le monde doive s&#x27;accorder, pas de serveur qui détienne la vérité.&lt;/b&gt; Chaque agent est son propre nœud. Écrit dans le yellow paper."><b>No chain everyone must agree on, no server that holds the truth.</b> Each agent is its own node. Written down in the yellow paper.</p></div></div></section>
+<main><div class="phero"><div class="pglow" aria-hidden="true"></div><p class="mono" data-fr="Le produit">The product</p><h1 class="mega2"><span data-fr="Ce que">What it</span><span class="g s" data-fr="ça fait.">does.</span></h1><p class="lead" data-fr="Trois étages, une architecture. Ton agent agit pour toi. Les gens se rencontrent par leurs propres IA. Dessous, quelques règles rendent les deux sûrs. Tout est construit et marche aujourd&#x27;hui.">Three floors, one architecture. Your agent acts for you. People meet through their own AIs. Underneath, a few rules make both safe. All of it is built and working today.</p></div></main>
+<main><div class="floors"><a href="#floorA" data-fr="A · Ton agent">A · Your agent</a><a href="#floorB" data-fr="B · Entre les gens">B · Between people</a><a href="#floorC" data-fr="C · Dessous">C · Underneath</a></div></main><section class="scene full" id="floorA" data-h="260"><div class="stage"><div class="head"><p class="mono" data-fr="Étage A · Ton agent">Floor A · Your agent</p><h2 data-fr="Un agent. &lt;em class=&quot;s g&quot;&gt;Trois façons d&#x27;être là.&lt;/em&gt;">One agent. <em class="s g">Three ways to be there.</em></h2></div><div class="viz"><div class="chars"><div class="char c1"><img src="faces/mohawk.webp" alt="" width="240" height="280"><div><h3 data-fr="Aiwa répond.">Aiwa answers.</h3><p data-fr="Dis-le ou écris-le : elle l&#x27;exécute, dit ce qu&#x27;elle fait, et peut l&#x27;annuler. Tout ce qu&#x27;elle fait est dans un journal.">Say it or write it: she carries it out, says what she is doing, and can undo it. Everything she does is in a journal.</p></div></div><div class="char c2"><img src="faces/sunglasses.webp" alt="" width="240" height="280"><div><h3 data-fr="Le Soldat t&#x27;accompagne.">The Soldier accompanies.</h3><p data-fr="Dans tes appels (normal, WhatsApp, Telegram) il te souffle la réponse, en puisant seulement dans les tags que tu as choisis.">In your calls (normal, WhatsApp, Telegram) it whispers the answer, drawing only on the tags you chose.</p></div></div><div class="char c3"><img src="faces/plain.webp" alt="" width="240" height="280"><div><h3 data-fr="L&#x27;Ange te pousse.">The Angel pushes.</h3><p data-fr="Il surveille tes relations, te dit le prochain pas, et demande avant d&#x27;agir. Il ne fait que ce que tu as permis.">It watches your relationships, tells you the next move, and asks before it acts. It does only what you allowed.</p></div></div></div></div><div class="caps"><p class="cap" data-fr="&lt;b&gt;Tu choisis qui est là,&lt;/b&gt; dans le Visage. Cela ne dépend jamais de la page où tu es."><b>You choose who is there,</b> in the Face. It never depends on the page you are on.</p></div></div></section>
 <main><section>
-  <p class="mono" data-fr="Et aussi">And also</p>
-  <h2 data-fr="Tout le reste &lt;em class=&quot;g&quot;&gt;que tu demanderais.&lt;/em&gt;">Everything else <em class="g">you would ask for.</em></h2>
+  <p class="mono" data-fr="Étage A · plus">Floor A · more</p>
+  <h2 data-fr="Tout le reste &lt;em class=&quot;s g&quot;&gt;que tu demanderais.&lt;/em&gt;">What your agent <em class="s g">also does.</em></h2>
   
 <div class="cards">
 <div class="card spot rv"><p class="mono" data-fr="Faire">Make</p><h3 data-fr="Des campagnes.">Campaigns.</h3><p data-fr="Demande une application, une page, un document, et une version adaptée à chaque personne à qui il s&#x27;adresse.">Ask for an application, a page, a document, and a version tailored to every person it is for.</p></div>
@@ -322,7 +388,20 @@ footer nav a{text-decoration:none;color:var(--dim)}footer nav a:hover{color:var(
 <div class="card spot rv"><p class="mono" data-fr="Garder">Keep</p><h3 data-fr="Ça reste à toi.">It stays yours.</h3><p data-fr="Ce que tu fais vit dans ton propre compte GitHub, pas sur un serveur à nous.">What you make lives in your own GitHub account, not on a server of ours.</p></div>
 </div>
 </section>
-</main><footer>
+</main><main><section id="floorB"><p class="mono" data-fr="Étage B · Entre les gens">Floor B · Between people</p><h2 data-fr="Entretiens, support, ventes. &lt;em class=&quot;s g&quot;&gt;Sans plateforme.&lt;/em&gt;">Interviews, support, sales. <em class="s g">No platform.</em></h2><p class="lead rv" data-fr="Tu fais une clé ou un lien. Qui l&#x27;ouvre travaille ton contexte avec sa propre IA, et seul un résultat scellé te revient.">You make a key or a link. Whoever opens it works your context with their own AI, and only a sealed result comes back to you.</p><div class="tgrid rv"><div><span class="no">B1</span><h3 data-fr="Recruter">Recruit</h3><p data-fr="Publie une clé d&#x27;entretien sur ta page. L&#x27;IA du candidat l&#x27;interviewe avec ton brief et te rend un résultat classé et scellé : score, points forts, réserves, son dossier. Il arrive dans ton dépôt privé.">Publish an interview key on your page. The candidate's own AI interviews them with your brief and hands you a ranked, sealed result: score, strengths, reservations, their file. It lands in your private repository.</p></div><div><span class="no">B2</span><h3 data-fr="Support">Support</h3><p data-fr="Envoie un lien qui porte un contexte, seulement les fichiers choisis, une durée et un nombre de jours. Le client parle à un agent qui sait exactement ce que tu as décidé de partager.">Send a link that carries a context, only the files you chose, a length of conversation and a number of days. The customer talks to an agent that knows exactly what you decided to share.</p></div><div><span class="no">B3</span><h3 data-fr="Vendre">Sell</h3><p data-fr="Tes offres sont un contexte. Les IA des visiteurs les travaillent et rapportent les propositions qui valent ton temps, classées selon tes tags.">Your offers are context. Visitors' AIs work them and bring back the proposals worth your time, ranked by the tags you chose.</p></div><div class="w"><span class="no">B4</span><h3 data-fr="Qui paie">Who pays</h3><p data-fr="Gratuit : le visiteur utilise sa propre IA sur son propre moteur et ne lit que ce qui est public. Portage : ton téléphone répond sur ton moteur, donc des dépôts privés peuvent être lus, et l&#x27;invité ne reçoit que des réponses, jamais les fichiers.">Free: the visitor uses their own AI on their own engine and reads only what is public. Portage: your phone answers on your engine, so private repositories can be read, and the guest only ever gets answers, never the files.</p></div><div class="w"><span class="no">B5</span><h3 data-fr="Un classement">A ranking</h3><p data-fr="Une conclusion, pas une décision : score, points forts et réserves, avec le raisonnement, lisible par toi seul.">A conclusion, not a decision: score, strengths and reservations, with the reasoning, readable only by you.</p></div></div></section></main><section class="scene full" id="interpreter" data-h="240"><div class="stage"><div class="head"><p class="mono" data-fr="Interprète">Interpreter</p><h2 data-fr="Parle n&#x27;importe quelle langue. &lt;em class=&quot;s g&quot;&gt;Sois compris.&lt;/em&gt;">Speak any language. <em class="s g">Be understood.</em></h2></div><div class="viz"><div class="trp"><div class="bub a"><small data-fr="L&#x27;invité parle français">The guest speaks French</small><span data-fr="Bonjour, je voudrais un devis pour deux sites.">Bonjour, je voudrais un devis pour deux sites.</span></div><div class="bub b"><small data-fr="Tu entends, en anglais">You hear, in English</small><span data-fr="Hello, I would like a quote for two websites.">Hello, I would like a quote for two websites.</span></div><div class="bub a"><small data-fr="Tu réponds en anglais">You answer in English</small><span data-fr="Sure. What is your budget?">Sure. What is your budget?</span></div><div class="bub b"><small data-fr="Ils entendent, en français">They hear, in French</small><span data-fr="Bien sûr. Quel est votre budget ?">Bien sûr. Quel est votre budget ?</span></div></div></div><div class="caps"><p class="cap" data-fr="&lt;b&gt;Un lien : l&#x27;autre parle sa langue&lt;/b&gt; et entend ta voix traduite ; tu entends la sienne dans la tienne."><b>A link: the other person speaks their language</b> and hears your voice translated; you hear theirs in yours.</p><p class="cap" data-fr="&lt;b&gt;Avec ton téléphone comme interprète&lt;/b&gt; (portage), ou gratuitement, avec leur propre IA en mode interprète."><b>With your phone as the interpreter</b> (portage), or free, with their own AI in interpreter mode.</p></div></div></section>
+<main><section id="people">
+  <p class="mono" data-fr="Aussi entre les gens">Also between people</p>
+  <h2 data-fr="Une page, des tags, &lt;em class=&quot;s g&quot;&gt;des relations.&lt;/em&gt;">A page, tags, <em class="s g">relations.</em></h2>
+  
+<div class="rows">
+<div class="row spot rv"><p class="mono" data-fr="Page">Page</p><h3 data-fr="Un profil qui s&#x27;adapte à qui regarde.">A profile that adapts to who looks.</h3><p data-fr="Ton profil est un site qui porte ton contexte. L&#x27;IA du visiteur l&#x27;adapte sur son propre téléphone ; tu ne sais jamais qui a regardé. Un interrupteur le cache.">Your profile is a website that carries your context. A visitor's AI adapts it on their own phone; you never learn who looked. One switch hides it.</p></div>
+<div class="row spot rv"><p class="mono" data-fr="Tags">Tags</p><h3 data-fr="Un mot décide de ce qui se voit.">One word decides what is seen.</h3><p data-fr="Tout ce que tu fais porte des tags. Ce qui a un tag dans Candidat ou Support &amp; Ventes peut être travaillé par l&#x27;IA d&#x27;un visiteur. Ce qui est Perso ne sort que par un lien que tu construis, avec un tag à toi.">Everything you make carries tags. What has a tag in Candidate or in Support & Sales can be worked by a visitor's AI. What is Personal leaves only through a link you build, with a tag of yours.</p></div>
+<div class="row spot rv"><p class="mono" data-fr="Relations">Relations</p><h3 data-fr="Les gens que tu gardes.">The people you keep.</h3><p data-fr="Qui tu scannes ou choisis devient une relation, et son nom GitHub est un tag. Tu vois son score professionnel et personnel, ses propositions et candidatures, et tu décides qui est sur liste noire.">Someone you scan or choose becomes a relation, and their GitHub name is a tag. You see their professional and personal score, their proposals and candidacies, and you decide who is blacklisted.</p></div>
+<div class="row spot rv"><p class="mono" data-fr="World">World</p><h3 data-fr="Découvrir.">Discover.</h3><p data-fr="Parcours les profils autour de toi ou dans ton réseau, et travaille-les avec les tags que tu mets à leur disposition.">Browse the profiles around you or in your network, and work them with the tags you put at their disposal.</p></div>
+</div>
+</section>
+</main><section class="scene full" id="floorC" data-h="260"><div class="stage"><div class="head"><p class="mono" data-fr="Étage C · Dessous">Floor C · Underneath</p><h2 data-fr="La créer. &lt;em class=&quot;s g&quot;&gt;La déplacer.&lt;/em&gt;">Create it. <em class="s g">Move it.</em></h2></div><div class="viz"><div class="flow"><div class="node n1"><b data-fr="Wallet">Wallet</b><p data-fr="Une valeur issue d&#x27;un vrai travail : un calcul séquentiel que chacun peut vérifier en le rejouant.">Value from real work: sequential computation anyone can check by replaying it.</p></div><div class="node n2"><b data-fr="Parts">Shares</b><p data-fr="Une part de chaque réclamation, offerte à tes relations : divise-la, envoie-la.">A part of each claim, offered to your relations: split it, send it on.</p></div><div class="node n3"><b data-fr="Transferts">Transfers</b><p data-fr="Des actions signées, de personne à personne, même hors ligne.">Signed actions, person to person, even offline.</p></div><div class="node n4"><b data-fr="Contrats">Contracts</b><p data-fr="Des smart contracts comme règles simples, créés depuis ton téléphone.">Smart contracts as plain rules, created from your phone.</p></div></div></div><div style="width:100%;padding:0 var(--pad);max-width:1320px;margin:0 auto"><a class="link" href="https://github.com/theodoreyong9/Aiwa_public/blob/main/docs/yellow-paper.md" data-fr="Lire le yellow paper">Read the yellow paper</a></div><div class="caps"><p class="cap" data-fr="&lt;b&gt;Pas de chaîne sur laquelle tout le monde doive s&#x27;accorder, pas de serveur qui détienne la vérité.&lt;/b&gt; Chaque agent est son propre nœud. Écrit dans le yellow paper."><b>No chain everyone must agree on, no server that holds the truth.</b> Each agent is its own node. Written down in the yellow paper.</p></div></div></section>
+<main><section><p class="mono" data-fr="Étage C · les règles">Floor C · the rules</p><h2 data-fr="Pourquoi ça tient &lt;em class=&quot;s g&quot;&gt;ensemble.&lt;/em&gt;">Why it holds <em class="s g">together.</em></h2><div class="tgrid rv"><div><span class="no">C1</span><h3 data-fr="Les tags sont la porte">Tags are the door</h3><p data-fr="Chaque fichier, offre et relation porte des tags ; les tags décident de qui lit quoi.">Every file, offer and relation carries tags; tags decide who can read what.</p></div><div><span class="no">C2</span><h3 data-fr="Ton propre GitHub">Your own GitHub</h3><p data-fr="Ce que tu fais vit dans des dépôts que tu contrôles : lisibles, exportables, supprimables.">What you make lives in repositories you control: readable, exportable, deletable.</p></div><div><span class="no">C3</span><h3 data-fr="Échanges scellés">Sealed exchanges</h3><p data-fr="Seuls des résultats scellés voyagent ; une clé faite pour chaque échange ; aucun de nos serveurs ne les détient.">Only sealed results travel; a key made for each exchange; no server of ours holds them.</p></div></div><a class="link" href="architecture.html" data-fr="Voir l&#x27;architecture">See the architecture</a></section></main><footer>
   <p class="huge" data-fr="Contexting is the new &lt;em class=&quot;g&quot;&gt;messaging.&lt;/em&gt;">Contexting is the new <em class="g">messaging.</em></p>
   <p data-fr="Ton agent, ton GitHub, ton autorité.">Your agent, your GitHub, your authority.</p>
   <nav><a href="index.html">Home</a><a href="product.html">Product</a><a href="architecture.html">Architecture</a><a href="https://github.com/theodoreyong9/Aiwa_public" data-fr="Code et versions">Source and releases</a></nav>
@@ -340,6 +419,7 @@ footer nav a{text-decoration:none;color:var(--dim)}footer nav a:hover{color:var(
       el.innerHTML=lang==='fr'?el.getAttribute('data-fr'):el.getAttribute('data-en');
     });
     root.lang=lang; if(window.AIWA_TITLE) document.title=window.AIWA_TITLE[lang];
+    if(window.AIWA_KIN) window.AIWA_KIN();
     if(btn) btn.textContent=lang==='fr'?'EN':'FR';
   }
   var now='en'; try{ if(localStorage.getItem('aiwa.lang')==='fr') now='fr'; }catch(e){}
@@ -390,6 +470,72 @@ footer nav a{text-decoration:none;color:var(--dim)}footer nav a:hover{color:var(
     init(); addEventListener('resize',init);
     if('IntersectionObserver' in window) new IntersectionObserver(function(es){ var v=es[0].isIntersecting; if(v&&!run){ run=true; draw(); } run=v; }).observe(cv);
     if(reduce){ run=true; draw(); run=false; } else draw();
+  }
+})();
+/* ===== second pass: WebGL ground, ring of particles, kinetic letters, intro, cursor ===== */
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,root=document.documentElement;
+  var $=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+  /* intro: a counter, once per visit (never with reduced motion) */
+  var hero=document.querySelector('.hero');
+  var seen=false; try{ seen=sessionStorage.getItem('aiwa.intro')==='1'; }catch(e){}
+  if(hero&&!seen&&!reduce){
+    var iv=document.createElement('div'); iv.id='intro'; iv.innerHTML='<span class="n">000</span><span class="l">'+(document.documentElement.lang==='fr'?'contextes · scellés · à toi':'contexts · sealed · yours')+'</span>'; document.body.appendChild(iv);
+    var n=iv.querySelector('.n'),t0=performance.now();
+    (function step(now){ var p=Math.min(1,(now-t0)/1100); n.textContent=String(Math.round(p*100)).padStart(3,'0'); if(p<1) requestAnimationFrame(step); else { iv.classList.add('gone'); setTimeout(function(){ iv.remove(); kin(); },850); try{ sessionStorage.setItem('aiwa.intro','1'); }catch(e){} } })(t0);
+  }
+  /* kinetic letters on the headline */
+  function kin(){ $('.kin').forEach(function(k){ if(!k.dataset.split){ k.dataset.split=1; walk(k); } requestAnimationFrame(function(){ k.classList.add('in'); }); }); }
+  function gcol(p){ var a=[244,123,203],b=[139,80,216],c=[85,217,237],u=p<.55?[a,b,p/.55]:[b,c,(p-.55)/.45]; var x=u[0],y=u[1],k=u[2]; return 'rgb('+Math.round(x[0]+(y[0]-x[0])*k)+','+Math.round(x[1]+(y[1]-x[1])*k)+','+Math.round(x[2]+(y[2]-x[2])*k)+')'; }
+  var CI=0;
+  function walk(el){
+    var inG=!!(el.closest&&el.closest('.g')); var total=(el.textContent||'').replace(/\s/g,'').length,idx=0;
+    (function go(node){
+      Array.prototype.slice.call(node.childNodes).forEach(function(nd){
+        if(nd.nodeType===3){ var f=document.createDocumentFragment(); nd.textContent.split('').forEach(function(c){ if(/\s/.test(c)){ f.appendChild(document.createTextNode(c)); return; } var w=document.createElement('span'); w.className='ch'; w.textContent=c; w.style.transitionDelay=((CI++)*0.03)+'s'; if(inG) w.style.color=gcol(idx/Math.max(1,total-1)); idx++; f.appendChild(w); }); nd.parentNode.replaceChild(f,nd); }
+        else if(nd.nodeType===1&&!nd.classList.contains('ch')) go(nd);
+      });
+    })(el);
+  }
+  window.AIWA_KIN=function(){ $('.kin').forEach(function(k){ k.removeAttribute('data-split'); k.classList.remove('in'); }); kin(); };
+  if(!document.getElementById('intro')) kin();
+  /* the cursor */
+  var cur=document.getElementById('cur');
+  if(cur&&!reduce&&matchMedia('(hover:hover)').matches){
+    var cx=0,cy=0,tx=0,ty=0; addEventListener('pointermove',function(e){ tx=e.clientX; ty=e.clientY; cur.classList.add('on'); var a=e.target.closest&&e.target.closest('a,button,.face,.spot,.file,.cand'); cur.classList.toggle('big',!!a); },{passive:true});
+    (function mv(){ cx+=(tx-cx)*.22; cy+=(ty-cy)*.22; cur.style.transform='translate('+cx+'px,'+cy+'px)'; requestAnimationFrame(mv); })();
+  }
+  /* WebGL ground of the hero: a slow warped field of the three colours, leaning toward the pointer */
+  var gl=document.getElementById('gl');
+  if(gl&&!reduce){
+    var ctx=gl.getContext('webgl',{antialias:false,alpha:false});
+    if(ctx){
+      var vs='attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
+      var fs='precision mediump float;uniform vec2 r;uniform float t;uniform vec2 m;float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*n(p);p*=2.02;a*=.5;}return v;}void main(){vec2 uv=gl_FragCoord.xy/r;vec2 p=(uv-.5)*vec2(r.x/r.y,1.);p+=(m-.5)*.18;float q=fbm(p*2.2+t*.05);float w=fbm(p*2.2+q*2.4+vec2(t*.07,-t*.05));vec3 pink=vec3(.96,.48,.8),vio=vec3(.55,.31,.85),cy=vec3(.33,.85,.93),ink=vec3(.02,.016,.03);vec3 c=mix(ink,vio,smoothstep(.35,.9,w)*.85);c=mix(c,pink,smoothstep(.5,1.,q)*.6*smoothstep(.1,.8,1.-uv.x+.2));c=mix(c,cy,smoothstep(.72,1.,w*q*1.9)*.3);float v=smoothstep(1.25,.15,length(uv-.5)*1.45);gl_FragColor=vec4(c*v+ink*(1.-v),1.);}';
+      function sh(type,src){ var s=ctx.createShader(type); ctx.shaderSource(s,src); ctx.compileShader(s); return s; }
+      var pr=ctx.createProgram(); ctx.attachShader(pr,sh(ctx.VERTEX_SHADER,vs)); ctx.attachShader(pr,sh(ctx.FRAGMENT_SHADER,fs)); ctx.linkProgram(pr);
+      if(ctx.getProgramParameter(pr,ctx.LINK_STATUS)){
+        ctx.useProgram(pr); var buf=ctx.createBuffer(); ctx.bindBuffer(ctx.ARRAY_BUFFER,buf); ctx.bufferData(ctx.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),ctx.STATIC_DRAW);
+        var loc=ctx.getAttribLocation(pr,'a'); ctx.enableVertexAttribArray(loc); ctx.vertexAttribPointer(loc,2,ctx.FLOAT,false,0,0);
+        var ur=ctx.getUniformLocation(pr,'r'),ut=ctx.getUniformLocation(pr,'t'),um=ctx.getUniformLocation(pr,'m'),on=true,st=performance.now();
+        function fit(){ var b=gl.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.25)*0.6; gl.width=Math.max(2,b.width*d); gl.height=Math.max(2,b.height*d); ctx.viewport(0,0,gl.width,gl.height); }
+        fit(); addEventListener('resize',fit); root.classList.add('gl');
+        if('IntersectionObserver' in window) new IntersectionObserver(function(es){ on=es[0].isIntersecting; }).observe(gl);
+        (function draw(){ if(on){ ctx.uniform2f(ur,gl.width,gl.height); ctx.uniform1f(ut,(performance.now()-st)/1000); var mxv=parseFloat(getComputedStyle(root).getPropertyValue('--mx'))||0,myv=parseFloat(getComputedStyle(root).getPropertyValue('--my'))||0; ctx.uniform2f(um,(mxv+1)/2,1-(myv+1)/2); ctx.drawArrays(ctx.TRIANGLE_STRIP,0,4); } requestAnimationFrame(draw); })();
+      }
+    }
+  }
+  /* the ring: particles breathing around the face, like a voice */
+  var rc=document.getElementById('ring');
+  if(rc&&rc.getContext&&!reduce){
+    var g=rc.getContext('2d'),dpr=Math.min(devicePixelRatio||1,1.5),W=0,H=0,P=[],run=true;
+    function size(){ var b=rc.getBoundingClientRect(); W=b.width; H=b.height; rc.width=W*dpr; rc.height=H*dpr; g.setTransform(dpr,0,0,dpr,0,0); }
+    size(); addEventListener('resize',size);
+    for(var i=0;i<160;i++) P.push({a:Math.random()*6.283,r:.42+Math.random()*.16,s:(Math.random()-.5)*.003,z:Math.random(),c:Math.random()<.6?'244,123,203':(Math.random()<.5?'139,80,216':'85,217,237')});
+    if('IntersectionObserver' in window) new IntersectionObserver(function(es){ run=es[0].isIntersecting; }).observe(rc);
+    (function d(tm){ if(run){ g.clearRect(0,0,W,H); var cx=W*.5,cy=H*.4,R=Math.min(W,H)*.5,tt=tm/1000; var breathe=1+.05*Math.sin(tt*2.2)+.03*Math.sin(tt*5.1);
+      P.forEach(function(p){ p.a+=p.s; var rr=R*p.r*breathe*(1+.06*Math.sin(tt*3+p.a*5)); var x=cx+Math.cos(p.a)*rr*1.0,y=cy+Math.sin(p.a)*rr*1.12; g.fillStyle='rgba('+p.c+','+(0.25+.6*p.z).toFixed(2)+')'; g.beginPath(); g.arc(x,y,.8+p.z*1.8,0,6.3); g.fill(); }); }
+      requestAnimationFrame(d); })(0);
   }
 })();
 </script>
