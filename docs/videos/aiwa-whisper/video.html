@@ -1,0 +1,103 @@
+<!doctype html>
+<!-- Aiwa — "A call, whispered". 30 s. Storyboard = SHOTS below (see script.md). Render:
+       node skills/kit/video-kit/src/cli.js render video.html frames --seconds=30 --width=1920 --height=1080 -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:'Geist';font-weight:500;src:url(fonts/geist-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist';font-weight:600;src:url(fonts/geist-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist';font-weight:800;src:url(fonts/geist-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'GeistMono';font-weight:400;src:url(fonts/geist-mono-latin-400-normal.woff2) format('woff2')}
+html,body{margin:0;background:#000;overflow:hidden}
+</style></head>
+<body><div id="stage"></div>
+<script src="../../../skills/kit/video-kit/template/motion.js"></script>
+<script>
+const PINK = '#f47bcb', VIOLET = '#8b50d8', CYAN = '#55d9ed';
+window.THEME = { bg: '#050408', ink: '#f4efe6', muted: '#a79fb8', accent: PINK, accent2: CYAN, font: 'Geist, "Liberation Sans", Arial, sans-serif', grain: 0.07, vignette: 0.5 };
+
+// a huge outlined word that slides slowly behind the scene: movement in every shot
+const ghost = (word, y, dir, at = 0) => ({ type: 'html', id: 'g' + word.replace(/\W/g, '') + y, css: '.gh{font:800 300px Geist,sans-serif;letter-spacing:-.05em;white-space:nowrap;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.09);text-transform:uppercase}',
+  markup: '<div class="gh">' + (word + ' · ').repeat(4) + '</div>', design: [3600, 330], w: 260, x: 50, y: y, enter: 'fade', at: at, dur: 0.8,
+  tick: (root, t, M) => { root.firstChild.style.transform = `translateX(${dir * (-t * 90)}px)`; } });
+const blobs = (a, b, c) => ({ type: 'blobs', colors: [a, b, c], base: '#050408' });
+
+// the mock call: two exchanges. Left, the client; right, the line that is whispered. Pure function of the local time t.
+const CALL_CSS = `.cl{font-family:Geist,sans-serif;color:#f4efe6;width:1500px;height:700px;position:relative}
+.cl .top{display:flex;align-items:center;gap:18px;font:400 26px GeistMono,monospace;letter-spacing:.16em;text-transform:uppercase;color:#a79fb8}
+.cl .dot{width:18px;height:18px;border-radius:50%;background:#ff5c7a}
+.cl .tm{margin-left:auto;color:#f4efe6}
+.cl svg{display:block;margin-left:24px}
+.cl .col{position:absolute;top:130px;width:700px}
+.cl .L{left:0}.cl .R{left:790px}
+.cl .who{font:400 24px GeistMono,monospace;letter-spacing:.16em;text-transform:uppercase;color:#a79fb8;margin-bottom:22px}
+.cl .q{font-weight:600;font-size:110px;line-height:1;letter-spacing:-.045em;opacity:0}
+.cl .w{border-left:5px solid #f47bcb;padding:6px 0 6px 34px;font:400 46px/1.42 GeistMono,monospace;color:#ffd6f0;letter-spacing:-.01em;opacity:0}
+.cl .chips{position:absolute;left:790px;top:560px;display:flex;gap:16px;font:400 32px GeistMono,monospace;letter-spacing:.06em}
+.cl .chips b{font-weight:400;border:1.5px solid #2c2347;border-radius:999px;padding:10px 24px;color:#a79fb8;opacity:0}`;
+const CALL_HTML = `<div class="cl"><div class="top"><i class="dot" id="cdot"></i><span>Live call</span><span class="tm" id="ctm">02:14</span>
+<svg id="wave" width="360" height="60" viewBox="0 0 360 60"></svg></div>
+<div class="col L"><div class="who">The client</div><div class="q" id="q1">Can you do it by Friday?</div><div class="q" id="q2" style="position:absolute;top:60px;left:0">And what does it cost?</div></div>
+<div class="col R"><div class="who">Aiwa whispers</div><div class="w" id="w1">Yes. Ask which scope first: they said two sites on Monday.</div><div class="w" id="w2" style="position:absolute;top:60px;left:0">Offer B. 40% less if they sign today. Do not say the old price.</div></div>
+<div class="chips"><b id="c1">#sales</b><b id="c2">#offer-b</b></div></div>`;
+function callTick(root, t, M) {
+  const $ = (id) => root.querySelector('#' + id);
+  const clip = (el, p) => { el.style.clipPath = `inset(0 ${(1 - p) * 100}% 0 0)`; el.style.opacity = p > 0 ? 1 : 0; };
+  const rise = (el, p) => { el.style.opacity = p; el.style.transform = `translateY(${(1 - p) * 40}px)`; };
+  const out = (a) => M.prog(t, a, 0.4, M.ease.inOutCubic);
+  // exchange 1: 0.3 .. 3.7, exchange 2: 4.0 ..
+  rise($('q1'), M.prog(t, 0.3, 0.7, M.ease.outExpo) * (1 - out(3.7)));
+  clip($('w1'), M.prog(t, 1.5, 1.3, M.ease.outExpo) * (1 - out(3.7)));
+  rise($('q2'), M.prog(t, 4.0, 0.7, M.ease.outExpo));
+  clip($('w2'), M.prog(t, 5.2, 1.3, M.ease.outExpo));
+  const c1 = $('c1'), c2 = $('c2');
+  c1.style.opacity = M.prog(t, 2.3, 0.5) * (1 - out(3.7)); c2.style.opacity = M.prog(t, 5.9, 0.5);
+  for (const c of [c1, c2]) { const on = parseFloat(c.style.opacity || 0) > 0.6; c.style.borderColor = on ? '#f47bcb' : '#2c2347'; c.style.color = on ? '#ffd6f0' : '#a79fb8'; }
+  // the call timer and the waveform
+  const s = 134 + Math.floor(t); $('ctm').textContent = '0' + Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+  $('cdot').style.opacity = 0.5 + 0.5 * Math.abs(Math.sin(t * 3.2));
+  let bars = ''; for (let i = 0; i < 30; i++) { const h = 6 + 46 * Math.abs(Math.sin(t * 5 + i * 0.7) * Math.sin(t * 1.7 + i * 0.31)); bars += `<rect x="${i * 12}" y="${30 - h / 2}" width="6" rx="3" height="${h}" fill="url(#wg)"/>`; }
+  $('wave').innerHTML = '<defs><linearGradient id="wg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f47bcb"/><stop offset="1" stop-color="#55d9ed"/></linearGradient></defs>' + bars;
+}
+
+window.SHOTS = [
+  // 1 — hook: a question you cannot answer
+  { seconds: 3.4, bg: blobs('rgba(139,80,216,.30)', 'rgba(244,123,203,.18)', 'rgba(5,4,8,.6)'), layers: [
+    ghost('Friday', 80, 1),
+    { type: 'text', text: 'LIVE CALL', size: [2.6, 2.4], weight: 500, spacing: 0.3, x: 50, y: 22, mode: 'chars', effect: 'fade', stagger: 0.03, at: 0.1, color: '#a79fb8', out: { at: 3.0, effect: 'fade' } },
+    { type: 'shape', kind: 'circle', x: [50, 41.5], y: [22, 22], w: 1.4, h: 1.4, color: '#ff5c7a', at: 0.1, dur: 0.2, out: { at: 3.0 } },
+    { type: 'text', text: 'Can you do it\nby Friday?', mode: 'lines', effect: 'mask', size: [13, 19], x: 50, y: 50, at: 0.45, stagger: 0.16, out: { at: 2.95, effect: 'mask' }, accent: { Friday: PINK } },
+  ] },
+  // 2 — tension
+  { seconds: 4, transition: { type: 'push', seconds: 0.5 }, bg: { type: 'gradient', colors: ['#0d0a16', '#050408'], angle: 160, drift: true }, layers: [
+    ghost('answer', 22, -1),
+    { type: 'text', text: "You don't have\nthe answer.", mode: 'lines', effect: 'mask', size: [14, 15.5], x: 50, y: 38, at: 0.3, stagger: 0.18, out: { at: 3.5 } },
+    { type: 'text', text: 'Not the file. Not the time.', mode: 'words', effect: 'blur', size: [5.4, 4.4], weight: 500, color: '#a79fb8', x: 50, y: 76, at: 1.5, stagger: 0.12, out: { at: 3.5 } },
+    { type: 'svg', markup: '<svg viewBox="0 0 400 20" width="100%"><path class="d" d="M2 10 H398" stroke="#f47bcb"/></svg>', x: 50, y: 88, w: 46, at: 2.2, dur: 1.0, out: { at: 3.6 } },
+  ] },
+  // 3 — reveal: the call, whispered
+  { seconds: 8.2, transition: { type: 'iris', seconds: 0.6 }, bg: blobs('rgba(139,80,216,.28)', 'rgba(85,217,237,.14)', 'rgba(5,4,8,.7)'), layers: [
+    { type: 'text', text: 'Someone whispers the answer.', size: [4, 3.4], weight: 500, color: '#a79fb8', x: 50, y: 11, mode: 'words', effect: 'rise', stagger: 0.07, at: 0.2, out: { at: 7.6, effect: 'fade' } },
+    { type: 'html', id: 'call', css: CALL_CSS, markup: CALL_HTML, design: [1500, 700], w: [98, 92], x: 50, y: 56, enter: 'scale', at: 0.2, dur: 0.7, tick: callTick, cam: { from: { s: 1 }, to: { s: 1.06 }, at: 0.5, dur: 7.4 } },
+  ] },
+  // 4 — proof
+  { seconds: 5.4, transition: { type: 'slice', seconds: 0.55 }, bg: { type: 'gradient', colors: ['#12081c', '#050408'], angle: 200, drift: true }, layers: [
+    ghost('tagged', 84, 1),
+    { type: 'text', text: 'It reads only\nwhat you tagged.', mode: 'lines', effect: 'mask', size: [11, 13.5], x: 50, y: 34, at: 0.3, stagger: 0.18, accent: { tagged: PINK }, out: { at: 2.9 } },
+    { type: 'text', text: 'Your files.\nYour tags.\nYour GitHub.', mode: 'lines', effect: 'rise', size: [12, 13], x: 50, y: 50, at: 3.2, stagger: 0.22, accent: { GitHub: CYAN, tags: PINK } },
+  ] },
+  // 5 — scale
+  { seconds: 5, transition: { type: 'wipe', seconds: 0.5 }, bg: blobs('rgba(244,123,203,.22)', 'rgba(139,80,216,.26)', 'rgba(5,4,8,.6)'), layers: [
+    ghost('interviews', 86, -1),
+    { type: 'text', text: 'Unlimited\ninterviews.', mode: 'lines', effect: 'mask', size: [15, 19], x: 50, y: 40, at: 0.3, stagger: 0.18, accent: { Unlimited: PINK }, out: { at: 4.4 } },
+    { type: 'text', text: 'Every candidate, with their own AI.', mode: 'words', effect: 'blur', size: [5.2, 4.4], weight: 500, color: '#d8d0e6', x: 50, y: 76, at: 1.6, stagger: 0.1, out: { at: 4.4 } },
+  ] },
+  // 6 — close
+  { seconds: 4.0, transition: { type: 'flash', seconds: 0.45 }, bg: blobs('rgba(244,123,203,.32)', 'rgba(139,80,216,.34)', 'rgba(85,217,237,.14)'), layers: [
+    ghost('messaging', 84, 1),
+    { type: 'text', text: 'Contexting is\nthe new messaging.', mode: 'lines', effect: 'mask', size: [11.5, 13.5], x: 50, y: 40, at: 0.2, stagger: 0.2, accent: { messaging: PINK } },
+    { type: 'text', text: 'AIWA  ·  IN BETA TODAY  ·  BE AMONG THE FIRST', size: [3.4, 2.9], weight: 500, spacing: 0.22, x: 50, y: 74, mode: 'chars', effect: 'fade', stagger: 0.018, at: 1.4, color: '#d8d0e6' },
+  ] },
+];
+</script>
+<script src="../../../skills/kit/video-kit/template/cinematic.js"></script>
+</body></html>
