@@ -11,7 +11,7 @@ PINK, VIOLET, CYAN, GOLD = '#f47bcb', '#8b50d8', '#55d9ed', '#ffc46e'
 HERE = os.path.dirname(os.path.abspath(__file__))
 HDR = os.path.join(HERE, 'assets/hdri/monochrome_studio_03_1k.hdr')
 shot = kit.args('shot', 'hook')
-FRAMES = {'hook': 61, 'give': 49, 'aiwa': 49, 'want': 49}[shot]
+FRAMES = {'hook': 61, 'give': 49, 'aiwa': 49, 'want': 49, 'recruit': 86, 'sell': 86, 'notbot': 49, 'each': 86}[shot]
 
 
 def ease(t): t = max(0.0, min(1.0, t)); return t * t * (3 - 2 * t)
@@ -183,4 +183,62 @@ elif shot == 'want':
     hide([c1, c2, ps], 32, 48)
     accent((-3, -3, 3), PINK, 600); accent((3.5, -3, 2), CYAN, 420)
     cam, tgt = cam_at((0, 0, 0.2), (0, -8.0, 0.8), (0, -6.4, 0.5), FRAMES, lens=44, fstop=2.4)
+elif shot in ('recruit', 'sell'):
+    stage(floor_z=-1.1)
+    ac, ax_, bx_ = (PINK, 1.45, 3.25) if shot == 'recruit' else (VIOLET, -1.3, -3.2)
+    side = 1 if shot == 'recruit' else -1
+    a = orb('a', (ax_, 0, 0.2), 0.8, ac, ign=1.0); spin_waves(a, FRAMES, 1.0)
+    for f, sc in [(0, 0.01), (14, 1.0)]: key(a, f, scale=sc)
+    b = orb('b', (bx_, 0, 0.2), 0.56, CYAN, ign=1.0, phase=2.0); spin_waves(b, FRAMES, -1.0)
+    arrive = 44 if shot == 'recruit' else 50
+    for f, x, sc in [(0, bx_ + 6 * side, 1.0), (arrive, bx_ + 6 * side, 1.0), (arrive + 12, bx_, 1.0)]: key(b, f, loc=(x, 0, 0.2), scale=sc)
+    # their own AI is there: a context crosses between the two, again and again
+    t0 = arrive + 14
+    pk = packet('pk', (ax_, 0, 0.2), 0.34, ac)
+    for k in range(3):
+        f0 = t0 + k * 9
+        if f0 + 8 >= FRAMES: break
+        for f, x, sc in [(f0 - 1, ax_, 0.01), (f0, ax_ + 0.6 * side, 1.0), (f0 + 7, bx_ - 0.6 * side, 1.0), (f0 + 8, bx_ - 0.6 * side, 0.01)]: key(pk, f, loc=(x, 0, 0.25), scale=sc)
+    accent((-2 * side, -3.5, 2.5), ac, 520); accent((3.5 * side, -3, 1.5), CYAN, 330)
+    cam_at((0, 0, 0.2), (0, -9.6, 0.9), (0, -8.6, 0.6), FRAMES, lens=40, fstop=2.6)
+elif shot == 'notbot':
+    stage(floor_z=-1.0)
+    o = orb('lone', (1.7, 0, 0.0), 0.95, VIOLET, ign=1.0); spin_waves(o, FRAMES, 0.6)
+    for f, v in [(0, 1.0), (34, 1.0), (47, 0.08)]: set_ign(o, f, v)
+    cube = packet('you', (-1.9, 0, -0.15), 0.42, PINK)
+    # the leash: a thin rod between the cube and the orb, cut and gone
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.025, depth=2.2, location=(-0.1, 0, -0.1), rotation=(0, math.pi / 2, 0)); rope = bpy.context.active_object
+    rope.data.materials.append(kit.material('rope', PINK, emit=PINK, emit_strength=3.0))
+    for f, hv in [(0, False), (34, False), (35, True)]: rope.hide_render = hv; rope.keyframe_insert('hide_render', frame=f)
+    for f, x in [(0, -1.9), (34, -1.9), (47, -2.6)]: key(cube, f, loc=(x, 0, -0.15))
+    for f, x in [(0, 1.7), (34, 1.7), (47, 2.2)]: key(o, f, loc=(x, 0, 0.0))
+    accent((-2.5, -3.5, 2.5), PINK, 420); accent((3.5, -3, 1.5), VIOLET, 360)
+    cam_at((0, 0, 0.0), (0, -9.2, 0.7), (0, -8.4, 0.5), FRAMES, lens=40, fstop=2.6)
+elif shot == 'each':
+    stage(floor_z=-1.0)
+    xs = [-3.0, 0.0, 3.0]; cols = [PINK, CYAN, VIOLET]; orbs = []
+    for i in range(3):
+        o = orb('e%d' % i, (xs[i], 0, 0.45), 0.85, cols[i], ign=0.12, phase=i * 2.0); spin_waves(o, FRAMES, 0.6 + 0.2 * i); orbs.append(o)
+        for f, sc in [(0, 0.01), (6 + 3 * i, 1.0)]: key(o, f, scale=sc)
+    at = [18, 53, 70]
+    for i, o in enumerate(orbs):
+        for f, v in [(0, 0.12), (at[i] - 1, 0.12), (at[i] + 4, 3.0), (at[i] + 12, 1.1), (FRAMES - 1, 1.2)]: set_ign(o, f, v)
+        for f, sc in [(at[i] - 1, 1.0), (at[i] + 4, 1.14), (at[i] + 12, 1.0)]: key(o, f, scale=sc)
+    # intelligence: two thin rings of light around the first; context: a ring of small sealed cubes around the second; control: the rights close around the third
+    for j, (rr, th) in enumerate([(1.25, 0.012), (1.5, 0.008)]):
+        rg = ring('i%d' % j, (xs[0], 0, 0.45), rr, th, PINK, 2.5)
+        for f, sc in [(0, 0.01), (at[0] - 1, 0.01), (at[0] + 6 + 2 * j, 1.0)]: key(rg, f, scale=sc)
+        for f in range(0, FRAMES, 4): rg.rotation_euler = (math.pi / 2 + 0.35 * math.sin(f / 7.0 + j), 0.2 * j, f * 0.04); rg.keyframe_insert('rotation_euler', frame=f)
+    bpy.ops.object.empty_add(location=(xs[1], 0, 0.45)); hub = bpy.context.active_object
+    for k in range(10):
+        a_ = k / 10 * 6.2832; c = packet('cs%d' % k, (math.cos(a_) * 1.45, 0, math.sin(a_) * 1.45 * 0.35), 0.2, CYAN); c.parent = hub
+        for f, sc in [(0, 0.01), (at[1], 0.01), (at[1] + 4 + k // 2, 1.0)]: key(c, f, scale=sc)
+    for f in range(0, FRAMES, 3): hub.rotation_euler = (0.25, 0, f * 0.07); hub.keyframe_insert('rotation_euler', frame=f)
+    cr = ring('ctl', (xs[2], 0, 0.45), 1.3, 0.03, GOLD, 4.0)
+    for f, sc in [(0, 0.01), (at[2], 0.01), (at[2] + 8, 1.0)]: key(cr, f, scale=sc)
+    for f in range(0, FRAMES, 4): cr.rotation_euler = (math.pi / 2 + 0.25 * math.sin(f / 6.0), 0, f * 0.05); cr.keyframe_insert('rotation_euler', frame=f)
+    ck = packet('ctlk', (xs[2], 0, 2.0), 0.34, GOLD)
+    for f, sc in [(0, 0.01), (at[2] + 6, 0.01), (at[2] + 12, 1.0)]: key(ck, f, loc=(xs[2], 0, 1.9), scale=sc)
+    accent((-3, -3.5, 3), PINK, 420); accent((3.5, -3, 2.5), VIOLET, 420); accent((0, -4, 3), CYAN, 380)
+    cam_at((0, 0, 0.4), (0, -11.0, 1.0), (0, -9.8, 0.7), FRAMES, lens=36, fstop=3.0)
 kit.render(kit.args('out', 'shots3d/' + shot), frames=FRAMES)
