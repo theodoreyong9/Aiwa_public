@@ -1,5 +1,5 @@
 from build import *
-B=phero(('The product','Le produit'),('What it','Ce que'),('does.','ça fait.'),('Three floors, one architecture. Your agent acts for you. People meet through their own AIs. Underneath, a few rules make both safe. All of it is built and working today.','Trois étages, une architecture. Ton agent agit pour toi. Les gens se rencontrent par leurs propres IA. Dessous, quelques règles rendent les deux sûrs. Tout est construit et marche aujourd\'hui.'))
+B=phero(('The product','Le produit'),('What it','Ce que'),('does.','ça fait.'),('Three floors, one architecture. Your agent acts for you. People meet through their own AIs. Underneath, a few rules make both safe. All of it is built and working today.','Trois étages, une architecture. Ton agent agit pour toi. Les gens se rencontrent par leurs propres IA. Dessous, quelques règles rendent les deux sûrs. Tout est construit et marche aujourd\'hui.'),seq=('aiwa',25))
 B+='<main><div class="floors">%s%s%s</div></main>'%('<a href="#floorA" %s>A · Your agent</a>'%a('A · Ton agent'),'<a href="#floorB" %s>B · Between people</a>'%a('B · Entre les gens'),'<a href="#floorC" %s>C · Underneath</a>'%a('C · Dessous'))
 def char(cls,img,h,hf,p,pf):
     return '<div class="char %s"><img src="faces/%s.webp" alt="" width="240" height="280">%s</div>'%(cls,img,'<div>%s%s</div>'%(e('h3',h,hf),e('p',p,pf)))

@@ -42,3 +42,6 @@ The first pass kept two references out of a pack of five. The catalogue holds 16
 - Not taken: loud colour fields, pixel shapes, playful physical objects (they belong to other identities).
 
 Not copied: the identity, layout, content or assets of any of them.
+
+## Third pass: the language of the film (December)
+The pages take the design of the film `docs/videos/aiwa-real`: real 3D orbs (the AIs), sealed cubes (the contexts), rings (the rights), rendered in Blender and played by the scroll as cross-faded image sequences (`site/seq/<shot>/NN.webp`, 25 to 31 images each, black ground blended with `mix-blend-mode:screen`); a grid ground that runs toward the visitor; scan-like annotations (a dot, a line, a mono label); a timecode in the header and the progress line; heavy uppercase sans against serif italic (Instrument Serif); a network drawn from the lights of a real night view of Chicago, followed one by one (`track_points.py` of the film, data inline) with the three real screens of the application. The page is complete without script (the last image of each sequence is not drawn then: the scenes show their text), and the intro no longer covers the page when it is not drawn yet.

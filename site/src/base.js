@@ -129,3 +129,56 @@
       requestAnimationFrame(d); })(0);
   }
 })();
+
+/* ===== the 3D sequences: images rendered in Blender, played by the scroll (cross-faded so that few images move smoothly) ===== */
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var cvs=Array.prototype.slice.call(document.querySelectorAll('canvas.vseq'));
+  function pad(i){ return (i<10?'0':'')+i; }
+  cvs.forEach(function(cv){
+    var dir=cv.getAttribute('data-seq'),n=parseInt(cv.getAttribute('data-n'),10)||1,from=parseFloat(cv.getAttribute('data-from')||'0'),self=cv.getAttribute('data-self')==='1';
+    var scene=cv.closest('.scene'),host=scene||cv.closest('section')||cv.parentNode,ctx=cv.getContext('2d'),imgs=[],started=false,p=reduce?1:0,dpr=Math.min(devicePixelRatio||1,1.5),W=0,H=0;
+    function size(){ var b=cv.getBoundingClientRect(); W=Math.max(2,Math.round(b.width*dpr)); H=Math.max(2,Math.round(b.height*dpr)); if(cv.width!==W||cv.height!==H){ cv.width=W; cv.height=H; } }
+    function draw(){
+      if(!started) return; size(); ctx.clearRect(0,0,W,H);
+      var q=from+(1-from)*p, f=Math.max(0,Math.min(1,q))*(n-1), i=Math.floor(f), t=f-i;
+      function put(im,a){ if(!im||!im.complete||!im.naturalWidth) return; ctx.globalAlpha=a; var r=Math.max(W/im.naturalWidth,H/im.naturalHeight),w=im.naturalWidth*r,h=im.naturalHeight*r; ctx.drawImage(im,(W-w)/2,(H-h)/2,w,h); }
+      put(imgs[i],1); if(t>.02&&i+1<n) put(imgs[i+1],t); ctx.globalAlpha=1;
+    }
+    function load(){ if(started) return; started=true; for(var i=0;i<n;i++){ var im=new Image(); im.decoding='async'; im.onload=draw; im.src='seq/'+dir+'/'+pad(i)+'.webp'; imgs.push(im); } draw(); }
+    cv._set=function(np){ p=np; draw(); };
+    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ if(es[0].isIntersecting) load(); },{rootMargin:'160% 0px'}).observe(host); } else load();
+    addEventListener('resize',draw);
+    if(self){ cv._self=function(){ var r=host.getBoundingClientRect(),v=(innerHeight-r.top)/(r.height+innerHeight); cv._set(Math.max(0,Math.min(1,v*1.2))); }; }
+  });
+  var tick=false,tc=document.getElementById('tc');
+  function upd(){
+    tick=false;
+    document.querySelectorAll('.scene').forEach(function(s){ var v=parseFloat(s.style.getPropertyValue('--p'))||0; Array.prototype.forEach.call(s.querySelectorAll('canvas.vseq'),function(c){ if(c._set) c._set(reduce?1:v); }); });
+    cvs.forEach(function(c){ if(c._self) c._self(); });
+    if(tc){ var h=document.documentElement.scrollHeight-innerHeight,s=Math.round((h>0?Math.min(1,scrollY/h):0)*5900); tc.textContent='00:'+String(Math.floor(s/100)).padStart(2,'0')+':'+String(s%100).padStart(2,'0'); }
+    var ph=document.querySelector('.vphones'); if(ph){ var r=ph.getBoundingClientRect(),k=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight*.8))); ph.style.setProperty('--k',k.toFixed(3)); Array.prototype.forEach.call(ph.children,function(im){ im.style.setProperty('--k',k.toFixed(3)); }); }
+  }
+  addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(upd); } },{passive:true}); addEventListener('resize',upd); setTimeout(upd,60); upd();
+})();
+
+/* ===== the network: the lights of a night view of a city, followed one by one, become the AIs of people, linked, with messages between them ===== */
+(function(){
+  var cv=document.getElementById('net'); if(!cv||!cv.getContext||!window.AIWA_NET) return;
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,g=cv.getContext('2d'),dpr=Math.min(devicePixelRatio||1,1.5),W=0,H=0,run=false,T=window.AIWA_NET,N=T[0].length,cols=['244,123,203','85,217,237','139,80,216','255,196,110'];
+  var nn=document.getElementById('nn'),nl=document.getElementById('nl');
+  function size(){ var b=cv.getBoundingClientRect(); W=b.width; H=b.height; cv.width=W*dpr; cv.height=H*dpr; g.setTransform(dpr,0,0,dpr,0,0); }
+  function pos(i,f){ var a=Math.floor(f)%N,b=(a+1)%N,t=f-Math.floor(f),A=T[i][a],B=T[i][b]; return [(A[0]+(B[0]-A[0])*t)*W,(A[1]+(B[1]-A[1])*t)*H*.9+H*.05]; }
+  function draw(ts){
+    if(!run) return; var f=(ts/1000*3)%N,P=T.map(function(_,i){ return pos(i,f); }),links=0;
+    g.clearRect(0,0,W,H);
+    for(var i=0;i<P.length;i++){ var near=[]; for(var j=i+1;j<P.length;j++){ var d=Math.hypot(P[i][0]-P[j][0],P[i][1]-P[j][1]); if(d<W*.17) near.push([j,d]); } near.sort(function(a,b){return a[1]-b[1];}); near.slice(0,3).forEach(function(o){ var j=o[0],a=P[i],b=P[j]; g.strokeStyle='rgba(85,217,237,'+(.42*(1-o[1]/(W*.17))).toFixed(3)+')'; g.lineWidth=1; g.beginPath(); g.moveTo(a[0],a[1]); g.lineTo(b[0],b[1]); g.stroke(); links++;
+        if((i+j)%3===0){ var q=((ts/1000*.45+(i*7+j*3)*.137)%1); g.fillStyle='rgba('+cols[i%2]+',.95)'; g.fillRect(a[0]+(b[0]-a[0])*q-2.5,a[1]+(b[1]-a[1])*q-2.5,5,5); } }); }
+    for(var k=0;k<P.length;k++){ var c=cols[k%4],r=2.6+(k%5)*.9; var gr=g.createRadialGradient(P[k][0],P[k][1],0,P[k][0],P[k][1],r*5); gr.addColorStop(0,'rgba('+c+',.55)'); gr.addColorStop(1,'rgba('+c+',0)'); g.fillStyle=gr; g.fillRect(P[k][0]-r*5,P[k][1]-r*5,r*10,r*10); g.fillStyle='rgba('+c+',1)'; g.beginPath(); g.arc(P[k][0],P[k][1],r,0,6.3); g.fill(); }
+    if(nn) nn.textContent=String(P.length).padStart(3,'0'); if(nl) nl.textContent=String(links).padStart(3,'0');
+    if(!reduce) requestAnimationFrame(draw);
+  }
+  size(); addEventListener('resize',size);
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){ var v=es[0].isIntersecting; if(v&&!run){ run=true; requestAnimationFrame(draw); } run=v; }).observe(cv); else { run=true; requestAnimationFrame(draw); }
+  if(reduce){ run=true; draw(2000); run=false; }
+})();
