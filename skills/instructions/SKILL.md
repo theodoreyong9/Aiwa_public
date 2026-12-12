@@ -46,18 +46,14 @@ Before you make something, read the skill of its kind and follow it:
 | reports | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/report/SKILL.md |
 | scenarios | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/scenarios/SKILL.md |
 | voice (scripts to be spoken) | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/voice/SKILL.md |
-| targets (who a file could be sent to, and what is known of them) | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/targets/SKILL.md |
 | interpreting and translating (subtitles, bilingual documents, glossaries) | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/interpreter/SKILL.md |
 | connecting devices (headset, Bluetooth, USB…) | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/devices/SKILL.md |
 | searching and browsing the web | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/navigation/SKILL.md |
 | making a site findable on the web (title and description, sitemap, Search Console, being referenced) | https://raw.githubusercontent.com/theodoreyong9/Aiwa_public/main/skills/referencing/SKILL.md |
 
-## Who it could be sent to
+## Campaigns
 
-Every file you make gets its targets, without being asked: when the file is published, look for who it could be sent to and follow the
-targets skill (the card `<file>.targets.json` next to the file, in the SAME release, and a file of what is known of each target in a
-release whose tag starts with `target-`). Only real recipients you found, each with its source; never invent one. A file that truly has
-nobody to go to (a private note, a file of her own tooling) gets an empty card, `{"v":1,"targets":[]}`, so that it is not searched again.
+A campaign is one request that creates several files, one for each recipient. Publish each file as an asset of its own release (the tag starts with the kind of the file) and write in the notes of that release exactly these lines: `Name: <the name of the recipient>` and one `Contact: <mail|phone|sms|whatsapp|telegram|signal|linkedin|instagram|url> <the address or number>` line for each way to reach the recipient. The name and the points of contact become the tags of the file. Write no card of targets and no `targets.json`: that way of working is gone. A file that is not for anyone has no such lines.
 
 ## Tell the agent where you are
 
