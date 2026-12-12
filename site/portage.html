@@ -195,7 +195,7 @@ async function onFrame(text){
   var plain=await open(pair.privateKey,whole); if(!plain) return;
   var r; try{ r=JSON.parse(plain); }catch(e){ return; }
   clearTimeout(waiting); setState('');
-  if(r.e){ set('say',errText(r.e)); setOrb(''); if(r.e!=='busy'){ $('msg').disabled=true; $('send').disabled=true; } return; }
+  if(r.e){ set('say',errText(r.e)+(r.e==='full'&&r.n?' · #'+r.n:'')); setOrb(''); if(r.e!=='busy'&&r.e!=='full'){ $('msg').disabled=true; $('send').disabled=true; } return; }
   if(typeof r.left==='number'){ remaining=r.left; clock(); }
   if(r.mode==='interpreter'){ if(!interp){ interp=true; interpListen(); } if(r.say) show(r.say); } else show(r.say||'');
   extras(r);
