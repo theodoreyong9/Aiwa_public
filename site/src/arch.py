@@ -1,5 +1,5 @@
 from build import *
-B=phero(('The architecture','L\'architecture'),('How it is','Comment c\'est'),('built.','construit.'),('Read it in four levels: what you gain, how it works, the details, the specification. Stop where you have enough.','Lis-la en quatre niveaux : ce que tu gagnes, comment ça marche, les détails, la spécification. Arrête-toi où tu en as assez.'))
+B=phero(('The architecture','L\'architecture'),('How it is','Comment c\'est'),('built.','construit.'),('Read it in four levels: what you gain, how it works, the details, the specification. Stop where you have enough.','Lis-la en quatre niveaux : ce que tu gagnes, comment ça marche, les détails, la spécification. Arrête-toi où tu en as assez.'),seq=('recruit',30))
 B+='<main><div class="floors">%s%s%s%s</div></main>'%('<a href="#l1" %s>1 · What you gain</a>'%a('1 · Ce que tu gagnes'),'<a href="#idea" %s>2 · How it works</a>'%a('2 · Comment ça marche'),'<a href="#where" %s>3 · The details</a>'%a('3 · Les détails'),'<a href="#protocol" %s>4 · The specification</a>'%a('4 · La spécification'))
 def cellA(no,h,hf,p,pf,cls=''):
     return '<div%s><span class="no">%s</span>%s%s</div>'%((' class="%s"'%cls) if cls else '',no,e('h3',h,hf),e('p',p,pf))
