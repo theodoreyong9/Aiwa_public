@@ -1,0 +1,217 @@
+<!doctype html>
+<!-- Aiwa — « Chuchoté » (version max). 36+ bars at 118 bpm. Storyboard = SHOTS (see script.md, grammar.md, style.md).
+     node skills/kit/video-kit/src/cli.js render video.html frames --seconds=<TOTAL> --width=1920 --height=1080   (TOTAL in frames/cuts.json) -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:'Geist';font-weight:300;src:url(fonts/geist-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist';font-weight:500;src:url(fonts/geist-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist';font-weight:700;src:url(fonts/geist-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist';font-weight:800;src:url(fonts/geist-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'GeistMono';font-weight:400;src:url(fonts/geist-mono-latin-400-normal.woff2) format('woff2')}
+html,body{margin:0;background:#000;overflow:hidden}
+</style></head>
+<body><div id="stage"></div>
+<script src="../../../skills/kit/video-kit/template/motion.js"></script>
+<script>
+const PINK='#f47bcb', VIOLET='#8b50d8', CYAN='#55d9ed', INK='#050408', WARM='#f4efe6', DIM='#a79fb8';
+const B = 60/118;                       // one beat; four make a bar (2.034 s)
+const FACE = '../../../site/faces/agent.webp';
+const HEAD = (n) => '../../../site/faces/' + n + '.webp';
+window.THEME = { bg: INK, ink: WARM, muted: DIM, accent: PINK, accent2: CYAN, font: 'Geist, "Liberation Sans", Arial, sans-serif', grain: 0.07, vignette: 0.5 };
+const blobs = (a, b, c) => ({ type: 'blobs', colors: [a, b, c], base: INK });
+const grad = (a, b, ang) => ({ type: 'gradient', colors: [a, b], angle: ang || 160, drift: true });
+
+/* ---------------- Léa: one drawing, five states (the call, the inserts, the return) ---------------- */
+const LEA_CSS = `.lea{position:relative;width:1920px;height:1080px;font-family:GeistMono,monospace}
+.lea svg{position:absolute;inset:0;width:100%;height:100%}
+.lea text{font-family:GeistMono,monospace}`;
+const LEA = `<div class="lea"><svg viewBox="0 0 1920 1080">
+<defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#f47bcb"/><stop offset=".55" stop-color="#8b50d8"/><stop offset="1" stop-color="#55d9ed"/></linearGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#f47bcb" stop-opacity=".55"/><stop offset=".5" stop-color="#8b50d8" stop-opacity=".22"/><stop offset="1" stop-color="#050408" stop-opacity="0"/></radialGradient>
+<radialGradient id="earg"><stop offset="0" stop-color="#ffd6f0" stop-opacity="1"/><stop offset="1" stop-color="#f47bcb" stop-opacity="0"/></radialGradient></defs>
+<!-- the agent: the face, mirrored to look toward her, the key light of the film -->
+<circle id="halo" cx="330" cy="560" r="520" fill="url(#halo)" opacity=".15"/>
+<mask id="fadeb"><linearGradient id="fg" x1="0" x2="0" y1="0" y2="1"><stop offset=".6" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><rect x="-300" y="0" width="900" height="1080" fill="url(#fg)"/></mask><g id="agent" opacity=".3" mask="url(#fadeb)"><image href="${FACE}" x="-200" y="90" width="720" height="936" transform="translate(160 0) scale(-1 1) translate(-160 0)" preserveAspectRatio="xMidYMid meet"/></g>
+<!-- desk -->
+<path d="M300 905 H1700" stroke="#2c2347" stroke-width="2"/>
+<path d="M700 905 L760 720 H1160 L1220 905" fill="none" stroke="#2c2347" stroke-width="2"/>
+<g id="postit" transform="translate(1330 740) rotate(-6)"><rect x="0" y="0" width="190" height="190" rx="6" fill="#120a1c" stroke="#f47bcb" stroke-width="3"/><text x="95" y="108" text-anchor="middle" font-size="40" fill="#f4efe6">Friday</text><path id="strike" d="M14 100 H176" stroke="#f47bcb" stroke-width="9" stroke-linecap="round" stroke-dasharray="170" stroke-dashoffset="170"/><path id="check" d="M60 150 l22 22 l50 -56" fill="none" stroke="#55d9ed" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="140" stroke-dashoffset="140"/></g>
+<!-- Léa -->
+<g id="lea">
+<path d="M690 1080 C710 900 820 840 960 840 C1100 840 1210 900 1230 1080" fill="#0b0713" stroke="url(#lg)" stroke-width="4"/>
+<path d="M915 690 V850 M1005 690 V850" stroke="url(#lg)" stroke-width="4"/>
+<g id="head"><circle cx="960" cy="540" r="150" fill="#0b0713" stroke="url(#lg)" stroke-width="4"/>
+<path d="M806 540 C796 380 890 326 960 326 C1040 326 1124 380 1114 540 C1100 470 1050 440 960 440 C880 440 820 470 806 540 Z M806 540 C800 600 810 650 830 690 M1114 540 C1120 600 1110 650 1090 690" fill="#12081c" stroke="url(#lg)" stroke-width="4" stroke-linejoin="round"/>
+<path id="brL" d="M890 498 Q918 484 944 498" fill="none" stroke="url(#lg)" stroke-width="4" stroke-linecap="round"/><path id="brR" d="M976 498 Q1002 484 1030 498" fill="none" stroke="url(#lg)" stroke-width="4" stroke-linecap="round"/>
+<ellipse id="eL" cx="918" cy="540" rx="9" ry="11" fill="#f4efe6"/><ellipse id="eR" cx="1004" cy="540" rx="9" ry="11" fill="#f4efe6"/>
+<path id="mouth" d="M930 618 Q961 626 992 618" fill="none" stroke="#f4efe6" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="808" cy="556" rx="14" ry="30" fill="#0b0713" stroke="url(#lg)" stroke-width="3"/><ellipse cx="1112" cy="556" rx="14" ry="30" fill="#0b0713" stroke="url(#lg)" stroke-width="3"/>
+<circle id="ear" cx="794" cy="560" r="13" fill="#2c2347" stroke="#f47bcb" stroke-width="3"/><circle id="earg" cx="794" cy="560" r="60" fill="url(#earg)" opacity="0"/>
+<g id="phone"><rect x="1126" y="470" width="58" height="190" rx="16" transform="rotate(7 1155 565)" fill="#0b0713" stroke="url(#lg)" stroke-width="4"/><circle id="phg" cx="1158" cy="500" r="9" fill="#ff5c7a"/></g>
+</g></g>
+<!-- the client's line: the world asking -->
+<path id="cline" d="M1190 560 H1920" stroke="#a79fb8" stroke-width="3" stroke-dasharray="4 14" fill="none"/><circle id="cpulse" cx="1190" cy="560" r="9" fill="#a79fb8" opacity="0"/>
+<!-- the whisper: a trail from the face to the earpiece -->
+<path id="trail" d="M360 520 C500 400 650 700 794 562" fill="none" stroke="url(#lg)" stroke-width="5" stroke-linecap="round" stroke-dasharray="6 14" opacity="0"/>
+<path id="trail2" d="M360 520 C500 400 650 700 794 562" fill="none" stroke="#f47bcb" stroke-width="9" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" opacity="0"/>
+<circle id="r1" cx="794" cy="560" r="20" fill="none" stroke="#f47bcb" stroke-width="3" opacity="0"/><circle id="r2" cx="794" cy="560" r="20" fill="none" stroke="#f47bcb" stroke-width="3" opacity="0"/>
+</svg></div>`;
+const E = M => M.ease;
+function leaTick(phase) {
+  return (root, t, M) => {
+    const $ = (id) => root.querySelector('#' + id), p = (a, d, f) => M.prog(t, a, d, f || M.ease.outCubic);
+    const set = (id, k, v) => $(id).setAttribute(k, v);
+    const st = (id, css) => { $(id).style.cssText = css; };
+    let faceOn = 0, trail = 0, ear = 0, up = 0, mouth = 'closed', cpulse = 0, bright = 0.15, strike = 0, check = 0, phoneDrop = 0, earAway = 0, tilt = 0;
+    if (phase === 'L1' || phase === 'A') { faceOn = 0.3; mouth = (phase === 'L1' && t > 1.7) ? 'open' : 'worry'; cpulse = p(0.15, 1.4, M.ease.outExpo) * (t < 1.6 ? 1 : 0.0); }
+    if (phase === 'L2') { faceOn = 0.3 + 0.7 * p(0.1, 0.5); trail = p(0.3, 1.2, M.ease.inOutCubic); ear = p(1.45, 0.3); up = p(1.6, 0.6); bright = 0.15 + 0.5 * p(0.1, 0.5); mouth = t > 2.5 ? 'speak' : 'closed'; }
+    if (phase === 'L3') { faceOn = 1; trail = p(0.7, 1.0, M.ease.inOutCubic) * (t < 2.9 ? 1 : 0); ear = p(1.6, 0.3) * (t < 3.3 ? 1 : 0.35); up = 1; bright = 0.65; mouth = (t > 3.0 && t < 4.2) ? 'speak' : (t >= 4.2 ? 'smile' : 'closed'); cpulse = p(0.2, 0.9, M.ease.outExpo) * (t < 1.4 ? 1 : 0) + (t > 4.3 ? p(4.3, 0.8, M.ease.outExpo) : 0); check = p(4.6, 0.5); }
+    if (phase === 'B') { faceOn = 1; trail = 1; ear = 0.6 + 0.4 * Math.abs(Math.sin(t * 9)); up = 1; bright = 0.6; }
+    if (phase === 'C') { faceOn = 1; ear = 0.5; up = 1; bright = 0.6; mouth = 'smile'; check = p(0.05, 0.7); }
+    if (phase === 'R') { faceOn = 1 - 0.5 * p(2.8, 0.8); ear = 0.5 * (1 - p(1.4, 0.5)); up = 1; bright = 0.5; mouth = 'smile'; phoneDrop = p(0.5, 0.9, M.ease.inOutCubic); earAway = p(1.1, 0.8, M.ease.inOutCubic); strike = p(2.7, 0.8, M.ease.inOutCubic); tilt = p(1.0, 1.2, M.ease.inOutCubic); check = 1; }
+    set('agent', 'opacity', faceOn.toFixed(3));
+    st('agent', `filter:blur(${((1 - Math.min(1, faceOn * 1.3)) * 12).toFixed(1)}px);transform-box:fill-box;transform-origin:50% 100%;transform:rotate(${(-6 * tilt).toFixed(2)}deg) translateY(${(40 * tilt).toFixed(1)}px)`);
+    set('halo', 'opacity', bright.toFixed(3));
+    const tl = $('trail'); tl.setAttribute('opacity', trail > 0.02 ? 0.35 * (phase === 'B' || phase === 'L3' && t > 2.9 ? 0.6 : 1) : 0);
+    const t2 = $('trail2'); t2.setAttribute('opacity', trail > 0.01 && trail < 1 ? 1 : (phase === 'B' ? 0.5 : 0)); t2.setAttribute('stroke-dashoffset', (1 - trail).toFixed(3));
+    t2.setAttribute('stroke-dasharray', '1 1');
+    set('ear', 'fill', ear > 0.2 ? '#ffd6f0' : '#2c2347'); set('earg', 'opacity', (ear * (0.7 + 0.3 * Math.sin(t * 14))).toFixed(3));
+    const arrive = phase === 'L2' ? 1.5 : phase === 'L3' ? 1.7 : 99;
+    for (const [id, d] of [['r1', 0], ['r2', 0.28]]) { const q = M.clamp((t - arrive - d) / 0.9, 0, 1); set(id, 'r', 20 + 150 * q); set(id, 'opacity', q > 0 && q < 1 ? (1 - q) * 0.8 : 0); }
+    const hd = $('head'); hd.setAttribute('transform', `translate(0 ${(-14 * up + (phase === 'R' ? 6 * tilt : 0)).toFixed(1)})`);
+    const mouthPaths = { closed: 'M930 622 Q961 626 992 622', worry: 'M932 626 Q961 612 990 626', open: 'M936 612 Q961 660 986 612 Q961 604 936 612 Z', speak: 'M934 614 Q961 ' + (632 + 14 * Math.abs(Math.sin(t * 11))).toFixed(0) + ' 988 614', smile: 'M926 610 Q961 646 996 610' };
+    set('mouth', 'd', mouthPaths[mouth]); set('mouth', 'fill', mouth === 'open' ? '#050408' : 'none');
+    const worried = (phase === 'L1' || phase === 'A') ? 1 : 0; const br = worried ? -10 : 0;
+    set('brL', 'transform', `translate(0 ${br})`); set('brR', 'transform', `translate(0 ${br})`);
+    const eyeShift = phase === 'B' ? -14 : 0; set('eL', 'cx', 918 + eyeShift); set('eR', 'cx', 1004 + eyeShift);
+    st('phone', `transform:translateY(${(260 * phoneDrop).toFixed(1)}px);opacity:${(1 - 0.7 * phoneDrop).toFixed(3)}`);
+    set('phg', 'opacity', (0.5 + 0.5 * Math.abs(Math.sin(t * 6))).toFixed(2));
+    st('ear', `transform:translate(${(-40 * earAway).toFixed(1)}px,${(150 * earAway).toFixed(1)}px);opacity:${(1 - earAway).toFixed(3)}`);
+    set('cpulse', 'opacity', cpulse > 0 ? (1 - Math.min(1, cpulse) * 0.1) * (0.9 - 0.9 * (cpulse % 1)) : 0); set('cpulse', 'cx', 1190 + 700 * Math.min(1, cpulse));
+    set('cline', 'stroke', (phase === 'L3' && t > 4.3) || phase === 'C' ? '#f47bcb' : '#a79fb8'); set('cline', 'stroke-dashoffset', (-t * 60).toFixed(1));
+    set('strike', 'stroke-dashoffset', (170 * (1 - strike)).toFixed(1)); set('check', 'stroke-dashoffset', (140 * (1 - check)).toFixed(1));
+    const pi = $('postit'); const jig = (phase === 'L1' || phase === 'A') ? Math.sin(t * 17) * 2.2 : 0; pi.setAttribute('transform', `translate(1330 740) rotate(${-6 + jig})`);
+  };
+}
+const lea = (phase, extra = {}) => Object.assign({ type: 'html', id: 'lea-' + phase, css: LEA_CSS, markup: LEA, design: [1920, 1080], w: 100, x: 50, y: 50, enter: 'fade', at: 0, dur: 0.01, tick: leaTick(phase) }, extra);
+const tagIll = (at = 0.2) => ({ type: 'text', text: 'ILLUSTRATION', size: [1.8, 1.5], weight: 500, spacing: 0.3, x: [50, 90], y: [96, 94], mode: 'chars', effect: 'fade', stagger: 0.02, at, color: '#5d5473' });
+const client = (text, at, out) => ({ type: 'text', text, size: [6.4, 6.2], weight: 500, x: [60, 74], y: [28, 22], w: [90, 42], align: 'right', mode: 'words', effect: 'rise', stagger: 0.08, at, color: WARM, out: out ? { at: out, effect: 'fade' } : undefined });
+const whisper = (text, at, out) => ({ type: 'text', text, size: [4.8, 4.4], weight: 400, font: 'GeistMono, monospace', color: '#ffd6f0', x: [50, 30], y: [74, 84], w: [90, 54], align: 'left', mode: 'words', effect: 'fade', stagger: 0.09, at, spacing: -0.01, out: out ? { at: out, effect: 'fade' } : undefined });
+const leaSays = (text, at, out) => ({ type: 'text', text, size: [5.4, 5.2], weight: 500, color: '#ffd6f0', x: [50, 72], y: [40, 36], w: [90, 46], align: 'right', mode: 'words', effect: 'rise', stagger: 0.07, at, out: out ? { at: out, effect: 'fade' } : undefined });
+
+/* ---------------- the network of contexts (S2) ---------------- */
+const NET_CSS = `.net{position:relative;width:2400px;height:1080px}.net svg{position:absolute;inset:0;width:100%;height:100%}`;
+const NET = `<div class="net"><svg viewBox="0 0 2400 1080" id="netsvg"></svg></div>`;
+function netTick(root, t, M) {
+  const s = root.querySelector('#netsvg'); if (!s.dataset.k) { s.dataset.k = 1; }
+  const pts = []; for (let i = 0; i < 46; i++) { const R = (n) => { const x = Math.sin(n * 127.1) * 43758.5453; return x - Math.floor(x); }; const a = R(i * 3 + 1), b = R(i * 3 + 2), c = R(i * 3 + 3); pts.push([a * 2400 + Math.sin(t * 0.7 + i) * 18, b * 1000 + 40 + Math.cos(t * 0.6 + i * 1.3) * 18, c]); }
+  let h = '<defs><linearGradient id="ng" x1="0" x2="1"><stop offset="0" stop-color="#f47bcb"/><stop offset=".55" stop-color="#8b50d8"/><stop offset="1" stop-color="#55d9ed"/></linearGradient></defs>';
+  for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) { const dx = pts[i][0] - pts[j][0], dy = pts[i][1] - pts[j][1], d = Math.hypot(dx, dy); if (d < 340) h += `<line x1="${pts[i][0].toFixed(0)}" y1="${pts[i][1].toFixed(0)}" x2="${pts[j][0].toFixed(0)}" y2="${pts[j][1].toFixed(0)}" stroke="url(#ng)" stroke-opacity="${(0.5 * (1 - d / 340)).toFixed(2)}" stroke-width="2"/>`; }
+  for (const [x, y, c] of pts) h += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(c > 0.8 ? 12 : 5).toFixed(0)}" fill="${c > 0.8 ? '#f47bcb' : '#a79fb8'}" ${c > 0.8 ? 'opacity=".95"' : 'opacity=".7"'}/>`;
+  s.innerHTML = h;
+}
+
+/* ---------------- the stack of sealed results (S3) ---------------- */
+const CARDS_CSS = `.cs{position:relative;width:1000px;height:760px;font-family:GeistMono,monospace}.cs .c{position:absolute;left:100px;width:800px;height:150px;border:2px solid #2c2347;border-radius:26px;background:#0d0814;padding:28px 36px;box-sizing:border-box;display:flex;align-items:center;gap:26px;color:#f4efe6}
+.cs .av{width:70px;height:70px;border-radius:50%;background:linear-gradient(100deg,#f47bcb,#8b50d8 55%,#55d9ed)}.cs .l{flex:1}.cs .l b{display:block;font:700 40px Geist,sans-serif;letter-spacing:-.03em}.cs .l i{font-style:normal;font-size:22px;color:#a79fb8;letter-spacing:.1em;text-transform:uppercase}
+.cs .lk{width:34px;height:28px;border-radius:6px;background:#f47bcb;position:relative}.cs .lk::before{content:"";position:absolute;left:5px;top:-16px;width:16px;height:20px;border:5px solid #f47bcb;border-bottom:0;border-radius:14px 14px 0 0}`;
+const CARDS = `<div class="cs">${[0, 1, 2, 3].map(i => `<div class="c" id="cd${i}"><span class="av"></span><span class="l"><b>${['Candidate B', 'Candidate D', 'Candidate C', 'Candidate A'][i]}</b><i>sealed · ranked</i></span><span class="lk"></span></div>`).join('')}</div>`;
+function cardsTick(root, t, M) {
+  for (let i = 0; i < 4; i++) { const el = root.querySelector('#cd' + i); const p = M.prog(t, 0.15 + i * 0.28, 0.7, M.ease.outExpo); const y = 40 + i * 175 + (1 - p) * 420; el.style.transform = `translateY(${y}px)`; el.style.opacity = p; el.style.borderColor = (i === 0 && p > 0.9) ? '#f47bcb' : '#2c2347'; el.style.boxShadow = (i === 0 && p > 0.9) ? '0 0 60px rgba(244,123,203,.45)' : 'none'; }
+}
+
+/* ---------------- the struck words (S3) ---------------- */
+const STRK_CSS = `.sw{font:300 150px Geist,sans-serif;letter-spacing:-.06em;text-transform:uppercase;width:2300px;display:flex;flex-wrap:wrap;gap:0 40px;color:#6a6080;line-height:1.02}.sw span{position:relative}.sw span::after{content:"";position:absolute;left:-2%;right:-2%;top:54%;height:11px;background:#f47bcb;transform:scaleX(var(--s,0));transform-origin:0 50%}`;
+const STRK = `<div class="sw">${['Email', 'Calendar', 'Meetings', 'CRM', 'Forms', 'Phone', 'Voicemail'].map(w => `<span>${w}</span>`).join('')}</div>`;
+function strkTick(root, t, M) { root.querySelectorAll('.sw span').forEach((s, i) => s.style.setProperty('--s', M.prog(t, 0.2 + i * 0.255, 0.18, M.ease.outCubic))); }
+
+/* ---------------- the face and its accessories, live (S5) ---------------- */
+const ACC = ['agent', 'mohawk', 'sunglasses', 'monocle', 'plain'];
+const FACE_CSS = `.fc{position:relative;width:1200px;height:1080px}.fc .h{position:absolute;left:50%;top:50%;width:760px;height:900px;transform:translate(-50%,-50%);object-fit:contain}.fc .ring{position:absolute;left:50%;top:48%;border:2px solid rgba(244,123,203,.55);border-radius:50%;transform:translate(-50%,-50%)}`;
+const FACE_HTML = `<div class="fc"><div class="ring" id="fr1"></div><div class="ring" id="fr2"></div>${ACC.map((a, i) => `<img class="h" id="fh${i}" src="${a === 'agent' ? FACE : HEAD(a)}" alt="">`).join('')}</div>`;
+function faceTick(root, t, M) {
+  const slot = 0.8, i = Math.min(4, Math.floor(t / slot)), f = (t % slot) / slot;
+  ACC.forEach((a, k) => { const el = root.querySelector('#fh' + k); const on = k === i ? 1 : 0; const fade = k === i ? M.clamp(f * 6, 0, 1) : (k === (i + 4) % 5 ? M.clamp(1 - f * 6, 0, 1) : 0); el.style.opacity = fade; el.style.transform = `translate(-50%,-50%) scale(${k === i ? 1 + 0.03 * f : 1}) rotate(${Math.sin(t * 1.2) * 1.2}deg)`; if (a !== 'agent') el.style.width = '620px'; else el.style.width = '760px'; });
+  for (const [id, d] of [['fr1', 0], ['fr2', 0.5]]) { const q = ((t * 0.9 + d) % 1); const r = 300 + q * 380; const e = root.querySelector('#' + id); e.style.width = e.style.height = r * 2 + 'px'; e.style.opacity = (1 - q) * 0.6; }
+}
+
+/* ---------------- the contract and the coin (S6) ---------------- */
+const CON_CSS = `.ct{position:relative;width:1500px;height:760px;font-family:GeistMono,monospace;color:#f4efe6}.ct .doc{position:absolute;left:0;top:40px;width:760px;height:660px;border:2px solid #2c2347;border-radius:30px;background:#0d0814;padding:44px 50px;box-sizing:border-box}
+.ct .doc b{font:700 44px Geist,sans-serif;letter-spacing:-.03em}.ct .ln{height:18px;border-radius:9px;background:#1b1530;margin-top:30px;width:0}.ct .sg{margin-top:60px;font-size:26px;color:#f47bcb;letter-spacing:.1em;text-transform:uppercase;opacity:0}
+.ct .coin{position:absolute;border-radius:50%;background:linear-gradient(100deg,#f47bcb,#8b50d8 55%,#55d9ed)}`;
+const CON = `<div class="ct"><div class="doc"><b>Contract</b>${[0, 1, 2, 3, 4].map(i => `<div class="ln" id="ln${i}"></div>`).join('')}<div class="sg" id="sg">signed · sealed</div></div>${[0, 1, 2, 3].map(i => `<div class="coin" id="co${i}"></div>`).join('')}</div>`;
+function conTick(root, t, M) {
+  const w = [560, 520, 600, 380, 500]; for (let i = 0; i < 5; i++) root.querySelector('#ln' + i).style.width = (w[i] * M.prog(t, 0.2 + i * 0.22, 0.5, M.ease.outCubic)) + 'px';
+  root.querySelector('#sg').style.opacity = M.prog(t, 1.5, 0.3);
+  const split = M.prog(t, 1.9, 0.8, M.ease.inOutCubic);
+  const pos = [[0, 0], [1, 0], [0, 1], [1, 1]];
+  for (let i = 0; i < 4; i++) { const el = root.querySelector('#co' + i); const base = 330 * (1 - 0.0 * split); const size = 280 - split * 100; const cx = 1130, cy = 380; const dx = (pos[i][0] - 0.5) * 360 * split, dy = (pos[i][1] - 0.5) * 360 * split; el.style.width = el.style.height = size + 'px'; el.style.left = (cx + dx - size / 2) + 'px'; el.style.top = (cy + dy - size / 2) + 'px'; el.style.opacity = i === 0 ? 1 : split; }
+}
+const ghostWord = (word, y, dir, at = 0) => ({ type: 'html', id: 'gw' + word + y, css: '.gw{font:800 330px Geist,sans-serif;letter-spacing:-.05em;white-space:nowrap;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.10);text-transform:uppercase}', markup: '<div class="gw">' + (word + ' · ').repeat(4) + '</div>', design: [4200, 360], w: 300, x: 50, y: y, enter: 'fade', at: at, dur: 0.6, tick: (root, t) => { root.firstChild.style.transform = `translateX(${dir * (-t * 120)}px)`; } });
+const ghostFace = (op, y, at = 0) => ({ type: 'html', id: 'gf' + y + op, css: '.gf{width:1100px;height:1430px;opacity:' + op + '}.gf img{width:100%;height:100%;object-fit:contain;filter:blur(2px)}', markup: '<div class="gf"><img src="' + FACE + '" alt=""></div>', design: [1100, 1430], w: [100, 46], x: [50, 78], y: y, enter: 'fade', at, dur: 0.6, cam: { from: { s: 1 }, to: { s: 1.08 }, at: 0, dur: 6 } });
+
+/* ---------------- the storyboard, in beats (see script.md) ---------------- */
+const PLAN = [
+  { id: 'L1', beats: 8, trans: 0, bg: blobs('rgba(139,80,216,.22)', 'rgba(244,123,203,.10)', 'rgba(5,4,8,.7)'), layers: [ lea('L1'), client('Can you do it\nby Friday?', 0.3), leaSays('Uh…', 1.9), tagIll(0.4) ] },
+  { id: 'L2', beats: 8, trans: 0.12, tr: 'flash', bg: blobs('rgba(139,80,216,.30)', 'rgba(244,123,203,.22)', 'rgba(5,4,8,.6)'), layers: [ lea('L2'), whisper('Yes. Ask which scope first.', 1.7), leaSays('Yes. Which scope, exactly?', 2.9), tagIll(0.1) ] },
+  { id: 'L3', beats: 12, trans: 0.2, tr: 'push', bg: blobs('rgba(139,80,216,.30)', 'rgba(85,217,237,.12)', 'rgba(5,4,8,.6)'), layers: [ lea('L3'), client('And why you,\nand not them?', 0.2, 2.9), whisper('Tell them: everyone brings\ntheir own AI. Then stop talking.', 1.8, 4.2), leaSays('Everyone brings their own AI.', 3.1, 4.4), client('Okay. We sign.', 4.5), tagIll(0.1) ] },
+  { id: 'P1', beats: 16, trans: 0.25, tr: 'iris', bg: blobs('rgba(244,123,203,.26)', 'rgba(139,80,216,.30)', 'rgba(5,4,8,.6)'), layers: [
+    ghostFace(0.5, [52, 52]), ghostWord('interview', 86, 1),
+    { type: 'text', text: 'You want an interview?', size: [13, 12.5], weight: 800, upper: true, x: 50, y: [38, 40], mode: 'words', effect: 'mask', at: 0.2, stagger: 0.12, spacing: -0.05, out: { at: 3.6, effect: 'fade' } },
+    { type: 'text', text: 'So take\nan interview.', size: [15, 16], weight: 800, upper: true, x: 50, y: [60, 64], mode: 'lines', effect: 'mask', at: 1.8, stagger: 0.18, spacing: -0.05, accent: { interview: PINK }, out: { at: 4.2, effect: 'fade' } },
+    { type: 'text', text: 'You want an unlimited\nAI salesperson, free?', size: [8, 8.6], weight: 500, x: 50, y: [40, 42], mode: 'lines', effect: 'rise', at: 5.2, stagger: 0.2, accent: { free: PINK }, out: { at: 7.4, effect: 'fade' } },
+    { type: 'text', text: 'No problem.', size: [13, 15], weight: 800, upper: true, x: 50, y: [64, 68], mode: 'chars', effect: 'mask', at: 6.2, stagger: 0.03, spacing: -0.05, accent: { problem: PINK } },
+  ] },
+  { id: 'A', beats: 2, trans: 0.1, tr: 'flash', bg: blobs('rgba(139,80,216,.25)', 'rgba(244,123,203,.18)', 'rgba(5,4,8,.7)'), layers: [ lea('A', { cam: { from: { x: -14, y: -10, s: 1.0 }, to: { x: -34, y: -22, s: 2.4 }, at: 0, dur: 1.0 } }), tagIll(0.05) ] },
+  { id: 'P2', beats: 16, trans: 0.25, tr: 'push', bg: grad('#0d0a16', INK, 160), layers: [
+    { type: 'html', id: 'net', css: NET_CSS, markup: NET, design: [2400, 1080], w: [240, 190], x: 50, y: 50, enter: 'fade', at: 0, dur: 0.5, tick: netTick, cam: { from: { x: 12, y: 0, s: 1 }, to: { x: -12, y: 0, s: 1.06 }, at: 0, dur: 8.1 } },
+    { type: 'text', text: 'You want more autonomy,\nand your relationships free?', size: [8, 8.4], weight: 500, x: 50, y: [46, 46], mode: 'lines', effect: 'mask', at: 0.3, stagger: 0.2, accent: { autonomy: PINK, relationships: CYAN }, out: { at: 3.0, effect: 'fade' } },
+    { type: 'text', text: 'Discover the social and\neconomic operating system\nfor human–AI cooperation.', size: [7, 7.2], weight: 700, x: 50, y: [48, 50], mode: 'lines', effect: 'rise', at: 3.8, stagger: 0.28, accent: { social: PINK, economic: VIOLET, 'human–AI': CYAN } },
+  ] },
+  { id: 'P3', beats: 16, trans: 0.25, tr: 'slice', bg: blobs('rgba(244,123,203,.20)', 'rgba(139,80,216,.28)', 'rgba(5,4,8,.6)'), layers: [
+    ghostWord('result', 88, -1),
+    { type: 'text', text: 'You want to meet?\nYou want to build?', size: [6.6, 7.2], weight: 500, x: [50, 34], y: [22, 34], w: [92, 54], align: [ 'center', 'left' ] , mode: 'lines', effect: 'mask', at: 0.2, stagger: 0.18, out: { at: 5.0, effect: 'fade' } },
+    { type: 'text', text: 'Ask for\nthe result.', size: [9.4, 11], weight: 800, upper: true, x: [50, 34], y: [48, 62], w: [92, 56], align: ['center', 'left'], mode: 'lines', effect: 'mask', at: 1.6, stagger: 0.2, accent: { result: PINK }, out: { at: 5.0, effect: 'fade' } },
+    { type: 'html', id: 'cards', css: CARDS_CSS, markup: CARDS, design: [1000, 760], w: [86, 38], x: [50, 76], y: [74, 50], enter: 'fade', at: 1.2, dur: 0.3, tick: cardsTick, cam: { from: { y: 6 }, to: { y: -6, s: 1.04 }, at: 1.2, dur: 3.8 }, out: { at: 5.2 } },
+    { type: 'text', text: 'It moves forward\nwith you.', size: [10, 12], weight: 800, upper: true, x: 50, y: [40, 44], mode: 'lines', effect: 'mask', at: 4.6, stagger: 0.2, accent: { you: PINK }, out: { at: 5.3, effect: 'fade' } },
+    { type: 'text', text: 'Forget.', size: [10, 10], weight: 800, upper: true, x: [50, 84], y: [14, 12], mode: 'chars', effect: 'mask', at: 6.0, stagger: 0.03, color: PINK },
+    { type: 'html', id: 'strk', css: STRK_CSS, markup: STRK, design: [2300, 520], w: 96, x: 50, y: [60, 56], enter: 'fade', at: 6.0, dur: 0.2, tick: (r, t, M) => strkTick(r, t - 0.0, M), cam: { from: { s: 1.0 }, to: { s: 1.04 }, at: 6.0, dur: 2.1 } },
+  ] },
+  { id: 'B', beats: 2, trans: 0.1, tr: 'flash', bg: blobs('rgba(139,80,216,.25)', 'rgba(244,123,203,.18)', 'rgba(5,4,8,.7)'), layers: [ lea('B', { cam: { from: { x: 10, y: 0, s: 1.9 }, to: { x: 14, y: 0, s: 2.6 }, at: 0, dur: 1.0 } }), tagIll(0.05) ] },
+  { id: 'P4', beats: 20, trans: 0.25, tr: 'zoom', bg: blobs('rgba(244,123,203,.26)', 'rgba(139,80,216,.34)', 'rgba(85,217,237,.12)'), layers: [
+    { type: 'html', id: 'face', css: FACE_CSS, markup: FACE_HTML, design: [1200, 1080], w: [110, 52], x: [50, 72], y: [66, 52], enter: 'fade', at: 4.8, dur: 0.5, tick: (r, t, M) => faceTick(r, t - 0.0, M), cam: { from: { s: 1.0 }, to: { s: 1.08 }, at: 4.8, dur: 5.2 } },
+    { type: 'text', text: 'Discover a whole new\nway to work.', size: [5.8, 6.2], weight: 700, x: 50, y: [46, 46], mode: 'lines', effect: 'mask', at: 0.2, stagger: 0.2, accent: { whole: PINK }, out: { at: 1.9, effect: 'fade' } },
+    { type: 'text', text: 'You want customers,\ncandidates,\ntailored proposals?', size: [5.4, 5.8], weight: 500, x: 50, y: [46, 46], mode: 'lines', effect: 'rise', at: 2.3, stagger: 0.2, accent: { customers: PINK, candidates: VIOLET, tailored: CYAN }, out: { at: 3.6, effect: 'fade' } },
+    { type: 'text', text: 'What if you\ncould just ask?', size: [8.4, 9.6], weight: 800, upper: true, x: 50, y: [52, 56], mode: 'lines', effect: 'mask', at: 3.9, stagger: 0.18, accent: { ask: PINK }, out: { at: 5.1, effect: 'fade' } },
+    { type: 'text', text: 'Discover profiles.\nChange your look, live.', size: [5.8, 5.2], weight: 700, x: [50, 24], y: [18, 84], w: [92, 40], align: ['center', 'left'], mode: 'lines', effect: 'rise', at: 5.2, stagger: 0.25, accent: { live: PINK } },
+  ] },
+  { id: 'P5', beats: 8, trans: 0.25, tr: 'wipe', bg: grad('#12081c', INK, 200), layers: [
+    { type: 'text', text: 'Create smart contracts,\nfree.', size: [5.6, 6.0], weight: 700, x: [50, 28], y: [22, 42], w: [92, 48], align: ['center', 'left'], mode: 'lines', effect: 'mask', at: 0.2, stagger: 0.2, accent: { free: PINK } },
+    { type: 'text', text: 'Tokenise\nany asset.', size: [6.4, 7], weight: 800, upper: true, x: [50, 28], y: [32, 66], w: [92, 48], align: ['center', 'left'], mode: 'lines', effect: 'mask', at: 1.6, stagger: 0.2, accent: { asset: CYAN } },
+    { type: 'html', id: 'contract', css: CON_CSS, markup: CON, design: [1500, 760], w: [96, 50], x: [50, 72], y: [74, 52], enter: 'rise', at: 0.4, dur: 0.6, tick: conTick, cam: { from: { s: 1.0 }, to: { s: 1.06 }, at: 0.4, dur: 3.5 } },
+  ] },
+  { id: 'C', beats: 2, trans: 0.1, tr: 'flash', bg: blobs('rgba(139,80,216,.25)', 'rgba(85,217,237,.14)', 'rgba(5,4,8,.7)'), layers: [ lea('C', { cam: { from: { x: -18, y: -8, s: 2.2 }, to: { x: -34, y: -20, s: 2.9 }, at: 0, dur: 1.0 } }), tagIll(0.05) ] },
+  { id: 'P6', beats: 16, trans: 0.25, tr: 'iris', bg: blobs('rgba(244,123,203,.34)', 'rgba(139,80,216,.34)', 'rgba(85,217,237,.14)'), layers: [
+    ghostFace(0.45, [52, 52]), ghostWord('messaging', 88, 1),
+    { type: 'text', text: 'Contexting is\nthe new messaging.', size: [9.2, 12], weight: 800, upper: true, x: 50, y: [46, 46], mode: 'lines', effect: 'mask', at: 0.2, stagger: 0.2, accent: { messaging: PINK }, spacing: -0.05, out: { at: 3.6, effect: 'fade' } },
+    { type: 'text', text: 'With the systems and tools\nyou already use.', size: [4.8, 4.6], weight: 500, x: 50, y: [26, 24], mode: 'lines', effect: 'rise', at: 3.5, stagger: 0.18, color: '#d8d0e6', out: { at: 5.3, effect: 'fade' } },
+    { type: 'text', text: 'Claude   ChatGPT   Gemini   Grok   DeepSeek   GitHub', size: [5.2, 4.6], weight: 500, font: 'GeistMono, monospace', spacing: 0.02, x: 50, y: [68, 64], w: [92, 70], mode: 'words', effect: 'blur', at: 3.8, stagger: 0.09, color: WARM, out: { at: 5.3, effect: 'fade' } },
+    { type: 'text', text: '100% free.', size: [10.5, 13], weight: 800, upper: true, x: 50, y: [40, 40], mode: 'chars', effect: 'mask', at: 5.5, stagger: 0.03, accent: { free: PINK }, spacing: -0.05, out: { at: 6.8, effect: 'fade' } },
+    { type: 'text', text: 'In beta\ntoday.', size: [9, 11], weight: 800, upper: true, x: 50, y: [46, 46], mode: 'lines', effect: 'mask', at: 6.9, stagger: 0.2, color: WARM },
+  ] },
+  { id: 'R', beats: 8, trans: 0.3, tr: 'fade', bg: blobs('rgba(139,80,216,.28)', 'rgba(244,123,203,.16)', 'rgba(5,4,8,.7)'), layers: [ lea('R'), whisper('Nice one.', 1.1, 3.0), tagIll(0.1) ] },
+  { id: 'SIL', beats: 4, trans: 0.4, tr: 'fade', bg: { type: 'solid', color: INK }, layers: [ { type: 'html', id: 'silf', css: '.sf{width:700px;height:910px}.sf img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 80px rgba(244,123,203,.5))}', markup: '<div class="sf"><img src="' + FACE + '" alt=""></div>', design: [700, 910], w: [60, 24], x: 50, y: 52, enter: 'fade', at: 0.1, dur: 1.0, cam: { from: { s: 1.0 }, to: { s: 1.05 }, at: 0, dur: 2.2 } } ] },
+  { id: 'CTA', beats: 16, trans: 0.3, tr: 'fade', bg: blobs('rgba(244,123,203,.34)', 'rgba(139,80,216,.34)', 'rgba(85,217,237,.14)'), layers: [
+    ghostFace(0.35, [52, 52]), ghostWord('aiwa', 88, -1),
+    { type: 'text', text: 'Want to be among\nthe first?', size: [7.6, 9.4], weight: 800, upper: true, x: 50, y: [44, 44], mode: 'lines', effect: 'mask', at: 0.2, stagger: 0.22, accent: { premiers: PINK }, spacing: -0.05, out: { at: 2.9, effect: 'fade' } },
+    { type: 'text', text: 'Comment\naiwa.', size: [14, 18], weight: 800, upper: true, x: 50, y: [46, 46], mode: 'lines', effect: 'mask', at: 3.1, stagger: 0.2, accent: { 'aiwa.': PINK }, spacing: -0.05, out: { at: 4.7, effect: 'fade' } },
+    { type: 'text', text: 'AIWA', size: [26, 34], weight: 800, x: 50, y: [46, 46], mode: 'chars', effect: 'mask', at: 4.9, stagger: 0.12, spacing: 0.1, accent: { AIWA: PINK } },
+    { type: 'text', text: 'Musique : « Bet You Can ver 2 », Kevin MacLeod (incompetech.com), CC BY 4.0', size: [1.7, 1.4], weight: 400, font: 'GeistMono, monospace', color: '#5d5473', x: 50, y: [96, 95], w: [92, 70], at: 5.6, mode: 'words', effect: 'fade', stagger: 0.03 },
+  ] },
+];
+let tt = 0; const marks = [];
+window.SHOTS = PLAN.map((s, i) => { const next = PLAN[i + 1]; const o = { seconds: s.beats * B + (next ? next.trans : 0), bg: s.bg, layers: s.layers }; if (i > 0) o.transition = { type: s.tr || 'fade', seconds: s.trans }; marks.push([s.id, +tt.toFixed(3)]); tt += s.beats * B; return o; });
+window.MARKS = marks;
+</script>
+<script src="../../../skills/kit/video-kit/template/cinematic.js"></script>
+</body></html>
