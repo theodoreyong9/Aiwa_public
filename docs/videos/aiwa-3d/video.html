@@ -1,0 +1,203 @@
+<!doctype html>
+<!-- AIWA — « Your Universe. Your Will. » : the real 3D head of the agent, rendered frame by frame in WebGL (software), the voice drives its mouth. See script.md. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:'Geist';font-weight:500;src:url(fonts/geist-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist';font-weight:800;src:url(fonts/geist-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'GeistMono';font-weight:400;src:url(fonts/geist-mono-latin-400-normal.woff2) format('woff2')}
+html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:relative;width:100vw;height:100vh;overflow:hidden;background:#050408;font-family:Geist,Arial,sans-serif;color:#f4efe6}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+#txt{position:absolute;inset:0;pointer-events:none}
+.t{position:absolute;transform:translate(-50%,-50%);font-weight:800;line-height:.95;letter-spacing:-.045em;text-transform:uppercase;white-space:pre}
+#fx{position:absolute;inset:0;pointer-events:none}
+</style></head>
+<body><div id="stage"><canvas id="gl"></canvas><div id="txt"></div><canvas id="fx"></canvas></div>
+<script src="../../../skills/kit/video-kit/template/motion.js"></script>
+<script src="head-data.js"></script><script src="lip.js"></script>
+<script>
+const M = window.M, B = 60 / 118;
+const PINK = [0.96, 0.48, 0.8], VIOLET = [0.55, 0.31, 0.85], CYAN = [0.33, 0.85, 0.93];
+const W = innerWidth, H = innerHeight, vmin = Math.min(W, H) / 100;
+/* ================= the head ================= */
+function parseHead() {
+  const bin = atob(window.HEAD_B64), buf = new ArrayBuffer(bin.length), u8 = new Uint8Array(buf); for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+  const dv = new DataView(buf); let o = 0;
+  const rI = () => { const v = dv.getInt32(o, true); o += 4; return v; }, rF = () => { const v = dv.getFloat32(o, true); o += 4; return v; }, rS = () => { const v = dv.getUint16(o, true); o += 2; return v; }, rB = () => dv.getUint8(o++);
+  const V = rI(), T = rI(); const marks = new Float32Array(39).map(() => rF());
+  const pos = new Float32Array(V * 3).map(() => rF()), nor = new Float32Array(V * 3).map(() => rF());
+  const idx = new Uint16Array(T * 3).map(() => rS()), col = new Float32Array(V * 3).map(() => rB() / 255);
+  const n = rI(), shapes = []; for (let k = 0; k < n; k++) { const c = rI(); const si = new Uint16Array(c).map(() => rS()); const sd = new Float32Array(c * 3).map(() => rF()); shapes.push({ si, sd }); }
+  return { V, T, marks, pos, nor, idx, col, shapes };
+}
+const HD = parseHead();
+const SH = { JAW_OPEN: 0, AA: 1, OH: 2, OU: 3, EE: 4, PP: 5, BLINK_L: 6, BLINK_R: 7, SMILE_L: 8, SMILE_R: 9, BROWS_UP_C: 10, BROWS_UP_L: 11, BROWS_UP_R: 12, BROWS_DOWN_L: 13, BROWS_DOWN_R: 14, EYES_LEFT: 15, EYES_RIGHT: 16, EYES_UP: 17, EYES_DOWN: 18, FUNNEL: 19, FF: 20, SS: 21, CHEEK_L: 22, CHEEK_R: 23, SQUINT_L: 24, SQUINT_R: 25, MOUTH_L: 26, MOUTH_R: 27, PUCKER: 28, SNEER: 29, FROWN_L: 30, FROWN_R: 31 };
+const cur = new Float32Array(HD.V * 3);
+function bend(w) { cur.set(HD.pos); for (let k = 0; k < HD.shapes.length; k++) { const wk = w[k]; if (!wk) continue; const s = HD.shapes[k]; for (let j = 0; j < s.si.length; j++) { const i = s.si[j] * 3; cur[i] += s.sd[j * 3] * wk; cur[i + 1] += s.sd[j * 3 + 1] * wk; cur[i + 2] += s.sd[j * 3 + 2] * wk; } } }
+/* ================= GL ================= */
+const cv = document.getElementById('gl'); cv.width = W; cv.height = H;
+const gl = cv.getContext('webgl', { antialias: true, preserveDrawingBuffer: true, alpha: false });
+const mk = (vs, fs) => { const p = gl.createProgram(); for (const [t, s] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) { const x = gl.createShader(t); gl.shaderSource(x, s); gl.compileShader(x); if (!gl.getShaderParameter(x, gl.COMPILE_STATUS)) console.error(gl.getShaderInfoLog(x)); gl.attachShader(p, x); } gl.linkProgram(p); return p; };
+const U = (p, n) => gl.getUniformLocation(p, n);
+const skin = mk(`attribute vec3 p,n,c;uniform mat4 mvp,mm;varying vec3 vN,vW,vC;void main(){vN=mat3(mm)*n;vW=(mm*vec4(p,1.)).xyz;vC=c;gl_Position=mvp*vec4(p,1.);}`,
+`precision highp float;varying vec3 vN,vW,vC;uniform vec3 eye,keyDir,keyCol,fillCol,rimCol,tint;uniform float amb,alpha,expo;void main(){vec3 N=normalize(vN),V=normalize(eye-vW),L=normalize(keyDir);float wrap=pow(max(dot(N,L)*.78+.22,0.),1.35);vec3 base=vC*vC*tint;vec3 col=base*(amb+wrap*keyCol)+base*max(dot(N,normalize(vec3(.8,-.2,.6))),0.)*fillCol*.6;col+=pow(max(dot(N,normalize(L+V)),0.),30.)*.32*keyCol;float f=pow(1.-max(dot(N,V),0.),2.2);float back=.5+.9*max(dot(N,normalize(vec3(.75,.25,-.6))),0.);float lum=dot(base,vec3(.3,.59,.11));col+=rimCol*f*back*1.5*smoothstep(.02,.1,lum);gl_FragColor=vec4(pow(col*expo,vec3(.45))*alpha,1.);}`);
+const bgp = mk(`attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}`,
+`precision mediump float;uniform vec2 r;uniform float t;uniform vec3 c1,c2,c3;uniform float k;float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<4;i++){v+=a*n(p);p*=2.03;a*=.5;}return v;}void main(){vec2 uv=gl_FragCoord.xy/r;vec2 p=(uv-.5)*vec2(r.x/r.y,1.);float q=fbm(p*2.+t*.04),w=fbm(p*2.+q*2.2+vec2(t*.06,-t*.05));vec3 ink=vec3(.02,.016,.03);vec3 c=mix(ink,c2,smoothstep(.35,.9,w)*.7*k);c=mix(c,c1,smoothstep(.5,1.,q)*.55*k);c=mix(c,c3,smoothstep(.7,1.,w*q*1.9)*.25*k);float s=step(.9965,h(floor(gl_FragCoord.xy/2.)));c+=s*.5*k;float v=smoothstep(1.3,.2,length(uv-.5)*1.5);gl_FragColor=vec4(c*v+ink*(1.-v),1.);}`);
+const glowp = mk(`attribute vec2 a;varying vec2 q;void main(){q=a;gl_Position=vec4(a,0.,1.);}`,
+`precision mediump float;varying vec2 q;uniform vec2 c,rad;uniform vec3 col;uniform float al;void main(){vec2 d=(q-c)/rad;float v=exp(-dot(d,d)*3.2);gl_FragColor=vec4(col*v*al,v*al);}`);
+const linep = mk(`attribute vec3 p;uniform mat4 mvp;void main(){gl_Position=mvp*vec4(p,1.);}`, `precision mediump float;uniform vec3 col;uniform float al;void main(){gl_FragColor=vec4(col*al,al);}`);
+const quad = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, quad); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+const bPos = gl.createBuffer(), bNor = gl.createBuffer(), bCol = gl.createBuffer(), bIdx = gl.createBuffer(), bLine = gl.createBuffer();
+gl.bindBuffer(gl.ARRAY_BUFFER, bNor); gl.bufferData(gl.ARRAY_BUFFER, HD.nor, gl.STATIC_DRAW); gl.bindBuffer(gl.ARRAY_BUFFER, bCol); gl.bufferData(gl.ARRAY_BUFFER, HD.col, gl.STATIC_DRAW);
+gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, bIdx); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, HD.idx, gl.STATIC_DRAW);
+/* matrices (column-major) */
+const mul = (A, Bm) => { const o = new Float32Array(16); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { let v = 0; for (let k = 0; k < 4; k++) v += A[k * 4 + j] * Bm[i * 4 + k]; o[i * 4 + j] = v; } return o; };
+const persp = (fov, a, n, f) => { const t = 1 / Math.tan(fov / 2); return new Float32Array([t / a, 0, 0, 0, 0, t, 0, 0, 0, 0, (f + n) / (n - f), -1, 0, 0, 2 * f * n / (n - f), 0]); };
+const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]], cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], norm = (a) => { const l = Math.hypot(...a) || 1; return [a[0] / l, a[1] / l, a[2] / l]; }, dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const lookAt = (e, c, up) => { const f = norm(sub(c, e)), s = norm(cross(f, up)), u = cross(s, f); return new Float32Array([s[0], u[0], -f[0], 0, s[1], u[1], -f[1], 0, s[2], u[2], -f[2], 0, -dot(s, e), -dot(u, e), dot(f, e), 1]); };
+const model = (p, yaw, pitch, roll, sc) => { const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch), cr = Math.cos(roll), sr = Math.sin(roll);
+  const Ry = [cy, 0, -sy, 0, 0, 1, 0, 0, sy, 0, cy, 0, 0, 0, 0, 1], Rx = [1, 0, 0, 0, 0, cp, sp, 0, 0, -sp, cp, 0, 0, 0, 0, 1], Rz = [cr, sr, 0, 0, -sr, cr, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];
+  let R = mul(Ry, mul(Rx, Rz)); for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) R[i * 4 + j] *= sc; R[12] = p[0]; R[13] = p[1]; R[14] = p[2]; return R; };
+const ease = M.ease, prog = M.prog, clamp = M.clamp, lerp = (a, b, t) => a + (b - a) * t;
+/* ================= the timeline (script.md) ================= */
+const S = {}; window.SCHED.forEach(([id, t0, nb]) => { S[id] = { t0, t1: t0 + nb * B }; });
+const LIP = window.LIP;
+const lipAt = (t) => { const i = Math.floor(t * 30); return i >= 0 && i < LIP.length ? LIP[i] : 0; };
+const blinkAt = (t, seed) => { const per = 3.1 + (seed % 3) * 0.4, u = ((t + seed * 0.9) % per); return u < 0.16 ? Math.sin(u / 0.16 * Math.PI) : 0; };
+function weights(o) {
+  const w = new Float32Array(34); const e = o.speak || 0, t = o.t || 0;
+  const bl = Math.max(o.blink || 0, blinkAt(t, o.seed || 0)); w[SH.BLINK_L] = bl; w[SH.BLINK_R] = bl;
+  w[SH.JAW_OPEN] = 0.34 * e; w[SH.AA] = e * 0.45 * (0.5 + 0.5 * Math.sin(t * 13)); w[SH.OH] = e * 0.4 * (0.5 + 0.5 * Math.sin(t * 9 + 1)); w[SH.EE] = e * 0.3 * (0.5 + 0.5 * Math.sin(t * 11 + 2)); w[SH.PP] = (1 - e) * 0.0;
+  const sm = o.smile || 0; w[SH.SMILE_L] = sm; w[SH.SMILE_R] = sm; w[SH.CHEEK_L] = sm * 0.4; w[SH.CHEEK_R] = sm * 0.4;
+  const br = o.brows || 0; w[SH.BROWS_UP_C] = br > 0 ? br : 0; w[SH.BROWS_DOWN_L] = br < 0 ? -br : 0; w[SH.BROWS_DOWN_R] = br < 0 ? -br : 0;
+  const gx = o.gx || 0, gy = o.gy || 0; w[SH.EYES_LEFT] = gx > 0 ? gx : 0; w[SH.EYES_RIGHT] = gx < 0 ? -gx : 0; w[SH.EYES_UP] = gy > 0 ? gy : 0; w[SH.EYES_DOWN] = gy < 0 ? -gy : 0;
+  return w;
+}
+/* the scene of a time: camera, palette, heads, sprites, lines */
+function scene(t) {
+  const ID = Object.keys(S).find((k) => t >= S[k].t0 && t < S[k].t1) || 'free', s = S[ID], u = t - s.t0;
+  const out = { ID, u, cam: { eye: [0, 0.1, 9], at: [0, 0, 0], fov: 0.62 }, pal: [PINK, VIOLET, CYAN], bgk: 0.9, heads: [], glows: [], lines: [] };
+  const head = (x, y, z, yaw, o) => out.heads.push(Object.assign({ p: [x, y, z], yaw, pitch: 0, roll: 0, sc: 1, key: PINK, rim: PINK, tint: [1, 1, 1], alpha: 1, amb: 0.12, expo: 0.86, t, seed: out.heads.length }, o));
+  const glow = (x, y, z, r, col, al) => out.glows.push({ p: [x, y, z], r, col, al });
+  const D = 6.3;
+  if (ID === 'hook') {
+    const e1 = ease.outCubic(clamp(u / 5.0, 0, 1));
+    out.cam.eye = [lerp(0.6, -0.6, e1), 0.1, lerp(8.5, 4.3, e1)]; out.cam.at = [-1.15, 0, 0];
+    const ign = prog(t, 0.2, 1.6, ease.inOutCubic);
+    head(0.1, -0.05, 0, lerp(0.7, -0.22, ease.outCubic(clamp((u - 0.6) / 2.4, 0, 1))), { key: PINK, rim: PINK, amb: 0.05 + 0.15 * ign, expo: 0.25 + 0.85 * ign, blink: 1 - prog(t, 1.5, 0.35), speak: lipAt(t), pitch: 0.03, brows: 0.2 * prog(t, 2, 0.4) });
+    glow(0.1, 0.0, -0.8, 3.2, PINK, 0.35 * ign); out.bgk = 0.25 + 0.55 * ign;
+  } else if (ID === 'recruit' || ID === 'sell') {
+    const sell = ID === 'sell', cA = sell ? VIOLET : PINK, cB = CYAN;
+    const a = sell ? lerp(-0.45, 0.45, ease.inOutCubic(clamp(u / (s.t1 - s.t0), 0, 1))) : lerp(-0.12, 0.12, clamp(u / 7, 0, 1));
+    out.cam.eye = [D * Math.sin(a), 0.0, D * Math.cos(a)]; out.cam.at = [0, -0.45, 0];
+    const appear = prog(t, s.t0 + (sell ? 4.0 : 3.4), 0.9, ease.outCubic);
+    head(-1.55, -0.1, 0, -0.5, { key: cA, rim: cA, speak: lipAt(t), smile: 0.2 });
+    head(1.55, -0.1, 0, 0.5, { key: cB, rim: cB, alpha: appear, amb: 0.2 * appear, expo: 0.2 + 0.8 * appear, smile: 0.1 * appear });
+    glow(-1.55, 0, -0.9, 2.6, cA, 0.3); glow(1.55, 0, -0.9, 2.6, cB, 0.3 * appear);
+    const k = prog(t, s.t0 + (sell ? 4.0 : 3.4), 1.6, ease.inOutCubic); if (appear > 0) { out.lines.push({ a: [-0.8, 0.1, 0], b: [lerp(-0.8, 0.8, k), 0.1, 0], col: cA, al: 0.8 }); glow(lerp(-0.8, 0.8, k), 0.1, 0, 0.5, [1, 1, 1], 0.9 * (k < 1 ? 1 : 0.0)); }
+  } else if (ID === 'notbot') {
+    out.cam.eye = [lerp(-0.5, 0.2, u / 4), 0.1, lerp(6.4, 4.6, ease.inOutCubic(clamp(u / 4, 0, 1)))]; out.cam.at = [0.9, 0, 0];
+    const lonely = prog(t, s.t0 + 2.4, 0.8);
+    head(0.9, -0.05, 0, lerp(-0.3, 0.35, lonely), { key: PINK, rim: PINK, amb: 0.1, expo: lerp(0.9, 0.55, lonely), speak: lipAt(t), brows: -0.35 * lonely, smile: 0 });
+    glow(0.9, 0, -0.8, 2.4, PINK, 0.26 * (1 - 0.5 * lonely)); out.bgk = 0.5 - 0.25 * lonely;
+  } else if (ID === 'each') {
+    out.cam.eye = [lerp(-0.6, 0.6, clamp(u / 7, 0, 1)), 0.2, lerp(8.8, 7.2, ease.inOutCubic(clamp(u / 7, 0, 1)))]; out.cam.at = [0, -0.1, 0];
+    [[-2.5, PINK, 0.5, -0.5], [0, VIOLET, 1.1, 0.0], [2.5, CYAN, 1.7, 0.5]].forEach(([x, c, d, y], i) => { const a = prog(t, s.t0 + d, 0.9, ease.outCubic); head(x, -0.1, 0, i === 0 ? -0.35 : i === 2 ? 0.35 : 0, { key: c, rim: c, alpha: a, expo: 0.2 + 0.8 * a, amb: 0.2 * a, speak: i === 0 ? lipAt(t) : 0, smile: 0.2 * a, seed: i * 2 }); glow(x, 0, -0.9, 2.6, c, 0.3 * a); glow(x, -1.45, 0, 1.2, c, 0.35 * a); });
+  } else if (ID === 'want') {
+    const cut = Math.min(3, Math.floor(u / 1.02));
+    const cams = [{ eye: [-1.0, 0.15, 2.4], at: [-1.1, 0.1, 0] }, { eye: [0, 0.1, 6.2], at: [0, 0, 0] }, { eye: [-3.4, 0.5, 4.6], at: [0.8, 0, 0] }, { eye: [3.4, -0.2, 5.0], at: [-0.8, 0, 0] }];
+    out.cam.eye = cams[cut].eye; out.cam.at = cams[cut].at; out.cam.fov = cut === 0 ? 0.5 : 0.62;
+    const cc = [PINK, CYAN, VIOLET, PINK][cut];
+    head(-1.55, -0.1, 0, -0.5, { key: PINK, rim: PINK, speak: lipAt(t), smile: 0.1, gx: -0.5 }); head(1.55, -0.1, 0, 0.5, { key: CYAN, rim: CYAN, smile: 0.2, gx: 0.5 });
+    glow(-1.55, 0, -0.9, 2.6, PINK, 0.3); glow(1.55, 0, -0.9, 2.6, CYAN, 0.3); out.pal = [cc, VIOLET, CYAN];
+  } else if (ID === 'give') {
+    out.cam.eye = [lerp(0.6, -0.6, clamp(u / 4, 0, 1)), 0.2, 6.3]; out.cam.at = [0, -0.05, 0];
+    head(-1.55, -0.1, 0, -0.5, { key: PINK, rim: PINK, speak: lipAt(t), smile: 0.2 }); head(1.55, -0.1, 0, 0.5, { key: CYAN, rim: CYAN, smile: 0.2 + 0.3 * prog(t, s.t0 + 3.0, 0.4) });
+    glow(-1.55, 0, -0.9, 2.6, PINK, 0.3); glow(1.55, 0, -0.9, 2.6, CYAN, 0.3);
+    const go = prog(t, s.t0 + 0.7, 0.9, ease.inOutCubic), back = prog(t, s.t0 + 2.9, 0.9, ease.inOutCubic);
+    const x = go < 1 ? lerp(-0.8, 0.8, go) : lerp(0.8, -0.8, back);
+    glow(x, 0.15 + 0.15 * Math.sin(u * 4), 0.2, 0.7, go < 1 || back > 0 ? [1, 0.85, 0.95] : [1, 0.85, 0.95], t > s.t0 + 0.5 ? 1 : 0);
+    for (let i = 1; i < 6; i++) glow(x + (go < 1 ? -i * 0.18 : i * 0.18), 0.15, 0.2, 0.4 - i * 0.05, PINK, 0.5 / i);
+    const ring = prog(t, s.t0 + 1.9, 0.5, ease.outCubic); if (ring > 0 && back < 0.01) glow(0.8, 0.15, 0.2, 1.2 * ring, VIOLET, 0.6);
+  } else if (ID === 'ctx') {
+    out.cam.eye = [0, 0.1, lerp(5.6, 4.6, clamp(u / 3, 0, 1))]; out.cam.at = [0, -0.55, 0];
+    head(0, -0.1, 0, lerp(-0.25, 0.2, clamp(u / 3, 0, 1)), { key: PINK, rim: VIOLET, sc: 1.5, speak: lipAt(t), amb: 0.12, expo: 0.75, smile: 0.2 }); glow(0, 0, -1.2, 4.5, VIOLET, 0.35); out.bgk = 1.0;
+  } else if (ID === 'os') {
+    const k = ease.inOutCubic(clamp(u / 5.4, 0, 1));
+    out.cam.eye = [lerp(0, 5, k * 0.9), lerp(0.1, 2.0, k), lerp(5.5, 17, k)]; out.cam.at = [0, 0, 0];
+    const pts = []; const N = 11; for (let i = 0; i < N; i++) { const a = i / N * 6.283 * 1.0 + 0.3, r = 3.6 + 2.2 * ((i * 7) % 3) / 2, y = ((i * 5) % 7 - 3) * 0.55; pts.push([Math.cos(a) * r, y, Math.sin(a) * r * 0.55 - 2]); }
+    const cols = [PINK, VIOLET, CYAN];
+    head(0, -0.1, 0, lerp(-0.1, 0.0, k), { key: PINK, rim: PINK, speak: 0, smile: 0.25, seed: 1 });
+    pts.forEach((p, i) => { const a = prog(t, s.t0 + 1.0 + i * 0.28, 0.6, ease.outCubic); head(p[0], p[1], p[2], Math.atan2(-p[0], 8) * 1.3, { key: cols[i % 3], rim: cols[i % 3], alpha: a, expo: 0.15 + 0.85 * a, amb: 0.2 * a, sc: 0.7, seed: i + 2 }); glow(p[0], p[1], p[2] - 0.4, 1.4, cols[i % 3], 0.22 * a); out.lines.push({ a: [0, 0, 0], b: p, col: cols[i % 3], al: 0.25 * a }); const q = pts[(i + 3) % N]; out.lines.push({ a: p, b: q, col: cols[(i + 1) % 3], al: 0.18 * a }); });
+    out.bgk = 0.8;
+  } else if (ID === 'aiwa') {
+    const k = ease.outCubic(clamp(u / 3.2, 0, 1));
+    out.cam.eye = [lerp(-0.1, 0.35, k), lerp(0.18, 0.1, k), lerp(1.7, 4.6, k)]; out.cam.at = [lerp(-0.05, -1.0, k), lerp(0.1, 0, k), 0]; out.cam.fov = lerp(0.5, 0.62, k);
+    head(0, -0.05, 0, lerp(-0.12, -0.28, k), { key: PINK, rim: VIOLET, speak: lipAt(t), smile: 0.25, amb: 0.14, expo: 0.9 }); glow(0, 0, -1.0, 3.4, PINK, 0.34); out.bgk = 0.9;
+  } else { // free
+    out.cam.eye = [lerp(-0.2, 0.3, clamp(u / 7, 0, 1)), 0.1, lerp(5.0, 4.4, clamp(u / 7, 0, 1))]; out.cam.at = [-1.2, 0, 0];
+    head(0.1, -0.05, 0, -0.25, { key: PINK, rim: VIOLET, speak: lipAt(t), smile: 0.45, amb: 0.14 }); glow(0.1, 0, -1.0, 3.2, PINK, 0.32); out.bgk = 0.85;
+  }
+  return out;
+}
+/* ================= text ================= */
+const TXT = document.getElementById('txt'), texts = [];
+function T(text, at, out, x, y, size, o = {}) { const d = document.createElement('div'); d.className = 't'; d.style.left = x + '%'; d.style.top = y + '%'; d.style.fontSize = (size * vmin) + 'px'; d.style.textAlign = o.align || 'center'; if (o.w) d.style.width = o.w + '%'; if (o.color) d.style.color = o.color; if (o.weight) d.style.fontWeight = o.weight; if (o.font) d.style.fontFamily = o.font; if (o.spacing !== undefined) d.style.letterSpacing = o.spacing + 'em'; if (o.lower) d.style.textTransform = 'none'; TXT.appendChild(d);
+  const k = M.kinetic(d, text, { mode: o.mode || 'lines', effect: o.effect || 'mask', at, dur: o.dur, stagger: o.stagger ?? 0.12, out: out ? { at: out, effect: 'fade' } : undefined, accent: o.accent }); texts.push({ k, d, at, out }); }
+const P = '#f47bcb', C = '#55d9ed', V = '#a07af0';
+const st = (id, d) => S[id].t0 + d;
+T('FREE', 1.3, 4.9, 27, 28, 18, { accent: { FREE: P } }); T('UNLIMITED', 1.9, 4.9, 27, 48, 13); T('AI INTERVIEWS.', 2.7, 4.9, 27, 68, 9.4, { accent: { INTERVIEWS: C } });
+T('YOU RECRUIT?', st('recruit', 0.1), st('recruit', 1.3), 50, 14, 8.6, { accent: { RECRUIT: P } }); T('UNLIMITED INTERVIEWS.\nFREE.', st('recruit', 1.2), st('recruit', 3.6), 50, 17, 7.2, { accent: { FREE: P } });
+T('AND YOUR CANDIDATES\nCOME WITH THEIR OWN AI.', st('recruit', 3.6), st('recruit', 7.0), 50, 86, 6.0, { accent: { CANDIDATES: C, AI: C } });
+T('YOU SELL?', st('sell', 0.1), st('sell', 1.3), 50, 14, 8.6, { accent: { SELL: V } }); T('AN UNLIMITED AI SALESPERSON.\nFREE.', st('sell', 1.2), st('sell', 3.9), 50, 17, 6.8, { accent: { FREE: V } });
+T('AND YOUR CUSTOMERS\nCOME WITH THEIR OWN AI.', st('sell', 4.2), st('sell', 7.0), 50, 86, 6.0, { accent: { CUSTOMERS: C, AI: C } });
+T('NOT ONE MORE\nCHATBOT.', st('notbot', 0.2), st('notbot', 2.1), 24, 40, 9, { accent: { CHATBOT: P } }); T('NOT AN AI THAT WORKS\nONLY FOR YOU.', st('notbot', 2.2), st('notbot', 4.0), 24, 40, 7.4, { accent: { ONLY: P } });
+T('INTELLIGENCE', st('each', 1.7), st('each', 7.0), 20, 90, 4.6, { spacing: 0.02, accent: { INTELLIGENCE: P } }); T('CONTEXT', st('each', 3.4), st('each', 7.0), 50, 90, 4.6, { accent: { CONTEXT: V } }); T('CONTROL', st('each', 5.0), st('each', 7.0), 80, 90, 4.6, { accent: { CONTROL: C } });
+T('EVERYONE COMES WITH\nTHEIR OWN', st('each', 0.2), st('each', 3.0), 50, 13, 6, { accent: { OWN: P } });
+['MEET', 'BUILD', 'NEGOTIATE', 'COLLABORATE'].forEach((w, i) => T(w, st('want', 0.55 + i * 0.66), st('want', 0.55 + i * 0.66 + 0.6), 50, 50, w.length > 7 ? 13 : 20, { mode: 'chars', stagger: 0.025, accent: { [w]: [P, C, V, P][i] } }));
+T('GIVE THE CONTEXT.', st('give', 0.3), st('give', 1.9), 50, 16, 7, { accent: { CONTEXT: P } }); T('SET THE RIGHTS.', st('give', 1.9), st('give', 3.0), 50, 16, 7, { accent: { RIGHTS: V } }); T('ASK FOR THE RESULT.', st('give', 3.0), st('give', 4.0), 50, 16, 7, { accent: { RESULT: C } });
+T('CONTEXTING IS THE\nNEW MESSAGING.', st('ctx', 0.1), st('ctx', 3.0), 50, 80, 8.6, { accent: { MESSAGING: P } });
+T('A SOCIAL AND ECONOMIC\nOPERATING SYSTEM FOR\nHUMAN–AI COOPERATION.', st('os', 0.5), st('os', 6.0), 24, 88, 4.6, { align: 'left', accent: { SOCIAL: P, ECONOMIC: V, 'HUMAN–AI': C } });
+T('AIWA.', st('aiwa', 0.4), st('aiwa', 1.9), 28, 46, 22, { mode: 'chars', stagger: 0.09, accent: { 'AIWA.': P }, spacing: 0.04 }); T('YOUR UNIVERSE.\nYOUR WILL.', st('aiwa', 1.9), st('aiwa', 4.0), 28, 50, 8.6, { accent: { WILL: P } });
+T('100% FREE.', st('free', 0.4), st('free', 2.2), 28, 40, 12, { accent: { FREE: P } }); T('IN BETA TODAY.', st('free', 1.5), st('free', 2.9), 28, 56, 9, { accent: { BETA: C } });
+T('COMMENT\nAIWA.', st('free', 3.2), null, 28, 48, 18, { accent: { 'AIWA.': P }, spacing: 0.02 });
+T('Head: « Lisa » by skullvez, CC BY 4.0 (sketchfab.com), adapted · Music: « Bet You Can ver 2 », Kevin MacLeod (incompetech.com), CC BY 4.0', st('free', 4.6), null, 50, 96, 1.5, { weight: 400, font: 'GeistMono, monospace', color: '#6a6080', lower: true, mode: 'words', effect: 'fade', stagger: 0.02, spacing: 0 });
+/* ================= draw ================= */
+function drawScene(sc) {
+  gl.viewport(0, 0, W, H); gl.disable(gl.DEPTH_TEST); gl.disable(gl.BLEND); gl.clearColor(0.02, 0.016, 0.03, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  gl.useProgram(bgp); gl.bindBuffer(gl.ARRAY_BUFFER, quad); let l = gl.getAttribLocation(bgp, 'a'); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, 2, gl.FLOAT, false, 0, 0);
+  gl.uniform2f(U(bgp, 'r'), W, H); gl.uniform1f(U(bgp, 't'), sc.t); gl.uniform3fv(U(bgp, 'c1'), sc.pal[0]); gl.uniform3fv(U(bgp, 'c2'), sc.pal[1]); gl.uniform3fv(U(bgp, 'c3'), sc.pal[2]); gl.uniform1f(U(bgp, 'k'), sc.bgk); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  const view = lookAt(sc.cam.eye, sc.cam.at, [0, 1, 0]), proj = persp(sc.cam.fov, W / H, 0.1, 60), vp = mul(proj, view);
+  const toNdc = (p) => { const x = vp[0] * p[0] + vp[4] * p[1] + vp[8] * p[2] + vp[12], y = vp[1] * p[0] + vp[5] * p[1] + vp[9] * p[2] + vp[13], w = vp[3] * p[0] + vp[7] * p[1] + vp[11] * p[2] + vp[15]; return [x / w, y / w, w]; };
+  gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE);
+  gl.useProgram(glowp); gl.bindBuffer(gl.ARRAY_BUFFER, quad); l = gl.getAttribLocation(glowp, 'a'); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, 2, gl.FLOAT, false, 0, 0);
+  for (const g of sc.glows) { if (g.al <= 0.001) continue; const n = toNdc(g.p); if (n[2] <= 0) continue; const rr = g.r / n[2] * (1 / Math.tan(sc.cam.fov / 2)); gl.uniform2f(U(glowp, 'c'), n[0], n[1]); gl.uniform2f(U(glowp, 'rad'), rr / (W / H), rr); gl.uniform3fv(U(glowp, 'col'), g.col); gl.uniform1f(U(glowp, 'al'), g.al); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); }
+  gl.useProgram(linep); gl.uniformMatrix4fv(U(linep, 'mvp'), false, vp); l = gl.getAttribLocation(linep, 'p'); gl.bindBuffer(gl.ARRAY_BUFFER, bLine); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, 3, gl.FLOAT, false, 0, 0);
+  for (const ln of sc.lines) { gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([...ln.a, ...ln.b]), gl.DYNAMIC_DRAW); gl.uniform3fv(U(linep, 'col'), ln.col); gl.uniform1f(U(linep, 'al'), ln.al); gl.drawArrays(gl.LINES, 0, 2); }
+  gl.enable(gl.DEPTH_TEST); gl.disable(gl.BLEND); gl.clear(gl.DEPTH_BUFFER_BIT);
+  gl.useProgram(skin);
+  const ap = gl.getAttribLocation(skin, 'p'), an = gl.getAttribLocation(skin, 'n'), ac = gl.getAttribLocation(skin, 'c');
+  gl.bindBuffer(gl.ARRAY_BUFFER, bNor); gl.enableVertexAttribArray(an); gl.vertexAttribPointer(an, 3, gl.FLOAT, false, 0, 0); gl.bindBuffer(gl.ARRAY_BUFFER, bCol); gl.enableVertexAttribArray(ac); gl.vertexAttribPointer(ac, 3, gl.FLOAT, false, 0, 0);
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, bIdx);
+  // far heads first
+  const heads = sc.heads.slice().sort((a, b) => Math.hypot(...sub(b.p, sc.cam.eye)) - Math.hypot(...sub(a.p, sc.cam.eye)));
+  for (const h of heads) {
+    if (h.alpha <= 0.003) continue;
+    bend(weights(h)); gl.bindBuffer(gl.ARRAY_BUFFER, bPos); gl.bufferData(gl.ARRAY_BUFFER, cur, gl.DYNAMIC_DRAW); gl.enableVertexAttribArray(ap); gl.vertexAttribPointer(ap, 3, gl.FLOAT, false, 0, 0);
+    const mm = model(h.p, h.yaw, h.pitch, h.roll, h.sc);
+    gl.uniformMatrix4fv(U(skin, 'mvp'), false, mul(vp, mm)); gl.uniformMatrix4fv(U(skin, 'mm'), false, mm);
+    gl.uniform3fv(U(skin, 'eye'), sc.cam.eye); gl.uniform3f(U(skin, 'keyDir'), -0.45, 0.55, 0.8); gl.uniform3f(U(skin, 'keyCol'), 0.5 + 0.35 * h.key[0], 0.46 + 0.35 * h.key[1], 0.5 + 0.35 * h.key[2]);
+    gl.uniform3fv(U(skin, 'fillCol'), h.key.map((v) => v * 0.9)); gl.uniform3fv(U(skin, 'rimCol'), h.rim); gl.uniform3fv(U(skin, 'tint'), h.tint); gl.uniform1f(U(skin, 'amb'), h.amb); gl.uniform1f(U(skin, 'alpha'), h.alpha); gl.uniform1f(U(skin, 'expo'), h.expo);
+    gl.drawElements(gl.TRIANGLES, HD.T * 3, gl.UNSIGNED_SHORT, 0);
+  }
+}
+const fx = document.getElementById('fx'); fx.width = W; fx.height = H;
+window.CUTS = window.SCHED.slice(1).map((s) => +s[1].toFixed(3)); window.TOTAL_SECONDS = window.TOTAL3D;
+window.READY = (document.fonts && document.fonts.ready) || null;
+window.render = (t) => {
+  const sc = scene(t); sc.t = t; drawScene(sc);
+  texts.forEach((x) => { const on = t >= x.at - 0.02 && (x.out == null || t <= x.out + 1.6); x.d.style.display = on ? '' : 'none'; if (on) x.k.set(t); });
+  // grain and vignette on top
+  M.grain && M.grain(fx, t, 0.055); 
+};
+</script></body></html>
