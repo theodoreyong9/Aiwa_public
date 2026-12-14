@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- A character-select screen made from one picture: the picture is cut into layers (prep.py), the layers move at different depths, the tentacles sway, the lights pulse, and the screen of the game is drawn over it.
+     Render: node skills/kit/video-kit/src/cli.js render docs/videos/aiwa-select/video.html frames --seconds=10 --width=1080 --height=1920 -->
+<html lang="en"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Geist';font-weight:600;src:url(fonts/geist-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'GeistMono';font-weight:400;src:url(fonts/geist-mono-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Serif';font-style:italic;font-weight:400;src:url(fonts/InstrumentSerif-Italic.ttf) format('truetype')}
+html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const W=1080,H=1920,IH=1620,c=document.getElementById('c').getContext('2d'),TAU=Math.PI*2;
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,b)=>clamp((t-a)/(b-a)),ease=x=>1-Math.pow(1-x,4),sm=x=>x*x*(3-2*x);
+const L={};const files={bg:'src/bg.jpg',char:'src/char.png',tent:'src/tent.png',red:'src/red.png',cyan:'src/cyan.png'};
+window.READY=Promise.all([document.fonts.load('600 100px Geist'),document.fonts.load('400 30px GeistMono'),document.fonts.load('italic 400 100px Serif'),
+ ...Object.entries(files).map(([k,f])=>new Promise(r=>{const i=new Image();i.onload=()=>{L[k]=i;r()};i.src=f}))]);
+// the scratch canvas for the light that sweeps over the suit
+const sw=document.createElement('canvas');sw.width=W;sw.height=IH;const s2=sw.getContext('2d');
+// a deterministic field of sparks and dust
+const SP=Array.from({length:84},(_,i)=>{const r=(n)=>{const x=Math.sin(i*127.1+n*311.7)*43758.5453;return x-Math.floor(x)};return{x:r(1)*W,y:r(2)*H,k:1+Math.floor(r(3)*2),a:20+r(4)*60,ph:r(5)*TAU,m:1+Math.floor(r(6)*3),s:.8+r(7)*2.6,col:r(8)<.5?'85,217,237':r(8)<.8?'255,70,90':'244,239,230'}});
+function layer(img,depth,cam,zoom,dx=0,dy=0,alpha=1){c.save();c.globalAlpha=alpha;c.translate(W/2,IH/2);const z=zoom*(1+.035*depth);c.scale(z,z);c.translate(-W/2-cam[0]*depth+dx,-IH/2-cam[1]*depth+dy);c.drawImage(img,0,0,W,IH);c.restore()}
+function warped(img,cam,zoom,depth,fx,fy,alpha=1,step=6){c.save();c.globalAlpha=alpha;c.translate(W/2,IH/2);const z=zoom*(1+.035*depth);c.scale(z,z);c.translate(-W/2-cam[0]*depth,-IH/2-cam[1]*depth);
+  for(let y=0;y<IH;y+=step)c.drawImage(img,0,y,W,step,fx(y),y+fy(y),W,step+1.2);c.restore()}
+function T(str,x,y,size,o={}){c.save();c.font=`${o.italic?'italic ':''}${o.serif?'400':o.mono?'400':'600'} ${size}px ${o.serif?'Serif':o.mono?'GeistMono':'Geist'}, sans-serif`;c.letterSpacing=(o.track??0)+'px';c.textAlign=o.align||'left';c.textBaseline='alphabetic';c.globalAlpha=o.a??1;
+  if(o.skew){c.translate(x,y);c.transform(1,0,-o.skew,1,0,0);x=0;y=0}
+  if(o.outline){c.lineWidth=o.outline;c.strokeStyle=o.color||'#f4efe6';c.strokeText(str,x,y)}else{c.fillStyle=o.color||'#f4efe6';c.fillText(str,x,y)}c.restore()}
+function bar(x,y,w,label,val,t,col,delay){const p=ease(P(t,delay,delay+1.1));c.save();T(label,x,y-14,22,{mono:1,track:4,color:'rgba(244,239,230,.75)'});T(String(Math.round(val*p*100)),x+w,y-14,26,{mono:1,align:'right',color:col});
+  c.fillStyle='rgba(244,239,230,.14)';c.fillRect(x,y,w,8);const g=c.createLinearGradient(x,0,x+w,0);g.addColorStop(0,col);g.addColorStop(1,'#fff');c.fillStyle=g;c.fillRect(x,y,w*val*p,8);
+  c.fillStyle='#fff';c.fillRect(x+w*val*p-3,y-4,6,16);c.restore()}
+function bracket(x,y,w,h,k,col){c.save();c.strokeStyle=col;c.lineWidth=3;for(const[sx,sy]of[[0,0],[1,0],[0,1],[1,1]]){const px=x+sx*w,py=y+sy*h,dx=sx?-k:k,dy=sy?-k:k;c.beginPath();c.moveTo(px,py+dy);c.lineTo(px,py);c.lineTo(px+dx,py);c.stroke()}c.restore()}
+window.render=function(t){
+  const ph=t/10*TAU,breath=Math.sin(ph*2),cam=[Math.sin(ph)*16,Math.sin(ph*2+1)*8],zoom=1.075+.012*Math.sin(ph)+.04*(1-ease(P(t,0,2.2)));
+  c.setTransform(1,0,0,1,0,0);c.fillStyle='#000';c.fillRect(0,0,W,H);
+  // 1. the place behind, far and soft; under the picture the night goes on
+  c.save();const g0=c.createLinearGradient(0,IH-300,0,H);g0.addColorStop(0,'rgba(8,10,16,0)');g0.addColorStop(.35,'#06080d');g0.addColorStop(1,'#000');
+  layer(L.bg,1.7,cam,zoom*1.04);c.restore();
+  // 2. the tentacles behind the body sway; the ones of the front come back over it
+  const sway=(y,k)=>Math.sin(y*.012+ph*2*k)*15+Math.sin(y*.021-ph*k)*9;
+  warped(L.tent,cam,zoom,1.35,y=>sway(y,1),y=>Math.sin(y*.01+ph*2)*5,.95);
+  c.save();c.globalCompositeOperation='lighter';c.filter='blur(14px)';warped(L.tent,cam,zoom,1.35,y=>sway(y,1),y=>Math.sin(y*.01+ph*2)*5,.45+.25*Math.sin(ph*2),10);c.restore();c.filter='none';
+  // 3. the character: she breathes (the upper body rises and falls, the head leans a little), the feet stay
+  const fy=y=>-breath*7*(1-sm(clamp(y/(IH*.72)))),fx=y=>Math.sin(ph)*6*Math.pow(1-y/IH,1.6);
+  warped(L.char,cam,zoom,0,fx,fy,1,4);
+  // 4. the lights of the suit: the red of the visor pulses, the cyan of the sign answers
+  const pulse=Math.pow(Math.max(0,Math.sin(ph*2-.6)),2),flash=Math.exp(-Math.max(0,t-.5)*5)*(t>.5?1:0)+Math.exp(-Math.max(0,t-7.7)*6)*(t>7.7?1:0);
+  c.save();c.globalCompositeOperation='lighter';c.filter='blur(22px)';warped(L.red,cam,zoom,0,fx,fy,Math.min(1,.45+.55*pulse+flash),8);c.filter='blur(7px)';warped(L.red,cam,zoom,0,fx,fy,Math.min(1,.55+.45*pulse+flash),6);c.filter='none';
+  warped(L.red,cam,zoom,0,fx,fy,.6+.4*pulse,6);c.filter='blur(14px)';warped(L.cyan,cam,zoom,0,fx,fy,.5+.5*Math.pow(Math.max(0,Math.sin(ph*2+1.3)),2)+flash*.6,8);c.restore();c.filter='none';
+  // 5. a band of light that crosses the suit (it only shows where the character is)
+  const bx=((t/5)%1)*(W+900)-450;s2.clearRect(0,0,W,IH);s2.globalCompositeOperation='source-over';const gr=s2.createLinearGradient(bx-170,0,bx+170,IH*.38);gr.addColorStop(0,'rgba(255,255,255,0)');gr.addColorStop(.5,'rgba(190,235,255,.55)');gr.addColorStop(1,'rgba(255,255,255,0)');s2.fillStyle=gr;s2.fillRect(0,0,W,IH);
+  s2.globalCompositeOperation='destination-in';s2.drawImage(L.char,0,0,W,IH);c.save();c.globalCompositeOperation='screen';c.translate(W/2,IH/2);c.scale(zoom,zoom);c.translate(-W/2-cam[0],-IH/2-cam[1]);c.globalAlpha=.8;c.drawImage(sw,0,0);c.restore();
+  // 6. sparks and dust, in front
+  c.save();c.globalCompositeOperation='lighter';for(const p of SP){const y=((p.y-t*p.k*H/10)%H+H)%H,x=p.x+Math.sin(ph*p.m+p.ph)*p.a,al=(.25+.75*Math.pow(.5+.5*Math.sin(ph*p.m*2+p.ph),2))*(p.col==='244,239,230'?.35:.8);
+    const gg=c.createRadialGradient(x,y,0,x,y,p.s*5);gg.addColorStop(0,`rgba(${p.col},${al})`);gg.addColorStop(1,`rgba(${p.col},0)`);c.fillStyle=gg;c.fillRect(x-p.s*5,y-p.s*5,p.s*10,p.s*10)}c.restore();
+  // 7. below the picture the night continues, with the floor of the arena
+  c.save();c.fillStyle=g0;c.fillRect(0,IH-300,W,H-IH+300);c.restore();
+  const floor=c.createLinearGradient(0,IH-160,0,H);floor.addColorStop(0,'rgba(0,0,0,0)');floor.addColorStop(.5,'rgba(4,6,12,.94)');floor.addColorStop(1,'#000');c.fillStyle=floor;c.fillRect(0,IH-160,W,H-IH+160);
+  // ---- the screen of the game ----
+  const a=ease(P(t,.2,1.2));
+  // the top bar
+  c.save();c.fillStyle='rgba(0,0,0,.55)';c.fillRect(0,0,W,150);const gt=c.createLinearGradient(0,0,0,150);gt.addColorStop(0,'rgba(0,0,0,.7)');gt.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=gt;c.fillRect(0,0,W,170);c.restore();
+  T('SELECT YOUR UNIT',54,96,30,{mono:1,track:9,a:a});c.fillStyle='rgba(244,239,230,.28)';c.fillRect(54,118,W-108,2);c.fillStyle='#f47bcb';c.fillRect(54,118,(W-108)*(.24+.0*t),2);
+  T('P1',W-54,96,30,{mono:1,track:6,align:'right',color:'#55d9ed',a:a});if(Math.floor(t*2)%2===0)T('▮',W-120,96,30,{mono:1,color:'#f47bcb',align:'right'});
+  // the line of the series, vertical on the left
+  c.save();c.translate(70,820);c.rotate(-Math.PI/2);T('AIWA SERIES · UNIT 01 · SENTINEL',0,0,24,{mono:1,track:12,color:'rgba(244,239,230,.55)',a:a});c.restore();
+  // the name: it slams in, a double of it outlined behind, and an edge of colour
+  const sl=ease(P(t,.35,.85)),jit=t<1.1?Math.sin(t*90)*8*(1-P(t,.35,1.1)):0;
+  c.save();c.translate(0,(1-sl)*90);c.globalAlpha=sl;
+  T('AIWA',54+jit-14,1752,300,{outline:3,skew:.14,color:'rgba(244,123,203,.9)',track:-10});T('AIWA',54-jit,1752,300,{skew:.14,color:'#f4efe6',track:-10});
+  c.restore();
+  T('Your universe. Your will.',64,1830,66,{serif:1,italic:1,color:'#f47bcb',a:ease(P(t,1.0,1.8))});
+  // the three bars: her three words
+  const bx0=620;c.save();c.globalAlpha=a*.55;c.fillStyle='#000';c.fillRect(bx0-24,1290,436+48,226);c.restore();T('CLASS',bx0,1330,22,{mono:1,track:6,color:'rgba(244,239,230,.6)',a:a});T('S',bx0+130,1336,46,{color:'#ffc46e',a:a});
+  bar(bx0,1388,400,'INTELLIGENCE',.94,t,'#f47bcb',1.0);bar(bx0,1448,400,'CONTEXT',.88,t,'#55d9ed',1.25);bar(bx0,1508,400,'CONTROL',.97,t,'#8b50d8',1.5);
+  // the roster: five other places, locked, and hers, lit
+  for(let i=0;i<6;i++){const x=54+i*62,y=1858,on=i===2;c.save();c.globalAlpha=a;c.fillStyle=on?'rgba(244,123,203,.25)':'rgba(244,239,230,.07)';c.fillRect(x,y,48,40);c.strokeStyle=on?'#f47bcb':'rgba(244,239,230,.22)';c.lineWidth=on?3:1.5;c.strokeRect(x,y,48,40);if(!on)T('?',x+24,y+30,24,{mono:1,align:'center',color:'rgba(244,239,230,.4)'});else{c.save();c.beginPath();c.rect(x+2,y+2,44,36);c.clip();c.drawImage(L.char,300,40,420,420,x+2,y+2,44,36);c.restore()}c.restore()}
+  // the lock-in, at the end: READY?
+  const rd=P(t,7.6,8.1),out=1-P(t,9.4,9.8);if(rd>0&&out>0){c.save();c.globalAlpha=out;const sc=1+.35*(1-ease(rd));c.translate(W/2,H*.5);c.scale(sc,sc);T('READY?',0,0,150,{align:'center',skew:.14,color:'#f4efe6',track:8});T('READY?',-6,6,150,{align:'center',skew:.14,outline:3,color:'#55d9ed',track:8});c.restore()}
+  bracket(34,34,W-68,H-68,60,'rgba(244,239,230,.35)');
+  // ---- the film look: a glitch at the entry and at the lock, the dark corners, fine lines, grain ----
+  const gl=Math.max(Math.exp(-Math.max(0,t-.25)*9)*(t>.25?1:0),Math.exp(-Math.max(0,t-7.6)*9)*(t>7.6?1:0));
+  if(gl>.05){const cv=c.canvas;const strip=Math.floor(gl*9);for(let i=0;i<strip;i++){const y=(Math.sin(i*17.3+t*40)*.5+.5)*H,h=20+Math.abs(Math.sin(i*5.1))*80,dx=(Math.sin(i*9.7+t*60))*40*gl;c.drawImage(cv,0,y,W,h,dx,y,W,h)}
+    c.save();c.globalCompositeOperation='screen';c.globalAlpha=.35*gl;c.fillStyle='#f0f';c.fillRect(0,0,6,H);c.fillStyle='#0ff';c.fillRect(W-6,0,6,H);c.restore()}
+  c.save();c.fillStyle='rgba(255,255,255,.035)';for(let y=(t*40)%6;y<H;y+=6)c.fillRect(0,y,W,1.5);c.restore();
+  const v=c.createRadialGradient(W/2,H*.45,H*.32,W/2,H*.5,H*.78);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.65)');c.fillStyle=v;c.fillRect(0,0,W,H);
+  if(flash>.05){c.fillStyle=`rgba(255,255,255,${.12*flash})`;c.fillRect(0,0,W,H)}
+  const fade=Math.max(1-P(t,0,.3),P(t,9.7,10));if(fade>0){c.fillStyle=`rgba(0,0,0,${fade})`;c.fillRect(0,0,W,H)}
+};
+</script></body></html>
