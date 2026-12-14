@@ -1,0 +1,2294 @@
+{
+  "url": "https://novapharm.com.au/",
+  "at": "2026-12-14T20:56:19.039Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 32325,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1595,
+      "typography": {
+        "families": [
+          [
+            "articulat-cf",
+            178
+          ],
+          [
+            "Fragment Mono",
+            118
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            277
+          ],
+          [
+            "300",
+            12
+          ],
+          [
+            "500",
+            7
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            115
+          ]
+        ],
+        "sizeMin": 6.75,
+        "sizeMedian": 11.25,
+        "sizeMax": 66,
+        "sizeMaxVw": 4.6,
+        "scaleRatio": 5.9,
+        "letterSpacingMean": 0.019,
+        "loadedFonts": [
+          {
+            "family": "Fragment Mono",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "articulat-cf",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "articulat-cf",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "articulat-cf",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "articulat-cf",
+            "weight": "800",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 296
+      },
+      "color": {
+        "background": "rgb(0, 29, 124)",
+        "backgroundLuminance": 0.0233396579968217,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            13065
+          ],
+          [
+            "rgb(229, 238, 249)",
+            3013
+          ],
+          [
+            "rgb(10, 31, 134)",
+            2754
+          ],
+          [
+            "rgb(10, 20, 56)",
+            1296
+          ],
+          [
+            "rgb(223, 231, 243)",
+            649
+          ],
+          [
+            "rgb(232, 238, 249)",
+            445
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(11, 42, 143)",
+            665
+          ],
+          [
+            "rgb(255, 255, 255)",
+            209
+          ],
+          [
+            "rgba(11, 42, 143, 0.35)",
+            13
+          ],
+          [
+            "rgba(11, 42, 143, 0.62)",
+            11
+          ],
+          [
+            "rgba(11, 42, 143, 0.45)",
+            6
+          ]
+        ],
+        "meanSaturation": 0.33,
+        "rootVars": {
+          "--_nova-·-color---white": "#fff",
+          "--_nova-·-color---font-sans": "articulat-cf, sans-serif",
+          "--_nova-·-color---navy": "#0b2a8f",
+          "--_nova-·-scale---text-body": "1rem",
+          "--_nova-·-scale---space-xs": ".4375rem",
+          "--_nova-·-scale---radius-s": ".25rem",
+          "--_nova-·-color---ice": "#e5eef9",
+          "--_nova-·-color---font-mono": "\"Fragment Mono\", Arial, sans-serif",
+          "--_nova-·-scale---text-caption": ".6875rem",
+          "--_nova-·-scale---space-row": "2rem",
+          "--_nova-·-scale---space-gap": "1rem",
+          "--_nova-·-color---deep": "#001d7c",
+          "--_nova-·-color---field": "#0056f8"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 11,
+        "sticky": 2,
+        "fixed": 5,
+        "grid": 140,
+        "flex": 273,
+        "absolute": 125,
+        "asymmetricGrids": 23,
+        "splitScreen": false,
+        "scrollHeight": 19799,
+        "pages": 22,
+        "spacing": [
+          [
+            3,
+            88
+          ],
+          [
+            5,
+            81
+          ],
+          [
+            14,
+            66
+          ],
+          [
+            11,
+            44
+          ],
+          [
+            15,
+            38
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            18,
+            19
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 10,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          0,
+          500,
+          47.352059298083034,
+          47.352059298083034,
+          47.352059298083034,
+          47.352059298083034,
+          47.352059298083034,
+          350,
+          350,
+          1800
+        ],
+        "easings": [
+          "linear",
+          "ease"
+        ],
+        "transitionDurationsMs": [
+          [
+            350,
+            115
+          ],
+          [
+            500,
+            83
+          ],
+          [
+            550,
+            27
+          ],
+          [
+            300,
+            24
+          ],
+          [
+            450,
+            22
+          ]
+        ],
+        "keyframes": [
+          "spin",
+          "nv-hold",
+          "nv-scan",
+          "nv-line",
+          "nvH1",
+          "nvVeil"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 53,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1.25
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 583,
+            "h": 583,
+            "area": 0.26
+          }
+        ],
+        "videos": [],
+        "svg": 23,
+        "images": 95,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl": 2,
+          "webgl2": 1,
+          "2d": 5
+        },
+        "raf": 795,
+        "io": 4,
+        "ro": 2,
+        "mo": 4,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": true,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": true,
+        "jQuery": true,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": true,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Nova Pharmaceuticals Australasia · Bringing medicine closer",
+      "lang": "en",
+      "description": "Bringing medicine closer. Quality medicines for Australia and New Zealand, from formulation to the pharmacy shelf."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1592,
+      "canvases": 4,
+      "animations": 1,
+      "hidden": 102
+    },
+    "scrollReveal": 49,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 9831672,
+        "layoutCount": 267,
+        "recalcStyleCount": 805,
+        "scriptDuration": 0.700458,
+        "taskDuration": 30.196915,
+        "nodes": 3554
+      },
+      "timing": {
+        "domContentLoaded": 337,
+        "load": 496,
+        "first-paint": 160,
+        "first-contentful-paint": 160
+      }
+    },
+    "network": [
+      {
+        "url": "https://novapharm.com.au/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 76957
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/css/nova-pharmaceuticals.webflow.shared.2372cb113.min.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 29164
+      },
+      {
+        "url": "https://use.typekit.net/hep3jvu.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 7006
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/6af1f1940081e4f7ef825769_bg-2.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 47217
+      },
+      {
+        "url": "https://novapharm.com.au/g0lnomhfn3mgNmFmMTI2ZTI4MjJiYTU2OTFkMDg0YWQx/A2XdABiQh_TiYF1Pvf0uhyqr7gs",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 195859
+      },
+      {
+        "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6af126e2822ba5691d084ad1",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 31156
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/js/webflow.schunk.f6af98dbd3a45d28.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 16541
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/js/webflow.751e0867.148dc658e77a3916.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 858
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 25993
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16017
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3475
+      },
+      {
+        "url": "https://use.typekit.net/af/610a9a/000000000000000077524f50/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n5&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 21719
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/6affbcdcf4ccdf83a1441a27_FragmentMono-Regular.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 25530
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/6af1f1a16d47ee06104ea1f9_menu.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 443
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/6af1f1a14ee2a4823c18acc2_logo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 4454
+      },
+      {
+        "url": "https://use.typekit.net/af/c8b55b/000000000000000077524f44/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 21799
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/6af2108ed2c516dc86d567b7_arrow-right-buttons.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 612
+      },
+      {
+        "url": "https://use.typekit.net/af/d33214/000000000000000077524f4e/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n6&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 21712
+      },
+      {
+        "url": "https://use.typekit.net/af/7c6b28/000000000000000077524f40/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n8&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 21943
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/6af1f1940081e4f7ef825769_bg-2.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-YL4Z8FQXW0&gtg_health=1",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 385
+      },
+      {
+        "url": "https://novapharm.com.au/g0lnomhfn3mgNmFmMTI2ZTI4MjJiYTU2OTFkMDg0YWQx/ga/g/c?v=2&tid=G-YL4Z8FQXW0&gtm=45g92e6ca0v9287875863za20czd9287875863xf4&_p=1797281739012&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dZGVlNj.dYWYxNW.dNzQzZD&_uip=%3A%3A&are=1&cid=769941664.1797281739&fp=1&frm=0&ngs=1&pscdl=noapi&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&ur=US-VA&_gsid=Un-itGaEzwoTj-E1iHimun_ahM2v7wz4mA&_s=1&tag_exp=115616985~115938465~115938469~120385423~121049589~124706729~124706737&sid=1797281739&sct=1&seg=0&dl=https%3A%2F%2Fnovapharm.com.au%2F&dt=Nova%20Pharmaceuticals%20Australasia%20%C2%B7%20Bringing%20medicine%20closer&gtb=1&en=page_view&_fv=1&_nsi=1&_ss=1&gap.gtb=1&tfd=460",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.google-analytics.com/g/s/collect?v=2&_gsid=Un-itGaEzwoTj-E1iHimun_ahM2v7wz4mA&gtm=45g92e6ca0v9287875863za20czd9287875863xf4",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 559
+      },
+      {
+        "url": "https://p.typekit.net/p.gif?s=1&k=hep3jvu&ht=tk&h=novapharm.com.au&f=49647.49649.49650.49652&a=266921858&js=1.21.0&app=typekit&e=js&_=1797281739358",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 205
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/6af2725fd3744ad937ce0401_footer-image-p-1600.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 24439
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7dd32fd1508f97797f71_6afa7d4858243555a5139c15_card5-iburapid.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 22820
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6b00d46a13bd71bf29b842b7_6b00d45be8efc119225ae079_hover26-iburapid.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 9789
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7dd32fd1508f97797f95_6afa7d49ba102881c6570ddf_card5-ibumini.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 20526
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afb804d14417562de82b074_6afb7fef3f711f2595d4ac41_hover23-ibumini.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 10740
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7dd42fd1508f97797fc2_6afa7d4948320a2deb7f46b7_card5-maxofen.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 24139
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6b00b4209506b828ac6df8ff_6b00b3b7c6c0fc14ba3c2d4d_hover25-maxofen.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 7233
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7dd42fd1508f97797fbf_6afa7d4992837e44a9023391_card5-osteo.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 20265
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afb804d14417562de82b071_6afb7fee06260b2ca1646f17_hover23-iburapid.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 7607
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7dd32fd1508f97797f77_6afa7d4892837e44a9023337_card5-pararapid.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 21433
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afb804d14417562de82b090_6afb7fef5c2966e636f68b66_hover23-osteo.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 6123
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7dd32fd1508f97797f99_6afa7d4992837e44a902336d_card5-ibu400.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 18459
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6b00b4209506b828ac6df8f4_6b00b3b6ab6e09973d84bfef_hover25-ibu400.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 10501
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7df426da89c066fab5aa_6afa7d8051db7f0e407f272a_card5-proctocaine.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 20896
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afb80513f711f2595d4caaf_6afb8017f3de6abfdda6a98f_hover23-procto.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 15605
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7dd32fd1508f97797f83_6afa7d486df35e165b6cf70c_pack5-iburapid.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 61927
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7dd32fd1508f97797f86_6afa7d49fbfd230114b62a70_pack5-ibumini.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 57198
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7dd42fd1508f97797fb9_6afa7d4948320a2deb7f4690_pack5-maxofen.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 40940
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7dd42fd1508f97797fbc_6afa7d4992837e44a902337f_pack5-osteo.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 61805
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7dd32fd1508f97797f8b_6afa7d4811b585310e00d19b_pack5-pararapid.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 57225
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7de5ab1f17568763fe0c_6afa7d49c31f1940f7c8367d_pack5-ibu400.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 19210
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7df426da89c066fab5bc_6afa7d803d026e982dd2a816_pack5-proctocaine.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 62294
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/6af1f1942b5c2f6bf80d84ad_lab-p-1600.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 75470
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/6af2108e38dcbf15cd42449a_plus.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 567
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/6af1ef02403095d6c057bf17_forms-gl.txt",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 9032
+      },
+      {
+        "url": "blob:https://novapharm.com.au/53dea031-b379-4987-9bca-17ab39cd7656",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/6af1f1b9ae0303e192691f1d_models.txt",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 65678
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7df426da89c066fab5b9_6afa7d80b8bbfbdd894bbf3b_card5-demacorte.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 20300
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afb80513f711f2595d4cac2_6afb8017cedc6a967033014b_hover23-dema.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 14355
+      },
+      {
+        "url": "blob:https://novapharm.com.au/b5903288-e0ff-45de-a9e7-aa039a9d0f01",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/6af1f1b925d6d185826acd8a_forms-three.txt",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 11089
+      },
+      {
+        "url": "blob:https://novapharm.com.au/38cbb6c2-2b3b-45c2-933b-5913b6e06f2c",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 201261
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/loaders/GLTFLoader.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 19908
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/environments/RoomEnvironment.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1398
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/utils/BufferGeometryUtils.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6387
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af1af0457a7712dbe02fae4/6afa7df426da89c066fab5bf_6afa7d7fd5bc5c6858c77543_pack5-demacorte.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 58594
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6af126e2822ba5691d084ad1/6af86f3e666c32990fbcea4d_bg-2-mobile.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43106
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.76, 0, 0.24, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nvH1",
+        "duration": 1400,
+        "delay": 200,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nvH1",
+        "duration": 1400,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nvVeil",
+        "duration": 1800,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.76, 0, 0.24, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 0,
+        "delay": 700,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.76, 0, 0.24, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 430.50895415061166,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 430.50895415061166,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 430.50895415061166,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 430.50895415061166,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 430.50895415061166,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 430.50895415061166,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 328.7119340309778,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 328.7119340309778,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 328.7119340309778,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 328.7119340309778,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 328.7119340309778,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 498.5864980920027,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 442.5970116978086,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1400,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1400,
+        "delay": 500,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1400,
+        "delay": 200,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1400,
+        "delay": 100,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1400,
+        "delay": 400,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "stroke",
+        "duration": 0,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A020004C1A0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A07020004C1A0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x146400137c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1464034bd800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x146400137c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x146400137c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D020004C1A0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://novapharm.com.au/g0lnomhfn3mgNmFmMTI2ZTI4MjJiYTU2OTFkMDg0YWQx/ga/g/c?v=2&tid=G-YL4Z8FQXW0&gtm=45g92e6ca0v9287875863za20czd9287875863xf4&_p=1797281739012&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dZGVlNj.dYWYxNW.dNzQzZD&_uip=%3A%3A&are=1&cid=769941664.1797281739&fp=1&frm=0&ngs=1&pscdl=noapi&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&ur=US-VA&_gsid=Un-itGaEzwoTj-E1iHimun_ahM2v7wz4mA&_s=1&tag_exp=115616985~115938465~115938469~120385423~121049589~124706729~124706737&sid=1797281739&sct=1&seg=0&dl=https%3A%2F%2Fnovapharm.com.au%2F&dt=Nova%20Pharmaceuticals%20Australasia%20%C2%B7%20Bringing%20medicine%20closer&gtb=1&en=page_view&_fv=1&_nsi=1&_ss=1&gap.gtb=1&tfd=460",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 7802,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1592,
+      "typography": {
+        "families": [
+          [
+            "articulat-cf",
+            200
+          ],
+          [
+            "Fragment Mono",
+            123
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            304
+          ],
+          [
+            "300",
+            12
+          ],
+          [
+            "500",
+            7
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            116
+          ]
+        ],
+        "sizeMin": 8,
+        "sizeMedian": 15,
+        "sizeMax": 52,
+        "sizeMaxVw": 13.3,
+        "scaleRatio": 3.5,
+        "letterSpacingMean": 0.015,
+        "loadedFonts": [
+          {
+            "family": "Fragment Mono",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "articulat-cf",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "articulat-cf",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "articulat-cf",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "articulat-cf",
+            "weight": "800",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 323
+      },
+      "color": {
+        "background": "rgb(0, 29, 124)",
+        "backgroundLuminance": 0.0233396579968217,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            3573
+          ],
+          [
+            "rgb(229, 238, 249)",
+            2399
+          ],
+          [
+            "rgb(10, 31, 134)",
+            888
+          ],
+          [
+            "rgb(11, 42, 143)",
+            428
+          ],
+          [
+            "rgb(11, 92, 255)",
+            364
+          ],
+          [
+            "rgb(232, 238, 249)",
+            294
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(11, 42, 143)",
+            678
+          ],
+          [
+            "rgb(255, 255, 255)",
+            289
+          ],
+          [
+            "rgba(11, 42, 143, 0.45)",
+            14
+          ],
+          [
+            "rgba(11, 42, 143, 0.35)",
+            13
+          ],
+          [
+            "rgba(11, 42, 143, 0.62)",
+            11
+          ]
+        ],
+        "meanSaturation": 0.49,
+        "rootVars": {
+          "--_nova-·-color---white": "#fff",
+          "--_nova-·-color---font-sans": "articulat-cf, sans-serif",
+          "--_nova-·-color---navy": "#0b2a8f",
+          "--_nova-·-scale---text-body": "1rem",
+          "--_nova-·-scale---space-xs": ".4375rem",
+          "--_nova-·-scale---radius-s": ".25rem",
+          "--_nova-·-color---ice": "#e5eef9",
+          "--_nova-·-color---font-mono": "\"Fragment Mono\", Arial, sans-serif",
+          "--_nova-·-scale---text-caption": ".6875rem",
+          "--_nova-·-scale---space-row": "2rem",
+          "--_nova-·-scale---space-gap": "1rem",
+          "--_nova-·-color---deep": "#001d7c",
+          "--_nova-·-color---field": "#0056f8"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 11,
+        "sticky": 2,
+        "fixed": 5,
+        "grid": 131,
+        "flex": 273,
+        "absolute": 129,
+        "asymmetricGrids": 12,
+        "splitScreen": false,
+        "scrollHeight": 18828,
+        "pages": 22.3,
+        "spacing": [
+          [
+            4,
+            84
+          ],
+          [
+            18,
+            48
+          ],
+          [
+            5,
+            46
+          ],
+          [
+            14,
+            43
+          ],
+          [
+            8,
+            40
+          ],
+          [
+            6,
+            37
+          ],
+          [
+            16,
+            34
+          ],
+          [
+            10,
+            27
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 8,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          0,
+          425.4862854530086,
+          334.1819327741275,
+          425.4862854530086,
+          201.81299459018896,
+          425.4862854530086,
+          425.4862854530086,
+          1800
+        ],
+        "easings": [
+          "linear",
+          "ease"
+        ],
+        "transitionDurationsMs": [
+          [
+            350,
+            115
+          ],
+          [
+            500,
+            67
+          ],
+          [
+            550,
+            36
+          ],
+          [
+            300,
+            24
+          ],
+          [
+            450,
+            21
+          ]
+        ],
+        "keyframes": [
+          "spin",
+          "nv-hold",
+          "nv-scan",
+          "nv-line",
+          "nvH1",
+          "nvVeil"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 27,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1.25
+          },
+          {
+            "w": 390,
+            "h": 844,
+            "area": 1
+          },
+          {
+            "w": 390,
+            "h": 844,
+            "area": 1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.33
+          }
+        ],
+        "videos": [],
+        "svg": 23,
+        "images": 95,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl": 2
+        },
+        "raf": 1169,
+        "io": 4,
+        "ro": 2,
+        "mo": 4,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": true,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": true,
+        "jQuery": true,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": true,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Nova Pharmaceuticals Australasia · Bringing medicine closer",
+      "lang": "en",
+      "description": "Bringing medicine closer. Quality medicines for Australia and New Zealand, from formulation to the pharmacy shelf."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1592,
+      "canvases": 4,
+      "animations": 4,
+      "hidden": 28
+    },
+    "scrollReveal": 1,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 5683220,
+        "layoutCount": 232,
+        "recalcStyleCount": 482,
+        "scriptDuration": 0.229823,
+        "taskDuration": 6.138494,
+        "nodes": 2449
+      },
+      "timing": {
+        "domContentLoaded": 280,
+        "load": 373,
+        "first-paint": 128,
+        "first-contentful-paint": 128
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "nvVeil",
+        "duration": 1800,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nvH1",
+        "duration": 1400,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nvH1",
+        "duration": 1400,
+        "delay": 200,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1400,
+        "delay": 200,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1400,
+        "delay": 100,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1400,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1400,
+        "delay": 500,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1400,
+        "delay": 400,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.76, 0, 0.24, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.76, 0, 0.24, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 0,
+        "delay": 700,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "translate",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.76, 0, 0.24, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 494.8365669767671,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 494.8342982803129,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 52.71766602531113,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 487.8113789930546,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 458.7826645029522,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 416.82615667803276,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 416.82615667803276,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 416.82615667803276,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 416.82615667803276,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 91.10843131324891,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 453.164376560119,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 0,
+        "delay": 700,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 486.03833983462846,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 47.33504277986822,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 201.81299459018896,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 425.4862854530086,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 425.4862854530086,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 425.4862854530086,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 334.1819327741275,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 425.4862854530086,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A020004C1A0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A07020004C1A0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://novapharm.com.au/g0lnomhfn3mgNmFmMTI2ZTI4MjJiYTU2OTFkMDg0YWQx/ga/g/c?v=2&tid=G-YL4Z8FQXW0&gtm=45g92e6ca0v9287875863za20czd9287875863xf4&_p=1797281771349&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dZGVlNj.dYWYxNW.dNzQzZD&_uip=%3A%3A&are=1&cid=1748760290.1797281772&fp=1&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=390x844&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=1&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&ur=US-VA&_gsid=K3k846B2wMyGFMPrsxvHZxSMxxwcBXvEdw&_s=1&tag_exp=115616985~115938466~115938468~120385422~121049589~124706729~124706737&sid=1797281771&sct=1&seg=0&dl=https%3A%2F%2Fnovapharm.com.au%2F&dt=Nova%20Pharmaceuticals%20Australasia%20%C2%B7%20Bringing%20medicine%20closer&gtb=1&en=page_view&_fv=1&_nsi=1&_ss=1&gap.gtb=1&tfd=346",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

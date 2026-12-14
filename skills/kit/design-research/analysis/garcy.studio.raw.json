@@ -1,0 +1,2423 @@
+{
+  "url": "https://www.garcy.studio/",
+  "at": "2026-12-14T20:55:19.621Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 14470,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1044,
+      "typography": {
+        "families": [
+          [
+            "Restart Soft",
+            8
+          ],
+          [
+            "ABC Diatype Mono",
+            1
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            6
+          ],
+          [
+            "600",
+            2
+          ],
+          [
+            "400",
+            1
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            3
+          ]
+        ],
+        "sizeMin": 9.354,
+        "sizeMedian": 9.354,
+        "sizeMax": 24.615,
+        "sizeMaxVw": 1.7,
+        "scaleRatio": 2.6,
+        "letterSpacingMean": -0.027,
+        "loadedFonts": [
+          {
+            "family": "Restart Soft",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "ABC Diatype Mono",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Restart Soft",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Restart Soft",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Restart Soft",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Perfectly Nineties",
+            "weight": "600",
+            "style": "italic"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 9
+      },
+      "color": {
+        "background": "rgb(250, 250, 250)",
+        "backgroundLuminance": 0.9559733532492862,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            3845
+          ],
+          [
+            "rgb(8, 8, 8)",
+            1277
+          ],
+          [
+            "rgba(0, 0, 0, 0.55)",
+            1277
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            28
+          ],
+          [
+            "rgb(231, 231, 231)",
+            5
+          ],
+          [
+            "rgb(141, 141, 141)",
+            4
+          ],
+          [
+            "rgb(208, 208, 208)",
+            1
+          ],
+          [
+            "rgba(255, 255, 255, 0.5)",
+            1
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--paper": "#fafafa",
+          "--mono": "\"ABC Diatype Mono\", \"SFMono-Regular\", Consolas, monospace",
+          "--card-width": "414px",
+          "--card-height": "103.142px",
+          "--card-gap": "12px",
+          "--opening-position": "50%"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 8,
+        "sticky": 1,
+        "fixed": 6,
+        "grid": 4,
+        "flex": 43,
+        "absolute": 215,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            12,
+            20
+          ],
+          [
+            8,
+            16
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            18,
+            5
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 1,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          45000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            140,
+            118
+          ],
+          [
+            200,
+            9
+          ],
+          [
+            700,
+            4
+          ],
+          [
+            650,
+            4
+          ],
+          [
+            450,
+            2
+          ]
+        ],
+        "keyframes": [
+          "logo-rise",
+          "entry-actions-in",
+          "entry-copy-in",
+          "player-dim",
+          "joy-turn",
+          "next-ready",
+          "next-float",
+          "search-form",
+          "menu-expand",
+          "disk-arrival",
+          "orbit-enter",
+          "tv-interference",
+          "screen-disruption",
+          "menu-background",
+          "book-appear",
+          "floppy-analog",
+          "floppy-static",
+          "floppy-signal",
+          "contact-form-in"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 42,
+      "media": {
+        "canvases": [
+          {
+            "w": 716,
+            "h": 446,
+            "area": 0.99
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.99
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 72,
+            "h": 72,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.01
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 72,
+            "h": 72,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.09
+          },
+          {
+            "w": 90,
+            "h": 90,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.09
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.09
+          },
+          {
+            "w": 90,
+            "h": 90,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.09
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.08
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.08
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.08
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.08
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.08
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.08
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.08
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.08
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.08
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 72,
+            "h": 72,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.garcy.studio/assets/testimonials/lukas-loop.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.garcy.studio/assets/testimonials/andy-loop.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.garcy.studio/reel-02.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": false,
+            "src": ""
+          }
+        ],
+        "svg": 1,
+        "images": 61,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 109
+        },
+        "raf": 143,
+        "io": 0,
+        "ro": 0,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": true,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Design that makes you unmistakable — garcy.studio",
+      "lang": "en",
+      "description": "A brand people ask about. A website that makes things click. We design brands, websites and digital products that make your business unmistakable."
+    },
+    "featuresBeforeScroll": {
+      "elements": 952,
+      "canvases": 42,
+      "animations": 1,
+      "hidden": 44
+    },
+    "scrollReveal": 2,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 5114652,
+        "layoutCount": 168,
+        "recalcStyleCount": 788,
+        "scriptDuration": 0.623626,
+        "taskDuration": 1.231737,
+        "nodes": 5336
+      },
+      "timing": {
+        "domContentLoaded": 238,
+        "load": 283,
+        "first-paint": 144,
+        "first-contentful-paint": 256
+      }
+    },
+    "network": [
+      {
+        "url": "https://www.garcy.studio/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 51797
+      },
+      {
+        "url": "https://www.garcy.studio/assets/fonts/RestartSoft-Regular.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 54149
+      },
+      {
+        "url": "https://www.garcy.studio/assets/loader/opening.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 29640
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/notification-grid-16.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 126500
+      },
+      {
+        "url": "https://www.garcy.studio/app.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 9074
+      },
+      {
+        "url": "https://www.garcy.studio/assets/awwwards/sotd.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2384
+      },
+      {
+        "url": "https://www.garcy.studio/assets/asterisk.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 810
+      },
+      {
+        "url": "https://www.garcy.studio/assets/loader/logo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2324
+      },
+      {
+        "url": "https://www.garcy.studio/assets/loader/entry-sound-equalizer.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 900
+      },
+      {
+        "url": "https://www.garcy.studio/assets/testimonials/lukas-poster.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9853
+      },
+      {
+        "url": "https://www.garcy.studio/assets/testimonials/play.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 489
+      },
+      {
+        "url": "https://www.garcy.studio/assets/testimonials/andy-poster.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7330
+      },
+      {
+        "url": "https://www.garcy.studio/assets/projects/arrow-back.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 868
+      },
+      {
+        "url": "https://www.garcy.studio/assets/projects/arrow-forward.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 908
+      },
+      {
+        "url": "https://www.garcy.studio/assets/logo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2212
+      },
+      {
+        "url": "https://www.garcy.studio/assets/controls/profile-square.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1251
+      },
+      {
+        "url": "https://www.garcy.studio/assets/controls/command.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1548
+      },
+      {
+        "url": "https://www.garcy.studio/assets/controls/contact.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 682
+      },
+      {
+        "url": "https://www.garcy.studio/assets/controls/speaker.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 756
+      },
+      {
+        "url": "https://www.garcy.studio/assets/controls/play.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 908
+      },
+      {
+        "url": "https://www.garcy.studio/assets/controls/waveform.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 773
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Cpath fill='white' d='M0 0h1v1H0zM2 2h1v1H2z'/%3E%3Cpath fill='black' d='M2 0h1v1H2zM0 2h1v1H0z'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.garcy.studio/assets/fonts/RestartSoft-Medium.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 55380
+      },
+      {
+        "url": "https://www.garcy.studio/assets/fonts/ABCDiatypeMono-Regular.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 46315
+      },
+      {
+        "url": "https://www.garcy.studio/assets/fonts/RestartSoft-SemiBold.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 55022
+      },
+      {
+        "url": "https://www.garcy.studio/assets/fonts/PerfectlyNineties-SemiboldItalic.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 22585
+      },
+      {
+        "url": "https://www.garcy.studio/assets/fonts/RestartSoft-Bold.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 54711
+      },
+      {
+        "url": "https://www.garcy.studio/assets/testimonials/andy.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 5148
+      },
+      {
+        "url": "https://www.garcy.studio/assets/testimonials/magdalena.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 3653
+      },
+      {
+        "url": "https://www.garcy.studio/studio-menu.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5078
+      },
+      {
+        "url": "https://www.garcy.studio/site-content.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1069
+      },
+      {
+        "url": "https://www.garcy.studio/measurement.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2684
+      },
+      {
+        "url": "https://www.garcy.studio/project-pages.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2449
+      },
+      {
+        "url": "https://www.garcy.studio/routes.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 862
+      },
+      {
+        "url": "https://www.garcy.studio/final.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1745
+      },
+      {
+        "url": "https://www.garcy.studio/button-effects.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2622
+      },
+      {
+        "url": "https://www.garcy.studio/dome.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5821
+      },
+      {
+        "url": "https://www.garcy.studio/atmosphere.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2816
+      },
+      {
+        "url": "https://www.garcy.studio/story.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7081
+      },
+      {
+        "url": "https://www.garcy.studio/moment.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4988
+      },
+      {
+        "url": "https://www.garcy.studio/measurement-events.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 899
+      },
+      {
+        "url": "https://www.garcy.studio/contact.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5269
+      },
+      {
+        "url": "https://www.garcy.studio/floppy-stack.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1239
+      },
+      {
+        "url": "https://www.garcy.studio/card-effects.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2649
+      },
+      {
+        "url": "https://www.garcy.studio/floppy-model.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 691
+      },
+      {
+        "url": "https://www.garcy.studio/menu-effects.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1951
+      },
+      {
+        "url": "https://www.garcy.studio/menu-search.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1016
+      },
+      {
+        "url": "https://www.garcy.studio/project-registry.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1015
+      },
+      {
+        "url": "https://www.garcy.studio/canvas-images.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 761
+      },
+      {
+        "url": "https://www.garcy.studio/scene-effects.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1821
+      },
+      {
+        "url": "https://www.garcy.studio/testimonial-videos.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 868
+      },
+      {
+        "url": "https://www.garcy.studio/gallery-images.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 532
+      },
+      {
+        "url": "https://www.garcy.studio/content/services.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4271
+      },
+      {
+        "url": "https://www.garcy.studio/entry-background.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1422
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAQAElEQVR4AUzdA7Rtx9IF4Kp+ynNyoxuf+MY3tm3rxrZt27Zt27Zt23bW319nrDf+N8Ye+5y91+qumjXnrOp18pKy2GKLdYcddlj3pz/9qTvooIO6Qw45pBs2bFi30UYbdbPNNlt31113dQceeGC36aabdj/99FN33HHHdSeeeGJ38sknd+ecc0730EMPdfvuu2+3yy67dIceemj7fdCgQe0en/3973/v9tprr+6XX35pa/3tb3/rnnvuuW7RRRftjj766G7sscfu3nzzzW7zzTfv/vWvf3XrrLNOt+qqq3YXXXRRN8ccc3RTTjlld/7557c1Vlttte7OO+/snn322W5gYKB75513Wsynn356N8MMM3TbbLNNd+utt3allG7kkUfurrrqqm644YZr+3z55ZfdtNNO2+23337d1Vdf3V1yySVtvx133LF75ZVX/hf77LPP3t1///3d2muv3cHmvvvu615//fXu7rvv7h599NFurrnmajGvvvrq3eeff95NMskkDRPfLbHEEt3kk0/erbHGGu0ze80333wt3+OPP7678MILu7nnnrvlusUWW3Tvv/9+N++883YLLrhgt9Zaa3W//vprd+2113ZLLbVUN//883cvv/xyN+mkk3b/+c9/ujHGGKOTw/LLL989+eSTDc+XXnqp5fzII490l19+eXtNPPHE3YQTTthtvfXW3XXXXdetu+663YMPPtg+U7+ZZ565W3/99bsZZ5yx1aw8/fTTUQsQtSAxyyyzRAUt6pfx3//+N2655ZZ44YUXYrnllovVV1896iYxzzzzxD/+8Y/461//2j77/vvv44wzzohauKikiApg1KTixRdfjDnmmCOmmmqq+Oc//xlXXnllfPvttzH66KPHeuutF7WoUQGJccYZJyqIce6557Y1f/jhh1hyySWjkiiGDh0aFYS4/vrr47LLLmvxfPDBB/Hhhx+2mHfYYYd47LHH4oEHHogKepx55plt31dffTUqOdvap556alRytLUqyWKPPfaI7bffPirRY/jhh49a0Kggtz3mnHPOWGaZZWKVVVaJffbZp+U74ogjhntGG220+Pjjj6OSPCrILa/ddtstRhlllNhggw2iCiiqGOKbb76JWoDwv48++ihqMeOKK65oe1inkiT+/Oc/x3nnnRdiq8RpeIt9zDHHjMcff7yt8dprr0Ulf8D23//+dyy00EJx6aWXRhVlVDE2zGBUxRKLLLJIWMf1p5xySlSix1NPPRWwrKSKSraogo5K5vj9998bduI79thjoyg2gC060kgjhRv23HPPVizJTzHFFFFVEhtvvHF732677WLZZZdthUGYqo4GmKLfdNNNrahVOa1Y7733XiOEIBVekQAvuXfffbcBXNndSIeAClMVEl999VUrDMIBpaooxAaknXbaKYYMGdLWRxzXIOfSSy8dwAUywh5++OFRHShWXnnlRszqXFEdpAE47rjjRlVv3Hvvva3QQLvtttsaYYH3888/x6efftoKqeDyBzDCPP/886GwZ599dlQlhu+OPPLItt7DDz8cm2yySSAgosKpKreJ5uCDD27rVxXGAQccENWBYrzxxgtYIRJsCO6oo46KFVdcMWAHizvuuCM23HDDRrjqnu0ehVx88cVjrbXWaoWHFzzHHntsdY2JJpooCHOmmWaKzTbbrAn4mmuuaeTuuq6JW+2qc0RRNEVx8ZVVpdWOGpurfcXNN9/cWAhQBFH83377LSQ39dRTx7bbbtvYDxQMq7YVF198cfsewBxhmmmmaWBWS22FHXXUUaNafVSLDp+NMMIIbQ9BK6A9qX2llVaKt956q92r8BJZYIEFmlN88cUXzVG4g0JREgBqC2tsHxgY+J8D2KdaYVQbbOSkPsqYbrrpmhNdcMEFoThI5DOkQnZE4wgKteaaazZVKiYyczL3UGVtcaEwtfWE++HCPRAPTmeddVZU227kW3jhhUMhqBCx7rrrrrCeQsqBeyIaV6zW3QrGWYhD/pyXC3A0lSY6TowktS1Hbd1x++23B4fkPPa65557ohdZbdUNA85sHzkUdlt7crMp1vbZZ581exo8eHCzktqTws8CVLAVVlihWSDAgKlFsCDXTTbZZM1KWSHbAo5NqF8bAOZYY40VmdksmH0jDPVROetERmqnMOoHILbXHhpDqvJrfw/WReHal+S/++67UBzKAraYFB0h33jjjUY4ymPvCgs4diknYCqwtsTxaq8PJLXGrLPOGtNPP30A0R7aSu2tMcEEE7Q2VWeY5kwIB2yqcq0Y4FN7dot1r732am3RvQhO4Vqj4p1++umtvdW5JnyPnEiIRNzgiSeeaK2FmJDF/QikyITE2bRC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",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.garcy.studio/assets/audio/new-notification-051.mp3",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 78821
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7638
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8655
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-3.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7419
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-4.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9914
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-5.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7316
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-6.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7325
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-7.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7742
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-8.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7143
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-9.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8545
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-10.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7097
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-11.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8373
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-12.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8192
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-13.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7504
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-14.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7794
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-15.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8485
+      },
+      {
+        "url": "https://www.garcy.studio/assets/portraits/message-16.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10654
+      },
+      {
+        "url": "https://www.garcy.studio/assets/menu/search.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 766
+      },
+      {
+        "url": "https://www.garcy.studio/assets/menu/tesseral-logo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1663
+      },
+      {
+        "url": "https://www.garcy.studio/assets/loader/sound-on.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 825
+      },
+      {
+        "url": "https://www.garcy.studio/assets/loader/sound-off.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 587
+      },
+      {
+        "url": "https://www.garcy.studio/assets/vendor/web-vitals-6.2.2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3853
+      },
+      {
+        "url": "https://www.garcy.studio/logo-animation.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1871
+      },
+      {
+        "url": "https://www.garcy.studio/assets/loader/logo-motion.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5620
+      },
+      {
+        "url": "https://www.garcy.studio/assets/vendor/lottie-svg-5.13.0.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 65812
+      },
+      {
+        "url": "blob:https://www.garcy.studio/e3d028db-1500-4143-bfb1-2653f6e8fedc",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.garcy.studio/assets/testimonials/martin.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7328
+      },
+      {
+        "url": "https://www.garcy.studio/assets/testimonials/michal.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 5417
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "entry-copy-in",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "entry-copy-in",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "entry-actions-in",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 2622,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1044,
+      "typography": {
+        "families": [
+          [
+            "Restart Soft",
+            8
+          ],
+          [
+            "ABC Diatype Mono",
+            1
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            6
+          ],
+          [
+            "600",
+            2
+          ],
+          [
+            "400",
+            1
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            3
+          ]
+        ],
+        "sizeMin": 9.354,
+        "sizeMedian": 9.354,
+        "sizeMax": 24.615,
+        "sizeMaxVw": 6.3,
+        "scaleRatio": 2.6,
+        "letterSpacingMean": -0.027,
+        "loadedFonts": [
+          {
+            "family": "Restart Soft",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "ABC Diatype Mono",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Restart Soft",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Restart Soft",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Restart Soft",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Perfectly Nineties",
+            "weight": "600",
+            "style": "italic"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 9
+      },
+      "color": {
+        "background": "rgb(250, 250, 250)",
+        "backgroundLuminance": 0.9559733532492862,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            971
+          ],
+          [
+            "rgb(8, 8, 8)",
+            319
+          ],
+          [
+            "rgba(0, 0, 0, 0.55)",
+            319
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            28
+          ],
+          [
+            "rgb(231, 231, 231)",
+            5
+          ],
+          [
+            "rgb(141, 141, 141)",
+            4
+          ],
+          [
+            "rgb(208, 208, 208)",
+            1
+          ],
+          [
+            "rgba(255, 255, 255, 0.5)",
+            1
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--paper": "#fafafa",
+          "--mono": "\"ABC Diatype Mono\", \"SFMono-Regular\", Consolas, monospace",
+          "--card-width": "414px",
+          "--card-height": "103.142px",
+          "--card-gap": "12px",
+          "--opening-position": "50%"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 8,
+        "sticky": 1,
+        "fixed": 6,
+        "grid": 5,
+        "flex": 42,
+        "absolute": 217,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            12,
+            19
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            18,
+            5
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 1,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          45000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            140,
+            118
+          ],
+          [
+            200,
+            9
+          ],
+          [
+            700,
+            4
+          ],
+          [
+            650,
+            4
+          ],
+          [
+            450,
+            2
+          ]
+        ],
+        "keyframes": [
+          "logo-rise",
+          "entry-actions-in",
+          "entry-copy-in",
+          "player-dim",
+          "joy-turn",
+          "next-ready",
+          "next-float",
+          "search-form",
+          "menu-expand",
+          "disk-arrival",
+          "orbit-enter",
+          "tv-interference",
+          "screen-disruption",
+          "menu-background",
+          "book-appear",
+          "floppy-analog",
+          "floppy-static",
+          "floppy-signal",
+          "contact-form-in"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 42,
+      "media": {
+        "canvases": [
+          {
+            "w": 191,
+            "h": 418,
+            "area": 0.97
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.97
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 72,
+            "h": 72,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.04
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 72,
+            "h": 72,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.29
+          },
+          {
+            "w": 90,
+            "h": 90,
+            "area": 0.01
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.29
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.29
+          },
+          {
+            "w": 90,
+            "h": 90,
+            "area": 0.01
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.29
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.01
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.01
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.16
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.16
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.16
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.16
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.16
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.16
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.16
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.16
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.16
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 72,
+            "h": 72,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.garcy.studio/assets/testimonials/lukas-portrait-loop.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.garcy.studio/assets/testimonials/andy-portrait-loop.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.garcy.studio/reel-02.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": false,
+            "src": ""
+          }
+        ],
+        "svg": 1,
+        "images": 61,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 109
+        },
+        "raf": 142,
+        "io": 0,
+        "ro": 0,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": true,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Design that makes you unmistakable — garcy.studio",
+      "lang": "en",
+      "description": "A brand people ask about. A website that makes things click. We design brands, websites and digital products that make your business unmistakable."
+    },
+    "featuresBeforeScroll": {
+      "elements": 952,
+      "canvases": 42,
+      "animations": 2,
+      "hidden": 44
+    },
+    "scrollReveal": 2,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 4846208,
+        "layoutCount": 65,
+        "recalcStyleCount": 214,
+        "scriptDuration": 0.070477,
+        "taskDuration": 0.319857,
+        "nodes": 4986
+      },
+      "timing": {
+        "domContentLoaded": 172,
+        "load": 215,
+        "first-paint": 88,
+        "first-contentful-paint": 216
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

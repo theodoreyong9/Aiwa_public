@@ -1,0 +1,1466 @@
+{
+  "url": "https://ennisz.com/",
+  "at": "2026-12-14T21:02:29.377Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 8244,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 370,
+      "typography": {
+        "families": [
+          [
+            "frama",
+            26
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            26
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 13,
+        "sizeMedian": 15,
+        "sizeMax": 15,
+        "sizeMaxVw": 1,
+        "scaleRatio": 1,
+        "letterSpacingMean": 0.01,
+        "loadedFonts": [
+          {
+            "family": "frama",
+            "weight": "100 900",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 26
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [],
+        "texts": [
+          [
+            "lab(90.7906 0.243992 -2.64305)",
+            53
+          ],
+          [
+            "lab(52.1555 0.602961 -2.17782)",
+            27
+          ],
+          [
+            "lab(68.8777 0.0832677 -2.27374)",
+            15
+          ],
+          [
+            "lab(80.5253 9.61083 64.9517)",
+            4
+          ],
+          [
+            "oklab(0.748335 0.0975709 0.111252)",
+            1
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--lightningcss-light": "initial",
+          "--lightningcss-dark": "",
+          "--bg": "#e4e2df",
+          "--bg-raised": "#edece8",
+          "--fg": "#1c1a17",
+          "--fg-muted": "#4e4d49",
+          "--fg-faint": "#686764",
+          "--line": "#dbd7ce",
+          "--red": "#c94141",
+          "--green": "#3f8b4b",
+          "--fs-title": "18px",
+          "--fs-body-1": "14px",
+          "--fs-body-2": "12px",
+          "--page-width": "600px",
+          "--gutter": "16px",
+          "--text-inset": "6px",
+          "--space-related": "12px",
+          "--space-section": "100px",
+          "--space-text": "8px",
+          "--space-tight": "4px",
+          "--space-group": "52px",
+          "--ease-spring": "linear(0, .0496, .1616, .2972, .4331, .5571, .6635, .7509, .8202, .8736, .9137, .9429, .9638, .9782, .988, .9943, .9982, 1.0004, 1.0016, 1.001, 1)",
+          "--xmas-red": "#c9302d",
+          "--xmas-green": "#167645",
+          "--xmas-mid": "#bc9200",
+          "--xmas-gold": "#b97a00",
+          "--xmas-a": "#00572e",
+          "--xmas-b": "#535c00",
+          "--xmas-bell": "#925b00",
+          "--xmas-dim": ".88"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 1,
+        "fixed": 4,
+        "grid": 12,
+        "flex": 3,
+        "absolute": 200,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            4,
+            15
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 12,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 11,
+        "animationDurations": [
+          500,
+          12000,
+          12000,
+          12000,
+          12000,
+          6000,
+          12000,
+          12000,
+          12000,
+          12000,
+          12000,
+          1800
+        ],
+        "easings": [
+          "linear(0 0%, 0.0496 5%, 0.1616 10%, 0.2972 15%, 0.4331 20%, 0.5571 25%, 0.6635 30%, 0.7509 35%, 0.8202 40%, 0.8736 45%, 0.9137 50%, 0.9429 55%, 0.9638 60%, 0.9782 65%, 0.988 70%, 0.9943 75%, 0.9982 80%, 1.0004 85%, 1.0016 90%, 1.001 95%, 1 100%)",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            20
+          ],
+          [
+            600,
+            12
+          ],
+          [
+            200,
+            3
+          ],
+          [
+            500,
+            2
+          ]
+        ],
+        "keyframes": [
+          "marquee",
+          "xmas-flow",
+          "xmas-bell",
+          "particles-failsafe",
+          "particles-unlock",
+          "pulse",
+          "scroll-hint"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 28,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.03
+          },
+          {
+            "w": 18,
+            "h": 136,
+            "area": 0
+          },
+          {
+            "w": 18,
+            "h": 109,
+            "area": 0
+          },
+          {
+            "w": 193,
+            "h": 65,
+            "area": 0.01
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 48,
+            "h": 68,
+            "area": 0
+          },
+          {
+            "w": 239,
+            "h": 85,
+            "area": 0.02
+          },
+          {
+            "w": 367,
+            "h": 85,
+            "area": 0.02
+          },
+          {
+            "w": 514,
+            "h": 73,
+            "area": 0.03
+          },
+          {
+            "w": 469,
+            "h": 73,
+            "area": 0.03
+          },
+          {
+            "w": 677,
+            "h": 78,
+            "area": 0.04
+          },
+          {
+            "w": 678,
+            "h": 275,
+            "area": 0.14
+          }
+        ],
+        "videos": [],
+        "svg": 5,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 8,
+          "2d": 17
+        },
+        "raf": 208,
+        "io": 1,
+        "ro": 7,
+        "mo": 6,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Ennis Zhuang",
+      "lang": "en",
+      "description": "Ennis Zhuang, design engineer at TikTok. Design systems at scale, crafted to the pixel, tuned to the millisecond, built in code."
+    },
+    "featuresBeforeScroll": {
+      "elements": 370,
+      "canvases": 13,
+      "animations": 11,
+      "hidden": 28
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 9807668,
+        "layoutCount": 203,
+        "recalcStyleCount": 476,
+        "scriptDuration": 3.157771,
+        "taskDuration": 7.876573,
+        "nodes": 989
+      },
+      "timing": {
+        "domContentLoaded": 116,
+        "load": 285,
+        "first-paint": 120,
+        "first-contentful-paint": 696
+      }
+    },
+    "network": [
+      {
+        "url": "https://ennisz.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 9658
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/media/PPFrama_Variable-s.p.2wrajzrtxaznd.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 75832
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/2e6ckgoo8jvs-.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 13801
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/1yen-rt8rta3z.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4102
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/2o1hdd5iq-z7o.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 8916
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/16sjxwo3qek24.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 73472
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/20lbtj7vngh7e.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 45171
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/turbopack-3xd-7z66s-4wg.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4298
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/2163rx4ldkice.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 10060
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/44_vm-jvyalct.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 10720
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/0m283p38-lgnq.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 58624
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/2dkqfohny9512.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 10489
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/0qo9axh7m8v_o.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3821
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/2k5cj1btn6aoj.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3642
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/2_eri0bu-0_dp.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16267
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/3el9_m6hd9mn2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 20392
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/1_u4gqow0jjeu.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 64701
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/0e7waz7ex06d2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 44138
+      },
+      {
+        "url": "https://ennisz.com/particles/hdr-white.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 357
+      },
+      {
+        "url": "https://ennisz.com/662999c0ab9c975e/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2188
+      },
+      {
+        "url": "https://ennisz.com/0812cd5d5afa3716/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7898
+      },
+      {
+        "url": "https://ennisz.com/about-me?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 639
+      },
+      {
+        "url": "https://ennisz.com/about-me?_rsc=yIp22O3xgPPxC28X",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 2742
+      },
+      {
+        "url": "https://ennisz.com/about-me?_rsc=S6DiGDSA9OfP4vxB",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 2737
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/1nkl4b4uehupb.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6765
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/2x4zog26fpfsc.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 18481
+      },
+      {
+        "url": "https://ennisz.com/tencent?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 620
+      },
+      {
+        "url": "https://ennisz.com/soundhound?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 598
+      },
+      {
+        "url": "https://ennisz.com/mole?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 650
+      },
+      {
+        "url": "https://ennisz.com/sofiit?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 591
+      },
+      {
+        "url": "https://ennisz.com/tiktok-customer-support?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 626
+      },
+      {
+        "url": "https://ennisz.com/tiktok-corner-radius?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 622
+      },
+      {
+        "url": "https://ennisz.com/tiktok-iphone-duo?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 633
+      },
+      {
+        "url": "https://ennisz.com/tencent?_rsc=2eFi5Waq5eQrQPlY",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 5066
+      },
+      {
+        "url": "https://ennisz.com/soundhound?_rsc=2eFi5Waq5eQrQPlY",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 4547
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/2gx2w74l6m9uc.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16773
+      },
+      {
+        "url": "https://ennisz.com/mole?_rsc=2eFi5Waq5eQrQPlY",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 3754
+      },
+      {
+        "url": "https://ennisz.com/sofiit?_rsc=2eFi5Waq5eQrQPlY",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 6041
+      },
+      {
+        "url": "https://ennisz.com/tiktok-customer-support?_rsc=2eFi5Waq5eQrQPlY",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 4064
+      },
+      {
+        "url": "https://ennisz.com/tiktok-corner-radius?_rsc=PmdM_zQBFZE4RkFu",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 2848
+      },
+      {
+        "url": "https://ennisz.com/tiktok-iphone-duo?_rsc=PmdM_zQBFZE4RkFu",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 2988
+      },
+      {
+        "url": "https://ennisz.com/_next/static/immutable/chunks/25ncnwn3vujfi.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 11265
+      },
+      {
+        "url": "data:image/svg+xml;charset=utf-8,%3Csvg%20viewBox%3D%220%200%2012%2012%22%20class%3D%22relative%20bottom-%5B0.6em%5D%20-mr-%5B0.198em%5D%20-ml-%5B0.422em%5D%20inline-block%20size-%5B0.62em%5D%20overflow-visible%20text-(--xmas-bell)%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%229%22%20height%3D%2210%22%20style%3D%22color%3A%20lab(80.5253%209.61083%2064.9517)%3B%20transform%3A%20none%3B%20opacity%3A%201%3B%20position%3A%20static%3B%20margin%3A%200px%3B%20width%3A%209px%3B%20height%3A%2010px%3B%22%3E%3Cg%20class%3D%22xmas-bell%22%3E%3Cpath%20d%3D%22M6%200.8C3.5%200.8%202.5%202.8%202.5%205V7L1%209.2H11L9.5%207V5C9.5%202.8%208.5%200.8%206%200.8Z%22%20fill%3D%22currentColor%22%2F%3E%3Ccircle%20cx%3D%226%22%20cy%3D%2210.6%22%20r%3D%221.3%22%20fill%3D%22currentColor%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml;charset=utf-8,%3Csvg%20data-dot%3D%22true%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%208%208%22%20class%3D%22pointer-events-none%20absolute%20top-0%20left-0%20text-fg%22%20style%3D%22opacity%3A%201%3B%20width%3A%206px%3B%20height%3A%206px%3B%20transform%3A%20none%3B%20color%3A%20lab(90.7906%200.243992%20-2.64305)%3B%20position%3A%20static%3B%20margin%3A%200px%3B%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%226%22%20height%3D%226%22%3E%3Ccircle%20cx%3D%224%22%20cy%3D%224%22%20r%3D%224%22%20fill%3D%22currentColor%22%2F%3E%3C%2Fsvg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -9320,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -6640,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "particles-failsafe",
+        "duration": 0,
+        "delay": 8000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "particles-unlock",
+        "duration": 0,
+        "delay": 8000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -7979.999999999999,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -11330,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -8650,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -12000,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-bell",
+        "duration": 6000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -10660,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -9990,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -7310,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "scroll-hint",
+        "duration": 1800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear(0 0%, 0.0496 5%, 0.1616 10%, 0.2972 15%, 0.4331 20%, 0.5571 25%, 0.6635 30%, 0.7509 35%, 0.8202 40%, 0.8736 45%, 0.9137 50%, 0.9429 55%, 0.9638 60%, 0.9782 65%, 0.988 70%, 0.9943 75%, 0.9982 80%, 1.0004 85%, 1.0016 90%, 1.001 95%, 1 100%)"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A070200024390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+      },
+      {
+        "level": "warning",
+        "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+      },
+      {
+        "level": "warning",
+        "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A080D20024390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0B0D20024390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0E0D20024390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A010D30024390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0001F0124390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0301F0124390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x20a400143a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x20a401648000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x20a40013e000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x20a401648c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 2613,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 370,
+      "typography": {
+        "families": [
+          [
+            "frama",
+            14
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            14
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 14,
+        "sizeMedian": 14,
+        "sizeMax": 14,
+        "sizeMaxVw": 3.6,
+        "scaleRatio": 1,
+        "letterSpacingMean": 0,
+        "loadedFonts": [
+          {
+            "family": "frama",
+            "weight": "100 900",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 14
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [],
+        "texts": [
+          [
+            "lab(90.7906 0.243992 -2.64305)",
+            36
+          ],
+          [
+            "lab(68.8777 0.0832677 -2.27374)",
+            12
+          ],
+          [
+            "lab(80.5253 9.61083 64.9517)",
+            3
+          ],
+          [
+            "oklab(0.742919 0.103371 0.109036)",
+            1
+          ],
+          [
+            "oklab(0.726169 0.12131 0.102185)",
+            1
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--lightningcss-light": "initial",
+          "--lightningcss-dark": "",
+          "--bg": "#e4e2df",
+          "--bg-raised": "#edece8",
+          "--fg": "#1c1a17",
+          "--fg-muted": "#4e4d49",
+          "--fg-faint": "#686764",
+          "--line": "#dbd7ce",
+          "--red": "#c94141",
+          "--green": "#3f8b4b",
+          "--fs-title": "18px",
+          "--fs-body-1": "14px",
+          "--fs-body-2": "12px",
+          "--page-width": "600px",
+          "--gutter": "16px",
+          "--text-inset": "6px",
+          "--space-related": "12px",
+          "--space-section": "100px",
+          "--space-text": "8px",
+          "--space-tight": "4px",
+          "--space-group": "52px",
+          "--ease-spring": "linear(0, .0496, .1616, .2972, .4331, .5571, .6635, .7509, .8202, .8736, .9137, .9429, .9638, .9782, .988, .9943, .9982, 1.0004, 1.0016, 1.001, 1)",
+          "--xmas-red": "#c9302d",
+          "--xmas-green": "#167645",
+          "--xmas-mid": "#bc9200",
+          "--xmas-gold": "#b97a00",
+          "--xmas-a": "#00572e",
+          "--xmas-b": "#535c00",
+          "--xmas-bell": "#925b00",
+          "--xmas-dim": ".88"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 1,
+        "fixed": 3,
+        "grid": 11,
+        "flex": 3,
+        "absolute": 200,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            4,
+            12
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            12,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 11,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 11,
+        "animationDurations": [
+          12000,
+          12000,
+          12000,
+          12000,
+          6000,
+          12000,
+          12000,
+          12000,
+          12000,
+          12000,
+          1800
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            20
+          ],
+          [
+            600,
+            12
+          ],
+          [
+            200,
+            3
+          ],
+          [
+            500,
+            1
+          ]
+        ],
+        "keyframes": [
+          "marquee",
+          "xmas-flow",
+          "xmas-bell",
+          "particles-failsafe",
+          "particles-unlock",
+          "pulse",
+          "scroll-hint"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 18,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 36,
+            "h": 56,
+            "area": 0
+          },
+          {
+            "w": 36,
+            "h": 56,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          },
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          },
+          {
+            "w": 96,
+            "h": 136,
+            "area": 0.01
+          },
+          {
+            "w": 478,
+            "h": 170,
+            "area": 0.06
+          },
+          {
+            "w": 524,
+            "h": 128,
+            "area": 0.05
+          },
+          {
+            "w": 758,
+            "h": 114,
+            "area": 0.07
+          },
+          {
+            "w": 708,
+            "h": 116,
+            "area": 0.06
+          },
+          {
+            "w": 782,
+            "h": 126,
+            "area": 0.07
+          },
+          {
+            "w": 962,
+            "h": 526,
+            "area": 0.38
+          }
+        ],
+        "videos": [],
+        "svg": 5,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 17,
+          "webgl2": 7
+        },
+        "raf": 216,
+        "io": 1,
+        "ro": 7,
+        "mo": 6,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Ennis Zhuang",
+      "lang": "en",
+      "description": "Ennis Zhuang, design engineer at TikTok. Design systems at scale, crafted to the pixel, tuned to the millisecond, built in code."
+    },
+    "featuresBeforeScroll": {
+      "elements": 370,
+      "canvases": 13,
+      "animations": 11,
+      "hidden": 18
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 12135576,
+        "layoutCount": 98,
+        "recalcStyleCount": 159,
+        "scriptDuration": 0.771298,
+        "taskDuration": 2.093957,
+        "nodes": 661
+      },
+      "timing": {
+        "domContentLoaded": 53,
+        "load": 116,
+        "first-paint": 64,
+        "first-contentful-paint": 476
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -9320,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -6640,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "particles-failsafe",
+        "duration": 0,
+        "delay": 8000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "particles-unlock",
+        "duration": 0,
+        "delay": 8000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -7979.999999999999,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -11330,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -8650,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -12000,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-bell",
+        "duration": 6000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -10660,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -9990,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "xmas-flow",
+        "duration": 12000,
+        "delay": -7310,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "scroll-hint",
+        "duration": 1800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+      },
+      {
+        "level": "warning",
+        "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+      },
+      {
+        "level": "warning",
+        "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A070200024390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A0200024390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D0200024390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A080D20024390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0B0D20024390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0E0D20024390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

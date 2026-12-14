@@ -1,0 +1,3011 @@
+{
+  "url": "https://continuance.ai/",
+  "at": "2026-12-14T21:01:55.236Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 15949,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1312,
+      "typography": {
+        "families": [
+          [
+            "Roboto Mono",
+            16
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            8
+          ],
+          [
+            "300",
+            8
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            10
+          ]
+        ],
+        "sizeMin": 7,
+        "sizeMedian": 13.2039,
+        "sizeMax": 16,
+        "sizeMaxVw": 1.1,
+        "scaleRatio": 1.2,
+        "letterSpacingMean": -0.03,
+        "loadedFonts": [
+          {
+            "family": "Roboto Mono",
+            "weight": "100 700",
+            "style": "normal"
+          },
+          {
+            "family": "objectSans",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 16
+      },
+      "color": {
+        "background": "rgb(244, 244, 244)",
+        "backgroundLuminance": 0.9046611743911496,
+        "backgrounds": [
+          [
+            "rgb(200, 200, 202)",
+            3888
+          ],
+          [
+            "rgb(255, 255, 255)",
+            15
+          ],
+          [
+            "rgba(52, 56, 73, 0.1)",
+            4
+          ],
+          [
+            "rgb(52, 56, 73)",
+            2
+          ],
+          [
+            "rgba(255, 255, 255, 0.3)",
+            2
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(52, 56, 73)",
+            234
+          ],
+          [
+            "rgb(255, 255, 255)",
+            12
+          ],
+          [
+            "rgb(0, 0, 0)",
+            8
+          ],
+          [
+            "rgb(217, 217, 217)",
+            6
+          ],
+          [
+            "rgba(52, 56, 73, 0.5)",
+            3
+          ]
+        ],
+        "meanSaturation": 0.12,
+        "rootVars": {
+          "--side-gutters": "clamp(0.625rem,calc(0.625rem + 0.9708737864 * (100vw - 375px) / 100),1.5625rem)",
+          "--hero-tilt-gap": "5px",
+          "--c-brand-primary-rgb": "52,56,73",
+          "--c-brand-primary": "rgb(var(--c-brand-primary-rgb))",
+          "--c-brand-secondary-rgb": "173,138,255",
+          "--c-brand-secondary": "rgb(var(--c-brand-secondary-rgb))",
+          "--c-light-gray-rgb": "217,217,217",
+          "--c-light-gray": "rgb(var(--c-light-gray-rgb))",
+          "--c-orange-rgb": "255,153,0,1",
+          "--c-orange": "rgb(var(--c-orange-rgb))",
+          "--c-bg-primary-rgb": "244,244,244",
+          "--c-bg-primary": "rgb(var(--c-bg-primary-rgb))",
+          "--c-bg-secondary-rgb": "0,0,0",
+          "--c-bg-secondary": "rgb(var(--c-bg-secondary-rgb))",
+          "--c-bg-tertiary-rgb": "255,255,255",
+          "--c-bg-tertiary": "rgb(var(--c-bg-tertiary-rgb))",
+          "--c-bg-soft-gray-rgb": "244,244,244",
+          "--c-bg-soft-gray": "rgb(var(--c-bg-soft-gray-rgb))",
+          "--c-bg-dark-rgb": "12,12,12",
+          "--c-bg-dark": "rgb(var(--c-bg-dark-rgb))",
+          "--c-bg-loader-rgb": "200,200,202",
+          "--c-bg-loader": "rgb(var(--c-bg-loader-rgb))",
+          "--c-bg-gray-rgb": "228,229,232",
+          "--c-bg-gray": "rgb(var(--c-bg-gray-rgb))",
+          "--c-bg-figure-rgb": "157,157,158",
+          "--c-bg-figure": "rgb(var(--c-bg-figure-rgb))",
+          "--fz-base": "16",
+          "--font-size-sx": "clamp(0.5625rem,calc(0.5625rem + 0.1941747573 * (100vw - 375px) / 100),0.75rem)",
+          "--font-size-ssm": "clamp(0.5625rem,calc(0.5625rem + 0.3236245955 * (100vw - 375px) / 100),0.875rem)",
+          "--font-size-sssm": "clamp(0.5625rem,calc(0.5625rem + 0.4530744337 * (100vw - 375px) / 100),1rem)",
+          "--font-size-sm": "clamp(0.75rem,calc(0.75rem + 0.1294498382 * (100vw - 375px) / 100),0.875rem)",
+          "--font-size-md": "clamp(0.875rem,calc(0.875rem + 0.1294498382 * (100vw - 375px) / 100),1rem)",
+          "--font-size-lg": "clamp(1rem,calc(1rem + 0.1294498382 * (100vw - 375px) / 100),1.125rem)",
+          "--font-size-xl": "clamp(1.25rem,calc(1.25rem + 1.2944983819 * (100vw - 375px) / 100),2.5rem)",
+          "--font-size-2xl": "clamp(2.1875rem,calc(2.1875rem + 1.2944983819 * (100vw - 375px) / 100),3.4375rem)",
+          "--font-size-3xl": "clamp(2.5rem,calc(2.5rem + 1.9417475728 * (100vw - 375px) / 100),4.375rem)",
+          "--font-size-4xl": "clamp(3.125rem,calc(3.125rem + 12.9449838188 * (100vw - 375px) / 100),15.625rem)",
+          "--c-font-primary": "var(--c-brand-primary)",
+          "--c-font-secondary": "var(--c-brand-secondary)",
+          "--c-font-tertiary-rgb": "255,255,255"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 4,
+        "sticky": 0,
+        "fixed": 8,
+        "grid": 0,
+        "flex": 57,
+        "absolute": 144,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            1,
+            4
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            77,
+            1
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            48,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 57,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 35,
+        "animationDurations": [
+          100,
+          1000,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          0,
+          220,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000
+        ],
+        "easings": [
+          "ease-out",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            100,
+            1
+          ],
+          [
+            800,
+            1
+          ],
+          [
+            500,
+            1
+          ]
+        ],
+        "keyframes": [
+          "ButtonMobileMenu_alertBgAnim__4bo8D",
+          "ButtonMobileMenu_whiteBgAnim__bFwIO",
+          "ButtonMobileMenu_borderBgAnim__tBjlN",
+          "ButtonMobileMenu_orangeFrameAnim__wqe8L",
+          "ButtonMobileMenu_orangeBgAnim__FojjE",
+          "ButtonMobileMenu_whiteFrameAnim__VSvRD",
+          "ButtonMobileMenu_fromOpacity__8xu0a",
+          "ButtonCta_btnFrameAnim__55SEW",
+          "ButtonCta_btnBgAnim__a_c_H",
+          "ButtonCta_btnBgAnimDark__f_t7s",
+          "EmailForm_btnBgAnim__s7I0g",
+          "EmailForm_btnFrameAnim__zKDly",
+          "HeaderButton_alertBgAnim__VwQmT",
+          "HeaderButton_whiteBgAnim__zbyNe",
+          "HeaderButton_borderBgAnim__zL1of",
+          "HeaderButton_orangeFrameAnim__AIHJB",
+          "HeaderButton_orangeBgAnim___ez_Z",
+          "HeaderButton_whiteFrameAnim__e4BUU",
+          "Equalizer_eq__CKwDz",
+          "HeaderLogo_fadeIn__OXCFJ"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 71,
+      "media": {
+        "canvases": [
+          {
+            "w": 89,
+            "h": 24,
+            "area": 0
+          },
+          {
+            "w": 62,
+            "h": 16,
+            "area": 0
+          },
+          {
+            "w": 62,
+            "h": 16,
+            "area": 0
+          },
+          {
+            "w": 89,
+            "h": 24,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1
+          },
+          {
+            "w": 75,
+            "h": 85,
+            "area": 0
+          },
+          {
+            "w": 127,
+            "h": 127,
+            "area": 0.01
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 56,
+            "h": 16,
+            "area": 0
+          },
+          {
+            "w": 15,
+            "h": 15,
+            "area": 0
+          },
+          {
+            "w": 16,
+            "h": 16,
+            "area": 0
+          },
+          {
+            "w": 19,
+            "h": 17,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "blob:https://continuance.ai/379528ab-3350-4ee2-8db8-37b2f59c1671"
+          }
+        ],
+        "svg": 13,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 11,
+          "webgl2": 1
+        },
+        "raf": 814,
+        "io": 3,
+        "ro": 83,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 4,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Continuance - A novel by Chris Bennett",
+      "lang": "en",
+      "description": "A near-future thriller about the people we'd do anything to keep — and what it costs when we succeed."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1312,
+      "canvases": 13,
+      "animations": 57,
+      "hidden": 71
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 15757620,
+        "layoutCount": 755,
+        "recalcStyleCount": 1489,
+        "scriptDuration": 0.844998,
+        "taskDuration": 4.875241,
+        "nodes": 2463
+      },
+      "timing": {
+        "domContentLoaded": 388,
+        "load": 388,
+        "first-paint": 308,
+        "first-contentful-paint": 308
+      }
+    },
+    "network": [
+      {
+        "url": "https://continuance.ai/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 7395
+      },
+      {
+        "url": "https://continuance.ai/_next/static/media/739c2d8941231bb4-s.p.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 32949
+      },
+      {
+        "url": "https://continuance.ai/_next/static/media/ddc67e8ed172206d-s.p.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 40678
+      },
+      {
+        "url": "https://continuance.ai/_next/static/css/0807ff31c16ab04c.css?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 906
+      },
+      {
+        "url": "https://continuance.ai/_next/static/css/a4eac32ba22d1fcc.css?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 15208
+      },
+      {
+        "url": "https://continuance.ai/_next/static/css/a5188067206b89ec.css?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 3247
+      },
+      {
+        "url": "https://continuance.ai/_next/static/css/5b6568268f4e7c11.css?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1183
+      },
+      {
+        "url": "https://continuance.ai/_next/static/css/07ac1eb7d5fc086d.css?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 16928
+      },
+      {
+        "url": "https://continuance.ai/_next/static/css/412b439e6ded048d.css?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 316
+      },
+      {
+        "url": "https://continuance.ai/_next/static/css/4b412fe75abe32c8.css?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1021
+      },
+      {
+        "url": "https://continuance.ai/_next/static/css/a0d1972d6ed123eb.css?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 5217
+      },
+      {
+        "url": "https://continuance.ai/_next/static/css/20994cc23e5bac65.css?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1053
+      },
+      {
+        "url": "https://continuance.ai/_next/static/css/d451e919e4a7ac61.css?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 4085
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/webpack-4e3b9aaf96709327.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5623
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/762db344-9a0d4851fd3fd028.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 55870
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/8098-03e57b618d8d06c0.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 46183
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/main-app-45e08a92f777303a.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 788
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/0b0944fb-82dc1ad8342ff7c6.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 21170
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/044109a6-551d1fdc02c8cc4e.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 57484
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/bc175d8c-c02838e92d80a6a6.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 102730
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/a7c741d1-1ec17d1d21c9ec44.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 89905
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/f6df61f5-fa6f62c22c98c8a7.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 103687
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/6989-4be6e1d2331d2a77.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 8656
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/3705-6606be8488f01963.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 25216
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/6931-589f5801aafc6f45.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3748
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/9209-6bc6025bbc83184c.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5708
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/8987-97140c907dcad5e0.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3727
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/1966-87e84dd722a07936.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4510
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/1046-e1e93be7b4880507.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 10467
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/8793-30b866811f712cbe.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 13400
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/63-da5756612970d7ae.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5015
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/2010-8920352cec663bc6.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3530
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/app/(app)/page-7d5d6e3bfbb9ffab.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5815
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/9868-37d0b507e4dc0606.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3379
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/3404-9855cf3ab8015a43.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5744
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/app/(app)/layout-58648405aa4b5bb3.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5026
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/app/(app)/not-found-ff81b3b3be1f651d.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7643
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/app/not-found-4f6b113eaa21a82b.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7048
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/app/layout-ef923d0b9a3b0478.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3106
+      },
+      {
+        "url": "https://continuance.ai/models/device-13-opt.glb",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 736587
+      },
+      {
+        "url": "https://continuance.ai/models/baked-hdri-0-512.hdr",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 243105
+      },
+      {
+        "url": "https://continuance.ai/videos/liquid-video.mp4",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 511450
+      },
+      {
+        "url": "https://continuance.ai/draco/gltf/draco_decoder.wasm",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/wasm",
+        "fromCache": false,
+        "bytes": 60887
+      },
+      {
+        "url": "https://continuance.ai/draco/gltf/draco_wasm_wrapper.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 14245
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-J4XFP7EGYC",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 185211
+      },
+      {
+        "url": "https://continuance.ai/images/folder/empty-folder.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1108
+      },
+      {
+        "url": "https://continuance.ai/images/folder/lock.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 759
+      },
+      {
+        "url": "https://continuance.ai/images/folder/folder-rect-1.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 569
+      },
+      {
+        "url": "https://continuance.ai/images/folder/folder-rect-2.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 667
+      },
+      {
+        "url": "https://continuance.ai/images/folder/folder-rect-3.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 404
+      },
+      {
+        "url": "https://continuance.ai/images/folder/folder-rect-4.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 436
+      },
+      {
+        "url": "https://continuance.ai/images/folder/folder-rect-5.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 493
+      },
+      {
+        "url": "https://continuance.ai/images/folder/folder-rect-6.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 738
+      },
+      {
+        "url": "https://continuance.ai/images/folder/folder-rect-7.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 646
+      },
+      {
+        "url": "https://continuance.ai/images/folder/folder-rect-8.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 669
+      },
+      {
+        "url": "https://continuance.ai/images/folder/folder-rect-9.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 577
+      },
+      {
+        "url": "https://continuance.ai/images/folder/folder-rect-10.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 696
+      },
+      {
+        "url": "https://continuance.ai/images/folder/folder-dots.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 912
+      },
+      {
+        "url": "https://continuance.ai/icons/icon-loader-progress-bar.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 932
+      },
+      {
+        "url": "https://continuance.ai/icons/six/six-four.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 561
+      },
+      {
+        "url": "https://continuance.ai/icons/six/six-five.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 639
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/3985.275d4fc16e8b0d0a.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 870
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/9584.77a831b520e214b2.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1229
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/8232-be63d10912be3407.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3073
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/2018.c294ee3ffd9c1f2b.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1664
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/908cac0a-3413cf9af9efe871.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 35332
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/4d04cfa1.ed6dd6843fa83262.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 103580
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/9813-2e98ff82ec16e093.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16189
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/5505-b5546aff6ce01da0.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 22981
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/7270-d7d4faeebffaae01.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 18504
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/8958.27925e1614431c34.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5804
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/727.1c16944c98d0283b.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5199
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/8546.bdf1e0ca6d1719f7.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7644
+      },
+      {
+        "url": "https://continuance.ai/_next/static/chunks/9539.467086e934d539ad.js?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4884
+      },
+      {
+        "url": "https://continuance.ai/lottie/envelope.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 2133
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-J4XFP7EGYC&gtm=45je6ca0v9247313937za208zd9247313937xf1&_p=1797282095385&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=762365670.1797282096&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938466~115938469~120213116~120385423~124706729~124706737~124896446&sid=1797282095&sct=1&seg=0&dl=https%3A%2F%2Fcontinuance.ai%2F&dt=Continuance%20-%20A%20novel%20by%20Chris%20Bennett&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=535",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://continuance.ai/_next/static/css/745f2f99bc5ee55c.css?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1549
+      },
+      {
+        "url": "https://continuance.ai/_next/static/css/14ca1ded92508187.css?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 520
+      },
+      {
+        "url": "https://continuance.ai/_next/static/css/8efb1f97d70c5b16.css?dpl=dpl_jWCiC136nnMcp7oPjXPY1tNEVR1a",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 990
+      },
+      {
+        "url": "https://continuance.ai/lottie/six-one.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 1693
+      },
+      {
+        "url": "https://continuance.ai/lottie/six-two.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 1271
+      },
+      {
+        "url": "https://continuance.ai/lottie/six-three.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 1294
+      },
+      {
+        "url": "https://continuance.ai/lottie/six-six.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 1517
+      },
+      {
+        "url": "data:image/webp;base64,UklGRiIAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsD+JaQAA3AAAAAA",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://continuance.ai/27b84d3c-3a2f-41cc-8456-ddaa0aa4cfb5",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://continuance.ai/da0013c3-de8b-41ee-9f99-2656f83a38cb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://continuance.ai/5a37a46f-545c-4abb-95e4-d961c15ed5aa",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://continuance.ai/bdc6f85f-fd5a-4137-90ae-5128534377aa",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://continuance.ai/f6ace235-7130-4e47-aef0-b58d1ef10926",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://continuance.ai/21420ab6-e9a3-4b19-98fb-bec888df97e0",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://continuance.ai/cec29d0d-7888-4bd0-9f47-12086a0e6021",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://continuance.ai/41b6b55f-57c1-41ab-8c59-602547d4e3e0",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://continuance.ai/9ed13bf9-8391-46de-8266-9613c5cd7c8f",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://continuance.ai/36f8aa2b-3aef-4be5-a07d-c1d17e78bab6",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://continuance.ai/180215bc-6892-409c-a0d0-89a071456228",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://continuance.ai/ca51ee69-22be-4d9c-a0e8-1c2ea816b01e",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://continuance.ai/1a2a5586-affe-4444-9889-1a7febb51647",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://continuance.ai/1a2a5586-affe-4444-9889-1a7febb51647",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://continuance.ai/1a2a5586-affe-4444-9889-1a7febb51647",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://continuance.ai/1a2a5586-affe-4444-9889-1a7febb51647",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "https://continuance.ai/lottie/dotlottie-player.wasm",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/wasm",
+        "fromCache": false,
+        "bytes": 755547
+      },
+      {
+        "url": "https://continuance.ai/icons/mask/btn-press-mask.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 549
+      },
+      {
+        "url": "https://continuance.ai/icons/mask/btn-mask-corner-right.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 684
+      },
+      {
+        "url": "https://continuance.ai/icons/mask/btn-mask-rect.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 670
+      },
+      {
+        "url": "https://continuance.ai/icons/mask/btn-mask-blur-right.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 751
+      },
+      {
+        "url": "blob:https://continuance.ai/379528ab-3350-4ee2-8db8-37b2f59c1671",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://continuance.ai/lottie/rune.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 2057
+      },
+      {
+        "url": "https://continuance.ai/lottie/target-o.lottie",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 3051
+      },
+      {
+        "url": "https://continuance.ai/models/Lucy_bake_15_opt.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 3187429
+      },
+      {
+        "url": "https://continuance.ai/models/Jack_FX_v4_4_q.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 2923022
+      },
+      {
+        "url": "https://continuance.ai/images/glitch/glitch1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 728599
+      },
+      {
+        "url": "https://continuance.ai/images/glitch/mask1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 544848
+      },
+      {
+        "url": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-J4XFP7EGYC&gtm=45je6ca0v9247313937za200zd9247313937xf1&_p=1797282095385&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=762365670.1797282096&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=2&tag_exp=115938466~115938469~120213116~120385423~124706729~124706737~124896446&sid=1797282095&sct=1&seg=0&dl=https%3A%2F%2Fcontinuance.ai%2F&dt=Continuance%20-%20A%20novel%20by%20Chris%20Bennett&en=scroll&epn.percent_scrolled=90&_et=12&tfd=5550",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 550,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn",
+        "duration": 750,
+        "delay": 1500,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 650,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 730,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 820,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderIconAnim__l0pM_",
+        "duration": 2000,
+        "delay": 1000,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 700,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 400,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 760,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 500,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 790,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 600,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 840,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 240,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 400,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLock__O4xP0",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 1080,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRectLast__BvQBx",
+        "duration": 0,
+        "delay": 2000,
+        "iterations": 0,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLogIcon__NBeNb",
+        "duration": 220,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 120,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 800,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 360,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 480,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 600,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 960,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 200,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 600,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 720,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 100,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 200,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 100,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 720,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 1080,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRectLast__BvQBx",
+        "duration": 0,
+        "delay": 2000,
+        "iterations": 0,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 480,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 600,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLogIcon__NBeNb",
+        "duration": 220,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLock__O4xP0",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 800,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 600,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 400,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 840,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 960,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 120,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 240,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 360,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 100,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 840,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 240,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 400,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLock__O4xP0",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 1080,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRectLast__BvQBx",
+        "duration": 0,
+        "delay": 2000,
+        "iterations": 0,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A07020003C0C0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x93403577c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x93403577c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x93403577c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x93403577c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A010F30B3C0C0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-J4XFP7EGYC&gtm=45je6ca0v9247313937za208zd9247313937xf1&_p=1797282095385&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=762365670.1797282096&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938466~115938469~120213116~120385423~124706729~124706737~124896446&sid=1797282095&sct=1&seg=0&dl=https%3A%2F%2Fcontinuance.ai%2F&dt=Continuance%20-%20A%20novel%20by%20Chris%20Bennett&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=535",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-J4XFP7EGYC&gtm=45je6ca0v9247313937za200zd9247313937xf1&_p=1797282095385&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=762365670.1797282096&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=2&tag_exp=115938466~115938469~120213116~120385423~124706729~124706737~124896446&sid=1797282095&sct=1&seg=0&dl=https%3A%2F%2Fcontinuance.ai%2F&dt=Continuance%20-%20A%20novel%20by%20Chris%20Bennett&en=scroll&epn.percent_scrolled=90&_et=12&tfd=5550",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 4
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 4283,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1167,
+      "typography": {
+        "families": [
+          [
+            "Roboto Mono",
+            16
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            8
+          ],
+          [
+            "300",
+            8
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            10
+          ]
+        ],
+        "sizeMin": 6.05825,
+        "sizeMedian": 7.08738,
+        "sizeMax": 16,
+        "sizeMaxVw": 4.1,
+        "scaleRatio": 2.3,
+        "letterSpacingMean": -0.03,
+        "loadedFonts": [
+          {
+            "family": "Roboto Mono",
+            "weight": "100 700",
+            "style": "normal"
+          },
+          {
+            "family": "objectSans",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 16
+      },
+      "color": {
+        "background": "rgb(244, 244, 244)",
+        "backgroundLuminance": 0.9046611743911496,
+        "backgrounds": [
+          [
+            "rgb(200, 200, 202)",
+            987
+          ],
+          [
+            "rgb(255, 255, 255)",
+            15
+          ],
+          [
+            "rgb(52, 56, 73)",
+            2
+          ],
+          [
+            "rgba(255, 255, 255, 0.3)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(52, 56, 73)",
+            228
+          ],
+          [
+            "rgb(255, 255, 255)",
+            12
+          ],
+          [
+            "rgb(0, 0, 0)",
+            8
+          ],
+          [
+            "rgb(217, 217, 217)",
+            6
+          ]
+        ],
+        "meanSaturation": 0.07,
+        "rootVars": {
+          "--side-gutters": "clamp(0.625rem,calc(0.625rem + 0.9708737864 * (100vw - 375px) / 100),1.5625rem)",
+          "--hero-tilt-gap": "5px",
+          "--c-brand-primary-rgb": "52,56,73",
+          "--c-brand-primary": "rgb(var(--c-brand-primary-rgb))",
+          "--c-brand-secondary-rgb": "173,138,255",
+          "--c-brand-secondary": "rgb(var(--c-brand-secondary-rgb))",
+          "--c-light-gray-rgb": "217,217,217",
+          "--c-light-gray": "rgb(var(--c-light-gray-rgb))",
+          "--c-orange-rgb": "255,153,0,1",
+          "--c-orange": "rgb(var(--c-orange-rgb))",
+          "--c-bg-primary-rgb": "244,244,244",
+          "--c-bg-primary": "rgb(var(--c-bg-primary-rgb))",
+          "--c-bg-secondary-rgb": "0,0,0",
+          "--c-bg-secondary": "rgb(var(--c-bg-secondary-rgb))",
+          "--c-bg-tertiary-rgb": "255,255,255",
+          "--c-bg-tertiary": "rgb(var(--c-bg-tertiary-rgb))",
+          "--c-bg-soft-gray-rgb": "244,244,244",
+          "--c-bg-soft-gray": "rgb(var(--c-bg-soft-gray-rgb))",
+          "--c-bg-dark-rgb": "12,12,12",
+          "--c-bg-dark": "rgb(var(--c-bg-dark-rgb))",
+          "--c-bg-loader-rgb": "200,200,202",
+          "--c-bg-loader": "rgb(var(--c-bg-loader-rgb))",
+          "--c-bg-gray-rgb": "228,229,232",
+          "--c-bg-gray": "rgb(var(--c-bg-gray-rgb))",
+          "--c-bg-figure-rgb": "157,157,158",
+          "--c-bg-figure": "rgb(var(--c-bg-figure-rgb))",
+          "--fz-base": "16",
+          "--font-size-sx": "clamp(0.5625rem,calc(0.5625rem + 0.1941747573 * (100vw - 375px) / 100),0.75rem)",
+          "--font-size-ssm": "clamp(0.5625rem,calc(0.5625rem + 0.3236245955 * (100vw - 375px) / 100),0.875rem)",
+          "--font-size-sssm": "clamp(0.5625rem,calc(0.5625rem + 0.4530744337 * (100vw - 375px) / 100),1rem)",
+          "--font-size-sm": "clamp(0.75rem,calc(0.75rem + 0.1294498382 * (100vw - 375px) / 100),0.875rem)",
+          "--font-size-md": "clamp(0.875rem,calc(0.875rem + 0.1294498382 * (100vw - 375px) / 100),1rem)",
+          "--font-size-lg": "clamp(1rem,calc(1rem + 0.1294498382 * (100vw - 375px) / 100),1.125rem)",
+          "--font-size-xl": "clamp(1.25rem,calc(1.25rem + 1.2944983819 * (100vw - 375px) / 100),2.5rem)",
+          "--font-size-2xl": "clamp(2.1875rem,calc(2.1875rem + 1.2944983819 * (100vw - 375px) / 100),3.4375rem)",
+          "--font-size-3xl": "clamp(2.5rem,calc(2.5rem + 1.9417475728 * (100vw - 375px) / 100),4.375rem)",
+          "--font-size-4xl": "clamp(3.125rem,calc(3.125rem + 12.9449838188 * (100vw - 375px) / 100),15.625rem)",
+          "--c-font-primary": "var(--c-brand-primary)",
+          "--c-font-secondary": "var(--c-brand-secondary)",
+          "--c-font-tertiary-rgb": "255,255,255"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 4,
+        "sticky": 0,
+        "fixed": 5,
+        "grid": 0,
+        "flex": 53,
+        "absolute": 138,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            7,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            156,
+            1
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 57,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 35,
+        "animationDurations": [
+          100,
+          1000,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          0,
+          220,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000
+        ],
+        "easings": [
+          "ease-out",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            100,
+            1
+          ],
+          [
+            800,
+            1
+          ],
+          [
+            500,
+            1
+          ]
+        ],
+        "keyframes": [
+          "ButtonMobileMenu_alertBgAnim__4bo8D",
+          "ButtonMobileMenu_whiteBgAnim__bFwIO",
+          "ButtonMobileMenu_borderBgAnim__tBjlN",
+          "ButtonMobileMenu_orangeFrameAnim__wqe8L",
+          "ButtonMobileMenu_orangeBgAnim__FojjE",
+          "ButtonMobileMenu_whiteFrameAnim__VSvRD",
+          "ButtonMobileMenu_fromOpacity__8xu0a",
+          "ButtonCta_btnFrameAnim__55SEW",
+          "ButtonCta_btnBgAnim__a_c_H",
+          "ButtonCta_btnBgAnimDark__f_t7s",
+          "EmailForm_btnBgAnim__s7I0g",
+          "EmailForm_btnFrameAnim__zKDly",
+          "HeaderButton_alertBgAnim__VwQmT",
+          "HeaderButton_whiteBgAnim__zbyNe",
+          "HeaderButton_borderBgAnim__zL1of",
+          "HeaderButton_orangeFrameAnim__AIHJB",
+          "HeaderButton_orangeBgAnim___ez_Z",
+          "HeaderButton_whiteFrameAnim__e4BUU",
+          "Equalizer_eq__CKwDz",
+          "HeaderLogo_fadeIn__OXCFJ"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 63,
+      "media": {
+        "canvases": [
+          {
+            "w": 89,
+            "h": 24,
+            "area": 0.01
+          },
+          {
+            "w": 62,
+            "h": 16,
+            "area": 0
+          },
+          {
+            "w": 62,
+            "h": 16,
+            "area": 0
+          },
+          {
+            "w": 84,
+            "h": 22,
+            "area": 0.01
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1
+          },
+          {
+            "w": 119,
+            "h": 136,
+            "area": 0.01
+          },
+          {
+            "w": 64,
+            "h": 64,
+            "area": 0
+          },
+          {
+            "w": 409,
+            "h": 886,
+            "area": 1
+          },
+          {
+            "w": 112,
+            "h": 32,
+            "area": 0
+          },
+          {
+            "w": 30,
+            "h": 30,
+            "area": 0
+          },
+          {
+            "w": 32,
+            "h": 32,
+            "area": 0
+          },
+          {
+            "w": 33,
+            "h": 29,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "blob:https://continuance.ai/79a34be9-504d-466d-8fe7-831d246aa1c5"
+          }
+        ],
+        "svg": 12,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 11,
+          "webgl2": 1
+        },
+        "raf": 835,
+        "io": 3,
+        "ro": 85,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 4,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Continuance - A novel by Chris Bennett",
+      "lang": "en",
+      "description": "A near-future thriller about the people we'd do anything to keep — and what it costs when we succeed."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1167,
+      "canvases": 13,
+      "animations": 57,
+      "hidden": 65
+    },
+    "scrollReveal": 2,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 16953976,
+        "layoutCount": 217,
+        "recalcStyleCount": 804,
+        "scriptDuration": 0.960897,
+        "taskDuration": 3.139357,
+        "nodes": 2706
+      },
+      "timing": {
+        "domContentLoaded": 365,
+        "load": 365,
+        "first-paint": 268,
+        "first-contentful-paint": 268
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 550,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn",
+        "duration": 750,
+        "delay": 1500,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 650,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 730,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 820,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderIconAnim__l0pM_",
+        "duration": 2000,
+        "delay": 1000,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 700,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 400,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 760,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 500,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 790,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoaderProgressBar_loaderItemAnim__DqQjY",
+        "duration": 100,
+        "delay": 600,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 840,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 240,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 400,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLock__O4xP0",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 1080,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRectLast__BvQBx",
+        "duration": 0,
+        "delay": 2000,
+        "iterations": 0,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLogIcon__NBeNb",
+        "duration": 220,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 120,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 800,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 360,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 480,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 600,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 960,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 200,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 600,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 720,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 100,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 200,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 100,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 720,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 1080,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRectLast__BvQBx",
+        "duration": 0,
+        "delay": 2000,
+        "iterations": 0,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 480,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 600,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLogIcon__NBeNb",
+        "duration": 220,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLock__O4xP0",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 800,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 600,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 400,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 840,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 960,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 120,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 240,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 360,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 100,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 840,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 240,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLog__JDJVu",
+        "duration": 1000,
+        "delay": 400,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderLock__O4xP0",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRect__bp_xH",
+        "duration": 1200,
+        "delay": 1080,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "Folder_folderRectLast__BvQBx",
+        "duration": 0,
+        "delay": 2000,
+        "iterations": 0,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A07020003C0C0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A000B7113C0C0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-J4XFP7EGYC&gtm=45je6ca0v9247313937za208zd9247313937xf1&_p=1797282111352&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1532913888.1797282111&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=390x844&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=1&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938466~115938468~120213116~120385422~124706729~124706737&sid=1797282111&sct=1&seg=0&dl=https%3A%2F%2Fcontinuance.ai%2F&dt=Continuance%20-%20A%20novel%20by%20Chris%20Bennett&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=520",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 4
+    }
+  }
+}

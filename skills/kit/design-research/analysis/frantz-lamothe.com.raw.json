@@ -1,0 +1,1044 @@
+{
+  "url": "https://frantz-lamothe.com/",
+  "at": "2026-12-14T21:02:12.640Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 10117,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 404,
+      "typography": {
+        "families": [
+          [
+            "Inter",
+            72
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            40
+          ],
+          [
+            "400",
+            32
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            38
+          ]
+        ],
+        "sizeMin": 12,
+        "sizeMedian": 12,
+        "sizeMax": 88,
+        "sizeMaxVw": 6.1,
+        "scaleRatio": 7.3,
+        "letterSpacingMean": 0.073,
+        "loadedFonts": [
+          {
+            "family": "Inter",
+            "weight": "300 700",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 72
+      },
+      "color": {
+        "background": "rgb(247, 247, 244)",
+        "backgroundLuminance": 0.9282733911917591,
+        "backgrounds": [
+          [
+            "rgb(24, 24, 27)",
+            584
+          ],
+          [
+            "rgba(249, 249, 247, 0.85)",
+            94
+          ],
+          [
+            "rgba(249, 249, 247, 0.9)",
+            7
+          ],
+          [
+            "rgb(217, 45, 32)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(24, 24, 27)",
+            143
+          ],
+          [
+            "rgb(107, 107, 116)",
+            23
+          ],
+          [
+            "rgba(249, 249, 247, 0.6)",
+            18
+          ],
+          [
+            "rgb(113, 113, 122)",
+            11
+          ],
+          [
+            "rgba(249, 249, 247, 0.85)",
+            11
+          ]
+        ],
+        "meanSaturation": 0.24,
+        "rootVars": {
+          "--fl-paper": "#f7f7f4",
+          "--fl-ink": "#18181b",
+          "--fl-faint": "#6b6b74",
+          "--fl-line": "rgba(24,24,27,.1)",
+          "--fl-secondary": "#f4f4f5",
+          "--fl-muted-text": "#71717a",
+          "--fl-border": "#e4e4e7",
+          "--fl-font-sans": "\"Inter\",ui-sans-serif,system-ui,-apple-system,\"Segoe UI\",sans-serif",
+          "--fl-radius": "2px",
+          "--fl-max": "1536px",
+          "--fl-px": "24px",
+          "--fl-header-h": "64px",
+          "--fl-hang": "0 1px 2px rgba(24,24,27,.08),0 26px 44px -24px rgba(24,24,27,.38)",
+          "--fl-font-display": "var(--fl-font-sans)",
+          "--fl-t-h1": "clamp(2.5rem,6.4vw,5.5rem)",
+          "--fl-t-h2": "clamp(1.5rem,2.4vw,2rem)",
+          "--fl-t-h3": "clamp(1.25rem,1.7vw,1.5rem)",
+          "--fl-t-h4": "1rem",
+          "--fl-t-lead": "clamp(1.375rem,2.6vw,2.125rem)",
+          "--fl-t-title": "1.125rem",
+          "--fl-t-body": "1rem",
+          "--fl-t-body-s": ".9375rem",
+          "--fl-t-small": ".8125rem",
+          "--fl-t-label": ".75rem",
+          "--fl-ls-label": ".14em",
+          "--fl-cur-in": "zoom-in",
+          "--fl-cur-out": "zoom-out",
+          "--fl-bw": "25vw",
+          "--fl-be": "80px",
+          "--fl-edge": "url(data:image/webp;base64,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)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 2,
+        "fixed": 6,
+        "grid": 2,
+        "flex": 21,
+        "absolute": 18,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 5470,
+        "pages": 6.1,
+        "spacing": [
+          [
+            6,
+            36
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            20,
+            7
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            12,
+            4
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            200,
+            39
+          ],
+          [
+            250,
+            6
+          ],
+          [
+            350,
+            5
+          ],
+          [
+            800,
+            4
+          ],
+          [
+            450,
+            2
+          ]
+        ],
+        "keyframes": [
+          "fl-vto",
+          "fl-vti",
+          "fl-rg-turn",
+          "fl-lb-in",
+          "fl-lbb-in",
+          "fl-lbb-swap",
+          "fl-vtb-open",
+          "fl-vtb-run",
+          "fl-404-hang",
+          "fl-pin-in",
+          "fl-rl-c",
+          "fl-roomload-in"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 0,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          }
+        ],
+        "videos": [],
+        "svg": 4,
+        "images": 25,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 2
+        },
+        "raf": 3,
+        "io": 0,
+        "ro": 0,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": true,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Frantz Lamothe | Paintings and painted jackets",
+      "lang": "en-US",
+      "description": "Walk through a round gallery of paintings by Frantz Lamothe, self-taught painter, born 1961 in Port-au-Prince. He lives and works in Paris."
+    },
+    "featuresBeforeScroll": {
+      "elements": 404,
+      "canvases": 1,
+      "animations": 0,
+      "hidden": 0
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 4452232,
+        "layoutCount": 21,
+        "recalcStyleCount": 47,
+        "scriptDuration": 0.023036,
+        "taskDuration": 0.233055,
+        "nodes": 1453
+      },
+      "timing": {
+        "domContentLoaded": 981,
+        "load": 1093,
+        "first-paint": 976,
+        "first-contentful-paint": 976
+      }
+    },
+    "network": [
+      {
+        "url": "https://frantz-lamothe.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 25528
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/fonts/inter-normal-300_700-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 73303
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/css/main.min.css?ver=1796561077",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 43207
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/js/enquiry.min.js?ver=1796561077",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3222
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/js/fullview.min.js?ver=1796561077",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2062
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/wow-720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 66473
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/the-duck-480.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39785
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/mickey-and-friend-720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50951
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/cowboy-and-indiana-720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45392
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/the-boss-480.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37661
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/sumo-and-child-720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 29446
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/simpson-and-mistress-480.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49214
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/pink-panther-480.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35289
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/popeye-and-friends-480.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 33409
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/trump-and-north-korea-480.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 51023
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/woman-looking-at-the-sea-480.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42054
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/flintstones-480.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34473
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/war-child-720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 107049
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/drinking-hall-720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 118824
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/black-woman-720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 108684
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/mexico-720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 90905
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/usafogis-720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 69691
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/tango-dancers-720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 22369
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/cow-playing-720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 59786
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/twins-480.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35957
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/the-little-devil-720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 46248
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/js/rundgalerie.min.js?ver=1796561077",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 26311
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/vendor/three.module.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 74394
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/js/exit-sign.min.js?v=c07b995e98",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1093
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/js/door-portal.min.js?v=4467524470",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4134
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/vendor/three.core.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 92987
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/homo-habilis-960.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 179347
+      },
+      {
+        "url": "https://frantz-lamothe.com/wp-content/themes/frantz-lamothe-rundgalerie/assets/img/works/the-skeleton-960.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 215737
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 14.160282583486833,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A020008C1A0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 7156,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 404,
+      "typography": {
+        "families": [
+          [
+            "Inter",
+            71
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            39
+          ],
+          [
+            "400",
+            32
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            37
+          ]
+        ],
+        "sizeMin": 12,
+        "sizeMedian": 12,
+        "sizeMax": 40,
+        "sizeMaxVw": 10.3,
+        "scaleRatio": 3.3,
+        "letterSpacingMean": 0.063,
+        "loadedFonts": [
+          {
+            "family": "Inter",
+            "weight": "300 700",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 71
+      },
+      "color": {
+        "background": "rgb(247, 247, 244)",
+        "backgroundLuminance": 0.9282733911917591,
+        "backgrounds": [
+          [
+            "rgb(24, 24, 27)",
+            251
+          ],
+          [
+            "rgba(249, 249, 247, 0.85)",
+            39
+          ],
+          [
+            "rgba(249, 249, 247, 0.9)",
+            7
+          ],
+          [
+            "rgb(217, 45, 32)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(24, 24, 27)",
+            147
+          ],
+          [
+            "rgb(107, 107, 116)",
+            23
+          ],
+          [
+            "rgba(249, 249, 247, 0.6)",
+            18
+          ],
+          [
+            "rgba(249, 249, 247, 0.85)",
+            11
+          ],
+          [
+            "rgb(113, 113, 122)",
+            9
+          ]
+        ],
+        "meanSaturation": 0.24,
+        "rootVars": {
+          "--fl-paper": "#f7f7f4",
+          "--fl-ink": "#18181b",
+          "--fl-faint": "#6b6b74",
+          "--fl-line": "rgba(24,24,27,.1)",
+          "--fl-secondary": "#f4f4f5",
+          "--fl-muted-text": "#71717a",
+          "--fl-border": "#e4e4e7",
+          "--fl-font-sans": "\"Inter\",ui-sans-serif,system-ui,-apple-system,\"Segoe UI\",sans-serif",
+          "--fl-radius": "2px",
+          "--fl-max": "1536px",
+          "--fl-px": "24px",
+          "--fl-header-h": "64px",
+          "--fl-hang": "0 1px 2px rgba(24,24,27,.08),0 26px 44px -24px rgba(24,24,27,.38)",
+          "--fl-font-display": "var(--fl-font-sans)",
+          "--fl-t-h1": "clamp(2.5rem,6.4vw,5.5rem)",
+          "--fl-t-h2": "clamp(1.5rem,2.4vw,2rem)",
+          "--fl-t-h3": "clamp(1.25rem,1.7vw,1.5rem)",
+          "--fl-t-h4": "1rem",
+          "--fl-t-lead": "clamp(1.375rem,2.6vw,2.125rem)",
+          "--fl-t-title": "1.125rem",
+          "--fl-t-body": "1rem",
+          "--fl-t-body-s": ".9375rem",
+          "--fl-t-small": ".8125rem",
+          "--fl-t-label": ".75rem",
+          "--fl-ls-label": ".14em",
+          "--fl-cur-in": "zoom-in",
+          "--fl-cur-out": "zoom-out",
+          "--fl-bw": "25vw",
+          "--fl-be": "80px",
+          "--fl-edge": "url(data:image/webp;base64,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)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 4,
+        "fixed": 6,
+        "grid": 2,
+        "flex": 21,
+        "absolute": 19,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 11611,
+        "pages": 13.8,
+        "spacing": [
+          [
+            6,
+            35
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            18,
+            9
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            11,
+            5
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            200,
+            39
+          ],
+          [
+            250,
+            6
+          ],
+          [
+            350,
+            5
+          ],
+          [
+            800,
+            4
+          ],
+          [
+            480,
+            3
+          ]
+        ],
+        "keyframes": [
+          "fl-vto",
+          "fl-vti",
+          "fl-rg-turn",
+          "fl-lb-in",
+          "fl-lbb-in",
+          "fl-lbb-swap",
+          "fl-vtb-open",
+          "fl-vtb-run",
+          "fl-404-hang",
+          "fl-pin-in",
+          "fl-rl-c",
+          "fl-roomload-in"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 0,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          }
+        ],
+        "videos": [],
+        "svg": 4,
+        "images": 25,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 2
+        },
+        "raf": 3,
+        "io": 0,
+        "ro": 0,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": true,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Frantz Lamothe | Paintings and painted jackets",
+      "lang": "en-US",
+      "description": "Walk through a round gallery of paintings by Frantz Lamothe, self-taught painter, born 1961 in Port-au-Prince. He lives and works in Paris."
+    },
+    "featuresBeforeScroll": {
+      "elements": 404,
+      "canvases": 1,
+      "animations": 0,
+      "hidden": 0
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 3052880,
+        "layoutCount": 25,
+        "recalcStyleCount": 12,
+        "scriptDuration": 0.01841,
+        "taskDuration": 0.167802,
+        "nodes": 1097
+      },
+      "timing": {
+        "domContentLoaded": 835,
+        "load": 948,
+        "first-paint": 824,
+        "first-contentful-paint": 824
+      }
+    },
+    "animationsReported": [],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A020008C1A0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

@@ -1,0 +1,2610 @@
+{
+  "url": "https://herasymenkox.com/",
+  "at": "2026-12-14T21:01:12.575Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 15148,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 334,
+      "typography": {
+        "families": [
+          [
+            "PP Neue Montreal",
+            83
+          ],
+          [
+            "PP Neue Montreal Mono",
+            12
+          ]
+        ],
+        "weights": [
+          [
+            "700",
+            83
+          ],
+          [
+            "500",
+            12
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            95
+          ]
+        ],
+        "sizeMin": 6,
+        "sizeMedian": 14,
+        "sizeMax": 14,
+        "sizeMaxVw": 1,
+        "scaleRatio": 1,
+        "letterSpacingMean": -0.01,
+        "loadedFonts": [
+          {
+            "family": "PP Neue Montreal",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "PP Neue Montreal Mono",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 95
+      },
+      "color": {
+        "background": "rgb(11, 11, 11)",
+        "backgroundLuminance": 0.0033465357638991604,
+        "backgrounds": [
+          [
+            "rgb(11, 11, 11)",
+            1296
+          ],
+          [
+            "rgba(206, 228, 159, 0.12)",
+            4
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(206, 228, 159)",
+            291
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            6
+          ]
+        ],
+        "meanSaturation": 0.15,
+        "rootVars": {
+          "--design-width": "1440",
+          "--container": "clamp(1440px, 100vw, 2560px)",
+          "--px": "calc(var(--container) / var(--design-width))",
+          "--green": "#cee49f",
+          "--black": "#0b0b0b",
+          "--green-12": "rgba(206, 228, 159, 0.12)",
+          "--cap-bold": "0.0215em",
+          "--cap-mono": "0.143em",
+          "--cap-height": "0.715em"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 5,
+        "sticky": 0,
+        "fixed": 58,
+        "grid": 0,
+        "flex": 52,
+        "absolute": 16,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            2,
+            5
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            200,
+            6
+          ]
+        ],
+        "keyframes": [],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 4,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 4,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 3,
+          "webgl2": 1
+        },
+        "raf": 149,
+        "io": 0,
+        "ro": 0,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Yehor Herasymenko — Digital Designer",
+      "lang": "en",
+      "description": ""
+    },
+    "featuresBeforeScroll": {
+      "elements": 334,
+      "canvases": 1,
+      "animations": 0,
+      "hidden": 4
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 4725196,
+        "layoutCount": 124,
+        "recalcStyleCount": 147,
+        "scriptDuration": 0.041712,
+        "taskDuration": 1.21424,
+        "nodes": 764
+      },
+      "timing": {
+        "domContentLoaded": 801,
+        "load": 801,
+        "first-paint": 380,
+        "first-contentful-paint": 380
+      }
+    },
+    "network": [
+      {
+        "url": "https://herasymenkox.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 2143
+      },
+      {
+        "url": "https://herasymenkox.com/fonts/PPNeueMontreal-Bold.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 53006
+      },
+      {
+        "url": "https://herasymenkox.com/fonts/PPNeueMontrealMono-Medium.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 61176
+      },
+      {
+        "url": "https://herasymenkox.com/fonts/FHPhemister-Light.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 35874
+      },
+      {
+        "url": "https://herasymenkox.com/css/style.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 4213
+      },
+      {
+        "url": "https://herasymenkox.com/js/transition.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1686
+      },
+      {
+        "url": "https://herasymenkox.com/js/vendor/gsap.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 29951
+      },
+      {
+        "url": "https://herasymenkox.com/js/main.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 7003
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10474
+      },
+      {
+        "url": "https://herasymenkox.com/js/clock.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 713
+      },
+      {
+        "url": "https://herasymenkox.com/js/config.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1119
+      },
+      {
+        "url": "https://herasymenkox.com/js/data.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1835
+      },
+      {
+        "url": "https://herasymenkox.com/js/gallery.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 9147
+      },
+      {
+        "url": "https://herasymenkox.com/js/gallery-curve.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2118
+      },
+      {
+        "url": "https://herasymenkox.com/js/ease.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 795
+      },
+      {
+        "url": "https://herasymenkox.com/js/gl.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3122
+      },
+      {
+        "url": "https://herasymenkox.com/js/loading.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1826
+      },
+      {
+        "url": "https://herasymenkox.com/js/preloader.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4868
+      },
+      {
+        "url": "https://herasymenkox.com/js/scroll.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1144
+      },
+      {
+        "url": "https://herasymenkox.com/js/pager.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1230
+      },
+      {
+        "url": "https://herasymenkox.com/js/ruler.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1335
+      },
+      {
+        "url": "https://herasymenkox.com/js/sound.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1399
+      },
+      {
+        "url": "https://herasymenkox.com/js/text.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1383
+      },
+      {
+        "url": "https://herasymenkox.com/js/work.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 6007
+      },
+      {
+        "url": "https://herasymenkox.com/js/knockout.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1965
+      },
+      {
+        "url": "https://herasymenkox.com/js/prefetch.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1184
+      },
+      {
+        "url": "https://herasymenkox.com/js/mobile.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 579
+      },
+      {
+        "url": "https://herasymenkox.com/js/ribbon.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2385
+      },
+      {
+        "url": "https://herasymenkox.com/js/drag-scroll.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1102
+      },
+      {
+        "url": "https://herasymenkox.com/js/lines.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1268
+      },
+      {
+        "url": "https://herasymenkox.com/js/project-open.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2450
+      },
+      {
+        "url": "https://herasymenkox.com/js/smooth-scroll.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1388
+      },
+      {
+        "url": "https://herasymenkox.com/media/zirka.mp4",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 11758541
+      },
+      {
+        "url": "https://herasymenkox.com/media/evoque.mp4",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 6776617
+      },
+      {
+        "url": "https://herasymenkox.com/media/darknode.mp4",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 3256253
+      },
+      {
+        "url": "https://herasymenkox.com/media/fitosauna.jpg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 519394
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/01.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 23398
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/01.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 50964
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/01.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 86669
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/01.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 81341
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/02.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 20120
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/02.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 48373
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/02.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 32008
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/02.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 66278
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/03.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 66222
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/03.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 138750
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/03.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 35674
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/03.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 76723
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/04.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 22680
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/04.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 305057
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/04.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 20817
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/04.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 50254
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/05.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 35086
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/05.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 36044
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/05.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 45663
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/05.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 14817
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/06.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 60256
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/06.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 136409
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/06.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 19475
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/06.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 83631
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/07.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 13473
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/07.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 22311
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/07.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 94222
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/07.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 31659
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/08.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 13678
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/08.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 105237
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/08.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 27960
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/08.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 49613
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/09.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 34854
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/09.avif",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 37121
+      },
+      {
+        "url": "https://herasymenkox.com/cdn-cgi/rum?",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 451
+      },
+      {
+        "url": "blob:https://herasymenkox.com/b1ba7d78-f8ac-43a1-8112-a8005b54c1c1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/8efb2609-5f08-4884-9773-c6b16f8b74a0",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/b7380a65-47e1-4530-b9e7-5a24d23340db",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/b593c82c-076b-4d31-802a-b084b20afe9b",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/40756900-e22d-422f-94e1-056bcd0df21c",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/ec8208ac-f13d-4145-ad3e-a50667098187",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/0b302480-78bf-4edc-9364-7e9af20470ce",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/01df8e7b-cb5e-49d8-92a6-ac77ed4a1a14",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/16cf258a-056a-427a-b50d-4c4e13381f99",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/86f0e88d-309b-4846-892d-ce24798574cd",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/24385d4e-222c-4b32-a9e7-d17103bc57cd",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/5df556d7-6df9-48b2-aa71-0e464049eb04",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/fa1b65e4-87d3-4065-92c8-757510bf3b13",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/a8b6e537-f195-47eb-b3e2-50c1903d23b7",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/3c6693fc-8292-408c-9a26-a3f01540659c",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/934843e3-cc96-49f2-bf12-c9b4a8244926",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/5a0f55c0-9912-4ec1-aa7f-e850e7bdcbc5",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/ab138f86-d392-46e9-9e33-0f0c878729a0",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/82f6eea7-c7b8-4cee-b444-96d4b09cafb6",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/8614a564-752e-48b9-adb1-5ec82557be65",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/85d07c44-93fb-4aa4-b19e-15677450f233",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/31e8c782-5c9b-4e10-a887-e19363e0c8fd",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/2563b395-7d30-4121-9200-923ff5c133b1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/4e7a3203-681c-4a36-a5ee-2d2e6f1e7159",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/071700cb-df76-4297-986d-f9b46acd485c",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/741fe39b-4951-4fe2-934c-4629373087b0",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/9c4dbbf5-9f0e-462c-8f1e-db0f6abd7f1d",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/b8900275-5930-48db-a0e0-daeadb7cb10e",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/1a05fd11-fcc4-429d-909f-4d769e7ffa83",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/16446012-e249-466f-82d9-749852902432",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/49d06f89-1321-498e-9a7b-c79b59bc9915",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/81866714-3cea-4b5b-bc6e-f4d41b0ce8e4",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/69bc098f-96c4-4251-b39a-e723aa1f2d44",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/7fee0723-3cef-43c3-8f95-0e72c2693753",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://herasymenkox.com/588e8ef0-de69-44ed-ac2d-6f8fe2e40ecf",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://herasymenkox.com/assets/textures/distortion-noise.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 46279
+      },
+      {
+        "url": "https://herasymenkox.com/media/sound/App%20Interface%20Button%202.wav",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/wav",
+        "fromCache": false,
+        "bytes": 5795
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/01.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 464
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/02.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 459
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/03.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 458
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/04.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 464
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/05.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 463
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/06.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 460
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/07.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 458
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/08.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 459
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/list/09.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 464
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/01.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 460
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/02.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 459
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/03.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 457
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/04.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 459
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/05.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 460
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/06.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 457
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/07.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 462
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/list/08.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 463
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/01.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 457
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/02.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 460
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/03.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 460
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/04.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 459
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/05.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 465
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/06.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 455
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/07.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 460
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/list/08.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 463
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/01.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 465
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/02.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 460
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/03.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 457
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/04.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 460
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/05.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 460
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/06.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 455
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/07.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 464
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/08.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 454
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/list/09.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 462
+      },
+      {
+        "url": "blob:https://herasymenkox.com/4705a12c-f0c8-4190-a9c7-a38fc04f7a5f",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "blob:https://herasymenkox.com/df77279d-8012-4461-8f11-ef9ed5e80b2d",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "blob:https://herasymenkox.com/0cce2c6d-010b-4ae3-9b1c-7cf5a3e5f1b6",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://herasymenkox.com/profile",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 3828
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/01.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 102180
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/01.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 89798
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/01.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 258959
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/01.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 237067
+      },
+      {
+        "url": "https://herasymenkox.com/fonts/PPNeueMontreal-Bold.woff2",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 471
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/02.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 414101
+      },
+      {
+        "url": "https://herasymenkox.com/fonts/PPNeueMontrealMono-Medium.woff2",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 467
+      },
+      {
+        "url": "https://herasymenkox.com/fonts/FHPhemister-Light.woff2",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 474
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/03.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 421478
+      },
+      {
+        "url": "https://herasymenkox.com/css/style.css",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 455
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/04.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 420534
+      },
+      {
+        "url": "https://herasymenkox.com/css/profile.css",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 3034
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/05.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 444924
+      },
+      {
+        "url": "https://herasymenkox.com/js/transition.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 461
+      },
+      {
+        "url": "https://herasymenkox.com/js/vendor/gsap.min.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 459
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/06.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 100300
+      },
+      {
+        "url": "https://herasymenkox.com/js/profile.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3264
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/07.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 376582
+      },
+      {
+        "url": "https://herasymenkox.com/media/profile/portrait.jpg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 757561
+      },
+      {
+        "url": "https://herasymenkox.com/js/vendor/three/three.module.min.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 83256
+      },
+      {
+        "url": "https://herasymenkox.com/js/clock.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 460
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/08.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 138618
+      },
+      {
+        "url": "https://herasymenkox.com/js/config.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 460
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/zirka/09.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 445078
+      },
+      {
+        "url": "https://herasymenkox.com/js/ease.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 465
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/02.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 225539
+      },
+      {
+        "url": "https://herasymenkox.com/js/lines.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 466
+      },
+      {
+        "url": "https://herasymenkox.com/js/knockout.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 459
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/03.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 278432
+      },
+      {
+        "url": "https://herasymenkox.com/js/mobile.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 464
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/04.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 991114
+      },
+      {
+        "url": "https://herasymenkox.com/js/portrait.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3045
+      },
+      {
+        "url": "https://herasymenkox.com/js/sound.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 464
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/05.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 82439
+      },
+      {
+        "url": "https://herasymenkox.com/js/drag-scroll.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 470
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/06.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 422117
+      },
+      {
+        "url": "https://herasymenkox.com/js/smooth-scroll.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 464
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/07.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 47762
+      },
+      {
+        "url": "https://herasymenkox.com/js/stack.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1741
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/evoque/08.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 242621
+      },
+      {
+        "url": "https://herasymenkox.com/js/y3d.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4962
+      },
+      {
+        "url": "https://herasymenkox.com/js/vendor/three/three.core.min.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 101293
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/02.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 132005
+      },
+      {
+        "url": "https://herasymenkox.com/js/pixel-hover.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1788
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/03.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 121087
+      },
+      {
+        "url": "https://herasymenkox.com/js/glyph-y.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1694
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/04.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 79071
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/05.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 149152
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/06.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 103580
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/07.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 294882
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/darknode/08.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 116068
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/02.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 143133
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/03.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 146475
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/04.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 96986
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/05.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 27625
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/06.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 180423
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/07.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 75523
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/08.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 96477
+      },
+      {
+        "url": "https://herasymenkox.com/media/works/fitosauna/09.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 74805
+      }
+    ],
+    "animationsReported": [],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000540B0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "blob:https://herasymenkox.com/4705a12c-f0c8-4190-a9c7-a38fc04f7a5f",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "blob:https://herasymenkox.com/df77279d-8012-4461-8f11-ef9ed5e80b2d",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "blob:https://herasymenkox.com/0cce2c6d-010b-4ae3-9b1c-7cf5a3e5f1b6",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 3095,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 334,
+      "typography": {
+        "families": [
+          [
+            "PP Neue Montreal",
+            81
+          ],
+          [
+            "PP Neue Montreal Mono",
+            8
+          ]
+        ],
+        "weights": [
+          [
+            "700",
+            81
+          ],
+          [
+            "500",
+            8
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            89
+          ]
+        ],
+        "sizeMin": 7.488,
+        "sizeMedian": 14.56,
+        "sizeMax": 14.56,
+        "sizeMaxVw": 3.7,
+        "scaleRatio": 1,
+        "letterSpacingMean": -0.01,
+        "loadedFonts": [
+          {
+            "family": "PP Neue Montreal",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "PP Neue Montreal Mono",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 89
+      },
+      "color": {
+        "background": "rgb(11, 11, 11)",
+        "backgroundLuminance": 0.0033465357638991604,
+        "backgrounds": [
+          [
+            "rgb(11, 11, 11)",
+            329
+          ],
+          [
+            "rgba(206, 228, 159, 0.12)",
+            4
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(206, 228, 159)",
+            277
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            6
+          ]
+        ],
+        "meanSaturation": 0.15,
+        "rootVars": {
+          "--design-width": "1440",
+          "--container": "clamp(1440px, 100vw, 2560px)",
+          "--px": "calc(var(--container) / var(--design-width))",
+          "--green": "#cee49f",
+          "--black": "#0b0b0b",
+          "--green-12": "rgba(206, 228, 159, 0.12)",
+          "--cap-bold": "0.0215em",
+          "--cap-mono": "0.143em",
+          "--cap-height": "0.715em"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 5,
+        "sticky": 0,
+        "fixed": 58,
+        "grid": 0,
+        "flex": 52,
+        "absolute": 16,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            2,
+            5
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            200,
+            6
+          ]
+        ],
+        "keyframes": [],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 4,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 4,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 37,
+          "webgl2": 1
+        },
+        "raf": 101,
+        "io": 0,
+        "ro": 0,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Yehor Herasymenko — Digital Designer",
+      "lang": "en",
+      "description": ""
+    },
+    "featuresBeforeScroll": {
+      "elements": 334,
+      "canvases": 1,
+      "animations": 0,
+      "hidden": 4
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 2358852,
+        "layoutCount": 130,
+        "recalcStyleCount": 151,
+        "scriptDuration": 0.033411,
+        "taskDuration": 0.439627,
+        "nodes": 594
+      },
+      "timing": {
+        "domContentLoaded": 751,
+        "load": 751,
+        "first-paint": 372,
+        "first-contentful-paint": 372
+      }
+    },
+    "animationsReported": [],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000540B0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "blob:https://herasymenkox.com/eb9d3ae2-d00d-4172-99a0-abdb31f0c2f9",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "blob:https://herasymenkox.com/ec523085-ce21-499b-bfbe-543ca29ca4d6",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "blob:https://herasymenkox.com/782bdc55-29ab-4c2c-805b-f7c6a4273767",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

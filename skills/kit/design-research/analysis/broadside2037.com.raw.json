@@ -1,0 +1,5520 @@
+{
+  "url": "https://broadside2037.com/",
+  "at": "2026-12-14T20:53:44.168Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 15580,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1507,
+      "typography": {
+        "families": [
+          [
+            "DotGothic16",
+            266
+          ],
+          [
+            "Anton",
+            72
+          ],
+          [
+            "IBM Plex Sans",
+            60
+          ],
+          [
+            "Dela Gothic One",
+            17
+          ],
+          [
+            "EB Garamond",
+            3
+          ],
+          [
+            "Anybody Variable",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            417
+          ],
+          [
+            "900",
+            2
+          ],
+          [
+            "600",
+            1
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            134
+          ]
+        ],
+        "sizeMin": 12.478,
+        "sizeMedian": 15,
+        "sizeMax": 172.8,
+        "sizeMaxVw": 12,
+        "scaleRatio": 11.5,
+        "letterSpacingMean": 0.039,
+        "loadedFonts": [
+          {
+            "family": "IBM Plex Sans",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Anton",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 420
+      },
+      "color": {
+        "background": "rgb(5, 7, 12)",
+        "backgroundLuminance": 0.002107670502747539,
+        "backgrounds": [
+          [
+            "rgb(5, 7, 12)",
+            9991
+          ],
+          [
+            "rgb(18, 37, 255)",
+            9799
+          ],
+          [
+            "rgb(0, 0, 0)",
+            1296
+          ],
+          [
+            "rgb(6, 11, 63)",
+            1005
+          ],
+          [
+            "rgb(7, 10, 46)",
+            952
+          ],
+          [
+            "rgb(13, 17, 36)",
+            785
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            767
+          ],
+          [
+            "rgb(5, 7, 12)",
+            128
+          ],
+          [
+            "rgb(239, 179, 76)",
+            51
+          ],
+          [
+            "rgb(49, 201, 143)",
+            26
+          ],
+          [
+            "rgb(214, 218, 230)",
+            26
+          ]
+        ],
+        "meanSaturation": 0.65,
+        "rootVars": {
+          "--blue": "#1225ff",
+          "--black": "#05070c",
+          "--white": "#fff",
+          "--amber": "#efb34c",
+          "--coral": "#e95160",
+          "--mint": "#31c98f",
+          "--sky": "#20bced",
+          "--orange": "#e87833",
+          "--violet": "#9b58e7",
+          "--cc0": "#31c98f",
+          "--comm": "#9b58e7",
+          "--font-display": "\"Anton\", Impact, sans-serif",
+          "--font-jp": "\"Dela Gothic One\", \"Hiragino Kaku Gothic Std\", \"Yu Gothic\", sans-serif",
+          "--font-ui": "\"DotGothic16\", \"Courier New\", monospace",
+          "--font-read": "\"IBM Plex Sans\", system-ui, sans-serif",
+          "--font-book": "\"EB Garamond\", Georgia, serif",
+          "--gutter-l": "max(16px, env(safe-area-inset-left,0px))",
+          "--gutter-r": "max(16px, env(safe-area-inset-right,0px))",
+          "--lightningcss-light": "",
+          "--lightningcss-dark": "initial",
+          "--grid": "linear-gradient(#ffffff21 1px, transparent 1px) 0 0/100% 72px, linear-gradient(90deg, #ffffff21 1px, transparent 1px) 0 0/72px 100%",
+          "--s1": "4px",
+          "--s2": "8px",
+          "--s3": "12px",
+          "--s4": "16px",
+          "--s5": "24px",
+          "--s6": "32px",
+          "--s7": "48px",
+          "--t-display-xl": "clamp(44px, 13.5vw, 58px)",
+          "--t-display-l": "clamp(52px, 17vw, 72px)",
+          "--t-display-m": "28px",
+          "--t-display-s": "22px",
+          "--t-body": "16px",
+          "--t-label": "13px",
+          "--t-min": "13px",
+          "--t-jp": "13px",
+          "--tap": "44px",
+          "--hdr": "56px",
+          "--strip": "44px",
+          "--stage-h": "clamp(380px, 62svh, 600px)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 7,
+        "sticky": 1,
+        "fixed": 3,
+        "grid": 38,
+        "flex": 202,
+        "absolute": 248,
+        "asymmetricGrids": 6,
+        "splitScreen": false,
+        "scrollHeight": 8467,
+        "pages": 9.4,
+        "spacing": [
+          [
+            4,
+            76
+          ],
+          [
+            1,
+            66
+          ],
+          [
+            8,
+            51
+          ],
+          [
+            12,
+            36
+          ],
+          [
+            6,
+            35
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            10,
+            18
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 32,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 30,
+        "animationDurations": [
+          30000,
+          4600,
+          9000,
+          22000,
+          900,
+          18000,
+          18000,
+          40000,
+          900,
+          26000,
+          2600,
+          2600,
+          2600,
+          2600,
+          2600,
+          2600,
+          900,
+          320,
+          4200,
+          5500
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            120,
+            49
+          ],
+          [
+            80,
+            18
+          ],
+          [
+            150,
+            18
+          ],
+          [
+            200,
+            15
+          ],
+          [
+            250,
+            8
+          ]
+        ],
+        "keyframes": [
+          "bt",
+          "cutf",
+          "flick",
+          "jit",
+          "logotear",
+          "logohit",
+          "shim",
+          "pt-scan",
+          "pt-blink",
+          "lg",
+          "breathe",
+          "spin",
+          "bldbob",
+          "shk",
+          "nmf",
+          "fw",
+          "bk",
+          "neon",
+          "inL",
+          "inR"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 57,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 698,
+            "area": 0.78
+          },
+          {
+            "w": 136,
+            "h": 136,
+            "area": 0.02
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 662,
+            "h": 698,
+            "area": 0.36
+          },
+          {
+            "w": 1280,
+            "h": 542,
+            "area": 1
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.broadside2037.com/media/home/studio-clip.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.broadside2037.com/media/made/gta-peds.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.broadside2037.com/media/made/gifs/gang-gang-manga-sticker.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.broadside2037.com/media/made/gifs/gta-gif-2.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.broadside2037.com/media/made/gifs/kung-fu-fight-sticker.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.broadside2037.com/media/made/gifs/manga-broadside-gif.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          }
+        ],
+        "svg": 33,
+        "images": 108,
+        "iframes": 1,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 33,
+          "webgl2": 1
+        },
+        "raf": 2705,
+        "io": 21,
+        "ro": 7,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Anime VRChat Avatars and a Solarpunk Story | Broadside",
+      "lang": "en",
+      "description": "7,290 anime VRChat avatars and VTuber models, many of them Free (CC0). Each one is the hero of their own edition of a hopeful sci-fi novel. Plus a free game."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1506,
+      "canvases": 5,
+      "animations": 32,
+      "hidden": 67
+    },
+    "scrollReveal": 10,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 8306528,
+        "layoutCount": 1127,
+        "recalcStyleCount": 1207,
+        "scriptDuration": 0.40914,
+        "taskDuration": 8.542617,
+        "nodes": 14518
+      },
+      "timing": {
+        "domContentLoaded": 1049,
+        "load": 1391,
+        "first-paint": 1108,
+        "first-contentful-paint": 1108
+      }
+    },
+    "network": [
+      {
+        "url": "https://broadside2037.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 15632
+      },
+      {
+        "url": "https://broadside2037.com/assets/anton-latin-400-normal-Byf51wtH.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 18932
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-latin-400-normal-BYJEY5oh.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 10809
+      },
+      {
+        "url": "https://broadside2037.com/media/home/plate.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 111756
+      },
+      {
+        "url": "https://broadside2037.com/assets/main-hXramrQR.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 20695
+      },
+      {
+        "url": "https://broadside2037.com/assets/rolldown-runtime-XKyaHtl9.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 734
+      },
+      {
+        "url": "https://broadside2037.com/assets/mobile-chrome--xCVQ0-k.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 13891
+      },
+      {
+        "url": "https://broadside2037.com/assets/ease-details-D5UGY-yw.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1037
+      },
+      {
+        "url": "https://broadside2037.com/assets/equip-DuFoFhgE.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 83513
+      },
+      {
+        "url": "https://broadside2037.com/assets/armoury-BGbjyvvk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 5426
+      },
+      {
+        "url": "https://broadside2037.com/assets/poster-kuGImHwp.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2801
+      },
+      {
+        "url": "https://broadside2037.com/assets/vrm-htsCArwU.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 130225
+      },
+      {
+        "url": "https://broadside2037.com/assets/portrait-BHQAuY_p.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2403
+      },
+      {
+        "url": "https://broadside2037.com/assets/collection-NCv4lSDS.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1726
+      },
+      {
+        "url": "https://broadside2037.com/assets/cast-BQzg9dmp.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 15153
+      },
+      {
+        "url": "https://broadside2037.com/assets/book-C7MPcB5q.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4926
+      },
+      {
+        "url": "https://broadside2037.com/assets/made-BFquu8P_.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2447
+      },
+      {
+        "url": "https://broadside2037.com/assets/mobile-chrome-ClwN4deQ.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 131712
+      },
+      {
+        "url": "https://broadside2037.com/assets/main-Bwuckqet.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 11831
+      },
+      {
+        "url": "https://broadside2037.com/assets/cast-Bo6cwgTk.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 7166
+      },
+      {
+        "url": "https://broadside2037.com/assets/seo-BY9ikpB9.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 5943
+      },
+      {
+        "url": "https://broadside2037.com/assets/footer-lHO7Hoc6.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1882
+      },
+      {
+        "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://broadside2037.com/media/skull.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 43289
+      },
+      {
+        "url": "https://broadside2037.com/media/rd-strip.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8558
+      },
+      {
+        "url": "https://broadside2037.com/media/logo.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 15141
+      },
+      {
+        "url": "https://broadside2037.com/media/home/heroes/3190.webp?v=47f4a189",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 219532
+      },
+      {
+        "url": "https://broadside2037.com/media/home/studio.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 129585
+      },
+      {
+        "url": "https://broadside2037.com/count.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 924
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cg fill='%23cfe6ff'%3E%3Crect x='12' y='8' width='1' height='14'/%3E%3Crect x='47' y='70' width='1' height='18'/%3E%3Crect x='79' y='28' width='1' height='12'/%3E%3Crect x='104' y='112' width='1' height='16'/%3E%3Crect x='133' y='52' width='1' height='14'/%3E%3Crect x='28' y='128' width='1' height='12'/%3E%3Crect x='151' y='140' width='1' height='14'/%3E%3C/g%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://broadside2037.com/assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 22899
+      },
+      {
+        "url": "https://broadside2037.com/assets/dela-gothic-one-119-400-normal-CWLL9elG.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 13555
+      },
+      {
+        "url": "https://broadside2037.com/assets/anybody-latin-wdth-normal-CHqbGEEr.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 57238
+      },
+      {
+        "url": "https://broadside2037.com/assets/eb-garamond-latin-400-normal-BCNrxLz_.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 24218
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-119-400-normal-CqOxGV82.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 8612
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-115-400-normal-D8cRvKlf.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 5165
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-112-400-normal-DBQmMkJU.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 5220
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-116-400-normal-C1LzDmGn.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 5178
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-113-400-normal-Db_mJ9ZX.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 5053
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-109-400-normal-DNUUP1eJ.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 5266
+      },
+      {
+        "url": "https://broadside2037.com/assets/dela-gothic-one-117-400-normal-C_ePYuj_.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 6219
+      },
+      {
+        "url": "https://broadside2037.com/assets/dela-gothic-one-115-400-normal-CnwtAVyV.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 7874
+      },
+      {
+        "url": "https://broadside2037.com/assets/dela-gothic-one-112-400-normal-BGwUmfav.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 8109
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-107-400-normal-_0P37778.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 5526
+      },
+      {
+        "url": "https://broadside2037.com/assets/dela-gothic-one-116-400-normal-D9LQj1FB.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 7845
+      },
+      {
+        "url": "https://broadside2037.com/assets/dela-gothic-one-105-400-normal-BqfsESIh.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 8925
+      },
+      {
+        "url": "https://broadside2037.com/assets/dela-gothic-one-111-400-normal-AnVQFLvK.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 8742
+      },
+      {
+        "url": "https://broadside2037.com/assets/dela-gothic-one-110-400-normal-BqGlhWRl.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 8013
+      },
+      {
+        "url": "https://broadside2037.com/assets/dela-gothic-one-107-400-normal-D35Vq_Y9.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 8539
+      },
+      {
+        "url": "https://broadside2037.com/assets/dela-gothic-one-108-400-normal-Dl2UbQgd.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 9406
+      },
+      {
+        "url": "https://broadside2037.com/assets/dela-gothic-one-113-400-normal-D6cbqwJS.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 7576
+      },
+      {
+        "url": "https://broadside2037.com/assets/dela-gothic-one-118-400-normal-D0X4EcbC.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 10470
+      },
+      {
+        "url": "https://broadside2037.com/assets/dela-gothic-one-109-400-normal-CpoHVSjl.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 8035
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-58-400-normal-CFGod8TT.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 5782
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/1589.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9743
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/7160.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9045
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/76.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12667
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/1509.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13331
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/1103.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10967
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/17.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11014
+      },
+      {
+        "url": "https://broadside2037.com/media/book/full-1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 54666
+      },
+      {
+        "url": "https://broadside2037.com/media/book/full-2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49759
+      },
+      {
+        "url": "https://broadside2037.com/media/book/full-3.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49615
+      },
+      {
+        "url": "https://broadside2037.com/media/book/full-4.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 48963
+      },
+      {
+        "url": "https://broadside2037.com/media/book/full-5.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 46709
+      },
+      {
+        "url": "https://broadside2037.com/media/book/full-6.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 52998
+      },
+      {
+        "url": "https://broadside2037.com/media/home/rd/keyart.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 184379
+      },
+      {
+        "url": "https://broadside2037.com/media/home/rd/logo.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45412
+      },
+      {
+        "url": "https://broadside2037.com/media/home/rd/console.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 76338
+      },
+      {
+        "url": "https://broadside2037.com/api/book/snippet",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 11211
+      },
+      {
+        "url": "https://broadside2037.com/data/index.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 112614
+      },
+      {
+        "url": "https://broadside2037.com/data/community.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 4317
+      },
+      {
+        "url": "https://broadside2037.com/assets/eb-garamond-latin-600-normal-DHwxsLHv.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 25662
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/1024/1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser"
+      },
+      {
+        "url": "https://broadside2037.com/media/book/cover.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 171945
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10474
+      },
+      {
+        "url": "https://broadside2037.com/cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js?ray=a6a018f64fd4c246",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 18130
+      },
+      {
+        "url": "https://broadside2037.com/media/made/gta-peds-poster.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26489
+      },
+      {
+        "url": "https://broadside2037.com/api/featured",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 16023
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10039
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9345
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/3.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10975
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/4.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6566
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/5.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9645
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/6.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6029
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/7.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12383
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/8.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9945
+      },
+      {
+        "url": "https://broadside2037.com/api/market",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 770
+      },
+      {
+        "url": "https://broadside2037.com/data/details/31.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 4440
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/3190.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12447
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/1024/3190.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 135493
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/9.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11828
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/10.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8092
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/11.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8849
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/12.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8737
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/13.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10193
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/14.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10484
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/15.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10334
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/16.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10461
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/18.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 5885
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/19.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10831
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/20.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12064
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/21.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8467
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/22.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 14964
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/23.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7654
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/24.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10749
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/25.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10882
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/26.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10373
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/27.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9900
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/28.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8977
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/29.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9098
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/30.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12200
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/31.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11624
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/32.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8874
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/33.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8188
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/34.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10048
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/35.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13791
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/36.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9112
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/37.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9536
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/38.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11390
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/39.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9116
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/40.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6754
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/41.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11473
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/42.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7284
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/43.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9420
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/44.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11983
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/45.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12006
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/46.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12729
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/47.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13253
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/48.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10999
+      },
+      {
+        "url": "https://broadside2037.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.5984498902299155:1797276919:wMkKOa7iZdioEz0wy2qlN_wgLCP5TWfplVoEgzHOnOs/a6a018f64fd4c246",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1818
+      },
+      {
+        "url": "https://cloudflareinsights.com/cdn-cgi/rum",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 35
+      },
+      {
+        "url": "https://cloudflareinsights.com/cdn-cgi/rum",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://broadside2037.com/assets/eb-garamond-latin-400-italic-DSEbMgZu.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 25759
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/6072.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10855
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/4104.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9231
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/5681.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11255
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/2542.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8327
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/5422.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9481
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/5265.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6977
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/223.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9653
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/6050.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9078
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/7162.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7653
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/5480.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7538
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/234.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8131
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/5565.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11046
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/393.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 14286
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/6957.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9544
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/100.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7913
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/2420.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11027
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/2043.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7900
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/861.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13726
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/681.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9198
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/5994.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13086
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/397.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10594
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/6315.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13788
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/1444.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6722
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/5910.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 5837
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/7147.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13239
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/7100.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10420
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/1695.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9281
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/1414.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9624
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/6167.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6826
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/1194.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4657
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/4184.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6320
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/5756.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7788
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/3205.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 5002
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/2271.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7546
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/3308.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9577
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/6175.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12751
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/4511.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8931
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/2691.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8697
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/1996.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 5447
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/319.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10823
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/6574.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9674
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/3016.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9297
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/5233.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9759
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/6087.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11808
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/3928.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10608
+      },
+      {
+        "url": "https://broadside2037.com/thumbs/256/4932.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8819
+      },
+      {
+        "url": "https://broadside2037.com/api/anim/Idle_Holding_Art.glb",
+        "method": "HEAD",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 403,
+        "mime": "text/html",
+        "fromCache": false
+      },
+      {
+        "url": "https://broadside2037.com/api/vrm/3190?v=6",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 403,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 4001
+      },
+      {
+        "url": "https://broadside2037.com/media/made/roblox.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 52319
+      },
+      {
+        "url": "https://broadside2037.com/media/made/rfeliz.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 256840
+      },
+      {
+        "url": "https://broadside2037.com/media/made/dollaz.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 55920
+      },
+      {
+        "url": "https://broadside2037.com/media/made/rave-bunker.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 36475
+      },
+      {
+        "url": "https://broadside2037.com/media/made/sideload.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 77239
+      },
+      {
+        "url": "https://media.broadside2037.com/media/home/studio-clip.webm",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/home/studio-clip.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other"
+      },
+      {
+        "url": "https://broadside2037.com/media/made/memes/chill.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41265
+      },
+      {
+        "url": "https://broadside2037.com/media/made/memes/crime.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57500
+      },
+      {
+        "url": "https://broadside2037.com/media/made/memes/solarpunk.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 61128
+      },
+      {
+        "url": "https://broadside2037.com/media/made/memes/weaponsmass.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43098
+      },
+      {
+        "url": "https://broadside2037.com/api/rd/board?tab=all",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 403,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 4962
+      },
+      {
+        "url": "https://broadside2037.com/api/rd/board?tab=season",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 403,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 4040
+      },
+      {
+        "url": "https://broadside2037.com/api/rd/board?tab=week",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 403,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 4018
+      },
+      {
+        "url": "https://broadside2037.com/api/rd/board?tab=today",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 403,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 4942
+      },
+      {
+        "url": "https://broadside2037.com/media/film/068.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 85560
+      },
+      {
+        "url": "https://broadside2037.com/media/film/080.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 83954
+      },
+      {
+        "url": "https://broadside2037.com/media/film/092.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 76629
+      },
+      {
+        "url": "https://broadside2037.com/media/film/104.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50426
+      },
+      {
+        "url": "https://broadside2037.com/media/film/116.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42032
+      },
+      {
+        "url": "https://broadside2037.com/media/film/128.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57824
+      },
+      {
+        "url": "https://broadside2037.com/media/film/140.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 33097
+      },
+      {
+        "url": "https://broadside2037.com/media/film/152.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 33567
+      },
+      {
+        "url": "https://broadside2037.com/media/film/164.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39391
+      },
+      {
+        "url": "https://broadside2037.com/media/film/176.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41430
+      },
+      {
+        "url": "https://broadside2037.com/media/film/188.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 52082
+      },
+      {
+        "url": "https://broadside2037.com/media/film/074.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 82197
+      },
+      {
+        "url": "https://broadside2037.com/media/film/086.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 83343
+      },
+      {
+        "url": "https://broadside2037.com/media/film/098.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57877
+      },
+      {
+        "url": "https://broadside2037.com/media/film/110.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41178
+      },
+      {
+        "url": "https://broadside2037.com/media/film/122.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 44654
+      },
+      {
+        "url": "https://broadside2037.com/media/film/134.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 54925
+      },
+      {
+        "url": "https://broadside2037.com/media/film/146.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26686
+      },
+      {
+        "url": "https://broadside2037.com/media/film/158.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39348
+      },
+      {
+        "url": "https://broadside2037.com/media/film/170.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39063
+      },
+      {
+        "url": "https://broadside2037.com/media/film/182.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40518
+      },
+      {
+        "url": "https://broadside2037.com/media/film/071.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 92506
+      },
+      {
+        "url": "https://broadside2037.com/media/film/077.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 84607
+      },
+      {
+        "url": "https://broadside2037.com/media/film/083.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 85472
+      },
+      {
+        "url": "https://broadside2037.com/media/film/089.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 79782
+      },
+      {
+        "url": "https://broadside2037.com/media/film/095.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 79840
+      },
+      {
+        "url": "https://broadside2037.com/media/film/101.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 54921
+      },
+      {
+        "url": "https://broadside2037.com/media/film/107.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 47809
+      },
+      {
+        "url": "https://broadside2037.com/media/film/113.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42221
+      },
+      {
+        "url": "https://broadside2037.com/media/film/119.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50896
+      },
+      {
+        "url": "https://broadside2037.com/media/film/125.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50696
+      },
+      {
+        "url": "https://broadside2037.com/media/film/131.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 80995
+      },
+      {
+        "url": "https://broadside2037.com/media/film/137.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 44123
+      },
+      {
+        "url": "https://broadside2037.com/media/film/143.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 36934
+      },
+      {
+        "url": "https://broadside2037.com/media/film/149.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 29860
+      },
+      {
+        "url": "https://broadside2037.com/media/film/155.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40056
+      },
+      {
+        "url": "https://broadside2037.com/media/film/161.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39566
+      },
+      {
+        "url": "https://broadside2037.com/media/film/167.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43726
+      },
+      {
+        "url": "https://broadside2037.com/media/film/173.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 44992
+      },
+      {
+        "url": "https://broadside2037.com/media/film/179.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 48775
+      },
+      {
+        "url": "https://broadside2037.com/media/film/185.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 48889
+      },
+      {
+        "url": "https://broadside2037.com/media/film/191.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50508
+      },
+      {
+        "url": "https://broadside2037.com/media/film/069.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 88296
+      },
+      {
+        "url": "https://broadside2037.com/media/film/070.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 89303
+      },
+      {
+        "url": "https://broadside2037.com/media/film/072.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 84091
+      },
+      {
+        "url": "https://broadside2037.com/media/film/073.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 81751
+      },
+      {
+        "url": "https://broadside2037.com/media/film/075.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 89368
+      },
+      {
+        "url": "https://broadside2037.com/media/film/076.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 83531
+      },
+      {
+        "url": "https://broadside2037.com/media/film/078.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 88791
+      },
+      {
+        "url": "https://broadside2037.com/media/film/079.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 92504
+      },
+      {
+        "url": "https://broadside2037.com/media/film/081.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 81193
+      },
+      {
+        "url": "https://broadside2037.com/media/film/082.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 81514
+      },
+      {
+        "url": "https://broadside2037.com/media/film/084.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 84757
+      },
+      {
+        "url": "https://broadside2037.com/media/film/085.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 87120
+      },
+      {
+        "url": "https://broadside2037.com/media/film/087.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 85814
+      },
+      {
+        "url": "https://broadside2037.com/media/film/088.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 80235
+      },
+      {
+        "url": "https://broadside2037.com/media/film/090.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 80535
+      },
+      {
+        "url": "https://broadside2037.com/media/film/091.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 82210
+      },
+      {
+        "url": "https://broadside2037.com/media/film/093.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 72237
+      },
+      {
+        "url": "https://broadside2037.com/media/film/094.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 69263
+      },
+      {
+        "url": "https://broadside2037.com/media/film/096.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 81985
+      },
+      {
+        "url": "https://broadside2037.com/media/film/097.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 64374
+      },
+      {
+        "url": "https://broadside2037.com/media/film/099.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 63632
+      },
+      {
+        "url": "https://broadside2037.com/media/film/100.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57989
+      },
+      {
+        "url": "https://broadside2037.com/media/film/102.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 52723
+      },
+      {
+        "url": "https://broadside2037.com/media/film/103.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 58868
+      },
+      {
+        "url": "https://broadside2037.com/media/film/105.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 46453
+      },
+      {
+        "url": "https://broadside2037.com/media/film/106.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40406
+      },
+      {
+        "url": "https://broadside2037.com/media/film/108.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42325
+      },
+      {
+        "url": "https://broadside2037.com/media/film/109.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42322
+      },
+      {
+        "url": "https://broadside2037.com/media/film/111.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 47312
+      },
+      {
+        "url": "https://broadside2037.com/media/film/112.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40442
+      },
+      {
+        "url": "https://broadside2037.com/media/film/114.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40978
+      },
+      {
+        "url": "https://broadside2037.com/media/film/115.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50417
+      },
+      {
+        "url": "https://broadside2037.com/media/film/117.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43904
+      },
+      {
+        "url": "https://broadside2037.com/media/film/118.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42458
+      },
+      {
+        "url": "https://broadside2037.com/media/film/120.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40237
+      },
+      {
+        "url": "https://broadside2037.com/media/film/121.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45341
+      },
+      {
+        "url": "https://broadside2037.com/media/film/123.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 55316
+      },
+      {
+        "url": "https://broadside2037.com/media/film/124.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 46682
+      },
+      {
+        "url": "https://broadside2037.com/media/film/126.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 56514
+      },
+      {
+        "url": "https://broadside2037.com/media/film/127.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 63177
+      },
+      {
+        "url": "https://broadside2037.com/media/film/129.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57890
+      },
+      {
+        "url": "https://broadside2037.com/media/film/130.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 61375
+      },
+      {
+        "url": "https://broadside2037.com/media/film/132.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 81081
+      },
+      {
+        "url": "https://broadside2037.com/media/film/133.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 66719
+      },
+      {
+        "url": "https://broadside2037.com/media/film/135.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 58349
+      },
+      {
+        "url": "https://broadside2037.com/media/film/136.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 47041
+      },
+      {
+        "url": "https://broadside2037.com/media/film/138.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 36217
+      },
+      {
+        "url": "https://broadside2037.com/media/film/139.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42026
+      },
+      {
+        "url": "https://broadside2037.com/media/film/141.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 32714
+      },
+      {
+        "url": "https://broadside2037.com/media/film/142.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 31094
+      },
+      {
+        "url": "https://broadside2037.com/media/film/144.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 26905
+      },
+      {
+        "url": "https://broadside2037.com/media/film/145.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 25564
+      },
+      {
+        "url": "https://broadside2037.com/media/film/147.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 31433
+      },
+      {
+        "url": "https://broadside2037.com/media/film/148.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 28193
+      },
+      {
+        "url": "https://broadside2037.com/media/film/150.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34362
+      },
+      {
+        "url": "https://broadside2037.com/media/film/151.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 39588
+      },
+      {
+        "url": "https://broadside2037.com/media/film/153.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 33494
+      },
+      {
+        "url": "https://broadside2037.com/media/film/154.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37650
+      },
+      {
+        "url": "https://broadside2037.com/media/film/156.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 32086
+      },
+      {
+        "url": "https://broadside2037.com/media/film/157.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35553
+      },
+      {
+        "url": "https://broadside2037.com/media/film/159.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43008
+      },
+      {
+        "url": "https://broadside2037.com/media/film/160.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40270
+      },
+      {
+        "url": "https://broadside2037.com/media/film/162.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41003
+      },
+      {
+        "url": "https://broadside2037.com/media/film/163.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 44680
+      },
+      {
+        "url": "https://broadside2037.com/media/film/165.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41122
+      },
+      {
+        "url": "https://broadside2037.com/media/film/166.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40234
+      },
+      {
+        "url": "https://broadside2037.com/media/film/168.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34524
+      },
+      {
+        "url": "https://broadside2037.com/media/film/169.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 34985
+      },
+      {
+        "url": "https://broadside2037.com/media/film/171.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 40624
+      },
+      {
+        "url": "https://broadside2037.com/media/film/172.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42735
+      },
+      {
+        "url": "https://broadside2037.com/media/film/174.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 43409
+      },
+      {
+        "url": "https://broadside2037.com/media/film/175.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42560
+      },
+      {
+        "url": "https://broadside2037.com/media/film/177.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41628
+      },
+      {
+        "url": "https://broadside2037.com/media/film/178.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42494
+      },
+      {
+        "url": "https://broadside2037.com/media/film/180.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49108
+      },
+      {
+        "url": "https://broadside2037.com/media/film/181.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49296
+      },
+      {
+        "url": "https://broadside2037.com/media/film/183.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 42798
+      },
+      {
+        "url": "https://broadside2037.com/media/film/184.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 44610
+      },
+      {
+        "url": "https://broadside2037.com/media/film/186.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 50211
+      },
+      {
+        "url": "https://broadside2037.com/media/film/187.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 51463
+      },
+      {
+        "url": "https://broadside2037.com/media/film/189.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 52300
+      },
+      {
+        "url": "https://broadside2037.com/media/film/190.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 51842
+      },
+      {
+        "url": "https://broadside2037.com/media/film/192.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 44517
+      },
+      {
+        "url": "https://media.broadside2037.com/media/made/gta-peds.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/made/gifs/gang-gang-manga-sticker.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/made/gifs/gta-gif-2.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/made/gifs/kung-fu-fight-sticker.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/made/gifs/manga-broadside-gif.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other"
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-92-400-normal-CK-lDa6s.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 5686
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-83-400-normal-CYXwLB98.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 5786
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-82-400-normal-DQve92VA.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 5851
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-72-400-normal-CHi7HsYu.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 6040
+      },
+      {
+        "url": "https://broadside2037.com/assets/dotgothic16-90-400-normal-DD6GgtoL.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 5671
+      },
+      {
+        "url": "https://broadside2037.com/media/home/rd/console-mid.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 918
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 18000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-beam",
+        "duration": 7000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-rain",
+        "duration": 900,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-split",
+        "duration": 5500,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-rain",
+        "duration": 900,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-shiny",
+        "duration": 6000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-roll",
+        "duration": 9000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-roll",
+        "duration": 9000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mq",
+        "duration": 38000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-ring",
+        "duration": 2600,
+        "delay": 400,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hd-drift",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-ring",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-ring",
+        "duration": 2600,
+        "delay": 1270,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mq",
+        "duration": 40000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-bob",
+        "duration": 4200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ghostscan",
+        "duration": 1800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-blink",
+        "duration": 1100,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-ring",
+        "duration": 2600,
+        "delay": 2140,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hd-fog",
+        "duration": 22000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ghost",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hd-rays",
+        "duration": 9000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-drift",
+        "duration": 26000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-blink",
+        "duration": 1100,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-ring",
+        "duration": 2600,
+        "delay": 870,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-ring",
+        "duration": 2600,
+        "delay": 1740,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hd-breathe",
+        "duration": 4600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-sweep",
+        "duration": 6500,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mq",
+        "duration": 60000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-go",
+        "duration": 3600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-go",
+        "duration": 3600,
+        "delay": 500,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "marq",
+        "duration": 70000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "cring-turn",
+        "duration": 18000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-power",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-land",
+        "duration": 320,
+        "delay": 950,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 400,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 400,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 400,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 400,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 220,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 110,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 440,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 275,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 330,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A070200034350000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x102c00135000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x102c00135000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x102c00135000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x102c00135000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 403 ()"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 403 ()"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 403 ()"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 403 ()"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 403 ()"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 403 ()"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://broadside2037.com/thumbs/1024/1.webp",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://broadside2037.com/api/anim/Idle_Holding_Art.glb",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/home/studio-clip.webm",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/home/studio-clip.mp4",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/made/gifs/gta-gif-2.mp4",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/made/gta-peds.mp4",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/made/gifs/kung-fu-fight-sticker.mp4",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/made/gifs/gang-gang-manga-sticker.mp4",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/made/gifs/manga-broadside-gif.mp4",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      }
+    ],
+    "targets": {
+      "frames": 2,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 7777,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1454,
+      "typography": {
+        "families": [
+          [
+            "DotGothic16",
+            329
+          ],
+          [
+            "Anton",
+            71
+          ],
+          [
+            "IBM Plex Sans",
+            60
+          ],
+          [
+            "Dela Gothic One",
+            16
+          ],
+          [
+            "Anybody Variable",
+            2
+          ],
+          [
+            "EB Garamond",
+            1
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            477
+          ],
+          [
+            "900",
+            2
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            115
+          ]
+        ],
+        "sizeMin": 13,
+        "sizeMedian": 14,
+        "sizeMax": 50,
+        "sizeMaxVw": 12.8,
+        "scaleRatio": 3.6,
+        "letterSpacingMean": 0.039,
+        "loadedFonts": [
+          {
+            "family": "IBM Plex Sans",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Anton",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Dela Gothic One",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 479
+      },
+      "color": {
+        "background": "rgb(5, 7, 12)",
+        "backgroundLuminance": 0.002107670502747539,
+        "backgrounds": [
+          [
+            "rgb(5, 7, 12)",
+            3949
+          ],
+          [
+            "rgb(18, 37, 255)",
+            3023
+          ],
+          [
+            "rgb(13, 17, 36)",
+            848
+          ],
+          [
+            "rgb(7, 10, 46)",
+            396
+          ],
+          [
+            "rgb(239, 179, 76)",
+            289
+          ],
+          [
+            "rgb(207, 201, 187)",
+            154
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            763
+          ],
+          [
+            "rgb(5, 7, 12)",
+            99
+          ],
+          [
+            "rgb(143, 154, 184)",
+            69
+          ],
+          [
+            "rgb(239, 179, 76)",
+            47
+          ],
+          [
+            "rgb(214, 218, 230)",
+            24
+          ]
+        ],
+        "meanSaturation": 0.63,
+        "rootVars": {
+          "--blue": "#1225ff",
+          "--black": "#05070c",
+          "--white": "#fff",
+          "--amber": "#efb34c",
+          "--coral": "#e95160",
+          "--mint": "#31c98f",
+          "--sky": "#20bced",
+          "--orange": "#e87833",
+          "--violet": "#9b58e7",
+          "--cc0": "#31c98f",
+          "--comm": "#9b58e7",
+          "--font-display": "\"Anton\", Impact, sans-serif",
+          "--font-jp": "\"Dela Gothic One\", \"Hiragino Kaku Gothic Std\", \"Yu Gothic\", sans-serif",
+          "--font-ui": "\"DotGothic16\", \"Courier New\", monospace",
+          "--font-read": "\"IBM Plex Sans\", system-ui, sans-serif",
+          "--font-book": "\"EB Garamond\", Georgia, serif",
+          "--gutter-l": "max(16px, env(safe-area-inset-left,0px))",
+          "--gutter-r": "max(16px, env(safe-area-inset-right,0px))",
+          "--lightningcss-light": "",
+          "--lightningcss-dark": "initial",
+          "--grid": "linear-gradient(#ffffff21 1px, transparent 1px) 0 0/100% 72px, linear-gradient(90deg, #ffffff21 1px, transparent 1px) 0 0/72px 100%",
+          "--s1": "4px",
+          "--s2": "8px",
+          "--s3": "12px",
+          "--s4": "16px",
+          "--s5": "24px",
+          "--s6": "32px",
+          "--s7": "48px",
+          "--t-display-xl": "clamp(44px, 13.5vw, 58px)",
+          "--t-display-l": "clamp(52px, 17vw, 72px)",
+          "--t-display-m": "28px",
+          "--t-display-s": "22px",
+          "--t-body": "16px",
+          "--t-label": "13px",
+          "--t-min": "13px",
+          "--t-jp": "13px",
+          "--tap": "44px",
+          "--hdr": "56px",
+          "--strip": "44px",
+          "--stage-h": "clamp(380px, 62svh, 600px)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 10,
+        "sticky": 1,
+        "fixed": 7,
+        "grid": 115,
+        "flex": 182,
+        "absolute": 125,
+        "asymmetricGrids": 20,
+        "splitScreen": false,
+        "scrollHeight": 12182,
+        "pages": 14.4,
+        "spacing": [
+          [
+            4,
+            134
+          ],
+          [
+            8,
+            105
+          ],
+          [
+            6,
+            39
+          ],
+          [
+            2,
+            37
+          ],
+          [
+            12,
+            35
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            1,
+            12
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 33,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 25,
+        "animationDurations": [
+          30000,
+          4600,
+          900,
+          18000,
+          40000,
+          900,
+          26000,
+          2600,
+          2600,
+          2600,
+          2600,
+          2600,
+          2600,
+          900,
+          320,
+          4200,
+          5500,
+          1100,
+          9000,
+          6500
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            120,
+            49
+          ],
+          [
+            200,
+            18
+          ],
+          [
+            80,
+            18
+          ],
+          [
+            150,
+            11
+          ],
+          [
+            250,
+            8
+          ]
+        ],
+        "keyframes": [
+          "bt",
+          "cutf",
+          "flick",
+          "jit",
+          "logotear",
+          "logohit",
+          "shim",
+          "pt-scan",
+          "pt-blink",
+          "lg",
+          "breathe",
+          "spin",
+          "bldbob",
+          "shk",
+          "nmf",
+          "fw",
+          "bk",
+          "neon",
+          "inL",
+          "inR"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 7,
+      "media": {
+        "canvases": [
+          {
+            "w": 585,
+            "h": 950,
+            "area": 0.75
+          },
+          {
+            "w": 160,
+            "h": 160,
+            "area": 0.03
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 585,
+            "h": 784,
+            "area": 0.62
+          },
+          {
+            "w": 1280,
+            "h": 542,
+            "area": 0.29
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.broadside2037.com/media/home/studio-clip.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.broadside2037.com/media/made/gta-peds.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.broadside2037.com/media/made/gifs/gang-gang-manga-sticker.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.broadside2037.com/media/made/gifs/gta-gif-2.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          }
+        ],
+        "svg": 21,
+        "images": 107,
+        "iframes": 1,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 13,
+          "webgl2": 1
+        },
+        "raf": 3357,
+        "io": 21,
+        "ro": 7,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Anime VRChat Avatars and a Solarpunk Story | Broadside",
+      "lang": "en",
+      "description": "7,290 anime VRChat avatars and VTuber models, many of them Free (CC0). Each one is the hero of their own edition of a hopeful sci-fi novel. Plus a free game."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1453,
+      "canvases": 5,
+      "animations": 25,
+      "hidden": 15
+    },
+    "scrollReveal": 8,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 7508320,
+        "layoutCount": 953,
+        "recalcStyleCount": 962,
+        "scriptDuration": 0.185765,
+        "taskDuration": 3.169469,
+        "nodes": 4945
+      },
+      "timing": {
+        "domContentLoaded": 425,
+        "load": 955,
+        "first-paint": 256,
+        "first-contentful-paint": 256
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "hd-drift",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hd-breathe",
+        "duration": 4600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-rain",
+        "duration": 900,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-roll",
+        "duration": 9000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "spin",
+        "duration": 18000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-rain",
+        "duration": 900,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-split",
+        "duration": 5500,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-roll",
+        "duration": 9000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "camon",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-beam",
+        "duration": 7000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-shiny",
+        "duration": 6000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-ring",
+        "duration": 2600,
+        "delay": 1270,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-bob",
+        "duration": 4200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-blink",
+        "duration": 1100,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-ring",
+        "duration": 2600,
+        "delay": 870,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-ring",
+        "duration": 2600,
+        "delay": 2140,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-ring",
+        "duration": 2600,
+        "delay": 1740,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-drift",
+        "duration": 26000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mq",
+        "duration": 38000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-ring",
+        "duration": 2600,
+        "delay": 400,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-blink",
+        "duration": 1100,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-ring",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mq",
+        "duration": 40000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-sweep",
+        "duration": 6500,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "mq",
+        "duration": 60000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "marq",
+        "duration": 70000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 380,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.9, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-land",
+        "duration": 320,
+        "delay": 950,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "rd-power",
+        "duration": 900,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 400,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 400,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 400,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 400,
+        "delay": 80,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 385,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 275,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 220,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 110,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 55,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 330,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 440,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 495,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "flick",
+        "duration": 500,
+        "delay": 165,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A0200034350000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 403 ()"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 403 ()"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 403 ()"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 403 ()"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://media.broadside2037.com/media/home/studio-clip.webm",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/home/studio-clip.mp4",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/made/gifs/gta-gif-2.mp4",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/made/gifs/gang-gang-manga-sticker.mp4",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      },
+      {
+        "url": "https://media.broadside2037.com/media/made/gta-peds.mp4",
+        "error": "net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      }
+    ],
+    "targets": {
+      "frames": 2,
+      "workers": 0
+    }
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "url": "https://fineacts.co/",
+  "at": "2026-12-14T21:00:24.113Z",
+  "desktop": {
+    "mobile": false,
+    "status": 202,
+    "ms": 2790,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 10,
+      "typography": {
+        "families": [
+          [
+            "Arial",
+            3
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            2
+          ],
+          [
+            "700",
+            1
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 14,
+        "sizeMedian": 18,
+        "sizeMax": 36,
+        "sizeMaxVw": 2.5,
+        "scaleRatio": 2,
+        "letterSpacingMean": 0,
+        "loadedFonts": [],
+        "variableFont": false,
+        "textElements": 3
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            65
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(54, 54, 54)",
+            10
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {}
+      },
+      "layout": {
+        "fullscreenSections": 0,
+        "sticky": 0,
+        "fixed": 1,
+        "grid": 0,
+        "flex": 0,
+        "absolute": 0,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            43,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            10,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [],
+        "keyframes": [],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 0,
+      "media": {
+        "canvases": [],
+        "videos": [],
+        "svg": 0,
+        "images": 2,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {},
+        "raf": 0,
+        "io": 0,
+        "ro": 0,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 8,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Robot Challenge Screen",
+      "lang": "en",
+      "description": ""
+    },
+    "featuresBeforeScroll": {
+      "elements": 10,
+      "canvases": 0,
+      "animations": 0,
+      "hidden": 0
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 2787384,
+        "layoutCount": 3,
+        "recalcStyleCount": 2,
+        "scriptDuration": 0.001796,
+        "taskDuration": 0.119129,
+        "nodes": 78
+      },
+      "timing": {
+        "domContentLoaded": 105,
+        "load": 124,
+        "first-paint": 124,
+        "first-contentful-paint": 124
+      }
+    },
+    "network": [
+      {
+        "url": "https://fineacts.co/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 202,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 417
+      },
+      {
+        "url": "https://fineacts.co/.well-known/sgcaptcha/?r=%2F&y=ipr:35.174.28.24:1797282018.852",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 4967
+      },
+      {
+        "url": "https://captcha.mysitearea.com/robot-suspicion.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 5838
+      },
+      {
+        "url": "https://captcha.mysitearea.com/loader.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1063
+      },
+      {
+        "url": "blob:https://fineacts.co/85fba93b-718a-46eb-8d82-3751ab2568d6",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://fineacts.co/85fba93b-718a-46eb-8d82-3751ab2568d6",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://fineacts.co/85fba93b-718a-46eb-8d82-3751ab2568d6",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://fineacts.co/85fba93b-718a-46eb-8d82-3751ab2568d6",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://fineacts.co/85fba93b-718a-46eb-8d82-3751ab2568d6",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://fineacts.co/85fba93b-718a-46eb-8d82-3751ab2568d6",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://fineacts.co/85fba93b-718a-46eb-8d82-3751ab2568d6",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://fineacts.co/85fba93b-718a-46eb-8d82-3751ab2568d6",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      }
+    ],
+    "animationsReported": [],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 8
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 202,
+    "ms": 2690,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 10,
+      "typography": {
+        "families": [
+          [
+            "Arial",
+            3
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            2
+          ],
+          [
+            "700",
+            1
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 14,
+        "sizeMedian": 18,
+        "sizeMax": 36,
+        "sizeMaxVw": 9.2,
+        "scaleRatio": 2,
+        "letterSpacingMean": 0,
+        "loadedFonts": [],
+        "variableFont": false,
+        "textElements": 3
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            36
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(54, 54, 54)",
+            10
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {}
+      },
+      "layout": {
+        "fullscreenSections": 0,
+        "sticky": 0,
+        "fixed": 1,
+        "grid": 0,
+        "flex": 0,
+        "absolute": 0,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            12,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            10,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [],
+        "keyframes": [],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 0,
+      "media": {
+        "canvases": [],
+        "videos": [],
+        "svg": 0,
+        "images": 2,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {},
+        "raf": 0,
+        "io": 0,
+        "ro": 0,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 8,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Robot Challenge Screen",
+      "lang": "en",
+      "description": ""
+    },
+    "featuresBeforeScroll": {
+      "elements": 10,
+      "canvases": 0,
+      "animations": 0,
+      "hidden": 0
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 2301248,
+        "layoutCount": 4,
+        "recalcStyleCount": 2,
+        "scriptDuration": 0.002032,
+        "taskDuration": 0.083567,
+        "nodes": 78
+      },
+      "timing": {
+        "domContentLoaded": 98,
+        "load": 113,
+        "first-paint": 104,
+        "first-contentful-paint": 104
+      }
+    },
+    "animationsReported": [],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 8
+    }
+  }
+}

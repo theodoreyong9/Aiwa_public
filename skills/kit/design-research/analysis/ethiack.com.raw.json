@@ -1,0 +1,3596 @@
+{
+  "url": "https://ethiack.com/",
+  "at": "2026-12-14T21:00:54.183Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 19151,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 4795,
+      "typography": {
+        "families": [
+          [
+            "fk-grotesk-mono-medium",
+            96
+          ],
+          [
+            "fk-grotesk-regular",
+            50
+          ],
+          [
+            "sans-serif",
+            36
+          ],
+          [
+            "fk-display",
+            23
+          ],
+          [
+            "fk-raster-blended",
+            16
+          ],
+          [
+            "fk-grotesk-mono",
+            13
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            233
+          ],
+          [
+            "600",
+            8
+          ],
+          [
+            "700",
+            4
+          ],
+          [
+            "500",
+            3
+          ],
+          [
+            "300",
+            2
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            39
+          ]
+        ],
+        "sizeMin": 8,
+        "sizeMedian": 13,
+        "sizeMax": 158.2,
+        "sizeMaxVw": 11,
+        "scaleRatio": 12.2,
+        "letterSpacingMean": -0.026,
+        "loadedFonts": [
+          {
+            "family": "fk-grotesk-light",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-medium",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-mono-medium",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-mono",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "fk-raster-blended",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "fk-raster-rounded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-regular",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-mono",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "fk-display",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-mono",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-regular",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-regular",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 250
+      },
+      "color": {
+        "background": "rgb(11, 25, 27)",
+        "backgroundLuminance": 0.008455406918107523,
+        "backgrounds": [
+          [
+            "rgb(6, 18, 23)",
+            5184
+          ],
+          [
+            "rgb(0, 0, 0)",
+            509
+          ],
+          [
+            "rgb(14, 31, 34)",
+            177
+          ],
+          [
+            "rgb(231, 255, 237)",
+            148
+          ],
+          [
+            "rgb(94, 255, 136)",
+            99
+          ],
+          [
+            "rgba(218, 237, 237, 0.01)",
+            90
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(84, 113, 101)",
+            407
+          ],
+          [
+            "rgb(17, 37, 41)",
+            316
+          ],
+          [
+            "rgb(255, 255, 255)",
+            251
+          ],
+          [
+            "rgb(40, 60, 64)",
+            144
+          ],
+          [
+            "rgb(94, 255, 136)",
+            57
+          ]
+        ],
+        "meanSaturation": 0.36,
+        "rootVars": {
+          "--color-black": "#000",
+          "--color-white": "#fff",
+          "--color-geral-black": "#000",
+          "--color-geral-white": "#fff",
+          "--color-geral-yellow": "#ffdea6",
+          "--color-geral-red": "#7c2329",
+          "--color-semantic-informative-800": "#1e40af",
+          "--color-semantic-informative-200": "#bfdbfe",
+          "--color-semantic-danger-200": "#fec8cc",
+          "--color-semantic-danger-500": "#de2d3b",
+          "--color-semantic-danger-600": "#d12332",
+          "--color-semantic-warning-600": "#fbbf24",
+          "--color-infection-detected": "#ff0015",
+          "--color-infection-identified": "#f90",
+          "--color-muted-green-50": "#e8ecea",
+          "--color-muted-green-100": "#cdd5d0",
+          "--color-muted-green-200": "#a7b7ad",
+          "--color-muted-green-300": "#82988b",
+          "--color-muted-green-400": "#6b8176",
+          "--color-muted-green-500": "#547165",
+          "--color-muted-green-600": "#466054",
+          "--color-muted-green-700": "#394f44",
+          "--color-muted-green-800": "#2c3e34",
+          "--color-muted-green-900": "#1e2c23",
+          "--color-deep-green-50": "#e6ebec",
+          "--color-deep-green-100": "#cdd6d8",
+          "--color-deep-green-200": "#9baeb1",
+          "--color-deep-green-250": "#819699",
+          "--color-deep-green-300": "#6a878a",
+          "--color-deep-green-400": "#3a6063",
+          "--color-deep-green-425": "#283c40",
+          "--color-deep-green-450": "#1b2f33",
+          "--color-deep-green-500": "#112529",
+          "--color-deep-green-600": "#0e1f22",
+          "--color-deep-green-700": "#0b191b",
+          "--color-deep-green-800": "#061217",
+          "--color-deep-green-900": "#050c0d",
+          "--color-light-grey-50": "#f4fbfb",
+          "--color-light-grey-100": "#e7f6f3",
+          "--color-light-grey-200": "#daeded"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 8,
+        "fixed": 7,
+        "grid": 28,
+        "flex": 437,
+        "absolute": 599,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 18324,
+        "pages": 20.4,
+        "spacing": [
+          [
+            8,
+            71
+          ],
+          [
+            23,
+            45
+          ],
+          [
+            5,
+            28
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            12,
+            25
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            3,
+            18
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 60,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          1500,
+          1000,
+          1000,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            48
+          ],
+          [
+            500,
+            35
+          ],
+          [
+            400,
+            9
+          ],
+          [
+            2000,
+            1
+          ]
+        ],
+        "keyframes": [
+          "imageLoading",
+          "back-btn-in-cc48ab3b",
+          "fadeIn-e1ddc3ec",
+          "fadeOutOverlay-9eba207c",
+          "loop-7d08c8be",
+          "rotate-3d-73773489",
+          "fade-out-73773489",
+          "fade-in-73773489",
+          "exc-newpulse"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 15,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 1260,
+            "area": 1.4
+          },
+          {
+            "w": 563,
+            "h": 678,
+            "area": 0.29
+          },
+          {
+            "w": 452,
+            "h": 334,
+            "area": 0.12
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.ethiack.com/ethiack/2026-08-04T12-40-46.096Z-2026-06-29T18-27-34.236Z-2026-06-29T15-07-09.925Z-hackian-hp-mobile.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          }
+        ],
+        "svg": 169,
+        "images": 11,
+        "iframes": 4,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 6
+        },
+        "raf": 578,
+        "io": 26,
+        "ro": 40,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": true,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Ethiack",
+      "lang": "en",
+      "description": "Ethiack is the Adversarial Exposure Validation platform. Hackian continuously tests your attack surface, validates exploitability with proof-of-exploit, and eliminates 90% of scanner noise. See your exposure. Test continuously. Act on what matters."
+    },
+    "featuresBeforeScroll": {
+      "elements": 4297,
+      "canvases": 3,
+      "animations": 32,
+      "hidden": 20
+    },
+    "scrollReveal": 5,
+    "hover": {
+      "probed": 6,
+      "changed": 4
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 43254784,
+        "layoutCount": 785,
+        "recalcStyleCount": 1564,
+        "scriptDuration": 0.966955,
+        "taskDuration": 18.374883,
+        "nodes": 15504
+      },
+      "timing": {
+        "domContentLoaded": 274,
+        "load": 395,
+        "first-paint": 260,
+        "first-contentful-paint": 260
+      }
+    },
+    "network": [
+      {
+        "url": "https://ethiack.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 52825
+      },
+      {
+        "url": "https://ethiack.com/speculation-rules.json",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "other",
+        "status": 200,
+        "mime": "application/speculationrules+json",
+        "fromCache": false,
+        "bytes": 136
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/CrtCanvas.CmpErP47.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 925
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/TitleWithSnippet.BMGwZpoL.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1200
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/FunctionSnippet.DMgxhDa1.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1364
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/ButtonList.Cd-0A8zx.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1045
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/LogoBig.Hsw7gqmn.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 921
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Carousel.BrZmrPcs.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1437
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/NewsletterForm.BIfF9l_9.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 2225
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/AccuracyCard.BGqCxfy3.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1820
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/SpeedCard.Bo49vEgJ.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1194
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/RiveAsset.CDm--KAa.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 880
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/StatCard.BrSaOTsk.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1290
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/ExploitCard.lxoY-usu.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 2249
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/FeaturedCards.xWQsqJQJ.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 3296
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/ButtonSimple.QZ4-SmVb.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1140
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DraggableList.B1jHN0CA.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1303
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/SolutionCard.Y8HK6HcX.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 2410
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/ButtonIcon.C4ET4dgB.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1034
+      },
+      {
+        "url": "https://ethiack.com/_payload.json?_b=219a2439-92bf-490d-b394-46ba99a2885d",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 45952
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/UwGxvy1U.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 247145
+      },
+      {
+        "url": "https://ethiack.com/fonts/FKGroteskMono-Regular.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 44789
+      },
+      {
+        "url": "https://ethiack.com/fonts/FKGrotesk-Light.woff",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff",
+        "fromCache": false,
+        "bytes": 62937
+      },
+      {
+        "url": "https://ethiack.com/fonts/FKGroteskMono-Medium.woff",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff",
+        "fromCache": false,
+        "bytes": 50751
+      },
+      {
+        "url": "https://ethiack.com/fonts/FKGrotesk-Regular.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 58651
+      },
+      {
+        "url": "https://ethiack.com/fonts/FKDisplay-RegularAlt.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 40137
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/BFY0Vm3q.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 6473
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Cns-pOtb.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 542
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/C-5W83fZ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 235
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/BmTXU7k_.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 669
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Bi6grtN8.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 371
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DGa5jraJ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1152
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Dd50_UIs.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 450
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DZFLALgT.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 809
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/o5KL6hAq.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 791
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/C3TrrzTM.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1554
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/BbrZf_Fs.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1025
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/D1eIavUQ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 427
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/bfd90eb65a612331e69cb3c991ecc9ddbfd49862-1656x1995.jpg?w=1200&h=1446&fm=webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13233
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/9f6dbe60c89b7926b6fff2880601242bf576d40b-1341x990.jpg?w=1200&h=886&fm=webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 17668
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/46ce51d17e8591f9771e17ea79547852aeae9b28-804x1606.jpg?w=1200&h=2397&fm=webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 58900
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10473
+      },
+      {
+        "url": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100\" height=\"200\" viewBox=\"0 0 100 200\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"100\" width=\"100\" height=\"100\" fill=\"white\"/></svg>",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://ethiack.com/fonts/FKGroteskMono-Medium.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 46696
+      },
+      {
+        "url": "https://ethiack.com/fonts/FKGrotesk-Light.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 56573
+      },
+      {
+        "url": "https://ethiack.com/fonts/FKRasterGrotesk-Blended.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 21602
+      },
+      {
+        "url": "https://ethiack.com/fonts/FKRasterGrotesk-Rounded.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 23623
+      },
+      {
+        "url": "https://ethiack.com/fonts/FKGrotesk-Medium.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 60121
+      },
+      {
+        "url": "https://ethiack.com/cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js?ray=a6a0234b8c2272d4",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 17531
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/pages.DERvhT4X.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 2918
+      },
+      {
+        "url": "https://ethiack.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.5984498902299155:1797276919:wMkKOa7iZdioEz0wy2qlN_wgLCP5TWfplVoEgzHOnOs/a6a0234b8c2272d4",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1731
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Dd7h0f4P.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 650
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/BLiHmvmt.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 674
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/ssPwrPsU.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 664
+      },
+      {
+        "url": "https://ethiack.com/cdn-cgi/rum?",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 285
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/CkUMKleD.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2785
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/D5H4FP33.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 134590
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/ejPZM6Zk.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 485
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/entry.B1vT16hK.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 12933
+      },
+      {
+        "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIHZpZXdCb3g9IjAgMCA0NCA3Ij48Zm9yZWlnbk9iamVjdCB3aWR0aD0iNzUuODkxIiBoZWlnaHQ9IjM5IiB4PSItMTYiIHk9Ii0xNiI+PGRpdiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCIgc3R5bGU9ImJhY2tkcm9wLWZpbHRlcjpibHVyKDhweCk7Y2xpcC1wYXRoOnVybCgjYSk7aGVpZ2h0OjEwMCU7d2lkdGg6MTAwJSIvPjwvZm9yZWlnbk9iamVjdD48cGF0aCBmaWxsPSIjZmZmIiBkPSJNNDMuODg4IDBDMzYuNzMzIDAgMjkuOTU2IDcgMjIuOCA3SDIxLjA5QzEzLjkzNSA3IDcuMTU4IDAgLjAwMyAweiIgZGF0YS1maWdtYS1iZy1ibHVyLXJhZGl1cz0iMTYiLz48ZGVmcz48Y2xpcFBhdGggaWQ9ImEiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2IDE2KSI+PHBhdGggZD0iTTQzLjg4OCAwQzM2LjczMyAwIDI5Ljk1NiA3IDIyLjggN0gyMS4wOUMxMy45MzUgNyA3LjE1OCAwIC4wMDMgMHoiLz48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/29d35kdq.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 646
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/0d0f0c448387f1d7234e8c7ed072a2b749d889af-880x553.png?w=120&h=75&fm=webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 2539
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DsPmNDEA.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 712
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/7649f7ac96bbd874cde8d68f2097cb2414a6d535-880x590.png?w=120&h=80&fm=webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 901
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/bUVTNDH0.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 711
+      },
+      {
+        "url": "https://ethiack.com/scripts/gtagv2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 558
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5437
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/BRjI3B9c.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 7213
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Dh47JAJN.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1474
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DgS-Sv1f.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1189
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/B4fzBJ8y.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1053
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Issue.Dy1Eaw5N.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 3385
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DkWkm6tR.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3330
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/BfgZzzMf.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 754
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/CT_mLEPZ.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1162
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Bzl-YADM.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 994
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DAIZ1auv.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1873
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/BA_9J-0D.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1109
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/r4PUHezT.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2767
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/BmO_2FKq.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1403
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/BF4_wwus.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2086
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Hackian.UUB2f36i.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 3835
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/C39Jjo-d.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1775
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/SeeTestAct.BkIWmpn5.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 3140
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DXr4lKwA.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1510
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Solutions.BK7C73sX.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1229
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Platform.BRuZAhS1.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1506
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/BZZoNT3B.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1040
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Bfgwo6fI.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2288
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/BnIG6dEz.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 712
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Hnz7F_HP.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 17904
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/UseCases.d0YaExwM.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1302
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtm.js?id=GTM-WX3J4C7M",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 197123
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DAgIe16V.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2001
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/PreFooter.Bm2nB1TB.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1704
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Ds3Bc98N.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 2312
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DiLfIAR3.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 908
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Footer.CyLTpGyB.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 2880
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DuVqZyOR.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 744
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/BLvAfR8l.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 92411
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/CifRnPyl.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 785
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/u2pUAelL.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 800
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/CAndbhGo.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 779
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/g1mSGwBq.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 738
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DexceufF.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 723
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Bbz_C__6.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 727
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/C1Tb7HJM.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 806
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/CFgjyC1r.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 833
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/B6kl-bqB.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 688
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DdGDFTfV.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 787
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/CO1uAMwB.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 753
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/BUREtgFT.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 864
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/de69d1dd185e80d634725d499f149dfa3c2c6e96-64x64.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 508
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/b00a51c6273dcbc4004f60df5c151a03165d2e14-64x64.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 587
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/20ef73309187e485f8840ae6a60437f9a5e281a5-64x64.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 498
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/923f72298a8e979e152de391e38c77a31818f432-64x64.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 498
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/d6937e25cb33084ebe925bfd541349bdfb5ee4a7-64x64.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 417
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/7fe77e758218ea38a652a8a3e20b03cb7d3e33c6-64x64.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 498
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/CO7ZrDr_.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 696
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/8409b01b38f767a4052d32a46ad23dbfe0a8ba5d-108x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 73955
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/5afff4b090ef9bbe86fdbda66a796ead8a4a1da2-176x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2528
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/f996e1119ee2b5c452618250e5788a11653d3bcf-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1188
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/bd84566da46dedbf654cb8ac9ccdadcaf0c162ef-143x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2102
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/42e3634bf2652a50dd56e97ef971a353185f55b8-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 9836
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/dd0e51a5133515edcba5f721478a32c611dceb31-104x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3515
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/c1d256471b62829d936148746339f14a9b164774-120x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1563
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/ed408a2a542cd47483567736d913d022b74b6202-132x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1379
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/66e882ed6c70e7638292509f0a74539740e35dc0-289x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 7931
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/3aac7058412894e13da53af9f8a892df600922f4-157x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1191
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/c36a53cbea5bc0ae8620f0b0726c601222edf070-114x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3288
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/52fec1fe47fd0ffc6813835a4b9c6338da591825-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2581
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/fa00018bbbab4574f3d37376e2383a3fe86e913b-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2046
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/2d41bb5d4d0fc6b82adce19d0d8046c40993fa0e-157x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2390
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/a90bc10d0046b21137a7c7a5c54071d5f2455541-167x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3179
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/23c34f933fe8ebcac3ec1905a008fc4b0b1014fe-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 4484
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/9a1cc0a3a79a8d9c6c86b1565a5f36a6aebdd268-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 4298
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/5b04f0acbc5a3bb6eef570f4ed8d669dd88b4c70-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2679
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/8409b01b38f767a4052d32a46ad23dbfe0a8ba5d-108x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/5afff4b090ef9bbe86fdbda66a796ead8a4a1da2-176x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/f996e1119ee2b5c452618250e5788a11653d3bcf-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/bd84566da46dedbf654cb8ac9ccdadcaf0c162ef-143x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/42e3634bf2652a50dd56e97ef971a353185f55b8-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/dd0e51a5133515edcba5f721478a32c611dceb31-104x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/c1d256471b62829d936148746339f14a9b164774-120x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/ed408a2a542cd47483567736d913d022b74b6202-132x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/66e882ed6c70e7638292509f0a74539740e35dc0-289x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/3aac7058412894e13da53af9f8a892df600922f4-157x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/c36a53cbea5bc0ae8620f0b0726c601222edf070-114x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/52fec1fe47fd0ffc6813835a4b9c6338da591825-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/fa00018bbbab4574f3d37376e2383a3fe86e913b-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/2d41bb5d4d0fc6b82adce19d0d8046c40993fa0e-157x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/a90bc10d0046b21137a7c7a5c54071d5f2455541-167x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/23c34f933fe8ebcac3ec1905a008fc4b0b1014fe-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/9a1cc0a3a79a8d9c6c86b1565a5f36a6aebdd268-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/5b04f0acbc5a3bb6eef570f4ed8d669dd88b4c70-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/f996e1119ee2b5c452618250e5788a11653d3bcf-192x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/5afff4b090ef9bbe86fdbda66a796ead8a4a1da2-176x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/ef4dcb0a2ad580256cb36a588bdfa27f49918074-130x132.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2324
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/2UZXUOFT.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 693
+      },
+      {
+        "url": "https://js-eu1.hsforms.net/forms/embed/v2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 203604
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/ad310977983d145e88c7529d4c58382b22de052d-2733x223.svg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 31236
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DciBxOq_.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 835
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/DyceU-I5.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 752
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/Bn214K3m.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 1026
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/eGJw-HdK.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 833
+      },
+      {
+        "url": "https://unpkg.com/@rive-app/webgl2@2.52.0/rive.wasm",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/wasm",
+        "fromCache": false,
+        "bytes": 1056351
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 641
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-N4RJDFP24L&cx=c&gtm=4e6ca0",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 202451
+      },
+      {
+        "url": "https://consent.cookiebot.com/uc.js?cbid=2a530695-716e-4fb0-91a1-bcd5c3d1b666&implementation=gtm&consentmode-dataredaction=dynamic",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 39758
+      },
+      {
+        "url": "https://static.ads-twitter.com/uwt.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 20062
+      },
+      {
+        "url": "data:image/png;base64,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",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://t.co/1/i/adsctp",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 784
+      },
+      {
+        "url": "https://analytics.twitter.com/1/i/adsctp",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 1123
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtm.js?id=GTM-WX3J4C7M",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://plausible.io/js/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1921
+      },
+      {
+        "url": "https://consentcdn.cookiebot.com/sdk/bc-v5.min.html",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 819
+      },
+      {
+        "url": "https://consentcdn.cookiebot.com/consentconfig/2a530695-716e-4fb0-91a1-bcd5c3d1b666/settings.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 654
+      },
+      {
+        "url": "https://consent.cookiebot.com/2a530695-716e-4fb0-91a1-bcd5c3d1b666/cc.js?renew=false&referer=ethiack.com&dnt=false&init=false",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/x-javascript",
+        "fromCache": false,
+        "bytes": 121755
+      },
+      {
+        "url": "https://cdn.sanity.io/files/ah5kp358/production/a231390afcf0f3ddf663dd585ee4b0c4c48c691f.riv",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 7014
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N4RJDFP24L&gtm=45je6ca0v9181851136za20ozb9217689366zd9217689366xf1&_p=1797282024585&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAACAC&are=1&cid=282950809.1797282025&frm=0&ibt=1&ngs=1&pscdl=denied&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938466~115938468~120213116~120385423~124706729~124706737&sid=1797282025&sct=1&seg=0&dl=https%3A%2F%2Fethiack.com%2F&dt=Ethiack&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1186",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=9&frm=0&apvc=1&tid=AW-10951827969&en=page_view&dl=https%3A%2F%2Fethiack.com%2F&scrsrc=www.googletagmanager.com&rnd=45342288.1797282025&navt=n&npa=1&us_privacy=1YNY&gtm=45je6ca0v9181851136za20ozb9217689366zd9217689366xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~120213116~120385423~124706729~124706737&tft=1797282025449&tfd=1225&tids=AW-10951827969&fmt=8",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAC6SURBVHgBpdTdCcMgEAdwT/vk04EOkBG6QifpHH3rCF2hk3SVvBaEuoDYu4IgRRMv/iEkD/Hn+QnOuatS6gEAqDoJIQC/vfe594+m576FjAZKL6XXkSDiYox5UQFLXZEoNZJzXg9B/0hK6SKGWkiMcRVBewjnNIuURdIzyFBFo0jZPnoGqaMbCEqRJkSNIiFPCfILj7F1GLkySfvuqnFlShDxWesF6D76zF4jPJ/GWvum7/NRjBCegtsXQuuTY/odOJIAAAAASUVORK5CYII=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://forms-eu1.hsforms.com/embed/v3/form/25953430/6c578f32-7938-47ca-bc93-06584a2ef720/json?hs_static_app=forms-embed&hs_static_app_version=1.11684&X-HubSpot-Static-App-Info=forms-embed-1.11684",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 4257
+      },
+      {
+        "url": "https://cdn.sanity.io/images/ah5kp358/production/f41946c25a9bdc4aa7a0f2e48424e850bb888b9b-980x549.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 78453
+      },
+      {
+        "url": "https://ethiack.com/media-proxy/ethiack/2026-08-04T09-17-31.590Z-2026-06-29T11-26-06.102Z-ethiack-header.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 2004427
+      },
+      {
+        "url": "https://cdn.sanity.io/files/ah5kp358/production/2bdd4a4e3f8740e581a1036a41701dac2636df79.riv",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 48807
+      },
+      {
+        "url": "https://forms-eu1.hsforms.com/embed/v3/counters.gif?key=forms-embed-v2-DEFINITION_SUCCESS&count=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 1037
+      },
+      {
+        "url": "https://ethiack.com/_nuxt/builds/meta/219a2439-92bf-490d-b394-46ba99a2885d.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 3989
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Space%20Mono:wght@400;500;700&display=swap",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 584
+      },
+      {
+        "url": "https://forms-eu1.hsforms.com/embed/v3/counters.gif?key=forms-embed-v2-RENDER_SUCCESS&count=1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 1037
+      },
+      {
+        "url": "https://media.ethiack.com/ethiack/2026-08-04T12-40-46.096Z-2026-06-29T18-27-34.236Z-2026-06-29T15-07-09.925Z-hackian-hp-mobile.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://t.co/i/adsctp",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 160
+      },
+      {
+        "url": "https://analytics.twitter.com/i/adsctp",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 161
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "fadeOutOverlay-9eba207c",
+        "duration": 1000,
+        "delay": 2000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "loop-7d08c8be",
+        "duration": 111575,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "exc-newpulse",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 2000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 850.0000000000001,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 1250,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 550,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 1300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 500,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 1150.0000000000002,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 350.00000000000006,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 950.0000000000001,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 650,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 750,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 400,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 450,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 1050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 150.00000000000003,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 1100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 800,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 600.0000000000001,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 1200.0000000000002,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 1000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 700.0000000000001,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 200,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 300.00000000000006,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 50,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 900,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 800,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 450,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 750,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 400,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 650,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 700.0000000000001,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 50,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 500,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 150.00000000000003,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 300.00000000000006,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 600.0000000000001,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 350.00000000000006,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 550,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 200,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 700.0000000000001,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 400,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 600.0000000000001,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 550,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 1050,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 800,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 500,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 950.0000000000001,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000FC2C0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A02000FC2C0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0401509FC2C0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x377c02cd7400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0103509FC2C0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x377c02cd7400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x377c02cd7400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x377c02cd7400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [
+      "TypeError: Cannot read properties of undefined (reading 'dataIndex')\n    at https://ethiack.com/_nuxt/BRjI3B9c.js:1:4805\n    at Array.from (<anonymous>)\n    at c (https://ethiack.com/_nuxt/BRjI3B9c.js:1:4674)\n    at async Promise.all (index 0)\n    at async C (https://ethiack.com/_nuxt/BRjI3B9c.js:1:"
+    ],
+    "failed": [
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N4RJDFP24L&gtm=45je6ca0v9181851136za20ozb9217689366zd9217689366xf1&_p=1797282024585&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAACAC&are=1&cid=282950809.1797282025&frm=0&ibt=1&ngs=1&pscdl=denied&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938466~115938468~120213116~120385423~124706729~124706737&sid=1797282025&sct=1&seg=0&dl=https%3A%2F%2Fethiack.com%2F&dt=Ethiack&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1186",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=9&frm=0&apvc=1&tid=AW-10951827969&en=page_view&dl=https%3A%2F%2Fethiack.com%2F&scrsrc=www.googletagmanager.com&rnd=45342288.1797282025&navt=n&npa=1&us_privacy=1YNY&gtm=45je6ca0v9181851136za20ozb9217689366zd9217689366xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~120213116~120385423~124706729~124706737&tft=1797282025449&tfd=1225&tids=AW-10951827969&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://media.ethiack.com/ethiack/2026-08-04T12-40-46.096Z-2026-06-29T18-27-34.236Z-2026-06-29T15-07-09.925Z-hackian-hp-mobile.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 5,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 10771,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 3793,
+      "typography": {
+        "families": [
+          [
+            "fk-grotesk-regular",
+            37
+          ],
+          [
+            "fk-display",
+            23
+          ],
+          [
+            "sans-serif",
+            18
+          ],
+          [
+            "fk-raster-blended",
+            14
+          ],
+          [
+            "fk-grotesk-mono",
+            11
+          ],
+          [
+            "fk-grotesk-mono-medium",
+            8
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            109
+          ],
+          [
+            "600",
+            8
+          ],
+          [
+            "700",
+            4
+          ],
+          [
+            "500",
+            2
+          ],
+          [
+            "300",
+            2
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            38
+          ]
+        ],
+        "sizeMin": 8,
+        "sizeMedian": 15,
+        "sizeMax": 140,
+        "sizeMaxVw": 35.9,
+        "scaleRatio": 9.3,
+        "letterSpacingMean": -0.028,
+        "loadedFonts": [
+          {
+            "family": "fk-grotesk-light",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-medium",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-mono-medium",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-mono",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "fk-raster-blended",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "fk-raster-rounded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-regular",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-mono",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "fk-display",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-mono",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-regular",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "fk-grotesk-regular",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 125
+      },
+      "color": {
+        "background": "rgb(11, 25, 27)",
+        "backgroundLuminance": 0.008455406918107523,
+        "backgrounds": [
+          [
+            "rgb(6, 18, 23)",
+            1333
+          ],
+          [
+            "rgba(0, 0, 0, 0.25)",
+            916
+          ],
+          [
+            "rgb(14, 31, 34)",
+            723
+          ],
+          [
+            "rgb(0, 0, 0)",
+            346
+          ],
+          [
+            "rgb(94, 255, 136)",
+            174
+          ],
+          [
+            "rgb(231, 255, 237)",
+            90
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(17, 37, 41)",
+            756
+          ],
+          [
+            "rgb(255, 255, 255)",
+            520
+          ],
+          [
+            "rgb(84, 113, 101)",
+            406
+          ],
+          [
+            "rgb(94, 255, 136)",
+            68
+          ],
+          [
+            "rgb(29, 12, 12)",
+            35
+          ]
+        ],
+        "meanSaturation": 0.34,
+        "rootVars": {
+          "--color-black": "#000",
+          "--color-white": "#fff",
+          "--color-geral-black": "#000",
+          "--color-geral-white": "#fff",
+          "--color-geral-yellow": "#ffdea6",
+          "--color-geral-red": "#7c2329",
+          "--color-semantic-informative-800": "#1e40af",
+          "--color-semantic-informative-200": "#bfdbfe",
+          "--color-semantic-danger-200": "#fec8cc",
+          "--color-semantic-danger-500": "#de2d3b",
+          "--color-semantic-danger-600": "#d12332",
+          "--color-semantic-warning-600": "#fbbf24",
+          "--color-infection-detected": "#ff0015",
+          "--color-infection-identified": "#f90",
+          "--color-muted-green-50": "#e8ecea",
+          "--color-muted-green-100": "#cdd5d0",
+          "--color-muted-green-200": "#a7b7ad",
+          "--color-muted-green-300": "#82988b",
+          "--color-muted-green-400": "#6b8176",
+          "--color-muted-green-500": "#547165",
+          "--color-muted-green-600": "#466054",
+          "--color-muted-green-700": "#394f44",
+          "--color-muted-green-800": "#2c3e34",
+          "--color-muted-green-900": "#1e2c23",
+          "--color-deep-green-50": "#e6ebec",
+          "--color-deep-green-100": "#cdd6d8",
+          "--color-deep-green-200": "#9baeb1",
+          "--color-deep-green-250": "#819699",
+          "--color-deep-green-300": "#6a878a",
+          "--color-deep-green-400": "#3a6063",
+          "--color-deep-green-425": "#283c40",
+          "--color-deep-green-450": "#1b2f33",
+          "--color-deep-green-500": "#112529",
+          "--color-deep-green-600": "#0e1f22",
+          "--color-deep-green-700": "#0b191b",
+          "--color-deep-green-800": "#061217",
+          "--color-deep-green-900": "#050c0d",
+          "--color-light-grey-50": "#f4fbfb",
+          "--color-light-grey-100": "#e7f6f3",
+          "--color-light-grey-200": "#daeded"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 5,
+        "sticky": 2,
+        "fixed": 5,
+        "grid": 34,
+        "flex": 473,
+        "absolute": 526,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 13219,
+        "pages": 15.7,
+        "spacing": [
+          [
+            8,
+            76
+          ],
+          [
+            15,
+            74
+          ],
+          [
+            12,
+            54
+          ],
+          [
+            24,
+            47
+          ],
+          [
+            4,
+            30
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            5,
+            18
+          ],
+          [
+            3,
+            16
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          1000,
+          2400
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            45
+          ],
+          [
+            500,
+            31
+          ],
+          [
+            400,
+            15
+          ],
+          [
+            2000,
+            1
+          ]
+        ],
+        "keyframes": [
+          "imageLoading",
+          "back-btn-in-cc48ab3b",
+          "fadeIn-e1ddc3ec",
+          "fadeOutOverlay-9eba207c",
+          "loop-7d08c8be",
+          "rotate-3d-73773489",
+          "fade-out-73773489",
+          "fade-in-73773489",
+          "exc-newpulse"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 9,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 2363,
+            "area": 1.4
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.ethiack.com/ethiack/2026-08-04T12-40-46.096Z-2026-06-29T18-27-34.236Z-2026-06-29T15-07-09.925Z-hackian-hp-mobile.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.ethiack.com/ethiack/2026-08-04T12-36-05.418Z-2026-03-30T11-41-50.532Z-2026-01-13T11-23-23.848Z-see.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.ethiack.com/ethiack/2026-08-04T12-37-20.543Z-2026-03-30T11-56-16.647Z-2026-01-13T11-23-46.568Z-test.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://media.ethiack.com/ethiack/2026-04-09T16-27-21.281Z-2026-02-05T17-49-56.712Z-hackian-comp.mp4"
+          }
+        ],
+        "svg": 216,
+        "images": 17,
+        "iframes": 4,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 1
+        },
+        "raf": 788,
+        "io": 17,
+        "ro": 19,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": true,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Ethiack",
+      "lang": "en",
+      "description": "Ethiack is the Adversarial Exposure Validation platform. Hackian continuously tests your attack surface, validates exploitability with proof-of-exploit, and eliminates 90% of scanner noise. See your exposure. Test continuously. Act on what matters."
+    },
+    "featuresBeforeScroll": {
+      "elements": 3765,
+      "canvases": 1,
+      "animations": 3,
+      "hidden": 9
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 28604072,
+        "layoutCount": 195,
+        "recalcStyleCount": 986,
+        "scriptDuration": 0.42103,
+        "taskDuration": 8.721179,
+        "nodes": 7590
+      },
+      "timing": {
+        "domContentLoaded": 256,
+        "load": 1226,
+        "first-paint": 232,
+        "first-contentful-paint": 232
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "fadeOutOverlay-9eba207c",
+        "duration": 1000,
+        "delay": 2000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "loop-7d08c8be",
+        "duration": 92175,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "exc-newpulse",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "fill",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 2000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 100,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 200,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "fill",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000FC2C0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://media.ethiack.com/ethiack/2026-04-09T16-27-21.281Z-2026-02-05T17-49-56.712Z-hackian-comp.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://media.ethiack.com/ethiack/2026-04-09T16-27-21.281Z-2026-02-05T17-49-56.712Z-hackian-comp.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N4RJDFP24L&gtm=45je6ca0v9181851136za20ozb9217689366zd9217689366xf1&_p=1797282043752&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAACAC&are=1&cid=104750735.1797282044&frm=0&ibt=1&ngs=1&pscdl=denied&rcb=11&sr=390x844&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=1&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938465~115938469~120213116~120385423~124706729~124706737&sid=1797282044&sct=1&seg=0&dl=https%3A%2F%2Fethiack.com%2F&dt=Ethiack&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=849",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=11&frm=0&apvc=1&tid=AW-10951827969&en=page_view&dl=https%3A%2F%2Fethiack.com%2F&scrsrc=www.googletagmanager.com&rnd=1470822446.1797282044&navt=n&npa=1&us_privacy=1YNY&gtm=45je6ca0v9181851136za20ozb9217689366zd9217689366xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938469~120213116~120385423~124706729~124706737&tft=1797282044299&tfd=887&tids=AW-10951827969&fmt=8",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://media.ethiack.com/ethiack/2026-08-04T12-40-46.096Z-2026-06-29T18-27-34.236Z-2026-06-29T15-07-09.925Z-hackian-hp-mobile.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://media.ethiack.com/ethiack/2026-08-04T12-36-05.418Z-2026-03-30T11-41-50.532Z-2026-01-13T11-23-23.848Z-see.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 5,
+      "workers": 0
+    }
+  }
+}

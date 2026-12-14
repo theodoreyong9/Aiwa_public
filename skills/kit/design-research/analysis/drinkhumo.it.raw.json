@@ -1,0 +1,1621 @@
+{
+  "url": "https://drinkhumo.it/",
+  "at": "2026-12-14T20:55:02.410Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 14589,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 602,
+      "typography": {
+        "families": [
+          [
+            "snPro",
+            83
+          ]
+        ],
+        "weights": [
+          [
+            "900",
+            45
+          ],
+          [
+            "400",
+            15
+          ],
+          [
+            "800",
+            9
+          ],
+          [
+            "700",
+            8
+          ],
+          [
+            "600",
+            6
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            59
+          ]
+        ],
+        "sizeMin": 12.381,
+        "sizeMedian": 58.1305,
+        "sizeMax": 127.997,
+        "sizeMaxVw": 8.9,
+        "scaleRatio": 2.2,
+        "letterSpacingMean": -0.008,
+        "loadedFonts": [
+          {
+            "family": "snPro",
+            "weight": "200 900",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 83
+      },
+      "color": {
+        "background": "rgb(255, 253, 243)",
+        "backgroundLuminance": 0.9798162409118674,
+        "backgrounds": [
+          [
+            "rgb(255, 99, 0)",
+            18607
+          ],
+          [
+            "rgb(255, 253, 243)",
+            9930
+          ],
+          [
+            "rgb(255, 190, 0)",
+            5251
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 99, 0)",
+            219
+          ],
+          [
+            "rgb(255, 253, 243)",
+            152
+          ],
+          [
+            "rgb(255, 255, 255)",
+            82
+          ],
+          [
+            "rgb(255, 190, 0)",
+            5
+          ],
+          [
+            "rgb(0, 4, 238)",
+            2
+          ]
+        ],
+        "meanSaturation": 0.68,
+        "rootVars": {
+          "--header-y": "calc(42 * var(--u))",
+          "--header-logo-w": "calc(155.4 * var(--u))",
+          "--header-side": "calc(126 * var(--u))",
+          "--hero-h": "max(var(--vh), calc(700 * var(--u)))",
+          "--frame-left": "calc(121.79 * var(--u))",
+          "--frame-right": "calc(120 * var(--u))"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 0,
+        "fixed": 10,
+        "grid": 30,
+        "flex": 85,
+        "absolute": 229,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 11438,
+        "pages": 12.7,
+        "spacing": [
+          [
+            19,
+            21
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            23,
+            4
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            92,
+            2
+          ],
+          [
+            16,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 2,
+        "animationDurations": [
+          30000,
+          30000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            700,
+            90
+          ],
+          [
+            550,
+            14
+          ],
+          [
+            600,
+            5
+          ],
+          [
+            200,
+            2
+          ],
+          [
+            300,
+            1
+          ]
+        ],
+        "keyframes": [
+          "curtain-failsafe",
+          "curtain-wave",
+          "curtain-still",
+          "curtain-drift",
+          "pattern-drift",
+          "reveal-failsafe"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 58,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 2,
+        "images": 65,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 2
+        },
+        "raf": 603,
+        "io": 3,
+        "ro": 13,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "HUMO — la bevanda umami, salata e proteica",
+      "lang": "it",
+      "description": "HUMO è la nuova bevanda umami, con proteine e collagene. Acqua di pomodoro Datterino, fondo di pollo, zafferano e pepe Timut: buona prima, funzionale poi."
+    },
+    "featuresBeforeScroll": {
+      "elements": 602,
+      "canvases": 1,
+      "animations": 8,
+      "hidden": 63
+    },
+    "scrollReveal": 5,
+    "hover": {
+      "probed": 6,
+      "changed": 3
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 6368888,
+        "layoutCount": 217,
+        "recalcStyleCount": 1409,
+        "scriptDuration": 0.213689,
+        "taskDuration": 1.556135,
+        "nodes": 1627
+      },
+      "timing": {
+        "domContentLoaded": 920,
+        "load": 1218,
+        "first-paint": 940,
+        "first-contentful-paint": 940
+      }
+    },
+    "network": [
+      {
+        "url": "https://drinkhumo.it/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 23955
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/media/sn_pro_latin-s.p.3rcvfei3t7qxf.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 47652
+      },
+      {
+        "url": "https://drinkhumo.it/site/logo-humo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1509
+      },
+      {
+        "url": "https://drinkhumo.it/home/icon-arrow-down.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1122
+      },
+      {
+        "url": "https://drinkhumo.it/site/fwa-ribbon.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 6364
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/15u-vh0n7i7yw.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 6044
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/2hcmzp_wwx-01.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 5090
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/310vm2bl3xxpt.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2447
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/1d-3ziz_810o8.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 9150
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/39_j1bdzreq0m.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 72328
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/2xvozf8r849wc.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 45792
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4382
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/03jdgolir6dm-.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7014
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/3zt_16xndew4w.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3778
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/0cbpgb94pr-3s.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4935
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20378%2064%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%200%20C79.38%200%20109.62%2062%20189%2062%20C268.38%2062%20298.62%200%20378%200%20L378%2064%20L0%2064Z%22%20fill%3D%22%23ffbe00%22%2F%3E%3C%2Fsvg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://drinkhumo.it/site/pattern-yellow.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1147
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20378%2077%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%200%20C79.38%200%20109.62%2075%20189%2075%20C268.38%2075%20298.62%200%20378%200%20L378%2077%20L0%2077Z%22%20fill%3D%22%23ff6300%22%2F%3E%3C%2Fsvg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://drinkhumo.it/site/pattern-orange.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1146
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20378%2077%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%200%20C79.38%200%20109.62%2075%20189%2075%20C268.38%2075%20298.62%200%20378%200%20L378%2077%20L0%2077Z%22%20fill%3D%22%23fffdf3%22%2F%3E%3C%2Fsvg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20189%2020%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%200%20C39.69%200%2054.81%2018%2094.5%2018%20C134.19%2018%20149.31%200%20189%200%20L189%2020%20L0%2020Z%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20378%2063.84%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%200%20C79.38%200%20109.62%2061.84%20189%2061.84%20C268.38%2061.84%20298.62%200%20378%200%20L378%2063.84%20L0%2063.84Z%22%20fill%3D%22%23ffbe00%22%2F%3E%3C%2Fsvg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://drinkhumo.it/home/sticker-badge-orange-mask.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10567
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20378%2064%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%200%20C79.38%200%20109.62%2062%20189%2062%20C268.38%2062%20298.62%200%20378%200%20L378%2064%20L0%2064Z%22%20fill%3D%22%23fffdf3%22%2F%3E%3C%2Fsvg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://drinkhumo.it/home/sticker-bottle.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2654
+      },
+      {
+        "url": "https://drinkhumo.it/home/sticker-flower.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1810
+      },
+      {
+        "url": "https://drinkhumo.it/home/sticker-badge-yellow.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3623
+      },
+      {
+        "url": "https://drinkhumo.it/home/taste-full-a.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1388
+      },
+      {
+        "url": "https://drinkhumo.it/home/taste-full-b.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1374
+      },
+      {
+        "url": "https://drinkhumo.it/home/taste-full-c.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1376
+      },
+      {
+        "url": "https://drinkhumo.it/home/taste-empty-a.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1407
+      },
+      {
+        "url": "https://drinkhumo.it/home/taste-empty-b.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1049
+      },
+      {
+        "url": "https://drinkhumo.it/home/icon-arrow.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1021
+      },
+      {
+        "url": "https://drinkhumo.it/home/sticker-smile.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 8632
+      },
+      {
+        "url": "https://drinkhumo.it/home/sticker-bone.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3080
+      },
+      {
+        "url": "https://drinkhumo.it/home/sticker-humo.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1938
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/3bchos5sza-co.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1007
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/0zx618troq6zq.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 46353
+      },
+      {
+        "url": "https://drinkhumo.it/site/cursor.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2245
+      },
+      {
+        "url": "https://drinkhumo.it/site/cursor-pointer.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2338
+      },
+      {
+        "url": "https://drinkhumo.it/site/cursor-grab.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2494
+      },
+      {
+        "url": "https://drinkhumo.it/site/cursor-grabbing.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2306
+      },
+      {
+        "url": "https://drinkhumo.it/contatti/?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 834
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/0v14-k3xkkn03.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 204463
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/2kuqelo_bvzvp.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1780
+      },
+      {
+        "url": "https://drinkhumo.it/contact/icon-mail.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1107
+      },
+      {
+        "url": "https://drinkhumo.it/contact/icon-address.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1023
+      },
+      {
+        "url": "https://drinkhumo.it/contatti/?_rsc=3Bn_yg2Z1O9MLgpX",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 4903
+      },
+      {
+        "url": "https://drinkhumo.it/_next/static/chunks/3718kfnem_ym7.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6866
+      },
+      {
+        "url": "https://drinkhumo.it/home/bottle-still.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 106429
+      },
+      {
+        "url": "https://drinkhumo.it/home/sticker-flower-outline.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1819
+      },
+      {
+        "url": "https://drinkhumo.it/home/sticker-badge-cream.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3261
+      },
+      {
+        "url": "https://drinkhumo.it/home/sticker-badge-yellow-big.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3163
+      },
+      {
+        "url": "https://drinkhumo.it/home/sticker-badge-orange-text.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1501
+      },
+      {
+        "url": "https://drinkhumo.it/home/rating-4.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2494
+      },
+      {
+        "url": "https://drinkhumo.it/home/avatar-silvia.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 946
+      },
+      {
+        "url": "https://drinkhumo.it/home/avatar-giulia.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 948
+      },
+      {
+        "url": "https://drinkhumo.it/home/ring-text.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 22299
+      },
+      {
+        "url": "https://drinkhumo.it/home/rating-5.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2209
+      },
+      {
+        "url": "https://drinkhumo.it/home/avatar-federico.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 929
+      },
+      {
+        "url": "https://drinkhumo.it/home/loghi-autoimpiego-800.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16230
+      },
+      {
+        "url": "https://drinkhumo.it/site/cursor-none.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 496
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "reveal-failsafe",
+        "duration": 600,
+        "delay": 5000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-still",
+        "duration": 800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-wave",
+        "duration": 800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "pattern-drift",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "pattern-drift",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-drift",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-wave",
+        "duration": 800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-still",
+        "duration": 800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-drift",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "reveal-failsafe",
+        "duration": 600,
+        "delay": 5000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-failsafe",
+        "duration": 600,
+        "delay": 5000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "reveal-failsafe",
+        "duration": 600,
+        "delay": 5000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D020008C140000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x26040111c600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://drinkhumo.it/_next/static/chunks/2kuqelo_bvzvp.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appr"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://drinkhumo.it/contact/icon-mail.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` val"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://drinkhumo.it/contact/icon-address.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` "
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 7931,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 618,
+      "typography": {
+        "families": [
+          [
+            "snPro",
+            93
+          ]
+        ],
+        "weights": [
+          [
+            "900",
+            50
+          ],
+          [
+            "400",
+            17
+          ],
+          [
+            "800",
+            11
+          ],
+          [
+            "700",
+            9
+          ],
+          [
+            "600",
+            6
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            67
+          ]
+        ],
+        "sizeMin": 12,
+        "sizeMedian": 19,
+        "sizeMax": 42,
+        "sizeMaxVw": 10.8,
+        "scaleRatio": 2.2,
+        "letterSpacingMean": -0.008,
+        "loadedFonts": [
+          {
+            "family": "snPro",
+            "weight": "200 900",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 93
+      },
+      "color": {
+        "background": "rgb(255, 253, 243)",
+        "backgroundLuminance": 0.9798162409118674,
+        "backgrounds": [
+          [
+            "rgb(255, 99, 0)",
+            4677
+          ],
+          [
+            "rgb(255, 253, 243)",
+            4239
+          ],
+          [
+            "rgb(255, 190, 0)",
+            2817
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 99, 0)",
+            235
+          ],
+          [
+            "rgb(255, 253, 243)",
+            152
+          ],
+          [
+            "rgb(255, 255, 255)",
+            94
+          ],
+          [
+            "rgb(255, 190, 0)",
+            5
+          ],
+          [
+            "rgb(0, 4, 238)",
+            2
+          ]
+        ],
+        "meanSaturation": 0.68,
+        "rootVars": {
+          "--header-y": "calc(42 * var(--u))",
+          "--header-logo-w": "calc(155.4 * var(--u))",
+          "--header-side": "calc(126 * var(--u))",
+          "--hero-h": "max(var(--vh), calc(700 * var(--u)))",
+          "--frame-left": "calc(121.79 * var(--u))",
+          "--frame-right": "calc(120 * var(--u))"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 0,
+        "fixed": 10,
+        "grid": 31,
+        "flex": 84,
+        "absolute": 224,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 9531,
+        "pages": 11.3,
+        "spacing": [
+          [
+            10,
+            22
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            24,
+            4
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            15,
+            3
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 2,
+        "animationDurations": [
+          30000,
+          30000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            700,
+            90
+          ],
+          [
+            550,
+            14
+          ],
+          [
+            600,
+            5
+          ],
+          [
+            200,
+            2
+          ],
+          [
+            300,
+            1
+          ]
+        ],
+        "keyframes": [
+          "curtain-failsafe",
+          "curtain-wave",
+          "curtain-still",
+          "curtain-drift",
+          "pattern-drift",
+          "reveal-failsafe"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 46,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 2,
+        "images": 61,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 2
+        },
+        "raf": 749,
+        "io": 3,
+        "ro": 13,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "HUMO — la bevanda umami, salata e proteica",
+      "lang": "it",
+      "description": "HUMO è la nuova bevanda umami, con proteine e collagene. Acqua di pomodoro Datterino, fondo di pollo, zafferano e pepe Timut: buona prima, funzionale poi."
+    },
+    "featuresBeforeScroll": {
+      "elements": 618,
+      "canvases": 1,
+      "animations": 8,
+      "hidden": 59
+    },
+    "scrollReveal": 13,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 7282208,
+        "layoutCount": 144,
+        "recalcStyleCount": 922,
+        "scriptDuration": 0.114516,
+        "taskDuration": 0.92026,
+        "nodes": 1269
+      },
+      "timing": {
+        "domContentLoaded": 749,
+        "load": 1200,
+        "first-paint": 764,
+        "first-contentful-paint": 764
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "reveal-failsafe",
+        "duration": 600,
+        "delay": 5000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-still",
+        "duration": 800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-wave",
+        "duration": 800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "pattern-drift",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "pattern-drift",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-drift",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-wave",
+        "duration": 800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-still",
+        "duration": 800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-drift",
+        "duration": 5000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "reveal-failsafe",
+        "duration": 600,
+        "delay": 5000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "curtain-failsafe",
+        "duration": 600,
+        "delay": 5000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "reveal-failsafe",
+        "duration": 600,
+        "delay": 5000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D020008C140000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x26040112de00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

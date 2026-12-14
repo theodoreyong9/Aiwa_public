@@ -1,0 +1,1526 @@
+{
+  "url": "https://monument.tv/",
+  "at": "2026-12-14T21:01:18.970Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 3035,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 778,
+      "typography": {
+        "families": [
+          [
+            "neue-haas-grotesk-text",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            2
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 16.5,
+        "sizeMedian": 16.5,
+        "sizeMax": 16.5,
+        "sizeMaxVw": 1.1,
+        "scaleRatio": 1,
+        "letterSpacingMean": -0.02,
+        "loadedFonts": [
+          {
+            "family": "neue-haas-grotesk-text",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "obviously-narrow",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "larken",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "neue-haas-grotesk-text",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 2
+      },
+      "color": {
+        "background": "rgb(118, 0, 0)",
+        "backgroundLuminance": 0.03851551832752029,
+        "backgrounds": [
+          [
+            "rgb(248, 94, 52)",
+            1296
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(238, 227, 209)",
+            8
+          ]
+        ],
+        "meanSaturation": 0.79,
+        "rootVars": {
+          "--japanese-maple": "#760000",
+          "--aths-special": "#eee3d1",
+          "--flamingo": "#f85e34",
+          "--black": "#020202",
+          "--thunderbird": "#ce1f1a",
+          "--ming": "#3b758b",
+          "--tan-hide": "#f8a351",
+          "--piper": "#bd6623"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 15,
+        "fixed": 29,
+        "grid": 0,
+        "flex": 223,
+        "absolute": 115,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            15,
+            25
+          ],
+          [
+            36,
+            24
+          ],
+          [
+            18,
+            24
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            24,
+            7
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            350,
+            33
+          ],
+          [
+            300,
+            17
+          ],
+          [
+            500,
+            13
+          ],
+          [
+            250,
+            9
+          ],
+          [
+            200,
+            3
+          ]
+        ],
+        "keyframes": [
+          "marquee-scroll"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 0,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=7"
+          }
+        ],
+        "svg": 79,
+        "images": 28,
+        "iframes": 1,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 1
+        },
+        "raf": 650,
+        "io": 2,
+        "ro": 0,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": true,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Homepage - Monument",
+      "lang": "en-US",
+      "description": "Monument is an independent creative production company specializing in unscripted television, documentary, and reality tv. We deliver innovative and impactful experiences that connect audiences to purpose and storytelling."
+    },
+    "featuresBeforeScroll": {
+      "elements": 778,
+      "canvases": 5,
+      "animations": 0,
+      "hidden": 0
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 6867072,
+        "layoutCount": 153,
+        "recalcStyleCount": 271,
+        "scriptDuration": 0.290982,
+        "taskDuration": 0.823377,
+        "nodes": 3215
+      },
+      "timing": {
+        "domContentLoaded": 148,
+        "load": 448,
+        "first-paint": 140,
+        "first-contentful-paint": 532
+      }
+    },
+    "network": [
+      {
+        "url": "https://monument.tv/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 12778
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/css/essential.css?ver=1778565303650",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1948
+      },
+      {
+        "url": "https://monument.tv/wp-content/plugins/breeze/assets/js/js-front-end/breeze-prefetch-links.min.js?ver=2.6.7",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1045
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/js/common.js?ver=1778565303650",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3964
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/js/vendors-common.js?ver=1778565303650",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2418
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/js/preloader.js?ver=1778565303650",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 9606
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2026/05/IMG_0216-scaled-e1778796461264-1485x1536.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 208407
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/hulu.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 15743
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/warner.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 223396
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/max.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 925
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/prime.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 4322
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/pbs.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1166
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/magnolia.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1803
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/discovery.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2470
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/hgtv.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 21876
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/byu.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 33386
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2026/09/ABC.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1633
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2026/09/HBOMAX.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3040
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2026/09/HearstMedia.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 23209
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2026/09/Play.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 5109
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/full-image-1536x1024.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 167506
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/third-layer-1536x1024.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 151134
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/second-layer-1536x1024.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 91616
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/first-layer-1536x1024.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19060
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/marty-patch.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 262405
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/ashley-hamen-1-e1789759250709.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 234866
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/kevin-blood.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 184054
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/nancy-moore.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 267128
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/sean-baker.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 290811
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/jessica-patch.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 262059
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2026/10/charlie-film-slate.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 382977
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2026/09/Artboard-252-copy-1536x864.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 147700
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2026/09/Screenshot-2026-09-17-133436.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 88729
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2026/08/1280x720.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 45557
+      },
+      {
+        "url": "https://use.typekit.net/wbo7wij.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1000
+      },
+      {
+        "url": "https://p.typekit.net/p.css?s=1&k=wbo7wij&ht=tk&f=39504.44077.52633&a=81265560&app=typekit&e=css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 172
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/img/logo.102da.svg",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 814
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/img/right-arrow.e68bd.svg",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 563
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/img/hamburguer.2beee.svg",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 452
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/img/arrow.1cc12.svg",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 343
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/img/pause-ic.1a445.svg",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 341
+      },
+      {
+        "url": "https://player.vimeo.com/video/1103544820?dnt=1&amp%3Bapp_id=122963&background=1&autoplay=0&loop=0&muted=0&fullscreen=1&quality=2160p",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "parser",
+        "status": 401,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 6536
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/img/copyright.86fd4.svg",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 715
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/img/eye.7278d.svg",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 494
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACyAgCdASoCAAIALmk0mk0iIiIiIgBoSygABc6WWgAA/veff/0PP8bA//LwYAAA",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/avif;base64,AAAAIGZ0eXBhdmlmAAAAAGF2aWZtaWYxbWlhZk1BMUIAAADybWV0YQAAAAAAAAAoaGRscgAAAAAAAAAAcGljdAAAAAAAAAAAAAAAAGxpYmF2aWYAAAAADnBpdG0AAAAAAAEAAAAeaWxvYwAAAABEAAABAAEAAAABAAABGgAAAB0AAAAoaWluZgAAAAAAAQAAABppbmZlAgAAAAABAABhdjAxQ29sb3IAAAAAamlwcnAAAABLaXBjbwAAABRpc3BlAAAAAAAAAAIAAAACAAAAEHBpeGkAAAAAAwgICAAAAAxhdjFDgQ0MAAAAABNjb2xybmNseAACAAIAAYAAAAAXaXBtYQAAAAAAAAABAAEEAQKDBAAAACVtZGF0EgAKCBgANogQEAwgMg8f8D///8WfhwB8+ErK42A=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://use.typekit.net/af/912d1e/00000000000000007735bb33/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 26486
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/img/logo.102da.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/css/main.css?ver=1778565303650",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 26483
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/js/vendors-main.js?ver=1778565303650",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 99536
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/js/main.js?ver=1778565303650",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 35998
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/img/right-arrow.e68bd.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/img/hamburguer.2beee.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://monument.tv/wp-content/themes/monument/img/arrow.1cc12.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true
+      },
+      {
+        "url": "https://use.typekit.net/af/7c5a97/00000000000000007735ca0a/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 37599
+      },
+      {
+        "url": "https://use.typekit.net/af/7c61fe/0000000000000000774c4d91/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 22210
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 31781
+      },
+      {
+        "url": "https://challenges.cloudflare.com/turnstile/v0/b/9bc446e81c12/api.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 28371
+      },
+      {
+        "url": "https://player.vimeo.com/cdn-cgi/challenge-platform/h/b/scripts/precursor/9bc446e81c12/main.js?ray=a6a0247b3a522539",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 24859
+      },
+      {
+        "url": "https://player.vimeo.com/cdn-cgi/challenge-platform/h/b/precursor/9bc446e81c12/0.5120271526160287:1797276919:u3GdwMGiCkw2UK-74RZ0NU1NChnH6xqi1JM4Kc-uotM/a6a0247b3a522539",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 3098
+      },
+      {
+        "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/oijkh/0x4AAAAAAAbaszMygKLnGbeo/auto/fbE/new/normal?lang=auto",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=1",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=1",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 31781
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=2",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=2",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 31781
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=3",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=3",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 31781
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 31781
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=5",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=5",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 31781
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=6",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=6",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 31781
+      },
+      {
+        "url": "https://player.vimeo.com/video/1103544820?dnt=1&amp%3Bapp_id=122963&background=1&autoplay=0&loop=0&muted=0&fullscreen=1&quality=2160p&ts_client_error=600010",
+        "method": "POST",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 129
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=7",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=7",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 31781
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "rotate",
+        "duration": 2000,
+        "delay": 250,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dash",
+        "duration": 1500,
+        "delay": 250,
+        "iterations": null,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Allow attribute will take precedence over 'allowfullscreen'."
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 401 ()"
+      },
+      {
+        "level": "error",
+        "text": "Potential permissions policy violation: xr-spatial-tracking is not allowed in this document."
+      },
+      {
+        "level": "error",
+        "text": "Potential permissions policy violation: cross-origin-isolated is not allowed in this document."
+      },
+      {
+        "level": "error",
+        "text": "Potential permissions policy violation: keyboard-map is not allowed in this document."
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=1",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=2",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=3",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=5",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=6",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=7",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 4,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 3218,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 778,
+      "typography": {
+        "families": [
+          [
+            "neue-haas-grotesk-text",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            2
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 16.64,
+        "sizeMedian": 16.64,
+        "sizeMax": 16.64,
+        "sizeMaxVw": 4.3,
+        "scaleRatio": 1,
+        "letterSpacingMean": -0.02,
+        "loadedFonts": [
+          {
+            "family": "neue-haas-grotesk-text",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "obviously-narrow",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "larken",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "neue-haas-grotesk-text",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 2
+      },
+      "color": {
+        "background": "rgb(118, 0, 0)",
+        "backgroundLuminance": 0.03851551832752029,
+        "backgrounds": [
+          [
+            "rgb(248, 94, 52)",
+            329
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(238, 227, 209)",
+            8
+          ]
+        ],
+        "meanSaturation": 0.79,
+        "rootVars": {
+          "--japanese-maple": "#760000",
+          "--aths-special": "#eee3d1",
+          "--flamingo": "#f85e34",
+          "--black": "#020202",
+          "--thunderbird": "#ce1f1a",
+          "--ming": "#3b758b",
+          "--tan-hide": "#f8a351",
+          "--piper": "#bd6623"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 8,
+        "fixed": 29,
+        "grid": 0,
+        "flex": 212,
+        "absolute": 99,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            17,
+            28
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            25,
+            17
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            33,
+            15
+          ],
+          [
+            11,
+            6
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            350,
+            39
+          ],
+          [
+            300,
+            17
+          ],
+          [
+            500,
+            13
+          ],
+          [
+            250,
+            6
+          ],
+          [
+            200,
+            3
+          ]
+        ],
+        "keyframes": [
+          "marquee-scroll"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 0,
+      "media": {
+        "canvases": [
+          {
+            "w": 390,
+            "h": 844,
+            "area": 1
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "src": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=8"
+          }
+        ],
+        "svg": 79,
+        "images": 28,
+        "iframes": 1,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 1
+        },
+        "raf": 708,
+        "io": 2,
+        "ro": 0,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": true,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Homepage - Monument",
+      "lang": "en-US",
+      "description": "Monument is an independent creative production company specializing in unscripted television, documentary, and reality tv. We deliver innovative and impactful experiences that connect audiences to purpose and storytelling."
+    },
+    "featuresBeforeScroll": {
+      "elements": 778,
+      "canvases": 5,
+      "animations": 0,
+      "hidden": 0
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 7110128,
+        "layoutCount": 79,
+        "recalcStyleCount": 274,
+        "scriptDuration": 0.39877,
+        "taskDuration": 0.709041,
+        "nodes": 3060
+      },
+      "timing": {
+        "domContentLoaded": 126,
+        "load": 343,
+        "first-paint": 96,
+        "first-contentful-paint": 480
+      }
+    },
+    "animationsReported": [],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Allow attribute will take precedence over 'allowfullscreen'."
+      },
+      {
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 401 ()"
+      },
+      {
+        "level": "error",
+        "text": "Potential permissions policy violation: xr-spatial-tracking is not allowed in this document."
+      },
+      {
+        "level": "error",
+        "text": "Potential permissions policy violation: cross-origin-isolated is not allowed in this document."
+      },
+      {
+        "level": "error",
+        "text": "Potential permissions policy violation: keyboard-map is not allowed in this document."
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=1",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=2",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=2",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=3",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=5",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=6",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=7",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://monument.tv/wp-content/uploads/2025/08/Monument-Sizzle_15s-Loop-2.mp4?attempt=8",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 4,
+      "workers": 0
+    }
+  }
+}

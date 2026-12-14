@@ -1,0 +1,1302 @@
+{
+  "url": "https://kissbranding.co.uk/",
+  "at": "2026-12-14T20:55:38.776Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 15382,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1898,
+      "typography": {
+        "families": [
+          [
+            "PP Migra",
+            20
+          ],
+          [
+            "tt-commons-pro",
+            9
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            20
+          ],
+          [
+            "700",
+            9
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            8
+          ]
+        ],
+        "sizeMin": 10,
+        "sizeMedian": 72,
+        "sizeMax": 72,
+        "sizeMaxVw": 5,
+        "scaleRatio": 1,
+        "letterSpacingMean": 0.001,
+        "loadedFonts": [
+          {
+            "family": "TT Commons Pro",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "TT Commons Pro",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "PP Migra",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 29
+      },
+      "color": {
+        "background": "rgb(0, 0, 0)",
+        "backgroundLuminance": 0,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            1353
+          ],
+          [
+            "rgb(255, 255, 255)",
+            1300
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            91
+          ],
+          [
+            "rgb(0, 0, 0)",
+            44
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--size": "375",
+          "--padding-container": "2rem",
+          "--vw": "100vw",
+          "--vh": "calc(var(--vh-initial,1vh)*100)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 7,
+        "sticky": 0,
+        "fixed": 10,
+        "grid": 2,
+        "flex": 18,
+        "absolute": 40,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            16,
+            23
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            40,
+            2
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            50,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            300,
+            115
+          ],
+          [
+            500,
+            32
+          ]
+        ],
+        "keyframes": [],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 2,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": true,
+            "loop": false,
+            "muted": true,
+            "src": "https://kissbranding.co.uk/wp-content/uploads/2026/07/new-horizontal-footer.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": false,
+            "muted": true,
+            "src": "https://kissbranding.co.uk/wp-content/uploads/2026/07/new-vertical-footer.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://kissbranding.co.uk/wp-content/uploads/2026/07/Home-Page-Pre-Loader-DESKTOP-v3-1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://kissbranding.co.uk/wp-content/uploads/2026/07/Home-Page-Pre-Loader-DESKTOPLOOP.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://kissbranding.co.uk/wp-content/uploads/2026/08/Kissing-loop_1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": false,
+            "src": "https://kissbranding.co.uk/"
+          }
+        ],
+        "svg": 27,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 3
+        },
+        "raf": 432,
+        "io": 1,
+        "ro": 1,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": true,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": true,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Kiss | Brands that Kiss",
+      "lang": "en-US",
+      "description": "Brand strategy and identity for founder-led and investor-backed businesses at the moments that matter. Transform Award-winning studio in Leeds."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1898,
+      "canvases": 1,
+      "animations": 0,
+      "hidden": 2
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 36796504,
+        "layoutCount": 34,
+        "recalcStyleCount": 71,
+        "scriptDuration": 0.253372,
+        "taskDuration": 0.760217,
+        "nodes": 5441
+      },
+      "timing": {
+        "domContentLoaded": 1028,
+        "load": 1213,
+        "first-paint": 820,
+        "first-contentful-paint": 820
+      }
+    },
+    "network": [
+      {
+        "url": "https://kissbranding.co.uk/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 7406
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/tarteaucitron/tarteaucitron.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16913
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/public/build/assets/app-DyhkeKUw.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 9397
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/public/build/assets/app-dUUnLDIv.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 154305
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/public/build/assets/home-sprite-inverted-wuISpQ28.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 113846
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/public/build/assets/PPMigra-Regular-BV3awquN.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 45076
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/public/build/assets/TT_Commons_Pro_Bold-DqbxCIQf.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 109553
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/public/build/assets/TT_Commons_Pro_Regular-DdoRYB94.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 108185
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/tarteaucitron/css/tarteaucitron.min.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 4152
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/tarteaucitron/lang/tarteaucitron.en.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1405
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/shoot_arrow/shoot_arrow_red_dark.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 18773
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/standing/standing_red_dark.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 45990
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/wing_flap/wing_flap_red_dark.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 7020
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/zooming/zooming_red_dark.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 28006
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/cupidon_hover/cupidon_hover_red_dark.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 18337
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/cupidon_cancel_hover/cupidon_cancel_hover_red_dark.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 7049
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/cupidon_click/cupidon_click_red_dark.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 18349
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/shoot_arrow/shoot_arrow_white.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 18763
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/standing/standing_white.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 46370
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/wing_flap/wing_flap_white.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 7008
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/zooming/zooming_white.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 28004
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/cupidon_hover/cupidon_hover_white.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 18367
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/cupidon_cancel_hover/cupidon_cancel_hover_white.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 18255
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/cupidon_click/cupidon_click_white.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 18357
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/shoot_arrow/shoot_arrow_beige.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 18785
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/standing/standing_beige.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 46393
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/wing_flap/wing_flap_beige.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 7029
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/zooming/zooming_beige.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 28031
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/cupidon_hover/cupidon_hover_beige.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 18359
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/cupidon_cancel_hover/cupidon_cancel_hover_beige.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 7064
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/images/lottie/cupidon_click/cupidon_click_beige.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 18364
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00022.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4424
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00021.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4424
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00020.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6674
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00019.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7920
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00018.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9469
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00017.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10768
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00016.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11892
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00015.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13174
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00014.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 14680
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00013.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16779
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00012.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19459
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00011.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20725
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00010.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 15446
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00009.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11794
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00008.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9361
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00007.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 7702
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00006.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 5698
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00005.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4536
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00004.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4536
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00003.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4536
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00002.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4536
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/resources/sequences/menu/compressed-frames/frame-00001.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4536
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/uploads/2026/07/Home-Page-Pre-Loader-DESKTOPLOOP.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/uploads/2026/07/Home-Page-Pre-Loader-DESKTOP-v3-1.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/uploads/2026/07/new-horizontal-footer.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 116069
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/uploads/2026/07/new-vertical-footer.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 108487
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/uploads/2026/08/Kissing-loop_1.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/themes/beaucoup/tarteaucitron/tarteaucitron.services.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 31350
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-4Y4MFYS3SK",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 187711
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-4Y4MFYS3SK&gtm=45je6ca0v9174303484za208zd9174303484xf1&_p=1797281721793&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&are=1&cid=1507564565.1797281723&frm=0&ngs=1&pscdl=denied&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938466~115938468~120213116~120385423~124706729~124706737&sid=1797281721&sct=1&seg=0&dl=https%3A%2F%2Fkissbranding.co.uk%2F&dt=Kiss%20%7C%20Brands%20that%20Kiss&_tu=gA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.anonymize_ip=true&tfd=2879",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-4Y4MFYS3SK&gtm=45je6ca0v9174303484za200zd9174303484xf1&_p=1797281721793&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AEA&ae=a&are=1&cid=1507564565.1797281723&frm=0&ngs=1&pscdl=denied&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=2&tag_exp=115938466~115938468~120213116~120385423~124706729~124706737&sid=1797281721&sct=1&seg=0&dl=https%3A%2F%2Fkissbranding.co.uk%2F&dt=Kiss%20%7C%20Brands%20that%20Kiss&_tu=gA&en=scroll&ep.anonymize_ip=true&epn.percent_scrolled=90&_et=4&tfd=7883",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false
+      }
+    ],
+    "animationsReported": [],
+    "console": [],
+    "exceptions": [
+      "TypeError: Cannot read properties of null (reading 'setAttribute')\n    at https://kissbranding.co.uk/wp-content/themes/beaucoup/public/build/assets/app-dUUnLDIv.js:51:23112",
+      "NotSupportedError: Failed to load because no supported source was found."
+    ],
+    "failed": [
+      {
+        "url": "https://kissbranding.co.uk/wp-content/uploads/2026/07/Home-Page-Pre-Loader-DESKTOPLOOP.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/uploads/2026/07/Home-Page-Pre-Loader-DESKTOP-v3-1.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/uploads/2026/08/Kissing-loop_1.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-4Y4MFYS3SK&gtm=45je6ca0v9174303484za208zd9174303484xf1&_p=1797281721793&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&are=1&cid=1507564565.1797281723&frm=0&ngs=1&pscdl=denied&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938466~115938468~120213116~120385423~124706729~124706737&sid=1797281721&sct=1&seg=0&dl=https%3A%2F%2Fkissbranding.co.uk%2F&dt=Kiss%20%7C%20Brands%20that%20Kiss&_tu=gA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.anonymize_ip=true&tfd=2879",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-4Y4MFYS3SK&gtm=45je6ca0v9174303484za200zd9174303484xf1&_p=1797281721793&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AEA&ae=a&are=1&cid=1507564565.1797281723&frm=0&ngs=1&pscdl=denied&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=2&tag_exp=115938466~115938468~120213116~120385423~124706729~124706737&sid=1797281721&sct=1&seg=0&dl=https%3A%2F%2Fkissbranding.co.uk%2F&dt=Kiss%20%7C%20Brands%20that%20Kiss&_tu=gA&en=scroll&ep.anonymize_ip=true&epn.percent_scrolled=90&_et=4&tfd=7883",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 3636,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1910,
+      "typography": {
+        "families": [
+          [
+            "PP Migra",
+            24
+          ],
+          [
+            "tt-commons-pro",
+            9
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            24
+          ],
+          [
+            "700",
+            9
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            8
+          ]
+        ],
+        "sizeMin": 10.4,
+        "sizeMedian": 49.92,
+        "sizeMax": 49.92,
+        "sizeMaxVw": 12.8,
+        "scaleRatio": 1,
+        "letterSpacingMean": 0.043,
+        "loadedFonts": [
+          {
+            "family": "TT Commons Pro",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "TT Commons Pro",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "PP Migra",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 33
+      },
+      "color": {
+        "background": "rgb(0, 0, 0)",
+        "backgroundLuminance": 0,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            380
+          ],
+          [
+            "rgb(255, 255, 255)",
+            330
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            102
+          ],
+          [
+            "rgb(0, 0, 0)",
+            42
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--size": "375",
+          "--padding-container": "2rem",
+          "--vw": "100vw",
+          "--vh": "calc(var(--vh-initial,1vh)*100)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 7,
+        "sticky": 0,
+        "fixed": 10,
+        "grid": 2,
+        "flex": 18,
+        "absolute": 42,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            3,
+            24
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            20,
+            3
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            300,
+            115
+          ],
+          [
+            500,
+            36
+          ]
+        ],
+        "keyframes": [],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 2,
+      "media": {
+        "canvases": [
+          {
+            "w": 390,
+            "h": 844,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": true,
+            "loop": false,
+            "muted": true,
+            "src": "https://kissbranding.co.uk/wp-content/uploads/2026/07/new-horizontal-footer.mp4"
+          },
+          {
+            "autoplay": true,
+            "loop": false,
+            "muted": true,
+            "src": "https://kissbranding.co.uk/wp-content/uploads/2026/07/new-vertical-footer.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://kissbranding.co.uk/wp-content/uploads/2026/07/Home-Page-Pre-Loader-MOBILE-v2.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://kissbranding.co.uk/wp-content/uploads/2026/07/Home-Page-Pre-Loader-DESKTOPLOOP.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://kissbranding.co.uk/wp-content/uploads/2026/08/Kissing-loop_1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": false,
+            "src": "https://kissbranding.co.uk/"
+          }
+        ],
+        "svg": 27,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 3
+        },
+        "raf": 447,
+        "io": 1,
+        "ro": 2,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": true,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": true,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Kiss | Brands that Kiss",
+      "lang": "en-US",
+      "description": "Brand strategy and identity for founder-led and investor-backed businesses at the moments that matter. Transform Award-winning studio in Leeds."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1910,
+      "canvases": 1,
+      "animations": 0,
+      "hidden": 2
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 32689280,
+        "layoutCount": 23,
+        "recalcStyleCount": 56,
+        "scriptDuration": 0.181192,
+        "taskDuration": 0.380501,
+        "nodes": 5407
+      },
+      "timing": {
+        "domContentLoaded": 975,
+        "load": 1252,
+        "first-paint": 780,
+        "first-contentful-paint": 1064
+      }
+    },
+    "animationsReported": [],
+    "console": [],
+    "exceptions": [
+      "TypeError: Cannot read properties of null (reading 'setAttribute')\n    at https://kissbranding.co.uk/wp-content/themes/beaucoup/public/build/assets/app-dUUnLDIv.js:51:23112",
+      "NotSupportedError: Failed to load because no supported source was found."
+    ],
+    "failed": [
+      {
+        "url": "https://kissbranding.co.uk/wp-content/uploads/2026/07/Home-Page-Pre-Loader-DESKTOPLOOP.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/uploads/2026/07/Home-Page-Pre-Loader-MOBILE-v2.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://kissbranding.co.uk/wp-content/uploads/2026/08/Kissing-loop_1.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-4Y4MFYS3SK&gtm=45je6ca0v9174303484za208zd9174303484xf1&_p=1797281737168&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&are=1&cid=1041609736.1797281738&frm=0&ngs=1&pscdl=denied&rcb=8&sr=390x844&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=1&uap=Windows&uapv=&uaw=0&ul=en-us%40posix&_s=1&tag_exp=115938465~115938469~120213116~120385423~124706729~124706737~124896446&sid=1797281737&sct=1&seg=0&dl=https%3A%2F%2Fkissbranding.co.uk%2F&dt=Kiss%20%7C%20Brands%20that%20Kiss&_tu=gA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.anonymize_ip=true&tfd=2839",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

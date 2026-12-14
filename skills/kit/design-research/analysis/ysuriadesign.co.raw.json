@@ -1,0 +1,1024 @@
+{
+  "url": "https://ysuriadesign.co/",
+  "at": "2026-12-14T21:00:18.504Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 168893,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 179,
+      "typography": {
+        "families": [
+          [
+            "Geist",
+            38
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            34
+          ],
+          [
+            "500",
+            2
+          ],
+          [
+            "300",
+            1
+          ],
+          [
+            "450",
+            1
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 9.5,
+        "sizeMedian": 12,
+        "sizeMax": 86.4,
+        "sizeMaxVw": 6,
+        "scaleRatio": 7.2,
+        "letterSpacingMean": 0.004,
+        "loadedFonts": [
+          {
+            "family": "Geist",
+            "weight": "200 500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 38
+      },
+      "color": {
+        "background": "rgb(0, 0, 0)",
+        "backgroundLuminance": 0,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            1296
+          ],
+          [
+            "rgb(242, 238, 231)",
+            6
+          ],
+          [
+            "rgba(255, 255, 255, 0.04)",
+            5
+          ],
+          [
+            "rgb(21, 19, 26)",
+            1
+          ],
+          [
+            "rgb(255, 255, 255)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(242, 238, 231)",
+            58
+          ],
+          [
+            "rgba(242, 238, 231, 0.62)",
+            12
+          ],
+          [
+            "rgb(255, 58, 38)",
+            8
+          ],
+          [
+            "rgb(0, 0, 238)",
+            5
+          ],
+          [
+            "rgba(242, 238, 231, 0.28)",
+            4
+          ]
+        ],
+        "meanSaturation": 0.06,
+        "rootVars": {
+          "--ink": "#f2eee7",
+          "--ink-2": "#f2eee79e",
+          "--ink-3": "#f2eee747",
+          "--line": "#f2eee72e",
+          "--accent": "#ff3a26",
+          "--bg": "#000",
+          "--f-display": "\"Geist\", \"Helvetica Neue\", sans-serif",
+          "--f-serif": "var(--f-display)",
+          "--f-mono": "var(--f-display)",
+          "--gutter": "clamp(16px, 3.2vw, 48px)",
+          "--ease": "cubic-bezier(.2, .7, .1, 1)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 9,
+        "sticky": 0,
+        "fixed": 6,
+        "grid": 17,
+        "flex": 28,
+        "absolute": 53,
+        "asymmetricGrids": 3,
+        "splitScreen": false,
+        "scrollHeight": 23130,
+        "pages": 25.7,
+        "spacing": [
+          [
+            10,
+            13
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            26,
+            3
+          ],
+          [
+            12,
+            3
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 7,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 7,
+        "animationDurations": [
+          2600,
+          2600,
+          2600,
+          2600,
+          2600,
+          2600,
+          1800
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            26
+          ],
+          [
+            400,
+            16
+          ],
+          [
+            500,
+            15
+          ],
+          [
+            600,
+            7
+          ],
+          [
+            350,
+            7
+          ]
+        ],
+        "keyframes": [
+          "sound-bars",
+          "cue",
+          "wm-in",
+          "ft-pulse",
+          "now-pulse"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 22,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 4,
+        "images": 1,
+        "iframes": 0,
+        "customCursor": true
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 1,
+          "2d": 7
+        },
+        "raf": 36,
+        "io": 0,
+        "ro": 0,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Yogi Suria — Design Engineer",
+      "lang": "en",
+      "description": "Yogi Suria — a one-person design engineer and marketing motion designer. Brand, product, motion and code, from sketch to shipped."
+    },
+    "featuresBeforeScroll": {
+      "elements": 179,
+      "canvases": 1,
+      "animations": 7,
+      "hidden": 22
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 14898232,
+        "layoutCount": 92,
+        "recalcStyleCount": 106,
+        "scriptDuration": 2.204117,
+        "taskDuration": 166.971513,
+        "nodes": 522
+      },
+      "timing": {
+        "domContentLoaded": 2066,
+        "load": 2067,
+        "first-paint": 104,
+        "first-contentful-paint": 104
+      }
+    },
+    "network": [
+      {
+        "url": "https://ysuriadesign.co/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 4568
+      },
+      {
+        "url": "https://ysuriadesign.co/fonts/geist-latin-var.woff",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff",
+        "fromCache": false,
+        "bytes": 40735
+      },
+      {
+        "url": "https://ysuriadesign.co/assets/main-CstO9r5j.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 271710
+      },
+      {
+        "url": "https://ysuriadesign.co/assets/main-2KutYFEV.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 5711
+      },
+      {
+        "url": "https://ysuriadesign.co/media/profile.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 16930
+      },
+      {
+        "url": "https://ysuriadesign.co/models/figure.v2.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 1965357
+      },
+      {
+        "url": "blob:https://ysuriadesign.co/cc2ffd01-236e-44a0-bb27-458440aa1f5c",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://ysuriadesign.co/media/work/1-p2p/cover.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 95614
+      },
+      {
+        "url": "https://ysuriadesign.co/media/work/3-kelp/cover.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 37017
+      },
+      {
+        "url": "https://ysuriadesign.co/media/work/2-redstone/cover.webm",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/webm",
+        "fromCache": false,
+        "bytes": 104868
+      },
+      {
+        "url": "https://ysuriadesign.co/media/jumper/advanced-v2-loop.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 849058
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "ft-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "cue",
+        "duration": 1800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ft-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ft-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ft-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ft-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ft-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "cue",
+        "duration": 1800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A07020002C030000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2ac00142c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2ac00142c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2ac00142c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2ac00142c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 23593,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 179,
+      "typography": {
+        "families": [
+          [
+            "Geist",
+            35
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            31
+          ],
+          [
+            "500",
+            2
+          ],
+          [
+            "300",
+            1
+          ],
+          [
+            "450",
+            1
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 9.5,
+        "sizeMedian": 12,
+        "sizeMax": 38,
+        "sizeMaxVw": 9.7,
+        "scaleRatio": 3.2,
+        "letterSpacingMean": 0.003,
+        "loadedFonts": [
+          {
+            "family": "Geist",
+            "weight": "200 500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 35
+      },
+      "color": {
+        "background": "rgb(0, 0, 0)",
+        "backgroundLuminance": 0,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            329
+          ],
+          [
+            "rgb(242, 238, 231)",
+            6
+          ],
+          [
+            "rgba(255, 255, 255, 0.04)",
+            5
+          ],
+          [
+            "rgb(21, 19, 26)",
+            1
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(242, 238, 231)",
+            55
+          ],
+          [
+            "rgba(242, 238, 231, 0.62)",
+            8
+          ],
+          [
+            "rgb(255, 58, 38)",
+            8
+          ],
+          [
+            "rgb(0, 0, 238)",
+            5
+          ],
+          [
+            "rgba(242, 238, 231, 0.28)",
+            3
+          ]
+        ],
+        "meanSaturation": 0.08,
+        "rootVars": {
+          "--ink": "#f2eee7",
+          "--ink-2": "#f2eee79e",
+          "--ink-3": "#f2eee747",
+          "--line": "#f2eee72e",
+          "--accent": "#ff3a26",
+          "--bg": "#000",
+          "--f-display": "\"Geist\", \"Helvetica Neue\", sans-serif",
+          "--f-serif": "var(--f-display)",
+          "--f-mono": "var(--f-display)",
+          "--gutter": "clamp(16px, 3.2vw, 48px)",
+          "--ease": "cubic-bezier(.2, .7, .1, 1)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 9,
+        "sticky": 0,
+        "fixed": 6,
+        "grid": 17,
+        "flex": 27,
+        "absolute": 53,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 21691,
+        "pages": 25.7,
+        "spacing": [
+          [
+            10,
+            13
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            26,
+            3
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 6,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 6,
+        "animationDurations": [
+          2600,
+          2600,
+          2600,
+          2600,
+          2600,
+          2600
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            300,
+            26
+          ],
+          [
+            400,
+            16
+          ],
+          [
+            500,
+            15
+          ],
+          [
+            600,
+            7
+          ],
+          [
+            350,
+            7
+          ]
+        ],
+        "keyframes": [
+          "sound-bars",
+          "cue",
+          "wm-in",
+          "ft-pulse",
+          "now-pulse"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 16,
+      "media": {
+        "canvases": [
+          {
+            "w": 390,
+            "h": 844,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 4,
+        "images": 1,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 1,
+          "2d": 7
+        },
+        "raf": 41,
+        "io": 0,
+        "ro": 0,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Yogi Suria — Design Engineer",
+      "lang": "en",
+      "description": "Yogi Suria — a one-person design engineer and marketing motion designer. Brand, product, motion and code, from sketch to shipped."
+    },
+    "featuresBeforeScroll": {
+      "elements": 179,
+      "canvases": 1,
+      "animations": 6,
+      "hidden": 16
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 14040456,
+        "layoutCount": 12,
+        "recalcStyleCount": 55,
+        "scriptDuration": 2.02987,
+        "taskDuration": 23.148186,
+        "nodes": 407
+      },
+      "timing": {
+        "domContentLoaded": 1965,
+        "load": 1965,
+        "first-paint": 80,
+        "first-contentful-paint": 80
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "ft-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ft-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ft-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ft-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ft-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ft-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.2, 0.7, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0202C0E2C030000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

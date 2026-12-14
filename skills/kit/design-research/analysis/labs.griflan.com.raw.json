@@ -1,0 +1,833 @@
+{
+  "url": "https://labs.griflan.com/",
+  "at": "2026-12-14T21:01:34.878Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 13086,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1191,
+      "typography": {
+        "families": [
+          [
+            "sans",
+            64
+          ],
+          [
+            "Roboto Mono",
+            36
+          ],
+          [
+            "serif",
+            5
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            67
+          ],
+          [
+            "500",
+            36
+          ],
+          [
+            "700",
+            2
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            38
+          ]
+        ],
+        "sizeMin": 8.8,
+        "sizeMedian": 12,
+        "sizeMax": 40,
+        "sizeMaxVw": 2.8,
+        "scaleRatio": 3.3,
+        "letterSpacingMean": 0,
+        "loadedFonts": [
+          {
+            "family": "Roboto Mono",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "sans",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "sans",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "serif",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "loading",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 105
+      },
+      "color": {
+        "background": "rgb(24, 22, 22)",
+        "backgroundLuminance": 0.008259363036784284,
+        "backgrounds": [
+          [
+            "rgb(24, 22, 22)",
+            3113
+          ],
+          [
+            "rgb(255, 56, 49)",
+            9
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            702
+          ],
+          [
+            "rgb(255, 253, 219)",
+            71
+          ],
+          [
+            "rgba(255, 253, 219, 0.5)",
+            40
+          ],
+          [
+            "rgb(255, 56, 49)",
+            4
+          ],
+          [
+            "rgb(64, 63, 55)",
+            2
+          ]
+        ],
+        "meanSaturation": 0.45,
+        "rootVars": {
+          "--size": "390"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 0,
+        "sticky": 0,
+        "fixed": 15,
+        "grid": 11,
+        "flex": 221,
+        "absolute": 171,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            4,
+            74
+          ],
+          [
+            5,
+            64
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            44,
+            4
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            48,
+            3
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            350,
+            2
+          ]
+        ],
+        "keyframes": [
+          "loading"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 5,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0.06
+          }
+        ],
+        "videos": [],
+        "svg": 7,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {},
+        "raf": 284,
+        "io": 0,
+        "ro": 2,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": true,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Griflan Labs",
+      "lang": "en",
+      "description": "A strategy-led design studio specializing in laying down the awesome sauce."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1191,
+      "canvases": 1,
+      "animations": 0,
+      "hidden": 5
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 1
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 9206844,
+        "layoutCount": 14,
+        "recalcStyleCount": 814,
+        "scriptDuration": 0.134112,
+        "taskDuration": 0.680059,
+        "nodes": 2868
+      },
+      "timing": {
+        "domContentLoaded": 300,
+        "load": 375,
+        "first-paint": 284,
+        "first-contentful-paint": 284
+      }
+    },
+    "network": [
+      {
+        "url": "https://labs.griflan.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 49010
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/Cz49W4la.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 217983
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/BEONk6xx.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 33663
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/sans-400.UP_hgoQ5.json",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 4371
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/sans-400.bin.B1ole0wm.gz",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/gzip",
+        "fromCache": false,
+        "bytes": 85836
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/serif-400.6lmIy8cM.json",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 3977
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/serif-400.bin.DZslexgu.gz",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/gzip",
+        "fromCache": false,
+        "bytes": 123815
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/mono-500.3mVdNGhQ.json",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 4723
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/mono-500.bin.Cp9sJ0rB.gz",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/gzip",
+        "fromCache": false,
+        "bytes": 123747
+      },
+      {
+        "url": "https://labs.griflan.com/logo.svg?v=3",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3008
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@500&display=swap",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 582
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/Cm5ppQ94.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 113829
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/DTTm-hKv.js",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 61605
+      },
+      {
+        "url": "data:font/woff2;base64,d09GMgABAAAAAAPYAAsAAAAABegAAAOMAAMAQgAAAAAAAAAAAAAAAAAAAAAAAAAABmAAZBEICoZEhUIBNgIkAxYLFgAEIAVQByAbjQQgHgPuzDgqPvHqE1++wkYnKooAWmuz96ZoFO9EkliESEhEsf6loCGSnkryKBaiaoU7wEsvZVjipZrIACCYAMaAo80W4EknbOCcukzbREc0wBF3vAqTooBOerFjpN70dtAfUK87qV/nl1zXEvQrJJMXkS90SW3regCEdt2TuITZCFRbA8HByamUGAgV1qFAy/+ynIqWA4TJyUHdLXGHr2U2gWbaAos6pj9dZUQbwyLFiJMopUPx3yOU/N543xyw3157/hgCUwQhpoLKI5pdUcAHCHMAWoEicyMTDXoEfiqbsLCIJPVwhYKk84h+vJcoyCkpIqjxfM7lreB5BBnKZXMvxcksYjzrd5Z128qC2o3rFsZ3D4PjdDEJpZk5Z2Q7GPwUF7yOE2zjgMO8dDsfsJ5fRzitZcUEx6Vf4/BxTOIFJpMhCVg26/ikiywxns85z9NAZUloCCRGIRUY3uf0TWm8t3+0CbqPLmIn+VIGFagZKaVekA9DbuyWMIFrGHwcp1nHSRbVwQqXE+q9zYVsxRCQjwzN9kf0GppSlvzTXr6FtV+55Vd5cuDFtSGrQmDcQuUmlxjHH7Udsmh5rGpLRXuNw05lgiK2vStOESFfqSmu/XR81b/Curs5pWyg2LQrvDPCtEucF1FwcUO9IHQgRE9vRxy/7Eeh67f4JxaDSpcUyiX7VFHPZSZ01IEAquWBvmd+yMskgXNIofTj/e7CMW+wmrhVv17uBnVkTXHZX5fVJogUxorWQ9EelHZvlsQKogrbVq+e6pBZsFgWIcrLCgdibctpV6nrqfxTPlKf07B98uoj3fqaUzBMt/4JpPf2Fc++0K1/BtNn++mvYDLqOVIgXCOMs4vM6pg3b6pLTvYk5/75md120fZx9ivzjmTZLrGJtovLoeePm+KakznRafT+gn5BrF2sYPlH62NeeN1lzjlfdCdd7OGVKnn7v4UnD2O1nse88frDp13yXc4nCdw8UoSvXVzzn10m6uDE5Kj84vS0wqLo6ILS9Iy8MoB+6P9dTB907r+MbPgYMwTsxK9jjHgDgoSRpmG8YYlh4FfUEAU4/tDgDMCtkfj577+/bDoELQeQE4FAG7rJ0wDi36TtbfKdQvIiMGCcQnutM1xBOAk7EOTtsjCaLhBIjCDS5iwkMQh6gGSRsgzStSi/wM5pkSQtmvknValUp0uTdFVqdGlUpp02ENerpAAA",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 984
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/TANMEMORIES-Regular.DJ3BjhRc.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 17575
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/HelveticaNeueLTPro-Roman.esr30XBr.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 16920
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/HelveticaNeueLTPro-Md.BuGpaDxv.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 18019
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/robotomono/v31/L0xuDF4xlVMF-BfR8bXMIhJHg45mwgGEFl0_7PqPQw.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 51305
+      },
+      {
+        "url": "https://labs.griflan.com/_nuxt/builds/meta/b780ef05-136f-4284-9da8-74721170416a.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 416
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "loading",
+        "duration": 350,
+        "delay": 500,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0, 0, 0.2, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Failed to create WebGPU Context Provider"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://labs.griflan.com/logo.svg?v=3 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value an"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 2694,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1191,
+      "typography": {
+        "families": [
+          [
+            "sans",
+            61
+          ],
+          [
+            "Roboto Mono",
+            28
+          ],
+          [
+            "serif",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            62
+          ],
+          [
+            "500",
+            28
+          ],
+          [
+            "700",
+            1
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            29
+          ]
+        ],
+        "sizeMin": 11,
+        "sizeMedian": 15,
+        "sizeMax": 27,
+        "sizeMaxVw": 6.9,
+        "scaleRatio": 1.8,
+        "letterSpacingMean": 0,
+        "loadedFonts": [
+          {
+            "family": "Roboto Mono",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "sans",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "sans",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "serif",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "loading",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 91
+      },
+      "color": {
+        "background": "rgb(24, 22, 22)",
+        "backgroundLuminance": 0.008259363036784284,
+        "backgrounds": [
+          [
+            "rgb(24, 22, 22)",
+            796
+          ],
+          [
+            "rgb(255, 56, 49)",
+            8
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            686
+          ],
+          [
+            "rgb(255, 253, 219)",
+            58
+          ],
+          [
+            "rgba(255, 253, 219, 0.5)",
+            40
+          ],
+          [
+            "rgb(255, 56, 49)",
+            4
+          ],
+          [
+            "rgb(64, 63, 55)",
+            2
+          ]
+        ],
+        "meanSaturation": 0.45,
+        "rootVars": {
+          "--size": "390"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 0,
+        "sticky": 0,
+        "fixed": 15,
+        "grid": 7,
+        "flex": 219,
+        "absolute": 170,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            5,
+            74
+          ],
+          [
+            3,
+            64
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            15,
+            10
+          ],
+          [
+            30,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            25,
+            4
+          ],
+          [
+            55,
+            3
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            350,
+            2
+          ]
+        ],
+        "keyframes": [
+          "loading"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 2,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          }
+        ],
+        "videos": [],
+        "svg": 7,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {},
+        "raf": 292,
+        "io": 0,
+        "ro": 2,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": true,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Griflan Labs",
+      "lang": "en",
+      "description": "A strategy-led design studio specializing in laying down the awesome sauce."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1191,
+      "canvases": 1,
+      "animations": 0,
+      "hidden": 2
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 8057056,
+        "layoutCount": 13,
+        "recalcStyleCount": 40,
+        "scriptDuration": 0.038033,
+        "taskDuration": 0.237717,
+        "nodes": 2527
+      },
+      "timing": {
+        "domContentLoaded": 217,
+        "load": 314,
+        "first-paint": 208,
+        "first-contentful-paint": 208
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "loading",
+        "duration": 350,
+        "delay": 500,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "Failed to create WebGPU Context Provider"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}
