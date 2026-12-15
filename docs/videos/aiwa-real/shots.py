@@ -11,7 +11,7 @@ PINK, VIOLET, CYAN, GOLD = '#f47bcb', '#8b50d8', '#55d9ed', '#ffc46e'
 HERE = os.path.dirname(os.path.abspath(__file__))
 HDR = os.path.join(HERE, 'assets/hdri/monochrome_studio_03_1k.hdr')
 shot = kit.args('shot', 'hook')
-FRAMES = {'hook': 61, 'give': 49, 'aiwa': 49, 'want': 49, 'recruit': 86, 'sell': 86, 'notbot': 49, 'each': 86}[shot]
+FRAMES = {'hook': 61, 'give': 49, 'aiwa': 49, 'want': 49, 'recruit': 86, 'sell': 86, 'notbot': 49, 'each': 86, 'campaign': 86}[shot]
 
 
 def ease(t): t = max(0.0, min(1.0, t)); return t * t * (3 - 2 * t)
@@ -241,4 +241,24 @@ elif shot == 'each':
     for f, sc in [(0, 0.01), (at[2] + 6, 0.01), (at[2] + 12, 1.0)]: key(ck, f, loc=(xs[2], 0, 1.9), scale=sc)
     accent((-3, -3.5, 3), PINK, 420); accent((3.5, -3, 2.5), VIOLET, 420); accent((0, -4, 3), CYAN, 380)
     cam_at((0, 0, 0.4), (0, -11.0, 1.0), (0, -9.8, 0.7), FRAMES, lens=36, fstop=3.0)
+elif shot == 'campaign':
+    # a campaign: one request (the large pink light) sends a sealed context to several others, one after the other; each one that receives it ignites
+    stage(floor_z=-1.5)
+    src = orb('src', (-3.4, 0, 0.2), 0.95, PINK, ign=1.0); spin_waves(src, FRAMES, 0.8)
+    for f, sc in [(0, 0.01), (8, 1.0)]: key(src, f, scale=sc)
+    tx = [2.5, 3.5, 3.5, 2.5]; tz = [1.7, 0.75, -0.2, -1.15]; tcols = [CYAN, GOLD, VIOLET, CYAN]
+    targets = []
+    for i in range(4):
+        o = orb('t%d' % i, (tx[i], 0, tz[i]), 0.4, tcols[i], ign=0.12, phase=i * 1.7); spin_waves(o, FRAMES, 0.5 + 0.15 * i); targets.append(o)
+        for f, sc in [(0, 0.01), (10 + 3 * i, 1.0)]: key(o, f, scale=sc)
+    for i in range(4):
+        f0 = 16 + i * 16
+        pk = packet('pk%d' % i, (-2.4, 0, 0.2), 0.3, PINK)
+        for f, loc, sc in [(f0 - 1, (-2.4, 0, 0.2), 0.01), (f0, (-2.3, 0, 0.2), 1.0), (f0 + 10, (tx[i] - 0.55, 0, tz[i]), 1.0), (f0 + 11, (tx[i] - 0.55, 0, tz[i]), 0.01)]: key(pk, f, loc=loc, scale=sc)
+        # the one that sends breathes, the one that receives ignites and keeps a glow
+        for f, sc in [(f0 - 1, 1.0), (f0 + 2, 1.1), (f0 + 8, 1.0)]: key(src, f, scale=sc)
+        for f, v in [(max(0, f0 + 8), 0.12 if i == 0 else 1.2), (f0 + 11, 3.2), (f0 + 20, 1.3)]: set_ign(targets[i], f, v)
+        for f, sc in [(f0 + 10, 1.0), (f0 + 13, 1.16), (f0 + 22, 1.0)]: key(targets[i], f, scale=sc)
+    accent((-3.2, -3.5, 2.5), PINK, 520); accent((3.5, -3, 1.5), CYAN, 380)
+    cam_at((0.0, 0, 0.0), (0, -12.4, 0.8), (0, -11.4, 0.6), FRAMES, lens=36, fstop=3.0)
 kit.render(kit.args('out', 'shots3d/' + shot), frames=FRAMES)
