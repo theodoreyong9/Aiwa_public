@@ -87,13 +87,12 @@ function sPair(l,t,o){baseDraw();glowBase(.35,26);shade(0,260,.35,0);
   if(l>1.6){font(26,{mono:1});c.fillStyle=rgba(o.a);c.textAlign='center';c.globalAlpha=E.o3(P(l,1.6,2.2));c.fillText('YOU',ax,ay+250);c.globalAlpha=1}
   if(l>o.arrive+1.0){c.globalAlpha=E.o3(P(l,o.arrive+1.0,o.arrive+1.6));font(26,{mono:1});c.fillStyle=rgba(CYAN);c.textAlign='center';c.fillText(o.theirs,bx,ay+215);c.globalAlpha=1;bracket(bx,ay,64,CYAN,P(l,o.arrive+1.0,o.arrive+1.6),.8)}}
 
-function sRecruit(l,t){sPair(l,t,{a:PINK,q:'YOU RECRUIT?',lines:['UNLIMITED INTERVIEWS.','FREE.'],unit:'interviews',arrive:3.7,theirs:'CANDIDATES',flip:0})}
-function sSell(l,t){sPair(l,t,{a:VIOLET,q:'YOU SELL?',lines:['UNLIMITED SALESPERSON.','FREE.'],unit:'conversations',arrive:4.2,theirs:'CUSTOMERS',flip:1})}
+function sRecruit(l,t){sPair(l,t,{a:PINK,q:'YOU RECRUIT?',lines:['UNLIMITED INTERVIEWS.'],unit:'interviews',arrive:3.7,theirs:'CANDIDATES',flip:0})}
+function sSell(l,t){sPair(l,t,{a:VIOLET,q:'YOU SELL?',lines:['UNLIMITED SALESPERSON.'],unit:'conversations',arrive:4.2,theirs:'CUSTOMERS',flip:1})}
 function sNotbot(l,t){baseDraw(.9,.56);glowBase(.35,24,.9,.56);shade(0,300,.55,0);
   T('NOT ONE MORE CHATBOT.',W/2,215,128,{align:'center',t:l-.35,stagger:.025,bold:1});
   strike(W/2-880,185,1760,P(l,1.5,1.9),PINK,10);
-  const t2=l-2.1;if(t2>0){T('NOT AN AI THAT WORKS ONLY FOR YOU.',W/2,940,64,{align:'center',t:t2-.1,stagger:.015,color:rgba(INK,.92),track:-.03*64})}
-  font(24,{mono:1,track:4});c.fillStyle=rgba(PINK,.8);c.textAlign='center';if(l>1.8&&l<3.3){c.globalAlpha=E.o3(P(l,1.8,2.3));c.fillText('ONE AI · ONE MASTER',W/2-30,800);c.globalAlpha=1}}
+  const t2=l-2.1;if(t2>0){T('NOT AN AI THAT WORKS ONLY FOR YOU.',W/2,940,64,{align:'center',t:t2-.1,stagger:.015,color:rgba(INK,.92),track:-.03*64})}}
 
 function sCtx(l,t){backdrop(t,VIOLET,.9);
   T('CONTEXTING',W/2,400,250,{align:'center',t:l-.1,stagger:.03,dur:.45,bold:1,track:-.06*250});
@@ -131,7 +130,7 @@ function sHook(l,t){baseDraw(.72,.34);glowBase(.5,30,.72,.34);
   const words=[['FREE',1.2,300,INK,0],['UNLIMITED',1.85,230,INK,0],['AI interviews.',2.9,230,PINK,1]];
   words.forEach(([w,at,sz,col,ser],i)=>{const nxt=words[i+1]?words[i+1][1]:99;if(l<at||l>nxt-.02&&i<2)return;const k=l-at,s=1+.22*Math.exp(-k*9);c.save();c.translate(W/2,H/2+dy);c.scale(s,s);
     T(w,0,sz*.34,sz,{align:'center',t:k,stagger:.02,dur:.35,color:rgba(col),bold:!ser,serif:!!ser,track:ser?-.02*sz:-.05*sz});c.restore()});
-  if(l>3.3&&l<4.3){callout(720,300,'AI · YOURS','ONE PER PERSON',PINK,P(l,3.3,3.8),150,200);callout(1200,430,'IT SPEAKS FOR YOU','NOT FOR ANYONE ELSE',CYAN,P(l,3.5,4.0),1420,250)}}
+}
 function sEach(l,t){baseDraw();glowBase(.35,24);shade(0,300,.55,0);shade(H*.6,H,0,.7);
   T('EVERYONE COMES WITH THEIR OWN',W/2,190,84,{align:'center',t:l-.5,stagger:.02,track:-.035*84,color:rgba(INK,.96)});
   const xs=[375,960,1545],cols=[PINK,CYAN,VIOLET],labels=['INTELLIGENCE','CONTEXT','CONTROL'],subs=['WHAT IT KNOWS','WHAT IT KEEPS','WHO DECIDES'],at=[1.5,4.4,5.8];
