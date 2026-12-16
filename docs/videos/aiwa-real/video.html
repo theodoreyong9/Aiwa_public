@@ -87,8 +87,8 @@ function sPair(l,t,o){baseDraw();glowBase(.35,26);shade(0,260,.35,0);
   if(l>1.6){font(26,{mono:1});c.fillStyle=rgba(o.a);c.textAlign='center';c.globalAlpha=E.o3(P(l,1.6,2.2));c.fillText('YOU',ax,ay+250);c.globalAlpha=1}
   if(l>o.arrive+1.0){c.globalAlpha=E.o3(P(l,o.arrive+1.0,o.arrive+1.6));font(26,{mono:1});c.fillStyle=rgba(CYAN);c.textAlign='center';c.fillText(o.theirs,bx,ay+215);c.globalAlpha=1;bracket(bx,ay,64,CYAN,P(l,o.arrive+1.0,o.arrive+1.6),.8)}}
 
-function sRecruit(l,t){sPair(l,t,{a:PINK,q:'YOU RECRUIT?',lines:['UNLIMITED INTERVIEWS.','FREE.'],unit:'interviews',arrive:3.7,theirs:'THEIR OWN AI',flip:0})}
-function sSell(l,t){sPair(l,t,{a:VIOLET,q:'YOU SELL?',lines:['UNLIMITED SALESPERSON.','FREE.'],unit:'conversations',arrive:4.2,theirs:'THEIR OWN AI',flip:1})}
+function sRecruit(l,t){sPair(l,t,{a:PINK,q:'YOU RECRUIT?',lines:['UNLIMITED INTERVIEWS.','FREE.'],unit:'interviews',arrive:3.7,theirs:'CANDIDATES',flip:0})}
+function sSell(l,t){sPair(l,t,{a:VIOLET,q:'YOU SELL?',lines:['UNLIMITED SALESPERSON.','FREE.'],unit:'conversations',arrive:4.2,theirs:'CUSTOMERS',flip:1})}
 function sNotbot(l,t){baseDraw(.9,.56);glowBase(.35,24,.9,.56);shade(0,300,.55,0);
   T('NOT ONE MORE CHATBOT.',W/2,215,128,{align:'center',t:l-.35,stagger:.025,bold:1});
   strike(W/2-880,185,1760,P(l,1.5,1.9),PINK,10);
