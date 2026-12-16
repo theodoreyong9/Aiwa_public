@@ -11,7 +11,7 @@ PINK, VIOLET, CYAN, GOLD = '#f47bcb', '#8b50d8', '#55d9ed', '#ffc46e'
 HERE = os.path.dirname(os.path.abspath(__file__))
 HDR = os.path.join(HERE, 'assets/hdri/monochrome_studio_03_1k.hdr')
 shot = kit.args('shot', 'hook')
-FRAMES = {'hook': 61, 'give': 49, 'aiwa': 49, 'want': 49, 'recruit': 86, 'sell': 86, 'notbot': 49, 'each': 86, 'campaign': 86}[shot]
+FRAMES = {'hook': 61, 'give': 49, 'aiwa': 49, 'want': 49, 'recruit': 86, 'sell': 86, 'notbot': 49, 'each': 86, 'campaign': 86, 'recruitc': 86}[shot]
 
 
 def ease(t): t = max(0.0, min(1.0, t)); return t * t * (3 - 2 * t)
@@ -183,14 +183,14 @@ elif shot == 'want':
     hide([c1, c2, ps], 32, 48)
     accent((-3, -3, 3), PINK, 600); accent((3.5, -3, 2), CYAN, 420)
     cam, tgt = cam_at((0, 0, 0.2), (0, -8.0, 0.8), (0, -6.4, 0.5), FRAMES, lens=44, fstop=2.4)
-elif shot in ('recruit', 'sell'):
+elif shot in ('recruit', 'sell', 'recruitc'):
     stage(floor_z=-1.1)
-    ac, ax_, bx_ = (PINK, 1.45, 3.25) if shot == 'recruit' else (VIOLET, -1.3, -3.2)
-    side = 1 if shot == 'recruit' else -1
+    ac, ax_, bx_ = (PINK, 1.45, 3.25) if shot in ('recruit', 'recruitc') else (VIOLET, -1.3, -3.2)
+    side = 1 if shot in ('recruit', 'recruitc') else -1
     a = orb('a', (ax_, 0, 0.2), 0.8, ac, ign=1.0); spin_waves(a, FRAMES, 1.0)
     for f, sc in [(0, 0.01), (14, 1.0)]: key(a, f, scale=sc)
     b = orb('b', (bx_, 0, 0.2), 0.56, CYAN, ign=1.0, phase=2.0); spin_waves(b, FRAMES, -1.0)
-    arrive = 44 if shot == 'recruit' else 50
+    arrive = 44 if shot in ('recruit', 'recruitc') else 50
     for f, x, sc in [(0, bx_ + 6 * side, 1.0), (arrive, bx_ + 6 * side, 1.0), (arrive + 12, bx_, 1.0)]: key(b, f, loc=(x, 0, 0.2), scale=sc)
     # their own AI is there: a context crosses between the two, again and again
     t0 = arrive + 14
@@ -200,7 +200,9 @@ elif shot in ('recruit', 'sell'):
         if f0 + 8 >= FRAMES: break
         for f, x, sc in [(f0 - 1, ax_, 0.01), (f0, ax_ + 0.6 * side, 1.0), (f0 + 7, bx_ - 0.6 * side, 1.0), (f0 + 8, bx_ - 0.6 * side, 0.01)]: key(pk, f, loc=(x, 0, 0.25), scale=sc)
     accent((-2 * side, -3.5, 2.5), ac, 520); accent((3.5 * side, -3, 1.5), CYAN, 330)
-    cam_at((0, 0, 0.2), (0, -9.6, 0.9), (0, -8.6, 0.6), FRAMES, lens=40, fstop=2.6)
+    # « recruitc »: the same, the camera centred on the two orbs (for the head of the page Relations)
+    cx = 2.35 if shot == 'recruitc' else 0.0
+    cam_at((cx, 0, 0.2), (cx, -9.6, 0.9), (cx, -8.6, 0.6), FRAMES, lens=40, fstop=2.6)
 elif shot == 'notbot':
     stage(floor_z=-1.0)
     o = orb('lone', (1.7, 0, 0.0), 0.95, VIOLET, ign=1.0); spin_waves(o, FRAMES, 0.6)
