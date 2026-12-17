@@ -25,7 +25,7 @@
   if(!reduce) addEventListener('pointermove',function(e){ tx=e.clientX/innerWidth*2-1; ty=e.clientY/innerHeight*2-1; if(!raf) raf=requestAnimationFrame(lean); var s=e.target.closest&&e.target.closest('.spot'); if(s){ var r=s.getBoundingClientRect(); s.style.setProperty('--sx',(e.clientX-r.left)+'px'); s.style.setProperty('--sy',(e.clientY-r.top)+'px'); } },{passive:true});
   /* scenes: the scroll plays them (--p from 0 to 1 while the stage is pinned) */
   var scenes=$('.scene'),bar=document.getElementById('bar'),tick=false;
-  scenes.forEach(function(s){ if(s.getAttribute('data-h')){ var dh=parseFloat(s.getAttribute('data-h')); s.style.setProperty('--h',dh+'vh'); s.style.setProperty('--w',((1+(dh/100-1)*.45)*100).toFixed(1)+'vw'); } });
+  scenes.forEach(function(s){ if(s.getAttribute('data-h')){ var dh=parseFloat(s.getAttribute('data-h')); s.style.setProperty('--h',dh+'vh'); s.style.setProperty('--w','calc(100vw + '+(dh-100)+'vh)'); } });
   function frame(){
     tick=false;
     var HS=root.classList.contains('hstrip'),h=HS?root.scrollWidth-innerWidth:root.scrollHeight-innerHeight,sc=HS?scrollX:scrollY; if(bar) bar.style.transform='scaleX('+(h>0?Math.min(1,sc/h):0)+')';
@@ -147,7 +147,7 @@
     }
     function load(){ if(started) return; started=true; for(var i=0;i<n;i++){ var im=new Image(); im.decoding='async'; im.onload=draw; im.src='seq/'+dir+'/'+pad(i)+'.webp'; imgs.push(im); } draw(); }
     cv._set=function(np){ p=np; draw(); };
-    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ if(es[0].isIntersecting) load(); },{rootMargin:'160% 0px'}).observe(host); } else load();
+    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ if(es[0].isIntersecting) load(); },{rootMargin:root.classList.contains('hstrip')?'0px 160%':'160% 0px'}).observe(host); } else load();
     addEventListener('resize',draw);
     if(self){ cv._self=function(){ var r=host.getBoundingClientRect(),v=root.classList.contains('hstrip')?(innerWidth-r.left)/(r.width+innerWidth):(innerHeight-r.top)/(r.height+innerHeight); cv._set(Math.max(0,Math.min(1,v*1.2))); }; }
   });
