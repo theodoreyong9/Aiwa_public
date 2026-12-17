@@ -16,11 +16,8 @@ The folder `Profile/` of her profile repository is her page: what the others see
   height: 100dvh`), and each section of the page is one screen wide and tall (`flex: 0 0 100vw; height: 100dvh; scroll-snap-align: start;`, its own content
   fitted in it, never scrolling down). The first section is who she is; the next ones are her work, her offers, how to reach her. Show the way on:
   a few dots, or the edge of the next section. A page that scrolls down still opens, but it fights the swipe of the profiles: do not make one.
-- **The model to follow is Aiwa's own page (`site/index.html`, built from `site/src/`).** It is a carousel done properly: one screen per idea,
-  each screen plays BY ITSELF in time while it is in front (an animation never holds the scroll back: the finger goes where it wants, and the page
-  snaps to a screen); a screen leans a little while it passes (depth, from its distance to the centre); a line of dots at the foot says where
-  she is and takes her anywhere; the top keeps a safe margin (`env(safe-area-inset-top)`, at least 22px) so that nothing hides under the
-  status bar. Read `site/src/base.css` (the `hstrip` blocks) and `base.js` (the strip and the carousel) before building a page of hers.
+- Keep the top margin safe (`env(safe-area-inset-top)`, at least 22px) so that nothing hides under the phone's status bar. If something moves,
+  let it move by itself in time rather than with the scroll: a page that holds the finger back is not wanted.
 - At someone else's, her page runs NONE of its scripts: everything that matters must be there without JavaScript (content, layout, media).
   Scripts are a bonus she sees at home.
 - The agent of a visitor can press the buttons and fill the fields of the page by voice: give every button, link and field words that
