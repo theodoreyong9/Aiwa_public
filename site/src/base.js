@@ -26,19 +26,43 @@
   /* scenes: the scroll plays them (--p from 0 to 1 while the stage is pinned) */
   var scenes=$('.scene'),bar=document.getElementById('bar'),tick=false;
   scenes.forEach(function(s){ if(s.getAttribute('data-h')){ var dh=parseFloat(s.getAttribute('data-h')); s.style.setProperty('--h',dh+'vh'); s.style.setProperty('--w','calc(100vw + '+(dh-100)+'vh)'); } });
+  /* one scene at one value of p: the captions, the examples and the dots follow it */
+  function setP(s,p){
+    s.style.setProperty('--p',p.toFixed(4));
+    var caps=$('.cap',s),exs=$('.ex',s),n=Math.max(caps.length,exs.length),i=Math.min(n-1,Math.floor(p*n*.999));
+    if(reduce) i=n-1;
+    caps.forEach(function(c,k){c.classList.toggle('on',k===i);});
+    exs.forEach(function(c,k){c.classList.toggle('on',k===i);});
+    $('.dots i',s).forEach(function(d,k){d.classList.toggle('on',k<=i);});
+  }
+  var HS=root.classList.contains('hstrip');
   function frame(){
     tick=false;
-    var HS=root.classList.contains('hstrip'),h=HS?root.scrollWidth-innerWidth:root.scrollHeight-innerHeight,sc=HS?scrollX:scrollY; if(bar) bar.style.transform='scaleX('+(h>0?Math.min(1,sc/h):0)+')';
+    var h=HS?root.scrollWidth-innerWidth:root.scrollHeight-innerHeight,sc=HS?scrollX:scrollY; if(bar) bar.style.transform='scaleX('+(h>0?Math.min(1,sc/h):0)+')';
+    if(HS) return;
     scenes.forEach(function(s){
-      var r=s.getBoundingClientRect(),span=HS?r.width-innerWidth:r.height-innerHeight,p=span>0?Math.min(1,Math.max(0,-(HS?r.left:r.top)/span)):1;
+      var r=s.getBoundingClientRect(),span=r.height-innerHeight,p=span>0?Math.min(1,Math.max(0,-r.top/span)):1;
       if(reduce) p=1;
-      s.style.setProperty('--p',p.toFixed(4));
-      var caps=$('.cap',s),exs=$('.ex',s),n=Math.max(caps.length,exs.length),i=Math.min(n-1,Math.floor(p*n*.999));
-      if(reduce) i=n-1;
-      caps.forEach(function(c,k){c.classList.toggle('on',k===i);});
-      exs.forEach(function(c,k){c.classList.toggle('on',k===i);});
-      $('.dots i',s).forEach(function(d,k){d.classList.toggle('on',k<=i);});
+      setP(s,p);
     });
+  }
+  /* the strip: a scene is one screen and plays by itself, in time, while it is in front: the scroll is never held back by an animation (it goes where the finger goes, and snaps to a screen) */
+  if(HS){
+    scenes.forEach(function(s){ setP(s,reduce?1:0); });
+    (function loopHS(now){
+      scenes.forEach(function(s){
+        var r=s.getBoundingClientRect();
+        if(r.left>=innerWidth||r.right<=0){ if(s._t0!=null){ s._t0=null; setP(s,reduce?1:0); } return; }
+        if(reduce) return;
+        if(r.left<innerWidth*.7&&r.right>innerWidth*.3){
+          if(s._t0==null) s._t0=now;
+          var n=Math.max($('.cap',s).length,$('.ex',s).length,1),dur=Math.max(5200,n*3300);
+          setP(s,Math.min(1,(now-s._t0)/dur));
+        }
+      });
+      window.dispatchEvent(new Event('aiwa-tick'));
+      requestAnimationFrame(loopHS);
+    })(performance.now());
   }
   addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(frame); } },{passive:true}); addEventListener('resize',frame); frame();
   /* the field: contexts drifting in the dark, drawn toward whoever looks */
@@ -147,9 +171,9 @@
     }
     function load(){ if(started) return; started=true; for(var i=0;i<n;i++){ var im=new Image(); im.decoding='async'; im.onload=draw; im.src='seq/'+dir+'/'+pad(i)+'.webp'; imgs.push(im); } draw(); }
     cv._set=function(np){ p=np; draw(); };
-    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ if(es[0].isIntersecting) load(); },{rootMargin:root.classList.contains('hstrip')?'0px 160%':'160% 0px'}).observe(host); } else load();
+    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ if(es[0].isIntersecting) load(); },{rootMargin:document.documentElement.classList.contains('hstrip')?'0px 160%':'160% 0px'}).observe(host); } else load();
     addEventListener('resize',draw);
-    if(self){ cv._self=function(){ var r=host.getBoundingClientRect(),v=root.classList.contains('hstrip')?(innerWidth-r.left)/(r.width+innerWidth):(innerHeight-r.top)/(r.height+innerHeight); cv._set(Math.max(0,Math.min(1,v*1.2))); }; }
+    if(self){ cv._self=function(){ var r=host.getBoundingClientRect(),v=document.documentElement.classList.contains('hstrip')?(innerWidth-r.left)/(r.width+innerWidth):(innerHeight-r.top)/(r.height+innerHeight); cv._set(Math.max(0,Math.min(1,v*1.2))); }; }
   });
   var tick=false,tc=document.getElementById('tc');
   function upd(){
@@ -159,7 +183,7 @@
     if(tc){ var HS2=document.documentElement.classList.contains('hstrip'),h=HS2?document.documentElement.scrollWidth-innerWidth:document.documentElement.scrollHeight-innerHeight,s=Math.round((h>0?Math.min(1,(HS2?scrollX:scrollY)/h):0)*5900); tc.textContent='00:'+String(Math.floor(s/100)).padStart(2,'0')+':'+String(s%100).padStart(2,'0'); }
     var ph=document.querySelector('.vphones'); if(ph){ var r=ph.getBoundingClientRect(),k=Math.max(0,Math.min(1,document.documentElement.classList.contains('hstrip')?(innerWidth-r.left)/(innerWidth*.8):(innerHeight-r.top)/(innerHeight*.8))); ph.style.setProperty('--k',k.toFixed(3)); Array.prototype.forEach.call(ph.children,function(im){ im.style.setProperty('--k',k.toFixed(3)); }); }
   }
-  addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(upd); } },{passive:true}); addEventListener('resize',upd); setTimeout(upd,60); upd();
+  addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(upd); } },{passive:true}); addEventListener('aiwa-tick',function(){ if(!tick){ tick=true; requestAnimationFrame(upd); } }); addEventListener('resize',upd); setTimeout(upd,60); upd();
 })();
 
 /* ===== the network: the lights of a night view of a city, followed one by one, become the AIs of people, linked, with messages between them ===== */
