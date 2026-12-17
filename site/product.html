@@ -6,6 +6,8 @@
 <title>Aiwa — what it does</title>
 <meta name="description" content="What Aiwa does today: interviews, support and sales with everyone&#x27;s own AI, a prompter in your calls, an interpreter, a profile that adapts, and value without a chain.">
 <meta name="theme-color" content="#000">
+<meta name="aiwa-strip" content="1">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;500;700;800&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{--ground:#000;--ink:#f4efe6;--dim:#a79fb8;--faint:#5d5473;--violet:#8b50d8;--pink:#f47bcb;--cyan:#55d9ed;--line:#2c2347;--pad:clamp(20px,5vw,72px);--sans:'Geist',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--mono:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;--ease:cubic-bezier(.2,.7,.1,1);--mx:0;--my:0;--grad:linear-gradient(100deg,var(--pink),var(--violet) 55%,var(--cyan))}
@@ -426,9 +428,29 @@ section,.scene{scroll-margin-top:84px}
 .pseq[data-seq="aiwa"]{right:-38vw;top:-4vh;width:min(92vw,1200px)}
 .pseq[data-seq="recruit"]{right:-14vw;top:2vh;width:min(100vw,1300px)}
 @media(max-width:820px){.pseq[data-seq="aiwa"],.pseq[data-seq="recruit"]{right:-70vw;top:8vh;width:170vw;opacity:.5}}
+
+/* ---- the strip: one screen after the other, sideways. No vertical scroll at all (Aiwa: the profiles are one above the other). ---- */
+html.hstrip{height:100%;overflow:hidden;scroll-behavior:auto}
+html.hstrip body{height:100dvh;margin:0;padding-top:58px;box-sizing:border-box;overflow-x:auto;overflow-y:hidden;column-width:100vw;column-gap:0;column-fill:auto;scroll-snap-type:x mandatory;overscroll-behavior:contain}
+html.hstrip .bar{display:none}
+html.hstrip main{max-width:none;margin:0;padding:0}
+html.hstrip .full{width:auto;margin-left:0}
+html.hstrip section,html.hstrip footer,html.hstrip .scene{break-before:column;scroll-snap-align:start;scroll-margin-top:0}
+html.hstrip body>section:first-of-type,html.hstrip body>.scene:first-of-type{break-before:auto}
+html.hstrip .scene,html.hstrip .js .scene{height:auto;border-top:0;break-inside:avoid}
+html.hstrip .stage,html.hstrip .js .stage{position:relative;top:auto;height:calc(100dvh - 58px);padding:12px 0 18px;overflow:hidden;justify-content:flex-start}
+html.hstrip .vhero .stage,html.hstrip .js .vhero .stage{height:calc(100dvh - 58px)}
+html.hstrip .vnet{min-height:0;height:calc(100dvh - 58px);padding-top:30px;padding-bottom:30px}
+html.hstrip .finale{min-height:0}
+html.hstrip .stage h2{font-size:clamp(26px,7.5vw,40px)}
+html.hstrip .caps,html.hstrip .js .caps{display:grid;min-height:0;gap:8px}
+html.hstrip .js .cap,html.hstrip .cap{position:static;opacity:1;font-size:14px;line-height:1.45}
+html.hstrip .stage .viz{margin-top:8px}
+html.hstrip .tc{display:none}
 </style>
 <script>document.documentElement.className+=' js';
-</script>
+/* Inside Aiwa (or with ?strip) the page is a strip: it scrolls sideways, and a swipe up or down belongs to the application (it goes to the next profile). */
+if(/AiwaApp/.test(navigator.userAgent)||/[?&]strip\b/.test(location.search))document.documentElement.className+=' hstrip';</script>
 </head>
 <body>
 <div class="bar" id="bar"></div>

@@ -17,6 +17,7 @@ def page(fname,title,desc,active,body,extra_js='',head_extra=''):
 <title>%s</title>
 <meta name="description" content="%s">
 <meta name="theme-color" content="#000">
+<meta name="aiwa-strip" content="1">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;500;700;800&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
