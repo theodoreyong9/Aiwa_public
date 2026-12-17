@@ -7,7 +7,7 @@ def a(fr): return 'data-fr="%s"'%html.escape(fr,quote=True)
 def e(tag,en,fr,cls='',extra=''):
     return '<%s%s %s%s>%s</%s>'%(tag,(' class="%s"'%cls) if cls else '',a(fr),(' '+extra) if extra else '',en,tag)
 def mono(en,fr): return e('p',en,fr,'mono')
-def page(fname,title,desc,active,body,extra_js='',head_extra=''):
+def page(fname,title,desc,active,body,extra_js='',head_extra='',strip=False):
     nav='<a href="product.html"%s>Product</a><a href="architecture.html"%s>Architecture</a>'%(' class="on"' if active=='product' else '',' class="on"' if active=='arch' else '')
     out='''<!doctype html>
 <html lang="en">
@@ -17,8 +17,7 @@ def page(fname,title,desc,active,body,extra_js='',head_extra=''):
 <title>%s</title>
 <meta name="description" content="%s">
 <meta name="theme-color" content="#000">
-<meta name="aiwa-strip" content="1">
-<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="icon.png">
+%s<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;500;700;800&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 %s</style>
@@ -38,7 +37,7 @@ def page(fname,title,desc,active,body,extra_js='',head_extra=''):
 %s</script>
 %s</body>
 </html>
-'''%(title[0],html.escape(desc,quote=True),CSS,HEADJS,nav,e('a','Get it free','Gratuit','pill','href="index.html#get"'),body,json.dumps({'en':title[0],'fr':title[1]}),BASEJS,extra_js)
+'''%(title[0],html.escape(desc,quote=True),'<meta name="aiwa-strip" content="1">\n' if strip else '',CSS,HEADJS,nav,e('a','Get it free','Gratuit','pill','href="index.html#get"'),body,json.dumps({'en':title[0],'fr':title[1]}),BASEJS,extra_js)
     out=out.replace('__NET__',NETJSON if 'id="net"' in out else 'null')
     open(os.path.join(here,'..',fname),'w').write(out)
 def footer():
