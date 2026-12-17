@@ -450,6 +450,17 @@ html.hstrip .finale main{display:block;position:relative}
 html.hstrip .finale{justify-content:center}
 html.hstrip .vnet{padding-top:calc(var(--top) + 62px)}
 html.hstrip section,html.hstrip .scene{scroll-margin-top:0}
+
+/* the carousel: depth while a screen passes (--o: -1 gone to the left, 0 in front, 1 coming from the right), and the line of dots */
+html.hstrip .stage>.head,html.hstrip .stage>.caps{translate:calc(var(--o,0)*22vw) 0;opacity:calc(1 - var(--oa,0)*.75)}
+html.hstrip .stage>.viz{translate:calc(var(--o,0)*-12vw) 0;scale:calc(1 - var(--oa,0)*.12);opacity:calc(1 - var(--oa,0)*.5)}
+html.hstrip main section>*,html.hstrip .rows>*,html.hstrip .cards>*,html.hstrip .cols>*{opacity:calc(1 - var(--oa,0)*.7)}
+html.hstrip main section>*>*,html.hstrip .rows>*>*,html.hstrip .cards>*>*,html.hstrip .cols>*>*{translate:calc(var(--o,0)*16vw) 0}
+html.hstrip footer,html.hstrip .finale{opacity:calc(1 - var(--oa,0)*.5)}
+#sdots{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 12px);z-index:85;display:flex;justify-content:center;gap:7px;pointer-events:none}
+#sdots button{pointer-events:auto;appearance:none;border:0;padding:0;width:6px;height:6px;border-radius:999px;background:#5d5473;opacity:.7;transition:width .35s var(--ease,ease),background .25s,opacity .25s}
+#sdots button.on{width:22px;background:var(--pink);opacity:1}
+html:not(.hstrip) #sdots{display:none}
 </style>
 <script>document.documentElement.className+=' js';
 /* Inside Aiwa (or with ?strip) the page is a strip: it scrolls sideways, and a swipe up or down belongs to the application (it goes to the next profile). */
@@ -704,6 +715,35 @@ if(document.querySelector('meta[name="aiwa-strip"]')&&(/AiwaApp/.test(navigator.
   size(); addEventListener('resize',size);
   if('IntersectionObserver' in window) new IntersectionObserver(function(es){ var v=es[0].isIntersecting; if(v&&!run){ run=true; requestAnimationFrame(draw); } run=v; }).observe(cv); else { run=true; requestAnimationFrame(draw); }
   if(reduce){ run=true; draw(2000); run=false; }
+})();
+
+
+/* ===== the strip, as a carousel: each screen leans while it passes (depth), and a line of dots says where she is and takes her anywhere ===== */
+(function(){
+  var root=document.documentElement; if(!root.classList.contains('hstrip')) return;
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var panes=[].slice.call(document.querySelectorAll('.scene, main section > *, .rows > *, .cards > *, .cols > *, footer, .vnet, .finale'));
+  var chapters=[].slice.call(document.querySelectorAll('.scene, main section, footer, .vnet, .finale'));
+  function box(el){
+    var r=el.getBoundingClientRect(); if(r.width>0) return {l:r.left,r:r.right};
+    var kids=[].slice.call(el.children).map(box).filter(Boolean); if(!kids.length) return null;
+    return {l:Math.min.apply(null,kids.map(function(k){return k.l;})),r:Math.max.apply(null,kids.map(function(k){return k.r;}))};
+  }
+  var bar=document.createElement('nav'); bar.id='sdots'; bar.setAttribute('aria-label','Sections');
+  var dots=chapters.map(function(ch,i){
+    var d=document.createElement('button'); d.type='button'; d.setAttribute('aria-label',String(i+1));
+    d.addEventListener('click',function(){ var b=box(ch); if(b) root.scrollTo({left:root.scrollLeft+b.l,behavior:reduce?'auto':'smooth'}); });
+    bar.appendChild(d); return d;
+  });
+  document.body.appendChild(bar);
+  var tick=false;
+  function lean(){
+    tick=false; var W=innerWidth;
+    panes.forEach(function(p){ var r=p.getBoundingClientRect(); if(r.width<=0) return; var o=Math.max(-1,Math.min(1,r.left/W)); p.style.setProperty('--o',o.toFixed(3)); p.style.setProperty('--oa',Math.abs(o).toFixed(3)); });
+    var here=-1,best=1e9; chapters.forEach(function(ch,i){ var b=box(ch); if(!b) return; var mid=(b.l+b.r)/2, d=(b.l<=W/2&&b.r>=W/2)?0:Math.min(Math.abs(b.l-W/2),Math.abs(b.r-W/2)); if(d<best){best=d;here=i;} });
+    dots.forEach(function(d,i){ d.classList.toggle('on',i===here); });
+  }
+  addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(lean); } },{passive:true}); addEventListener('resize',lean); setTimeout(lean,80); lean();
 })();
 </script>
 </body>
