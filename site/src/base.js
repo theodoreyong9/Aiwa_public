@@ -25,12 +25,12 @@
   if(!reduce) addEventListener('pointermove',function(e){ tx=e.clientX/innerWidth*2-1; ty=e.clientY/innerHeight*2-1; if(!raf) raf=requestAnimationFrame(lean); var s=e.target.closest&&e.target.closest('.spot'); if(s){ var r=s.getBoundingClientRect(); s.style.setProperty('--sx',(e.clientX-r.left)+'px'); s.style.setProperty('--sy',(e.clientY-r.top)+'px'); } },{passive:true});
   /* scenes: the scroll plays them (--p from 0 to 1 while the stage is pinned) */
   var scenes=$('.scene'),bar=document.getElementById('bar'),tick=false;
-  scenes.forEach(function(s){ if(s.getAttribute('data-h')) s.style.setProperty('--h',s.getAttribute('data-h')+'vh'); });
+  scenes.forEach(function(s){ if(s.getAttribute('data-h')){ var dh=parseFloat(s.getAttribute('data-h')); s.style.setProperty('--h',dh+'vh'); s.style.setProperty('--w',((1+(dh/100-1)*.45)*100).toFixed(1)+'vw'); } });
   function frame(){
     tick=false;
-    var h=root.scrollHeight-innerHeight; if(bar) bar.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';
+    var HS=root.classList.contains('hstrip'),h=HS?root.scrollWidth-innerWidth:root.scrollHeight-innerHeight,sc=HS?scrollX:scrollY; if(bar) bar.style.transform='scaleX('+(h>0?Math.min(1,sc/h):0)+')';
     scenes.forEach(function(s){
-      var r=s.getBoundingClientRect(),span=r.height-innerHeight,p=span>0?Math.min(1,Math.max(0,-r.top/span)):1;
+      var r=s.getBoundingClientRect(),span=HS?r.width-innerWidth:r.height-innerHeight,p=span>0?Math.min(1,Math.max(0,-(HS?r.left:r.top)/span)):1;
       if(reduce) p=1;
       s.style.setProperty('--p',p.toFixed(4));
       var caps=$('.cap',s),exs=$('.ex',s),n=Math.max(caps.length,exs.length),i=Math.min(n-1,Math.floor(p*n*.999));
@@ -149,15 +149,15 @@
     cv._set=function(np){ p=np; draw(); };
     if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ if(es[0].isIntersecting) load(); },{rootMargin:'160% 0px'}).observe(host); } else load();
     addEventListener('resize',draw);
-    if(self){ cv._self=function(){ var r=host.getBoundingClientRect(),v=(innerHeight-r.top)/(r.height+innerHeight); cv._set(Math.max(0,Math.min(1,v*1.2))); }; }
+    if(self){ cv._self=function(){ var r=host.getBoundingClientRect(),v=root.classList.contains('hstrip')?(innerWidth-r.left)/(r.width+innerWidth):(innerHeight-r.top)/(r.height+innerHeight); cv._set(Math.max(0,Math.min(1,v*1.2))); }; }
   });
   var tick=false,tc=document.getElementById('tc');
   function upd(){
     tick=false;
     document.querySelectorAll('.scene').forEach(function(s){ var v=parseFloat(s.style.getPropertyValue('--p'))||0; Array.prototype.forEach.call(s.querySelectorAll('canvas.vseq'),function(c){ if(c._set) c._set(reduce?1:v); }); });
     cvs.forEach(function(c){ if(c._self) c._self(); });
-    if(tc){ var h=document.documentElement.scrollHeight-innerHeight,s=Math.round((h>0?Math.min(1,scrollY/h):0)*5900); tc.textContent='00:'+String(Math.floor(s/100)).padStart(2,'0')+':'+String(s%100).padStart(2,'0'); }
-    var ph=document.querySelector('.vphones'); if(ph){ var r=ph.getBoundingClientRect(),k=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight*.8))); ph.style.setProperty('--k',k.toFixed(3)); Array.prototype.forEach.call(ph.children,function(im){ im.style.setProperty('--k',k.toFixed(3)); }); }
+    if(tc){ var HS2=document.documentElement.classList.contains('hstrip'),h=HS2?document.documentElement.scrollWidth-innerWidth:document.documentElement.scrollHeight-innerHeight,s=Math.round((h>0?Math.min(1,(HS2?scrollX:scrollY)/h):0)*5900); tc.textContent='00:'+String(Math.floor(s/100)).padStart(2,'0')+':'+String(s%100).padStart(2,'0'); }
+    var ph=document.querySelector('.vphones'); if(ph){ var r=ph.getBoundingClientRect(),k=Math.max(0,Math.min(1,document.documentElement.classList.contains('hstrip')?(innerWidth-r.left)/(innerWidth*.8):(innerHeight-r.top)/(innerHeight*.8))); ph.style.setProperty('--k',k.toFixed(3)); Array.prototype.forEach.call(ph.children,function(im){ im.style.setProperty('--k',k.toFixed(3)); }); }
   }
   addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(upd); } },{passive:true}); addEventListener('resize',upd); setTimeout(upd,60); upd();
 })();
