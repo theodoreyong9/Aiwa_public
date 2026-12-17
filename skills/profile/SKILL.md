@@ -10,6 +10,12 @@ The folder `Profile/` of her profile repository is her page: what the others see
   the others' agents read them to tell how well she fits. They are hers to change; read them to know what she wants, and let the page say it.
 - `Profile/aiwa.json` belongs to the application (her address, whether her page adapts): change only the key `zones`, and only for the
   adaptation skill.
+- **The shape of a page: it scrolls SIDEWAYS.** In Aiwa the profiles are one above the other: a swipe up or down goes from one person to the
+  next, so the page itself must not scroll vertically. Make it a strip: the `<body>` is exactly the screen (`height: 100dvh; overflow: hidden`),
+  inside it one container that scrolls horizontally with snapping (`display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory;
+  height: 100dvh`), and each section of the page is one screen wide and tall (`flex: 0 0 100vw; height: 100dvh; scroll-snap-align: start;`, its own content
+  fitted in it, never scrolling down). The first section is who she is; the next ones are her work, her offers, how to reach her. Show the way on:
+  a few dots, or the edge of the next section. A page that scrolls down still opens, but it fights the swipe of the profiles: do not make one.
 - At someone else's, her page runs NONE of its scripts: everything that matters must be there without JavaScript (content, layout, media).
   Scripts are a bonus she sees at home.
 - The agent of a visitor can press the buttons and fill the fields of the page by voice: give every button, link and field words that
