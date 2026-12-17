@@ -416,3 +416,22 @@ section,.scene{scroll-margin-top:84px}
 .pseq[data-seq="aiwa"]{right:-38vw;top:-4vh;width:min(92vw,1200px)}
 .pseq[data-seq="recruit"]{right:-14vw;top:2vh;width:min(100vw,1300px)}
 @media(max-width:820px){.pseq[data-seq="aiwa"],.pseq[data-seq="recruit"]{right:-70vw;top:8vh;width:170vw;opacity:.5}}
+
+/* ---- the strip: one screen after the other, sideways. No vertical scroll at all (Aiwa: the profiles are one above the other). ---- */
+html.hstrip{height:100%;overflow:hidden;scroll-behavior:auto}
+html.hstrip body{height:100dvh;margin:0;padding-top:58px;box-sizing:border-box;overflow-x:auto;overflow-y:hidden;column-width:100vw;column-gap:0;column-fill:auto;scroll-snap-type:x mandatory;overscroll-behavior:contain}
+html.hstrip .bar{display:none}
+html.hstrip main{max-width:none;margin:0;padding:0}
+html.hstrip .full{width:auto;margin-left:0}
+html.hstrip section,html.hstrip footer,html.hstrip .scene{break-before:column;scroll-snap-align:start;scroll-margin-top:0}
+html.hstrip body>section:first-of-type,html.hstrip body>.scene:first-of-type{break-before:auto}
+html.hstrip .scene,html.hstrip .js .scene{height:auto;border-top:0;break-inside:avoid}
+html.hstrip .stage,html.hstrip .js .stage{position:relative;top:auto;height:calc(100dvh - 58px);padding:12px 0 18px;overflow:hidden;justify-content:flex-start}
+html.hstrip .vhero .stage,html.hstrip .js .vhero .stage{height:calc(100dvh - 58px)}
+html.hstrip .vnet{min-height:0;height:calc(100dvh - 58px);padding-top:30px;padding-bottom:30px}
+html.hstrip .finale{min-height:0}
+html.hstrip .stage h2{font-size:clamp(26px,7.5vw,40px)}
+html.hstrip .caps,html.hstrip .js .caps{display:grid;min-height:0;gap:8px}
+html.hstrip .js .cap,html.hstrip .cap{position:static;opacity:1;font-size:14px;line-height:1.45}
+html.hstrip .stage .viz{margin-top:8px}
+html.hstrip .tc{display:none}
