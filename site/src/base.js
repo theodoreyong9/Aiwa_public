@@ -206,3 +206,32 @@
   if('IntersectionObserver' in window) new IntersectionObserver(function(es){ var v=es[0].isIntersecting; if(v&&!run){ run=true; requestAnimationFrame(draw); } run=v; }).observe(cv); else { run=true; requestAnimationFrame(draw); }
   if(reduce){ run=true; draw(2000); run=false; }
 })();
+
+
+/* ===== the strip, as a carousel: each screen leans while it passes (depth), and a line of dots says where she is and takes her anywhere ===== */
+(function(){
+  var root=document.documentElement; if(!root.classList.contains('hstrip')) return;
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var panes=[].slice.call(document.querySelectorAll('.scene, main section > *, .rows > *, .cards > *, .cols > *, footer, .vnet, .finale'));
+  var chapters=[].slice.call(document.querySelectorAll('.scene, main section, footer, .vnet, .finale'));
+  function box(el){
+    var r=el.getBoundingClientRect(); if(r.width>0) return {l:r.left,r:r.right};
+    var kids=[].slice.call(el.children).map(box).filter(Boolean); if(!kids.length) return null;
+    return {l:Math.min.apply(null,kids.map(function(k){return k.l;})),r:Math.max.apply(null,kids.map(function(k){return k.r;}))};
+  }
+  var bar=document.createElement('nav'); bar.id='sdots'; bar.setAttribute('aria-label','Sections');
+  var dots=chapters.map(function(ch,i){
+    var d=document.createElement('button'); d.type='button'; d.setAttribute('aria-label',String(i+1));
+    d.addEventListener('click',function(){ var b=box(ch); if(b) root.scrollTo({left:root.scrollLeft+b.l,behavior:reduce?'auto':'smooth'}); });
+    bar.appendChild(d); return d;
+  });
+  document.body.appendChild(bar);
+  var tick=false;
+  function lean(){
+    tick=false; var W=innerWidth;
+    panes.forEach(function(p){ var r=p.getBoundingClientRect(); if(r.width<=0) return; var o=Math.max(-1,Math.min(1,r.left/W)); p.style.setProperty('--o',o.toFixed(3)); p.style.setProperty('--oa',Math.abs(o).toFixed(3)); });
+    var here=-1,best=1e9; chapters.forEach(function(ch,i){ var b=box(ch); if(!b) return; var mid=(b.l+b.r)/2, d=(b.l<=W/2&&b.r>=W/2)?0:Math.min(Math.abs(b.l-W/2),Math.abs(b.r-W/2)); if(d<best){best=d;here=i;} });
+    dots.forEach(function(d,i){ d.classList.toggle('on',i===here); });
+  }
+  addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(lean); } },{passive:true}); addEventListener('resize',lean); setTimeout(lean,80); lean();
+})();

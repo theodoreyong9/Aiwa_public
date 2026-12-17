@@ -439,3 +439,14 @@ html.hstrip .finale main{display:block;position:relative}
 html.hstrip .finale{justify-content:center}
 html.hstrip .vnet{padding-top:calc(var(--top) + 62px)}
 html.hstrip section,html.hstrip .scene{scroll-margin-top:0}
+
+/* the carousel: depth while a screen passes (--o: -1 gone to the left, 0 in front, 1 coming from the right), and the line of dots */
+html.hstrip .stage>.head,html.hstrip .stage>.caps{translate:calc(var(--o,0)*22vw) 0;opacity:calc(1 - var(--oa,0)*.75)}
+html.hstrip .stage>.viz{translate:calc(var(--o,0)*-12vw) 0;scale:calc(1 - var(--oa,0)*.12);opacity:calc(1 - var(--oa,0)*.5)}
+html.hstrip main section>*,html.hstrip .rows>*,html.hstrip .cards>*,html.hstrip .cols>*{opacity:calc(1 - var(--oa,0)*.7)}
+html.hstrip main section>*>*,html.hstrip .rows>*>*,html.hstrip .cards>*>*,html.hstrip .cols>*>*{translate:calc(var(--o,0)*16vw) 0}
+html.hstrip footer,html.hstrip .finale{opacity:calc(1 - var(--oa,0)*.5)}
+#sdots{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 12px);z-index:85;display:flex;justify-content:center;gap:7px;pointer-events:none}
+#sdots button{pointer-events:auto;appearance:none;border:0;padding:0;width:6px;height:6px;border-radius:999px;background:#5d5473;opacity:.7;transition:width .35s var(--ease,ease),background .25s,opacity .25s}
+#sdots button.on{width:22px;background:var(--pink);opacity:1}
+html:not(.hstrip) #sdots{display:none}
