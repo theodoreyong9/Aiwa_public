@@ -419,21 +419,23 @@ section,.scene{scroll-margin-top:84px}
 
 /* ---- the strip: the same page turned a quarter turn. The scenes are not cut into pieces: each one is a stretch of sideways scroll, its stage pinned at the left while the swipe plays it (what the scroll did downward it now does to the left);
    the lists become one card per screen. No vertical scroll at all (Aiwa: a swipe up or down changes the profile). ---- */
-html.hstrip{height:100%;overflow-x:auto;overflow-y:hidden;scroll-behavior:auto;scroll-snap-type:none;overscroll-behavior:contain}
+html.hstrip{height:100%;overflow-x:auto;overflow-y:hidden;scroll-behavior:auto;scroll-snap-type:x mandatory;overscroll-behavior:contain}
 html.hstrip body{display:flex;flex-direction:row;align-items:stretch;width:max-content;height:100dvh;margin:0;overflow:visible;overflow-x:visible}
+html.hstrip{--top:max(env(safe-area-inset-top),22px)}
+html.hstrip header{padding-top:calc(var(--top) + 10px)}
 html.hstrip .bar{display:block;top:auto;bottom:0}
 html.hstrip .tc{display:none}
 html.hstrip main,html.hstrip main section,html.hstrip .rows,html.hstrip .cards,html.hstrip .cols{display:contents}
-html.hstrip main section>*,html.hstrip .rows>*,html.hstrip .cards>*,html.hstrip .cols>*,html.hstrip footer,html.hstrip .vnet,html.hstrip .finale{flex:0 0 100vw;width:100vw;height:100dvh;box-sizing:border-box;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:70px var(--pad) 28px;margin:0;border:0;scroll-snap-align:none}
+html.hstrip main section>*,html.hstrip .rows>*,html.hstrip .cards>*,html.hstrip .cols>*,html.hstrip footer,html.hstrip .vnet,html.hstrip .finale{flex:0 0 100vw;width:100vw;height:100dvh;box-sizing:border-box;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:calc(var(--top) + 62px) var(--pad) 28px;margin:0;border:0;scroll-snap-align:start}
 html.hstrip .card,html.hstrip .row,html.hstrip .col{max-width:none;border-radius:0;background:none}
 html.hstrip .full{width:auto;margin-left:0}
-html.hstrip .scene{flex:0 0 var(--w,100vw);width:var(--w,100vw);height:100dvh;border:0;padding:0;overflow:visible}
-html.hstrip .stage,html.hstrip .js .stage{position:sticky;left:0;top:auto;width:100vw;height:100dvh;padding:64px 0 24px;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+html.hstrip .scene{flex:0 0 100vw;width:100vw;height:100dvh;border:0;padding:0;overflow:hidden;scroll-snap-align:start}
+html.hstrip .stage,html.hstrip .js .stage{position:relative;left:auto;top:auto;width:100vw;height:100dvh;padding:calc(var(--top) + 56px) 0 24px;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
 html.hstrip .vhero .stage,html.hstrip .js .vhero .stage{padding:0;display:block}
 html.hstrip .stage h2{font-size:clamp(26px,7.5vw,44px)}
 html.hstrip .stage .viz{margin-top:6px}
 html.hstrip .js .caps{min-height:5.2em}
 html.hstrip .finale main{display:block;position:relative}
 html.hstrip .finale{justify-content:center}
-html.hstrip .vnet{padding-top:70px}
+html.hstrip .vnet{padding-top:calc(var(--top) + 62px)}
 html.hstrip section,html.hstrip .scene{scroll-margin-top:0}
