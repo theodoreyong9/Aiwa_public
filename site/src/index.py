@@ -149,5 +149,5 @@ rest='''<main>
  l3=e('p','Aiwa is free: no account with us, no subscription. It works with the AI you already have, and you keep paying that provider the way you do today. On every device.',"Aiwa est gratuit&nbsp;: pas de compte chez nous, pas d'abonnement. Il marche avec l'IA que tu as déjà, et tu continues de payer ce fournisseur comme aujourd'hui. Sur tous tes appareils.",'lead'),
  m4=e('p','With the AIs you already use','Avec les IA que tu utilises déjà','mono" style="margin-top:28px'),note=e('p','Each build installs over the previous one.',"Chaque version s'installe par-dessus la précédente.",'note'))
 body=hero+SR+SS+S1+S2+S3+NETW+'<main>'+honest+'</main>'+rest+footer()
-page('index.html',('Aiwa — take an interview','Aiwa — passe un entretien'),'Your AI works for you, even when it meets someone else\'s. Interviews, support, sales: each with their own AI. Contexting is the new messaging.','home',body,extra_js='<script>\n'+CONTACTS+'</script>\n')
+page('index.html',('Aiwa — take an interview','Aiwa — passe un entretien'),'Your AI works for you, even when it meets someone else\'s. Interviews, support, sales: each with their own AI. Contexting is the new messaging.','home',body,extra_js='<script>\n'+CONTACTS+'</script>\n',strip=True)
 print('home built')

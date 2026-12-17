@@ -6,7 +6,6 @@
 <title>Aiwa — how it is built</title>
 <meta name="description" content="How Aiwa is built: one AI per person, sealed contexts, tags as the only door, your own GitHub, and a value protocol with no global state.">
 <meta name="theme-color" content="#000">
-<meta name="aiwa-strip" content="1">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;500;700;800&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -452,7 +451,7 @@ html.hstrip section,html.hstrip .scene{scroll-margin-top:0}
 </style>
 <script>document.documentElement.className+=' js';
 /* Inside Aiwa (or with ?strip) the page is a strip: it scrolls sideways, and a swipe up or down belongs to the application (it goes to the next profile). */
-if(/AiwaApp/.test(navigator.userAgent)||/[?&]strip\b/.test(location.search))document.documentElement.className+=' hstrip';</script>
+if(document.querySelector('meta[name="aiwa-strip"]')&&(/AiwaApp/.test(navigator.userAgent)||/[?&]strip\b/.test(location.search)))document.documentElement.className+=' hstrip';</script>
 </head>
 <body>
 <div class="bar" id="bar"></div>
