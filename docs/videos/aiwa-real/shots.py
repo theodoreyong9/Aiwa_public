@@ -11,7 +11,7 @@ PINK, VIOLET, CYAN, GOLD = '#f47bcb', '#8b50d8', '#55d9ed', '#ffc46e'
 HERE = os.path.dirname(os.path.abspath(__file__))
 HDR = os.path.join(HERE, 'assets/hdri/monochrome_studio_03_1k.hdr')
 shot = kit.args('shot', 'hook')
-FRAMES = {'hook': 61, 'give': 49, 'aiwa': 49, 'want': 49, 'recruit': 86, 'sell': 86, 'notbot': 49, 'each': 86, 'campaign': 86, 'recruitc': 86}[shot]
+FRAMES = {'hook': 61, 'give': 49, 'aiwa': 49, 'aiwaloop': 150, 'want': 49, 'recruit': 86, 'sell': 86, 'notbot': 49, 'each': 86, 'campaign': 86, 'recruitc': 86}[shot]
 
 
 def ease(t): t = max(0.0, min(1.0, t)); return t * t * (3 - 2 * t)
@@ -130,19 +130,27 @@ elif shot == 'give':
     kit.signal((-2.9, 0, 0.1), (2.9, 0, 0.1), color=PINK, count=18, size=0.035, cycles=1.0, frames=34, strength=8)
     accent((-2, -3.5, 2.5), GOLD, 420); accent((3.5, -3, 1.5), CYAN, 300)
     cam_at((0, 0, 0.2), (-1.3, -8.6, 1.0), (1.0, -8.0, 0.55), FRAMES, lens=40, fstop=3.2)
-elif shot == 'aiwa':
+elif shot in ('aiwa', 'aiwaloop'):
+    # `aiwaloop`: the same sphere and its three satellites in a loop that only goes forward (each satellite makes one turn in the 150 images, the waves of the sphere one turn too), with a still camera: the sequence of the page of the agent, much slower at the same number of images a second
+    slow = shot == 'aiwaloop'
     stage(floor_z=-1.35)
-    big = orb('big', (0, 0, 0), 1.25, VIOLET, ign=1.2); spin_waves(big, FRAMES, 1.0)
+    big = orb('big', (0, 0, 0), 1.25, VIOLET, ign=1.2)
+    if slow:
+        wv = bpy.data.materials[big['mat']].node_tree.nodes[big['wave']].inputs['Phase Offset']
+        for f in range(FRAMES):
+            wv.default_value = 6.2832 * f / FRAMES; wv.keyframe_insert('default_value', frame=f)
+    else:
+        spin_waves(big, FRAMES, 1.0)
     sats = []
     for i, (c, r_, ph, al) in enumerate([(PINK, 2.1, 0.0, 22), (CYAN, 2.75, 2.1, 14), (GOLD, 3.4, 4.2, 30)]):
         sm = orb('s%d' % i, (r_, 0, 0), 0.24, c, ign=1.0, phase=i); sats.append((sm, r_, ph, math.radians(al)))
         ring('orb%d' % i, (0, 0, 0), r_, 0.009, c, 1.6, rot=(math.radians(al), 0, 0))
     for f in range(FRAMES):
         for sm, r_, ph, al in sats:
-            a = ph + f * 0.11 / (r_ / 2.1)
+            a = ph + (6.2832 * f / FRAMES if slow else f * 0.11 / (r_ / 2.1))
             sm.location = (math.cos(a) * r_, math.sin(a) * r_ * math.cos(al), math.sin(a) * r_ * math.sin(al)); sm.keyframe_insert('location', frame=f)
     accent((-3, -3, 3), PINK, 650); accent((3.5, -2.5, 1.0), CYAN, 420)
-    cam_at((0, 0, 0), (0, -10.5, 1.6), (0, -8.4, 0.6), FRAMES, lens=42, fstop=2.0)
+    cam_at((0, 0, 0), (0, -9.4, 1.1), (0, -9.4, 1.1), FRAMES, lens=42, fstop=2.0) if slow else cam_at((0, 0, 0), (0, -10.5, 1.6), (0, -8.4, 0.6), FRAMES, lens=42, fstop=2.0)
 elif shot == 'want':
     stage(floor_z=-0.95)
     # four short shots in one scene, cut by the film: meet (0-11), build (12-21), negotiate (22-31), collaborate (32-48). Each part has its own props, hidden in the others.
