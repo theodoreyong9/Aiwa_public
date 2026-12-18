@@ -37,7 +37,7 @@ def page(fname,title,desc,active,body,extra_js='',head_extra='',strip=False):
 %s</script>
 %s</body>
 </html>
-'''%(title[0],html.escape(desc,quote=True),'<meta name="aiwa-strip" content="1">\n' if strip else '',CSS,HEADJS,nav,e('a','Get it free','Gratuit','pill','href="index.html#get"'),body,json.dumps({'en':title[0],'fr':title[1]}),BASEJS,extra_js)
+'''%(title[0],html.escape(desc,quote=True),('<meta name="aiwa-strip" content="%s">\n' % ('cols' if strip == 'cols' else '1')) if strip else '',CSS,HEADJS,nav,e('a','Get it free','Gratuit','pill','href="index.html#get"'),body,json.dumps({'en':title[0],'fr':title[1]}),BASEJS,extra_js)
     out=out.replace('__NET__',NETJSON if 'id="net"' in out else 'null')
     open(os.path.join(here,'..',fname),'w').write(out)
 def footer():

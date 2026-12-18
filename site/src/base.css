@@ -450,3 +450,21 @@ html.hstrip footer,html.hstrip .finale{opacity:calc(1 - var(--oa,0)*.5)}
 #sdots button{pointer-events:auto;appearance:none;border:0;padding:0;width:6px;height:6px;border-radius:999px;background:#5d5473;opacity:.7;transition:width .35s var(--ease,ease),background .25s,opacity .25s}
 #sdots button.on{width:22px;background:var(--pink);opacity:1}
 html:not(.hstrip) #sdots{display:none}
+
+/* ---- the long pages (product, architecture) as a strip: the text runs in columns the width of the screen, a scene is one screen that plays by itself. No vertical scroll. ---- */
+html.hcols{--top:max(env(safe-area-inset-top),22px);height:100%;overflow-x:auto;overflow-y:hidden;scroll-behavior:auto;overscroll-behavior:contain}
+html.hcols body{overflow:visible;height:100dvh;margin:0;padding-top:calc(var(--top) + 52px);box-sizing:border-box;column-width:100vw;column-gap:0;column-fill:auto}
+html.hcols header{padding-top:calc(var(--top) + 10px)}
+html.hcols .bar{display:block;top:auto;bottom:0}
+html.hcols .tc{display:none}
+html.hcols main{max-width:none;margin:0}
+html.hcols .full{width:auto;margin-left:0}
+html.hcols .scene,html.hcols .js .scene{height:calc(100dvh - var(--top) - 52px);border:0;break-before:column;break-after:column;break-inside:avoid;overflow:hidden}
+html.hcols .stage,html.hcols .js .stage{position:relative;top:auto;height:100%;padding:8px 0 16px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start}
+html.hcols .stage h2{font-size:clamp(26px,7.5vw,40px)}
+html.hcols .stage .viz{margin-top:6px}
+html.hcols .caps,html.hcols .js .caps{display:grid;min-height:0;gap:8px}
+html.hcols .js .cap,html.hcols .cap{position:static;opacity:1;font-size:14px;line-height:1.45}
+html.hcols footer{break-before:column}
+html.hcols .row,html.hcols .card,html.hcols .col{break-inside:avoid}
+html.hcols #sdots{display:none}

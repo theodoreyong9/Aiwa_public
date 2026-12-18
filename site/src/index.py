@@ -61,10 +61,10 @@ for n,t,k in files:
     st=''
     if k=='ok': st=' style="--i:%d"'%oki; oki+=1
     fh+='<div class="file %s"%s><span class="n">%s</span><span class="t">#%s</span></div>'%(k,st,n,t)
-tagviz='<div class="files">%s<div class="beam" aria-hidden="true"></div></div><div class="legend"><span><i style="background:#f47bcb"></i>%s</span><span><i style="background:#5d5473"></i>%s</span></div>'%(fh,e('span','Worked by a visitor\'s AI','Travaillés par l\'IA d\'un visiteur'),e('span','Personal: only through a link you build','Perso : seulement par un lien que tu construis'))
+tagviz='<div class="files">%s<div class="beam" aria-hidden="true"></div></div><div class="legend"><span><i style="background:#f47bcb"></i>%s</span><span><i style="background:#5d5473"></i>%s</span></div>'%(fh,e('span','Worked by a visitor\'s AI','Travaillés par l\'IA d\'un visiteur'),e('span','Personal: you decide who follows it','Perso : tu décides qui le suit'))
 S2=scene('tags',300,headb(('Access','Accès'),('Tags are the <em class="s g">only door.</em>','Les tags sont <em class="s g">la seule porte.</em>')),'<div class="vtags">'+vstage('each',30,vl('#candidate','#candidat','t1')+vl('#support · sales','#support · ventes','t2')+vl('#personal','#perso','t3'))+'<div class="vfiles">'+tagviz+'</div></div>',
  cap('<b>Candidate, Support & Sales:</b> a visitor\'s AI can read the file and answer. The visitor never opens it themselves.','<b>Candidat, Support & Ventes&nbsp;:</b> l\'IA d\'un visiteur peut lire le fichier et répondre. Le visiteur ne l\'ouvre jamais lui-même.')+
- cap('<b>Personal</b> never shows on your page. It leaves only in a link you build, with a tag of yours, for one person, for a limited time.','<b>Perso</b> n\'apparaît jamais sur ta page. Cela ne sort que dans un lien que tu construis, avec un tag à toi, pour une personne, pour un temps limité.'))
+ cap('<b>Personal</b> stays yours to open: it reaches whoever follows its tag, or goes in a link you build with a tag of yours, for one person, for a limited time.','<b>Perso</b> reste à toi d\'ouvrir : il va à ceux qui suivent son tag, ou dans un lien que tu construis avec un tag à toi, pour une personne, pour un temps limité.'))
 # ---------------- THE WHISPER ----------------
 def ex(q,qf,w,wf,tag):
     return '<div class="ex"><div>%s%s</div><div class="w">%s%s<br><span class="tag">%s</span></div></div>'%(e('span','The client','Le client','who'),e('p',q,qf,'q'),e('span','Aiwa whispers','Aiwa souffle','who'),e('span',w,wf),tag)
