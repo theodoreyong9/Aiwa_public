@@ -35,7 +35,7 @@
     exs.forEach(function(c,k){c.classList.toggle('on',k===i);});
     $('.dots i',s).forEach(function(d,k){d.classList.toggle('on',k<=i);});
   }
-  var HS=root.classList.contains('hstrip');
+  var HS=/\bh(strip|cols)\b/.test(root.className);
   function frame(){
     tick=false;
     var h=HS?root.scrollWidth-innerWidth:root.scrollHeight-innerHeight,sc=HS?scrollX:scrollY; if(bar) bar.style.transform='scaleX('+(h>0?Math.min(1,sc/h):0)+')';
@@ -171,17 +171,17 @@
     }
     function load(){ if(started) return; started=true; for(var i=0;i<n;i++){ var im=new Image(); im.decoding='async'; im.onload=draw; im.src='seq/'+dir+'/'+pad(i)+'.webp'; imgs.push(im); } draw(); }
     cv._set=function(np){ p=np; draw(); };
-    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ if(es[0].isIntersecting) load(); },{rootMargin:document.documentElement.classList.contains('hstrip')?'0px 160%':'160% 0px'}).observe(host); } else load();
+    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ if(es[0].isIntersecting) load(); },{rootMargin:/\bh(strip|cols)\b/.test(document.documentElement.className)?'0px 160%':'160% 0px'}).observe(host); } else load();
     addEventListener('resize',draw);
-    if(self){ cv._self=function(){ var r=host.getBoundingClientRect(),v=document.documentElement.classList.contains('hstrip')?(innerWidth-r.left)/(r.width+innerWidth):(innerHeight-r.top)/(r.height+innerHeight); cv._set(Math.max(0,Math.min(1,v*1.2))); }; }
+    if(self){ cv._self=function(){ var r=host.getBoundingClientRect(),v=/\bh(strip|cols)\b/.test(document.documentElement.className)?(innerWidth-r.left)/(r.width+innerWidth):(innerHeight-r.top)/(r.height+innerHeight); cv._set(Math.max(0,Math.min(1,v*1.2))); }; }
   });
   var tick=false,tc=document.getElementById('tc');
   function upd(){
     tick=false;
     document.querySelectorAll('.scene').forEach(function(s){ var v=parseFloat(s.style.getPropertyValue('--p'))||0; Array.prototype.forEach.call(s.querySelectorAll('canvas.vseq'),function(c){ if(c._set) c._set(reduce?1:v); }); });
     cvs.forEach(function(c){ if(c._self) c._self(); });
-    if(tc){ var HS2=document.documentElement.classList.contains('hstrip'),h=HS2?document.documentElement.scrollWidth-innerWidth:document.documentElement.scrollHeight-innerHeight,s=Math.round((h>0?Math.min(1,(HS2?scrollX:scrollY)/h):0)*5900); tc.textContent='00:'+String(Math.floor(s/100)).padStart(2,'0')+':'+String(s%100).padStart(2,'0'); }
-    var ph=document.querySelector('.vphones'); if(ph){ var r=ph.getBoundingClientRect(),k=Math.max(0,Math.min(1,document.documentElement.classList.contains('hstrip')?(innerWidth-r.left)/(innerWidth*.8):(innerHeight-r.top)/(innerHeight*.8))); ph.style.setProperty('--k',k.toFixed(3)); Array.prototype.forEach.call(ph.children,function(im){ im.style.setProperty('--k',k.toFixed(3)); }); }
+    if(tc){ var HS2=/\bh(strip|cols)\b/.test(document.documentElement.className),h=HS2?document.documentElement.scrollWidth-innerWidth:document.documentElement.scrollHeight-innerHeight,s=Math.round((h>0?Math.min(1,(HS2?scrollX:scrollY)/h):0)*5900); tc.textContent='00:'+String(Math.floor(s/100)).padStart(2,'0')+':'+String(s%100).padStart(2,'0'); }
+    var ph=document.querySelector('.vphones'); if(ph){ var r=ph.getBoundingClientRect(),k=Math.max(0,Math.min(1,/\bh(strip|cols)\b/.test(document.documentElement.className)?(innerWidth-r.left)/(innerWidth*.8):(innerHeight-r.top)/(innerHeight*.8))); ph.style.setProperty('--k',k.toFixed(3)); Array.prototype.forEach.call(ph.children,function(im){ im.style.setProperty('--k',k.toFixed(3)); }); }
   }
   addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(upd); } },{passive:true}); addEventListener('aiwa-tick',function(){ if(!tick){ tick=true; requestAnimationFrame(upd); } }); addEventListener('resize',upd); setTimeout(upd,60); upd();
 })();
@@ -210,7 +210,7 @@
 
 /* ===== the strip, as a carousel: each screen leans while it passes (depth), and a line of dots says where she is and takes her anywhere ===== */
 (function(){
-  var root=document.documentElement; if(!root.classList.contains('hstrip')) return;
+  var root=document.documentElement; if(!/\bh(strip|cols)\b/.test(root.className)) return;
   var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
   var panes=[].slice.call(document.querySelectorAll('.scene, main section > *, .rows > *, .cards > *, .cols > *, footer, .vnet, .finale'));
   var chapters=[].slice.call(document.querySelectorAll('.scene, main section, footer, .vnet, .finale'));

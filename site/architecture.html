@@ -6,6 +6,7 @@
 <title>Aiwa — how it is built</title>
 <meta name="description" content="How Aiwa is built: one AI per person, sealed contexts, tags as the only door, your own GitHub, and a value protocol with no global state.">
 <meta name="theme-color" content="#000">
+<meta name="aiwa-strip" content="cols">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;500;700;800&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -461,10 +462,29 @@ html.hstrip footer,html.hstrip .finale{opacity:calc(1 - var(--oa,0)*.5)}
 #sdots button{pointer-events:auto;appearance:none;border:0;padding:0;width:6px;height:6px;border-radius:999px;background:#5d5473;opacity:.7;transition:width .35s var(--ease,ease),background .25s,opacity .25s}
 #sdots button.on{width:22px;background:var(--pink);opacity:1}
 html:not(.hstrip) #sdots{display:none}
+
+/* ---- the long pages (product, architecture) as a strip: the text runs in columns the width of the screen, a scene is one screen that plays by itself. No vertical scroll. ---- */
+html.hcols{--top:max(env(safe-area-inset-top),22px);height:100%;overflow-x:auto;overflow-y:hidden;scroll-behavior:auto;overscroll-behavior:contain}
+html.hcols body{overflow:visible;height:100dvh;margin:0;padding-top:calc(var(--top) + 52px);box-sizing:border-box;column-width:100vw;column-gap:0;column-fill:auto}
+html.hcols header{padding-top:calc(var(--top) + 10px)}
+html.hcols .bar{display:block;top:auto;bottom:0}
+html.hcols .tc{display:none}
+html.hcols main{max-width:none;margin:0}
+html.hcols .full{width:auto;margin-left:0}
+html.hcols .scene,html.hcols .js .scene{height:calc(100dvh - var(--top) - 52px);border:0;break-before:column;break-after:column;break-inside:avoid;overflow:hidden}
+html.hcols .stage,html.hcols .js .stage{position:relative;top:auto;height:100%;padding:8px 0 16px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start}
+html.hcols .stage h2{font-size:clamp(26px,7.5vw,40px)}
+html.hcols .stage .viz{margin-top:6px}
+html.hcols .caps,html.hcols .js .caps{display:grid;min-height:0;gap:8px}
+html.hcols .js .cap,html.hcols .cap{position:static;opacity:1;font-size:14px;line-height:1.45}
+html.hcols footer{break-before:column}
+html.hcols .row,html.hcols .card,html.hcols .col{break-inside:avoid}
+html.hcols #sdots{display:none}
 </style>
 <script>document.documentElement.className+=' js';
 /* Inside Aiwa (or with ?strip) the page is a strip: it scrolls sideways, and a swipe up or down belongs to the application (it goes to the next profile). */
-if(document.querySelector('meta[name="aiwa-strip"]')&&(/AiwaApp/.test(navigator.userAgent)||/[?&]strip\b/.test(location.search)))document.documentElement.className+=' hstrip';</script>
+var aiwaStrip=document.querySelector('meta[name="aiwa-strip"]');
+if(aiwaStrip&&(/AiwaApp/.test(navigator.userAgent)||/[?&]strip\b/.test(location.search)))document.documentElement.className+=(aiwaStrip.getAttribute('content')==='cols'?' hcols':' hstrip');</script>
 </head>
 <body>
 <div class="bar" id="bar"></div>
@@ -482,7 +502,7 @@ if(document.querySelector('meta[name="aiwa-strip"]')&&(/AiwaApp/.test(navigator.
   <p class="lead rv" data-fr="Chaque fichier, offre et relation porte des tags, et les tags sont la seule porte.">Every file, offer and relation carries tags, and tags are the only door.</p>
 <div class="rows">
 <div class="row spot rv"><p class="mono" data-fr="Candidat, Support &amp; Ventes">Candidate, Support & Sales</p><h3 data-fr="Ouvert à l&#x27;IA d&#x27;un visiteur.">Open to a visitor's AI.</h3><p data-fr="Un fichier avec un tag dans l&#x27;une de ces catégories peut être lu et travaillé par l&#x27;IA de qui visite ta page. Le visiteur n&#x27;ouvre jamais le fichier lui-même : son IA le lit et répond.">A file with a tag in one of these categories can be read and worked by the AI of whoever visits your page. The visitor never opens the file themselves: their AI reads it and answers.</p></div>
-<div class="row spot rv"><p class="mono" data-fr="Perso">Personal</p><h3 data-fr="Seulement par un lien que tu construis.">Only through a link you build.</h3><p data-fr="Ce qui est Perso n&#x27;apparaît jamais sur la page. Cela ne sort que dans un lien que tu fabriques avec un tag à toi, pour une personne, pour un temps limité.">What is Personal never shows on the page. It leaves only in a link you make with a tag of yours, for one person, for a limited time.</p></div>
+<div class="row spot rv"><p class="mono" data-fr="Perso">Personal</p><h3 data-fr="Tu décides qui le suit.">You decide who follows it.</h3><p data-fr="Ce qui est Perso va à ceux qui suivent son tag, ou dans un lien que tu fabriques avec un tag à toi, pour une personne, pour un temps limité.">What is Personal goes to whoever follows its tag, or in a link you make with a tag of yours, for one person, for a limited time.</p></div>
 <div class="row spot rv"><p class="mono" data-fr="Dépôts publics">Public repositories</p><h3 data-fr="Lus par l&#x27;IA propre du visiteur.">Read by the visitor's own AI.</h3><p data-fr="Sans portage, l&#x27;IA du visiteur lit sur son propre moteur sans aucun accès à toi : seul ce qui est public peut être travaillé.">Without portage, the visitor's AI reads on its own engine with no access of yours: only what is public can be worked.</p></div>
 <div class="row spot rv"><p class="mono" data-fr="Dépôts privés">Private repositories</p><h3 data-fr="Lus par ton téléphone, avec portage.">Read by your phone, with portage.</h3><p data-fr="Avec portage, ton téléphone lit avec ton propre accès et répond. L&#x27;invité ne reçoit que des réponses, dans une conversation limitée en durée et en jours.">With portage your phone reads with your own access and answers. The guest receives only the answers, in a conversation that is limited in length and in days.</p></div>
 </div>
@@ -571,7 +591,7 @@ if(document.querySelector('meta[name="aiwa-strip"]')&&(/AiwaApp/.test(navigator.
     exs.forEach(function(c,k){c.classList.toggle('on',k===i);});
     $('.dots i',s).forEach(function(d,k){d.classList.toggle('on',k<=i);});
   }
-  var HS=root.classList.contains('hstrip');
+  var HS=/\bh(strip|cols)\b/.test(root.className);
   function frame(){
     tick=false;
     var h=HS?root.scrollWidth-innerWidth:root.scrollHeight-innerHeight,sc=HS?scrollX:scrollY; if(bar) bar.style.transform='scaleX('+(h>0?Math.min(1,sc/h):0)+')';
@@ -707,17 +727,17 @@ if(document.querySelector('meta[name="aiwa-strip"]')&&(/AiwaApp/.test(navigator.
     }
     function load(){ if(started) return; started=true; for(var i=0;i<n;i++){ var im=new Image(); im.decoding='async'; im.onload=draw; im.src='seq/'+dir+'/'+pad(i)+'.webp'; imgs.push(im); } draw(); }
     cv._set=function(np){ p=np; draw(); };
-    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ if(es[0].isIntersecting) load(); },{rootMargin:document.documentElement.classList.contains('hstrip')?'0px 160%':'160% 0px'}).observe(host); } else load();
+    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ if(es[0].isIntersecting) load(); },{rootMargin:/\bh(strip|cols)\b/.test(document.documentElement.className)?'0px 160%':'160% 0px'}).observe(host); } else load();
     addEventListener('resize',draw);
-    if(self){ cv._self=function(){ var r=host.getBoundingClientRect(),v=document.documentElement.classList.contains('hstrip')?(innerWidth-r.left)/(r.width+innerWidth):(innerHeight-r.top)/(r.height+innerHeight); cv._set(Math.max(0,Math.min(1,v*1.2))); }; }
+    if(self){ cv._self=function(){ var r=host.getBoundingClientRect(),v=/\bh(strip|cols)\b/.test(document.documentElement.className)?(innerWidth-r.left)/(r.width+innerWidth):(innerHeight-r.top)/(r.height+innerHeight); cv._set(Math.max(0,Math.min(1,v*1.2))); }; }
   });
   var tick=false,tc=document.getElementById('tc');
   function upd(){
     tick=false;
     document.querySelectorAll('.scene').forEach(function(s){ var v=parseFloat(s.style.getPropertyValue('--p'))||0; Array.prototype.forEach.call(s.querySelectorAll('canvas.vseq'),function(c){ if(c._set) c._set(reduce?1:v); }); });
     cvs.forEach(function(c){ if(c._self) c._self(); });
-    if(tc){ var HS2=document.documentElement.classList.contains('hstrip'),h=HS2?document.documentElement.scrollWidth-innerWidth:document.documentElement.scrollHeight-innerHeight,s=Math.round((h>0?Math.min(1,(HS2?scrollX:scrollY)/h):0)*5900); tc.textContent='00:'+String(Math.floor(s/100)).padStart(2,'0')+':'+String(s%100).padStart(2,'0'); }
-    var ph=document.querySelector('.vphones'); if(ph){ var r=ph.getBoundingClientRect(),k=Math.max(0,Math.min(1,document.documentElement.classList.contains('hstrip')?(innerWidth-r.left)/(innerWidth*.8):(innerHeight-r.top)/(innerHeight*.8))); ph.style.setProperty('--k',k.toFixed(3)); Array.prototype.forEach.call(ph.children,function(im){ im.style.setProperty('--k',k.toFixed(3)); }); }
+    if(tc){ var HS2=/\bh(strip|cols)\b/.test(document.documentElement.className),h=HS2?document.documentElement.scrollWidth-innerWidth:document.documentElement.scrollHeight-innerHeight,s=Math.round((h>0?Math.min(1,(HS2?scrollX:scrollY)/h):0)*5900); tc.textContent='00:'+String(Math.floor(s/100)).padStart(2,'0')+':'+String(s%100).padStart(2,'0'); }
+    var ph=document.querySelector('.vphones'); if(ph){ var r=ph.getBoundingClientRect(),k=Math.max(0,Math.min(1,/\bh(strip|cols)\b/.test(document.documentElement.className)?(innerWidth-r.left)/(innerWidth*.8):(innerHeight-r.top)/(innerHeight*.8))); ph.style.setProperty('--k',k.toFixed(3)); Array.prototype.forEach.call(ph.children,function(im){ im.style.setProperty('--k',k.toFixed(3)); }); }
   }
   addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(upd); } },{passive:true}); addEventListener('aiwa-tick',function(){ if(!tick){ tick=true; requestAnimationFrame(upd); } }); addEventListener('resize',upd); setTimeout(upd,60); upd();
 })();
@@ -746,7 +766,7 @@ if(document.querySelector('meta[name="aiwa-strip"]')&&(/AiwaApp/.test(navigator.
 
 /* ===== the strip, as a carousel: each screen leans while it passes (depth), and a line of dots says where she is and takes her anywhere ===== */
 (function(){
-  var root=document.documentElement; if(!root.classList.contains('hstrip')) return;
+  var root=document.documentElement; if(!/\bh(strip|cols)\b/.test(root.className)) return;
   var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
   var panes=[].slice.call(document.querySelectorAll('.scene, main section > *, .rows > *, .cards > *, .cols > *, footer, .vnet, .finale'));
   var chapters=[].slice.call(document.querySelectorAll('.scene, main section, footer, .vnet, .finale'));
