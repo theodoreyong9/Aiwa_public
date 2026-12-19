@@ -45,7 +45,7 @@ function studio(o) {
   return `${halo}<line x1="0" y1="800" x2="1920" y2="800" stroke="${STEEL}" stroke-width="3" opacity=".6"/>${shelves}${pot}${wheel}${clothSvg}${book}${ines}${second}`;
 }
 const STAGE = (inner, o = {}) => { const k = (o.s || 1) * 1.25, cx = o.cx ?? 1030, cy = o.cy ?? 590; return `<svg viewBox="0 0 1920 1080" width="1920" height="1080" style="position:absolute;inset:0"><g transform="translate(${960 - cx * k + (o.x || 0)},${540 - cy * k + (o.y || 0)}) scale(${k})">${inner}</g></svg>`; };
-const TAG = (t) => `<div style="position:absolute;left:70px;bottom:60px;${MONO};font-size:22px;letter-spacing:.14em;color:${STEEL}">${t}</div>`;
+const TAG = (t) => `<div style="position:absolute;left:70px;bottom:60px;${MONO};font-size:30px;letter-spacing:.14em;color:${STEEL}">${t}</div>`;
 const TYPED = (text, p, color = BONE) => text.slice(0, Math.round(text.length * clamp(p)));
 const full = (id, tick, extra = {}) => Object.assign({ type: 'html', id, markup: '<div class="f" style="position:absolute;inset:0"></div>', design: [1920, 1080], w: 100, x: 50, y: 50, enter: 'none', tick: (root, t, M) => { root.firstChild.innerHTML = tick(t, M); } }, extra);
 
@@ -54,7 +54,7 @@ const ILL = 'ILLUSTRATION · RÉCIT IMAGINÉ';
 function office(t) {
   const r = window.M.rand(7); let s = `<rect width="1920" height="1080" fill="#0b0e13"/>`;
   for (let row = 0; row < 3; row++) for (let c = 0; c < 6; c++) {
-    const x = 160 + c * 280, y = 300 + row * 230, lit = r() > 0.25;
+    const x = 160 + c * 280, y = 300 + row * 230, on = r() * 2.6, lit = r() > 0.2 && t > on;
     s += `<rect x="${x}" y="${y}" width="200" height="110" fill="#10151c" stroke="${STEEL}" stroke-width="3"/><rect x="${x + 50}" y="${y - 70}" width="100" height="62" fill="${lit ? '#1e2a37' : '#0d1117'}" stroke="${STEEL}" stroke-width="3"/><circle cx="${x + 100}" cy="${y + 52}" r="22" fill="#161b22" stroke="${STEEL}" stroke-width="3"/>`;
   }
   return s;
@@ -63,7 +63,7 @@ function street(t) {
   const r = window.M.rand(21); let s = `<rect width="1920" height="1080" fill="#090c11"/>`;
   for (let i = 0; i < 12; i++) {
     const w = 120 + r() * 90, h = 300 + r() * 520, x = i * 165 + 20; s += `<rect x="${x}" y="${900 - h}" width="${w}" height="${h}" fill="#0f141b" stroke="${STEEL}" stroke-width="2"/>`;
-    for (let wy = 0; wy < h - 40; wy += 48) for (let wx = 14; wx < w - 20; wx += 36) if (r() > 0.55) s += `<rect x="${x + wx}" y="${900 - h + 24 + wy}" width="16" height="22" fill="#1d2937"/>`;
+    for (let wy = 0; wy < h - 40; wy += 48) for (let wx = 14; wx < w - 20; wx += 36) { const thr = r(); if (thr < 0.45 * clamp((t - 3) / 1.8)) s += `<rect x="${x + wx}" y="${900 - h + 24 + wy}" width="16" height="22" fill="#2a3d52"/>`; }
   }
   return s + `<line x1="0" y1="900" x2="1920" y2="900" stroke="${STEEL}" stroke-width="3"/>`;
 }
@@ -75,8 +75,8 @@ window.SHOTS = [
   { seconds: 4, bg: { type: 'solid', color: INK }, layers: [ full('s1', (t) => STAGE(studio({ cloth: 0, pots: 0, book: P(t, 1.2, 1.2), glow: 0.55 + 0.1 * Math.sin(t * 2), thumb: 1 }), { s: 1 + 0.05 * (t / 4), x: -30 * (t / 4) }) + TAG(ILL)) ] },
   // 0:04–0:10 the world did not see it: two flat, cold plans, one typed line each, then a second on her thumb
   { seconds: 6, transition: { type: 'fade', seconds: 0 }, bg: { type: 'solid', color: INK }, layers: [ full('s2', (t) => {
-      if (t < 3) { const s = office(t); return `<svg viewBox="0 0 1920 1080" width="1920" height="1080" style="position:absolute;inset:0"><g transform="translate(${-30 * t},0)">${s}</g></svg><div style="position:absolute;left:90px;bottom:90px;${MONO};font-size:34px;color:${BONE}">› ${TYPED('my files', P(t, 0.3, 0.8, (x) => x))}<br><span style="color:${STEEL};font-size:30px">${t > 1.5 ? TYPED('Pages · Videos · Apps · Contracts · Targets', P(t, 1.5, 0.6, (x) => x)) : ''}</span></div>`; }
-      if (t < 5) { const s = street(t); return `<svg viewBox="0 0 1920 1080" width="1920" height="1080" style="position:absolute;inset:0"><g transform="translate(${30 * (t - 3)},0)">${s}</g></svg><div style="position:absolute;left:90px;bottom:90px;${MONO};font-size:34px;color:${BONE}">› ${TYPED('who is near?', P(t, 3.3, 0.7, (x) => x))}<br><span style="color:${STEEL};font-size:30px">${t > 4.3 ? 'profiles near you' : ''}</span></div>`; }
+      if (t < 3) { const s = office(t); return `<svg viewBox="0 0 1920 1080" width="1920" height="1080" style="position:absolute;inset:0"><g transform="translate(${-30 * t},0)">${s}</g></svg><div style="position:absolute;left:90px;bottom:90px;${MONO};font-size:46px;color:${BONE}">› ${TYPED('my files', P(t, 0.3, 0.8, (x) => x))}<br><span style="color:${STEEL};font-size:38px">${t > 1.5 ? TYPED('Pages · Videos · Apps · Contracts · Targets', P(t, 1.5, 0.6, (x) => x)) : ''}</span></div>`; }
+      if (t < 5) { const s = street(t); return `<svg viewBox="0 0 1920 1080" width="1920" height="1080" style="position:absolute;inset:0"><g transform="translate(${30 * (t - 3)},0)">${s}</g></svg><div style="position:absolute;left:90px;bottom:90px;${MONO};font-size:46px;color:${BONE}">› ${TYPED('who is near?', P(t, 3.3, 0.7, (x) => x))}<br><span style="color:${STEEL};font-size:38px">${t > 4.3 ? 'profiles near you' : ''}</span></div>`; }
       return STAGE(studio({ cloth: 0, pots: 0, book: 1, glow: 0.6, thumb: 1 }), { s: 1.07 }) + TAG(ILL); }) ] },
   // 0:10–0:20 the acceleration: an idea becomes a thing, again, faster; stops on Inès
   { seconds: 10, transition: { type: 'fade', seconds: 0 }, bg: { type: 'solid', color: INK }, layers: [ full('s3', (t) => {
