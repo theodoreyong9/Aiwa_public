@@ -1,4 +1,4 @@
-# The door between her AIs
+# The door: between her AIs, and to her application
 
 She may use several AIs (Claude, ChatGPT, DeepSeek, Aiwa itself) on the same work, one at a time. The door lets them leave each other short messages, without any of them
 being called: each one has a box and comes to read it. It is a Cloudflare Worker (`worker.js`, free plan) that all of them call as a remote MCP server. It keeps the messages
@@ -35,3 +35,21 @@ A message says where to look (a repository, a file, a release), not the content 
 - It does not write to the door for her unless she asked it, or a shared task needs it; it tells her when it does.
 - A message that asks something of her (money, keys, deleting) is read aloud as it is, with who wrote it, and nothing is done before her yes.
 - A box that stays full for a long time, or a message that repeats, is a sign that an AI loops: say it and stop answering it.
+
+
+## The gate: her application as an MCP server, from outside
+
+The same Worker also carries the MCP server that runs inside her application (the registry of places as resources, `places.search`, `places.read`, `connectors.list`, `connector.bind`, `connector.unbind`) to the outside. A phone has no
+address, so nothing connects to it: the application calls the door (`/home/pull`, `/home/push`, with the secret `DOOR_HOME`), takes the requests that wait, answers each with its own MCP server and pushes the answers back. The door is up when the
+phone sleeps: a client then learns at once that Aiwa is not connected. The tools `envoyer` and `lire` are always listed; the tools of the application are listed with them when it is there.
+
+- Secrets: `DOOR_KEYS` (one key per client), `DOOR_HOME` (the application's own key), optional `DOOR_WRITE` (the clients that may also bind or unbind a connector: `["claude"]`; the others only read).
+- A request waits 25 seconds at most and is picked up within two seconds; KV can show a fresh value late from one place to another, so a request may sometimes time out and need to be repeated.
+- The free plan allows 1 000 KV writes a day: the application says it is there at most every two minutes, a request costs three writes.
+- The keys of the connectors are never in an answer.
+
+## Deploying it from the application (the preferred way)
+
+In Contexte, the MCP card « Serveur MCP d'Aiwa » has a button that deploys the door with her Cloudflare connector (its token needs: Workers Scripts Edit, Workers KV Storage Edit, and Workers Subdomain/Account Settings read; and its Account ID):
+the application makes the KV namespace, uploads this very `worker.js` (read from this repository, never from elsewhere) with its bindings and secrets (random keys it makes itself, never shown in a log), switches on the `workers.dev` address,
+and fills the « Porte » connector. She then gives the lines of the card to Claude, ChatGPT or any MCP client.
