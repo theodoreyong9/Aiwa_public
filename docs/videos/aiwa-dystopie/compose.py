@@ -5,7 +5,7 @@ Needs: node + playwright (the video-kit), ffmpeg, python3 + numpy, the voices of
 (« screen »); 4. the voices (the author's text, word for word), the bed (bed.py), the inserts' own sound; 5. the mix and the film."""
 import json, os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..", "..", "..")
-OUT = sys.argv[1] if len(sys.argv) > 1 else "/tmp/dys2"; os.makedirs(os.path.join(OUT, "seg"), exist_ok=True); os.makedirs(os.path.join(OUT, "audio"), exist_ok=True)
+OUT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else "/tmp/dys2"); os.makedirs(os.path.join(OUT, "seg"), exist_ok=True); os.makedirs(os.path.join(OUT, "audio"), exist_ok=True)
 WITNESS = os.environ.get("AIWA_WITNESS", "siwis")      # « siwis » (deepened and slowed), or « tom » (a man's Piper voice, slowed without changing its pitch)
 K = 0.92 if WITNESS == "tom" else 0.86                   # the speed at which the Witness is played
 FPS = 24
