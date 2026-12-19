@@ -47,7 +47,8 @@ def load_sherpa_kokoro(lang):
 
 def load_sherpa(lang='fr'):
     """The Piper voice through sherpa-onnx (French "siwis medium", English "ryan high"), or None (see voice-setup.sh; SHERPA_VOICE_DIR overrides the place)."""
-    name, file = ('vits-piper-en_US-ryan-high', 'en_US-ryan-high.onnx') if lang == 'en' else ('vits-piper-fr_FR-siwis-medium', 'fr_FR-siwis-medium.onnx')
+    fr = os.environ.get('AIWA_FR_PIPER', 'siwis-medium')            # another French Piper voice: 'tom-medium' (a man), 'upmc-medium'…: the model must be in ~/.cache/aiwa-video/vits-piper-fr_FR-<name>/
+    name, file = ('vits-piper-en_US-ryan-high', 'en_US-ryan-high.onnx') if lang == 'en' else (f'vits-piper-fr_FR-{fr}', f'fr_FR-{fr}.onnx')
     d = os.environ.get('SHERPA_VOICE_DIR') or os.path.join(os.path.expanduser('~'), '.cache', 'aiwa-video', name)
     onnx = os.path.join(d, file)
     if not os.path.exists(onnx):

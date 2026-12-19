@@ -4,8 +4,8 @@ the inserts of the last film (`../aiwa-real/aiwa-real-1080p.mp4`) laid after the
   python3 plan.py            (measures nothing: it reads measures.json, made by `sh compose.sh measure`)"""
 import json, os
 HERE = os.path.dirname(os.path.abspath(__file__))
-SLOW = 1 / 0.86      # the voice of the Witness is played at 86 % of its speed: deeper, slower, longer
-M = json.load(open(os.path.join(HERE, "measures.json")))       # { "lines": [seconds…] in the order of V1_LINES, "elle": seconds }
+M = json.load(open(os.path.join(HERE, "measures.json")))       # { "lines": [seconds…] in the order of V1_LINES, "elle": seconds, "slow": the factor the Witness is slowed by }
+SLOW = M.get("slow", 1 / 0.86)      # the voice of the Witness is played slower: longer
 V1 = [  # (sequence, text, pause after, in seconds)
  ("S1", "C'était devant nos yeux.", 1.3), ("S1", "Mais on n'était pas prêts.", 1.8), ("S1", "Transformer une question en une réponse.", 1.1), ("S1", "Ça n'avait rien à voir avec de l'automatisation.", 1.3), ("S1", "Bordel, personne ne connaît le résultat d'avance.", 2.4),
  ("S2", "L'IA était capable de compresser le temps entre une idée et une création avec un ratio illimité.", 0.9), ("S2", "L'auto-amplification.", 1.0), ("S2", "Et on regardait ailleurs.", 1.3), ("S2", "Mais comment éviter ça ?", 2.2),
