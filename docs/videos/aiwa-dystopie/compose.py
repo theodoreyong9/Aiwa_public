@@ -29,6 +29,11 @@ REAL = os.path.join(HERE, "..", "aiwa-real", "aiwa-real-1080p.mp4"); FOOT = os.p
 def run(*a, **k): subprocess.run(list(a), check=True, **k)
 def ff(*a): run("ffmpeg", "-y", "-loglevel", "error", *a)
 F = lambda t: int(round(t * FPS))
+# the 1080p of the last film is not kept in the repository (it is a release file): the 720p that is kept is brought to 1920x1080 (no crop, same picture)
+if not os.path.exists(REAL):
+    small = os.path.join(HERE, "..", "aiwa-real", "aiwa-real-720p.mp4")
+    REAL = os.path.join(__import__("tempfile").gettempdir(), "aiwa-real-1080p-from720.mp4")
+    if not os.path.exists(REAL): ff("-i", small, "-vf", "scale=1920:1080:flags=lanczos,setsar=1", "-c:v", "libx264", "-crf", "12", "-preset", "fast", "-pix_fmt", "yuv420p", "-c:a", "copy", REAL)
 COLD = "eq=saturation=0.22:contrast=1.12:brightness=-0.07,colorbalance=bs=0.2:bm=0.12:bh=0.06,noise=alls=11:allf=t,vignette=PI/4"
 V = "-c:v libx264 -crf 15 -preset fast -pix_fmt yuv420p -r 24".split()
 segs = []            # (name, start_s, end_s, kind, args)

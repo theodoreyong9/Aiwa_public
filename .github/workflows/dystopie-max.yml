@@ -10,8 +10,12 @@ on:
       witness:
         description: 'The voice of the Witness: tom (a man, Piper) or siwis (a woman, deepened)'
         default: 'tom'
+      reuse_run:
+        description: 'Number of an earlier run whose 3D plans are kept (no new render): empty renders them'
+        default: ''
 jobs:
   shots:
+    if: ${{ inputs.reuse_run == '' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 340
     strategy:
@@ -35,6 +39,7 @@ jobs:
 
   film:
     needs: shots
+    if: ${{ !cancelled() && (needs.shots.result == 'success' || needs.shots.result == 'skipped') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     steps:
@@ -53,7 +58,11 @@ jobs:
           D="$HOME/.cache/aiwa-video"; V=vits-piper-fr_FR-tom-medium
           if [ ! -s "$D/$V/fr_FR-tom-medium.onnx" ]; then curl -fsSL -o "$D/$V.tar.bz2" "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/$V.tar.bz2" && tar -xjf "$D/$V.tar.bz2" -C "$D" && rm -f "$D/$V.tar.bz2" || echo "::warning::the voice tom is not available: the Witness will be siwis"; fi
       - uses: actions/download-artifact@v4
-        with: { path: shots-dl, pattern: 'shots3d-*' }
+        with:
+          path: shots-dl
+          pattern: 'shots3d-*'
+          run-id: ${{ inputs.reuse_run != '' && inputs.reuse_run || github.run_id }}
+          github-token: ${{ github.token }}
       - name: The film
         run: |
           mkdir -p out/shots3d && for d in shots-dl/shots3d-*; do n=${d#shots-dl/shots3d-}; mkdir -p out/shots3d/$n && cp -r "$d"/. out/shots3d/$n/; done
