@@ -1,0 +1,74 @@
+name: dystopie-max
+# The film « Le recommencement » at the level of the video skills: real 3D plans (Blender, CPU, Cycles) of the dystopian world, then the whole montage (voices, the last film inserted untouched, the sound).
+# Run by hand. Nothing is published: the film and its contact sheet are an artifact of the run (download, look, then decide).
+on:
+  workflow_dispatch:
+    inputs:
+      samples:
+        description: 'Cycles samples per image (denoised): 20 is a first look, 48 is the film'
+        default: '20'
+      witness:
+        description: 'The voice of the Witness: tom (a man, Piper) or siwis (a woman, deepened)'
+        default: 'tom'
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shot: [city, tower]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: pip install bpy numpy
+      - name: Render the 3D plan
+        run: |
+          cd docs/videos/aiwa-dystopie/blender
+          python3 city.py -- --shot ${{ matrix.shot }} --out "$GITHUB_WORKSPACE/shots3d/${{ matrix.shot }}" --width 1280 --height 720 --samples ${{ inputs.samples }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shots3d-${{ matrix.shot }}
+          path: shots3d/${{ matrix.shot }}
+          retention-days: 7
+
+  film:
+    needs: shots
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Tools (ffmpeg, the browser of the video-kit, the voices)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install numpy soundfile "sherpa-onnx<2"
+          cd skills/kit/video-kit && npm install --no-audit --no-fund playwright && npx playwright install --with-deps chromium
+          cd "$GITHUB_WORKSPACE" && sh skills/kit/video-kit/src/voice-setup.sh
+          # a man's voice for the Witness (the sherpa-onnx release of the Piper voices); without it the film falls back on « siwis »
+          D="$HOME/.cache/aiwa-video"; V=vits-piper-fr_FR-tom-medium
+          if [ ! -s "$D/$V/fr_FR-tom-medium.onnx" ]; then curl -fsSL -o "$D/$V.tar.bz2" "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/$V.tar.bz2" && tar -xjf "$D/$V.tar.bz2" -C "$D" && rm -f "$D/$V.tar.bz2" || echo "::warning::the voice tom is not available: the Witness will be siwis"; fi
+      - uses: actions/download-artifact@v4
+        with: { path: shots-dl, pattern: 'shots3d-*' }
+      - name: The film
+        run: |
+          mkdir -p out/shots3d && for d in shots-dl/shots3d-*; do n=${d#shots-dl/shots3d-}; mkdir -p out/shots3d/$n && cp -r "$d"/. out/shots3d/$n/; done
+          W="${{ inputs.witness }}"; [ "$W" = tom ] && [ ! -s "$HOME/.cache/aiwa-video/vits-piper-fr_FR-tom-medium/fr_FR-tom-medium.onnx" ] && W=siwis
+          AIWA_WITNESS="$W" AIWA_REMEASURE=1 python3 docs/videos/aiwa-dystopie/compose.py out
+          ffmpeg -y -loglevel error -i out/le-recommencement.mp4 -vf "fps=1/10,scale=320:-1,tile=5x5" -frames:v 1 out/contact-sheet.png
+          ffmpeg -y -loglevel error -i out/le-recommencement.mp4 -vf scale=1280:720 -c:v libx264 -crf 24 -preset medium -c:a aac -b:a 128k out/le-recommencement-720p.mp4
+          python3 skills/kit/video-kit/src/sound-check.py out/le-recommencement.mp4 > out/sound-check.json || true
+          node skills/kit/video-kit/src/cli.js check out/le-recommencement.mp4 > out/check.json || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: le-recommencement
+          path: |
+            out/le-recommencement-720p.mp4
+            out/contact-sheet.png
+            out/sound-check.json
+            out/check.json
+          retention-days: 14
