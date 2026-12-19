@@ -1,14 +1,10 @@
-# Brief — « Le recommencement » (stage 1)
+# Brief — « Le recommencement », version 2 (stage 1)
 
-- **Context**: Aiwa is a social and economic operating system for human–AI cooperation: each person has their own AI, contexts travel sealed, everything lives in the person's own GitHub. A first film (`aiwa-ui`, 59 s) states it in words. This film gives it a **story**.
-- **The tension** (true and human): starting over costs fear. A closed studio, an empty shelf, a blank page. The cost of a new attempt (time, pride, tools) is what stops people.
-- **The idea, chosen** (among: the tension shown / a before and after in one gesture / the product as a character / a ritual): **a retrospective told from a later time** — someone says how it began, over a world that did not see it coming; the name is kept back; the existing film arrives as a **found archive**, the proof. One person (Inès) opens and closes the story.
-- **Why not the other ideas**: a catalogue of features is a brochure (the first film already is the list); a pure dystopia has nothing to show of what Aiwa really does.
-- **One proposition**: *Starting over stopped being frightening — because everyone came with their own.* The viewer must remember: **AIWA — your universe, your will.**
-- **Audience and tone**: people who build or sell alone; calm, a little grave, never boastful. French voice, English on screen (as the first film), subtitles in French.
-- **Length**: ~85 s, 16:9 1920×1080 (a 9:16 recomposition later). No call to action beyond the name (the first film carries « Comment aiwa »).
-- **Pre-mortem** (three ways to fail and what prevents each):
-  1. *The first 3 seconds do not hold* → the hook is Inès at night in an empty studio, her thumb above a phone that does not type, and a voice: « C'était devant nos yeux. »
-  2. *It looks like every dystopia* → the world is shown as ordinary and silent, never as ruins; the only strange thing is how fast an idea becomes a thing.
-  3. *The proof is not believable* → the proof is the real film, and a real line typed by the real product (`✓ page.html, in your repository`); nothing is claimed that is not in `facts.md`.
-- **Art direction**: see `style.md`. **Voices**: five (see `script.md`).
+- **What it is**: a told story from a later time: the author's text, a dystopia without a villain — an AI that does not destroy humanity but changes its capacity to create, to start again, to speak, to make value. The film of Aiwa (the last one, `aiwa-real`) arrives three times as **the proof**, untouched, and the name comes last.
+- **The tension**: a world that had it before its eyes and was not ready; then a change so deep that the old categories stop working.
+- **One proposition**: *everything that follows began with a question turned into an answer — and, for each, with their own.* What to keep: **AIWA — your universe, your will.**
+- **Tone**: grave, tired, close; a voice that knows; one human line (« Dis-moi qui tu veux être ») answered by « Renaître, putain » with an intensity that breaks the calm.
+- **Length**: ~3 min 14 s, 16:9 1920×1080. Voice in French (the author's text), the inserts in their own English.
+- **Order** (the author's plan, seven sequences): 1 le constat · 2 l'accélération · 3 elle était là · 4 le recommencement · 5 la révélation (insert 1) · 6 les prophéties (insert 2) · 7 le nouvel univers (insert 3, the name, silence).
+- **Pre-mortem**: (1) the first seconds do not hold → an image that moves from the first second (real night cities), a first line that is a statement, not a title; (2) it looks like every dystopia → no ruins, no red; the world is ordinary and silent; the strangeness is the speed; (3) the inserts feel pasted on → each is prepared by the lines before it and left alone (their own sound, no voice over them).
+- **Art direction**: see `style.md`.
