@@ -1,10 +1,8 @@
 # Style sheet (the whole film)
 
-- **Two worlds, one rule**: *the world* is cold and desaturated, grain 0.12, wide and still; *AIWA* is black with the one gradient pink #f47bcb → violet #8b50d8 → cyan #55d9ed (the site's tokens), grain 0.05, close and alive. The color arrives **once**, at the archive; before it, only a warm point: the phone's light on Inès.
-- **Palette of the world**: ink #07090d, steel #5c6672, bone #d9d6cf, the phone's white #e9f1ff. No other color until 0:52.
-- **Type**: Geist Mono 400 for the machine and the archives (lowercase, small); Geist 800 uppercase for the archive's statements (as in `aiwa-ui`); Instrument Serif italic for the one human line on screen. 2 to 8 words per shot.
-- **Camera**: slow push-in on Inès; the world shots are locked-off, then the montage accelerates (cuts from 3 s down to 0.8 s between 0:14 and 0:26) and **stops** on her face. The archive is shown as a found film: a thin frame, a timecode, a little scan.
-- **Rhythm**: 96 bpm (2.5 s a bar); the cuts and the key words fall on the beat; each sequence starts on a bar; one silence of 2 s before the name.
-- **Light**: the phone is Inès's key light; in the archive the orbs light what they touch.
-- **Grade**: grain, vignette 0.5; the archive is slightly lifted, with its own colors, never graded to match the world — the difference is the point.
-- **Sound identity**: room tone; archive murmurs without a single intelligible word (no invented quote); a low pulse that starts at 0:14 and stops at 0:26; the keys of the typed lines; a sonar ping when « elle » answers; silence before the name.
+- **Two worlds**: *the world* is cold, desaturated, grainy (real night footage, graded to steel blue, slow push-ins); *AIWA* is the film `aiwa-real` untouched, with its own colours (pink, cyan, violet, the 3D spheres). No colour in the world until « Renaître » (a single pink-violet bloom); then colour returns only with the inserts.
+- **Palette of the world**: ink #07090d, steel #5c6672, bone #d9d6cf, phone-white #e9f1ff; the bloom: the site's pink #f47bcb / violet #8b50d8 / cyan #55d9ed.
+- **Type**: Geist Mono for the machine (lowercase, small, typed), Geist 800 uppercase for single words (« RENAÎTRE »), nothing else. 1 to 6 words on screen.
+- **Camera**: slow push-ins and drifts on the footage; the montage accelerates in sequence 2 (cuts from 2.4 s to 0.3 s) and stops dead; sequence 3 is almost still (hypnotic); sequence 4 breaks and rebuilds a silhouette of particles three times, each faster.
+- **Rhythm**: free in the world (the voice sets it), strict in sequence 2 (a pulse that shortens), then the film's own rhythm in the inserts.
+- **Sound identity**: room tone; no intelligible crowd (no invented quote); a low pulse in sequence 2 that **stops**; silence before « Renaître »; a deep boom with the bloom; the inserts' own music and voice at full; the end: a short silence after « Your universe. Your will. ».

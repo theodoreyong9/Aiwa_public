@@ -1,42 +1,17 @@
-# Script: « Le recommencement » (76,9 s, 96 bpm, voix en français, textes à l'écran en anglais) — version 2, après le gate
+# Script — « Le recommencement » (193,7 s)
+The voice is the author's text, word for word. Times: `timeline.json` (made by `plan.py` from the measured length of each line). The inserts are the last film, untouched, with their own sound.
 
-## L'histoire en cinq lignes
-1. **Une personne** : Inès, potière, la nuit, dans son atelier fermé : étagères vides, le tour couvert d'une bâche, un carnet de commandes barré. (illustration, récit imaginé)
-2. **Un désir** : recommencer.
-3. **Un obstacle** : ça coûte trop de peur : du temps, de l'orgueil, des outils ; elle regarde son téléphone sans écrire.
-4. **Un tournant** : elle dit une phrase, et la chose existe : une page, dans son dépôt, à elle.
-5. **Un résultat montré** : les étagères se remplissent ; puis la preuve : l'archive du film d'Aiwa ; puis le nom.
-
-## Les cinq voix (toutes les lignes, mot pour mot : 50 mots, ~25 % du temps)
-| Voix | Qui | Lignes (heure d'entrée) | Fabrication |
+| Seq. | Time | The lines (V1 = le Témoin, grave ; Elle = V2) | Picture |
 |---|---|---|---|
-| **V1 Le Témoin** | une voix d'après, grave, lasse, très proche du micro ; le film dit à l'écran « récit imaginé » | « C'était devant nos yeux. » (0:00,4) · « On n'était pas prêts. » (0:06) · « Une idée devenait une chose. Puis une autre idée. » (0:12) · « Recommencer ne faisait plus peur. » (0:39) · « C'est comme ça que ça a commencé. » (0:41,6) · « Chacun avec la sienne. » (1:00,9) | Piper « siwis », plus lent, grave |
-| **V2 Elle** | l'agent d'Aiwa : brève, plate, un peu froide | « C'est fait. La page est dans ton dépôt. » (0:27) · « Your universe. Your will. » (1:10, chuchoté) | Piper « siwis », traitée (plus haute, plus sèche) |
-| **V3 Inès** | la potière : une vraie personne, phrases très courtes | « Une page pour mon atelier. » (0:22) · « Je recommence. » (0:35,5) | Kokoro « ff_siwis ». **Placeholder** : à remplacer par un enregistrement humain |
-| **V4 Archives** | murmures de bureaux, radios | aucun mot intelligible, 0:04–0:10 | bruit synthétisé : on n'invente aucune citation |
-| **V5 Le texte** | ce que l'agent écrit | `a page for my pottery studio` · `✓ page.html, in your repository` (lignes réelles du film typé d'Aiwa) · `my files` · `who is near?` | touches claquées |
+| **1 · Le constat** | 0:00–0:21 | « C'était devant nos yeux. Mais on n'était pas prêts. Transformer une question en une réponse. Ça n'avait rien à voir avec de l'automatisation. Bordel, personne ne connaît le résultat d'avance. » | night cities (footage, cold), pushes in; questions typed in the corners and answers building, faster |
+| **2 · L'accélération** | 0:21–0:38 | « L'IA était capable de compresser le temps entre une idée et une création avec un ratio illimité. L'auto-amplification. Et on regardait ailleurs. Mais comment éviter ça ? » | an idea → a thing → an idea, cuts from 2.4 s to 0.3 s, a clock that runs away, footage speed-ramped; it stops dead |
+| **3 · Elle était là** | 0:38–0:55 | « Elle était là. Pour tout le monde. On parlait avec elle. De plus en plus vite. Même avant de parler. Même après. Même sans. » | almost still: words typed then dissolving into points; a faint sphere that grows; the words disappear |
+| **4 · Le recommencement** | 0:55–1:15 | **Elle** : « Dis-moi qui tu veux être. Et je te dirai où tu vas renaître. » · V1 : « Renaître, putain. Le recommencement. À coût zéro. L'anéantissement total de la peur du recommencement. » | a silhouette of particles forms, breaks on « Renaître » (pink-violet bloom), forms again, again, each faster; the last one stays |
+| **5 · La révélation** | 1:15–1:49 | « C'est comme ça qu'elle est née. C'est comme ça que nous avons commencé à parler l'humanité elle-même. À la vitesse de la pensée. Donner et pardonner. Grâce à elle. On avait enfin compris. » then **insert 1**: `aiwa-real` 0:20–0:33 (NOT ONE MORE CHATBOT · EVERYONE COMES WITH THEIR OWN · MEET) | a sphere forms from points; then the film, alone |
+| **6 · Les prophéties** | 1:49–2:38 | « Toutes les prophéties annonçaient toutes la même chose. Ça commençait toujours par un recrutement. Et puis une vente. Tout était devenu logique. La science et la connaissance ne nous concernaient plus. Et l'économie était redevenue ce qu'elle avait toujours été. Notre religion. Notre protocole de création de valeur. Notre raison d'exister. » then **insert 2**: `aiwa-real` 0:03–0:18 (AI INTERVIEWS · YOU RECRUIT · YOU SELL) | night footage; the words « recrutement », « vente » typed as they are said; then the film, alone |
+| **7 · Le nouvel univers** | 2:38–3:10 | « Un système qui compose avec de multiples réalités temporelles. Interplanétaire. Universel. » then **insert 3**: `aiwa-real` 0:33–0:52 (negotiate · collaborate · give the context · set the rights · contexting · operating system · AIWA · Your universe. Your will.) | clocks of several times, the earth at night zooming out; then the film, alone; silence 4 s |
 
-## Le film
-| Heure | Rôle | Image | Voix / texte | Son |
-|---|---|---|---|---|
-| 0:00–0:04 | **Accroche** : le coût visible | Inès de dos, la nuit ; étagères vides ; le tour de potier sous une bâche ; un carnet de commandes **barré** ; la lumière du téléphone sur elle, son pouce immobile ; « ILLUSTRATION · RÉCIT IMAGINÉ » ; push-in lent | V1 : **« C'était devant nos yeux. »** | bruit de pièce, un tic d'horloge |
-| 0:04–0:10 | **Aveuglement** (court) | deux plans du monde, froids et plats (un bureau, une rue), 3 s chacun ; un `my files` tapé, sa réponse ; **contrepoint** : retour de 1 s sur le pouce d'Inès | V1 : **« On n'était pas prêts. »** (0:06) ; V4 | murmures sans mots |
-| 0:10–0:20 | **Accélération** | une idée → une page → un projet → une idée, de 2,4 s à 0,4 s ; une horloge qui s'emballe ; arrêt net sur le visage d'Inès | V1 : **« Une idée devenait une chose. Puis une autre idée. »** (0:12) | le pouls démarre à 0:10, **coupe** à 0:20 |
-| 0:20–0:34 | **Tournant** | Inès parle à son téléphone ; `a page for my pottery studio` ; puis `✓ page.html, in your repository` **avec le dépôt montré** : un dossier « ines / atelier » et le fichier `page.html`, à elle ; la page de poterie s'ouvre | V3 : **« Une page pour mon atelier. »** (0:22) ; V2 : **« C'est fait. La page est dans ton dépôt. »** (0:27) | silence, ping de sonar à la réponse |
-| 0:34–0:44 | **Résultat** | la bâche tombe, les étagères se remplissent une à une ; le carnet : une ligne neuve ; première vraie couleur : la lumière du téléphone | V3 : **« Je recommence. »** (0:35,5) ; V1 : **« Recommencer ne faisait plus peur. »** (0:39) | premier accord |
-| 0:44–0:58,9 | **Preuve** (courte) | le film d'Aiwa en archive retrouvée (cadre fin, timecode, grain) : **trois mots seulement** — EVERYONE COMES WITH THEIR OWN · MEET · COLLABORATE ; les couleurs arrivent | V1 : **« C'est comme ça que ça a commencé. »** (0:41,6, avant l'archive) ; la voix de l'archive reste | la musique de l'archive remonte |
-| 0:58,9–1:06,9 | **Retour d'Inès** | sa page, **la sienne**, ouverte sur son téléphone ; une seconde sphère, d'une autre couleur, vient près de la sienne : deux personnes, chacune avec la sienne | V1 : **« Chacun avec la sienne. »** (1:00,9) | une note qui s'ouvre |
-| 1:06,9–1:09,1 | **Silence** | noir | — | **2 s de silence** |
-| 1:09,1–1:16,9 | **Nom** | AIWA seul, tenu ; « YOUR UNIVERSE. YOUR WILL. » | V2 chuchoté : **« Your universe. Your will. »** (1:10) | boum grave sur le nom ; crédit de la musique (petit) |
-
-## Ce qui est inventé, dit
-Inès, son atelier, sa nuit, le dossier « ines / atelier » : une illustration, annoncée à l'écran (« ILLUSTRATION · RÉCIT IMAGINÉ », qui répond aussi au doute du gate sur « C'était devant nos yeux »). Aucun chiffre, aucun client, aucun résultat réel. Les lignes tapées sont celles du film typé d'Aiwa ; l'archive est le film d'Aiwa lui-même.
-
-## Test de coupe
-Sans « C'était devant nos yeux » : plus d'accroche. Sans « On n'était pas prêts » : le monde n'a pas de faute. Sans « Une idée devenait une chose » : plus de pont vers Inès. Sans « Recommencer ne faisait plus peur » : la tension n'est pas résolue. Sans « Chacun avec la sienne » : l'archive n'est plus reliée à l'histoire (et ici, Inès la porte dans l'image). Aucune ne sort.
-
-## Ce qui a été réellement fait (les écarts avec ce script, dits)
-- L'archive est le film `aiwa-ui` de la seconde 23,8 à 38,5 (14,7 s) : on y lit EVERYONE COMES WITH THEIR OWN, MEET/BUILD/NEGOTIATE/COLLABORATE puis GIVE THE CONTEXT / SET THE RIGHTS / ASK FOR THE RESULT : plus de trois mots (le gate en demandait trois). Les chiffres décoratifs de YOU RECRUIT / YOU SELL ne sont pas repris.
-- Le noir de 2 s avant le nom est voulu ; il porte une fine ligne de lumière rose (la ligne qui ouvre le premier film) pour que l'image ne soit pas morte.
-- Les voix sont synthétiques (Piper « siwis » et Kokoro) : **toutes des placeholders**, Inès surtout (à remplacer par un enregistrement humain). V1 et V2 sont la même voix de base avec deux traitements (grave / haute) : on entend la parenté.
-- Le fond sonore est synthétisé (`bed.py`), pas de piste libre en dehors de celle de l'archive.
+## Deviations from the author's plan, said
+- The author's plan inserted 0:18–0:33, then 0:03–0:18, then 0:24–0:59: the first and the last overlap (0:24–0:33 would be seen twice) and the last ends on « 100 % FREE. IN BETA TODAY. ». They are cut here as 0:20–0:33, 0:03–0:18 and 0:33–0:52 (ending on « Your universe. Your will. »). The author may widen them.
+- The ~3 min of the film runs longer than the first idea (85 s): the author's text is ~200 words, spoken slowly.
+- The pictures of the plan (stock photos of the web) are not used: the footage of the repository, the film itself and drawings made in code take their place.
