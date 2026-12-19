@@ -115,12 +115,22 @@ jobs:
             git add docs/yellow-paper.md
             if ! git diff --cached --quiet; then git commit -q -m "Yellow paper, as of the source ${SHA}" && git push origin HEAD:main || echo "::warning::The yellow paper could not be pushed."; fi
           )
+          # a film is uploaded only when its content changed: the date of an asset is the date of its last upload, and the films almost never change
+          upload_if_changed() {
+            f="$1"; name="$(basename "$f")"
+            local_sum="sha256:$(sha256sum "$f" | cut -d' ' -f1)"; local_size="$(stat -c %s "$f")"
+            remote="$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/video-aiwa-teaser" --jq ".assets[] | select(.name==\"$name\") | [(.digest // \"\"), (.size|tostring)] | @tsv" 2>/dev/null || true)"
+            remote_sum="$(printf '%s' "$remote" | cut -f1)"; remote_size="$(printf '%s' "$remote" | cut -f2)"
+            if [ -n "$remote_sum" ] && [ "$remote_sum" = "$local_sum" ]; then echo "$name unchanged (digest), not uploaded"; return; fi
+            if [ -z "$remote_sum" ] && [ -n "$remote_size" ] && [ "$remote_size" = "$local_size" ]; then echo "$name unchanged (same size, no digest), not uploaded"; return; fi
+            gh release upload video-aiwa-teaser "$f" --clobber --repo "$GITHUB_REPOSITORY"
+          }
           if [ -f film/aiwa-teaser.mp4 ]; then
             gh release view video-aiwa-teaser --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create video-aiwa-teaser --repo "$GITHUB_REPOSITORY" --title "The film of Aiwa" --notes "The teaser of Aiwa. Made from the source: film/ of the private repository."
-            gh release upload video-aiwa-teaser film/aiwa-teaser.mp4 --clobber --repo "$GITHUB_REPOSITORY"
+            upload_if_changed film/aiwa-teaser.mp4
           fi
           if [ -f film/aiwa-typed.mp4 ]; then
-            gh release upload video-aiwa-teaser film/aiwa-typed.mp4 --clobber --repo "$GITHUB_REPOSITORY"
+            upload_if_changed film/aiwa-typed.mp4
           fi
 
   # The computer's version: the same source, packaged on each system. The installers are not signed (a signature costs a certificate): Windows
