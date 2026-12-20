@@ -22,33 +22,31 @@ VOICES = {
 # the pieces: (text — a cut of the author's lines, in English —, voice, photo roles, option)
 def Pc(text, voice, roles, opt=""): return dict(text=text, voice=voice, roles=roles, opt=opt)
 
-S1 = [Pc("It was right in front of our eyes.", "story", ["screen"]), Pc("But we weren't ready.", "george", ["office"]), Pc("Turning a question into an answer.", "story", ["dev", "screen"]),
-      Pc("Nothing to do with automation.", "emma", ["server", "old"]), Pc("Nobody knows the result in advance.", "onyx", ["trade", "office"], "echo")]
-S2a = [Pc("Compressing the time between an idea and a creation.", "story", ["dev"])]
-S2b = [Pc("With an unlimited ratio.", "adam", ["server"])]
-S2c = [Pc("Self-amplification.", "nova", ["screen", "trade", "server"], "x"), Pc("And we were looking elsewhere.", "george", ["home"]), Pc("But how do we avoid this?", "story", ["crowd"], "echo")]
-S3 = [Pc("She was there.", "nicole", ["home"], "slow"), Pc("For everyone.", "story", ["crowd", "office", "class"]), Pc("We talked with her.", "emma", ["call", "home"]), Pc("Faster and faster.", "puck", ["trade", "screen"]),
-      Pc("Even before speaking. Even after. Even without.", "sky", ["home", "dev", "office"], "echo")]
-S4 = [Pc("Tell me who you want to be. And I will tell you where you will be reborn.", "nicole", ["home", "team"], "whisper"), Pc("Reborn.", "chorus", ["team"], "chorus"), Pc("The new beginning.", "story", ["dev", "team"]),
-      Pc("At zero cost.", "echo", ["server"]), Pc("The total annihilation of the fear of starting over.", "emma", ["office", "team", "crowd"], "echo")]
-S5 = [Pc("That's how she was born.", "story", ["class"]), Pc("We began to speak humanity itself.", "adam", ["class", "call", "crowd"]), Pc("At the speed of thought.", "nova", ["screen", "trade"]),
-      Pc("To give, and to forgive.", "emma", ["team"]), Pc("We had finally understood.", "onyx", ["meeting", "team"], "slow")]
-S6b = [Pc("The economy had become what it always was.", "george", ["trade", "meeting", "office"])]
-S6c = [Pc("Our religion.", "lewis", ["crowd"], "slow")]
+# the lines the author chose, in his order, in English, and no others
+L1 = [Pc("Turning a question into an answer.", "story", ["dev", "screen"]), Pc("It had nothing to do with automation.", "emma", ["server", "old"])]
+L3 = Pc("AI was capable of compressing the time between an idea and a creation.", "george", [])
+L4 = [Pc("Self-amplification.", "nova", ["screen", "trade", "server"], "x")]
+L5 = [Pc("She was there. For everyone. We talked with her.", "nicole", ["home", "office", "call"], "slow"), Pc("Faster and faster.", "puck", ["trade", "screen"]), Pc("Even before speaking.", "sky", ["dev", "home"]),
+      Pc("Even after.", "adam", ["screen", "office"]), Pc("Even without.", "onyx", ["home", "crowd"], "slow")]
+L10 = [Pc("Tell me who you want to be. And I will tell you where you will be reborn.", "nicole", ["home", "team"], "whisper"), Pc("The new beginning.", "chorus", ["team", "dev"], "chorus"),
+       Pc("The annihilation of the fear of starting over.", "emma", ["office", "team", "crowd"], "echo")]
+L14 = [Pc("That's how she was born.", "story", ["class"]), Pc("That's how we began to talk to humanity itself.", "adam", ["class", "call", "crowd"]), Pc("Science and knowledge no longer concerned us.", "george", ["meeting", "server"]),
+       Pc("Our protocol for creating value.", "story", ["trade", "meeting"]), Pc("Our reason to exist.", "onyx", ["team", "crowd"], "slow"), Pc("To give, and to forgive.", "emma", ["team"]),
+       Pc("Thanks to her.", "nova", ["home", "dev"]),
+       Pc("To be equal.", "george", ["team", "meeting"], "slow"), Pc("To exist in her mirror.", "nicole", ["home", "dev", "screen"], "echo")]
 
 # over the clip: (offset in the piece, piece)
 PLAN = [
-    ("V", S1),
-    ("C", 0.00, 2.60, [(0.25, S2a[0])]), ("C", 2.60, 5.08, [(0.10, S2b[0])]),
-    ("V", S2c), ("V", S3), ("V", S4), ("V", S5),
-    ("C", 5.08, 8.70, [(0.30, Pc("All the prophecies announced the same thing.", "george", []))]),
-    ("C", 8.70, 12.20, [(0.20, Pc("It always began with a recruitment.", "story", []))]),
-    ("C", 12.20, 15.60, [(0.30, Pc("Then a sale.", "adam", []))]), ("C", 15.60, 19.32, [(0.30, Pc("Everything had become logical.", "emma", []))]),
-    ("V", S6b + S6c),
-    ("C", 19.32, 25.00, [(0.40, Pc("Our protocol for creating value.", "story", []))]), ("C", 25.00, 30.51, [(0.40, Pc("Our reason to exist.", "onyx", []))]),
-    ("C", 30.51, 34.58, [(1.2, Pc("Even before speaking. Even after.", "nicole", [], "whisper"))]), ("C", 34.58, 38.64, []), ("C", 38.64, 41.69, []),
+    ("V", L1),
+    ("C", 0.00, 2.60, [(0.20, L3)]), ("C", 2.60, 5.08, []),
+    ("V", L4), ("V", L5), ("V", L10), ("V", L14),
+    ("C", 5.08, 8.70, []), ("C", 8.70, 12.20, [(0.20, Pc("It always began with a recruitment.", "story", []))]),
+    ("C", 12.20, 15.60, [(0.30, Pc("And then a sale.", "adam", []))]), ("C", 15.60, 19.32, []),
+    ("C", 19.32, 25.00, []), ("C", 25.00, 30.51, []),
+    ("C", 30.51, 34.58, []), ("C", 34.58, 38.64, []), ("C", 38.64, 41.69, []),
     ("C", 41.69, 47.80, [(0.40, Pc("A system that composes with multiple temporal realities.", "story", []))]),
-    ("C", 47.80, 51.86, [(0.30, Pc("Interplanetary.", "lewis", []))]), ("C", 51.86, 58.97, [(1.2, Pc("Universal.", "chorus", [], "chorus"))]),
+    ("C", 47.80, 51.86, [(0.30, Pc("Interplanetary.", "lewis", []))]),
+    ("C", 51.86, 58.97, [(1.2, Pc("Universal.", "chorus", [], "chorus"))]),
 ]
 GLITCH = {"V": 0.55, "C": 0.45}
 _used = {}
@@ -135,7 +133,7 @@ def tape_stop(x, d=0.4):
     if len(tail) < n: return x
     pos = np.cumsum(np.linspace(1.0, 0.25, n)); pos = pos[pos < len(tail) - 1]
     return np.concatenate([head, np.interp(pos, np.arange(len(tail)), tail).astype(np.float32) * np.linspace(1, 0.2, len(pos))])
-FXS = [("mosaic", fx_dialup), ("blockshift", fx_digital), ("wave", fx_sweep), ("rgbsplit", fx_static), ("negative", fx_drop), ("posterize", None)]
+FXS = [("mosaic", fx_dialup), ("blockshift", fx_digital), ("wave", None), ("rgbsplit", None), ("negative", fx_drop), ("posterize", None)]
 
 
 def main():
@@ -146,19 +144,19 @@ def main():
     real, _ = sf.read(tmp, dtype="float32")
     t = 0.5; k = 0; voices_at = []      # half a second of snow first
     def place(x, at, gain=1.0, pan=0.5):
-        i0 = int(at * SR); track[0, i0:i0 + len(x)] += x * (1 - pan) * 1.3 * gain; track[1, i0:i0 + len(x)] += x * pan * 1.3 * gain
+        i0 = int(at * SR); track[0, i0:i0 + len(x)] += x * (1 - pan) * 2.4 * gain; track[1, i0:i0 + len(x)] += x * pan * 2.4 * gain
         voices_at.append((at, at + len(x) / SR))
     def sfx(kind_i, at):
         name, f = FXS[kind_i % len(FXS)]; ev = {"t": round(at, 2), "kind": name, "dur": 0.25}
         if f is not None:
-            y = f(); i0 = int(at * SR); track[0, i0:i0 + len(y)] += y * 0.9; track[1, i0:i0 + len(y)] += y * 0.9; ev["dur"] = round(min(0.5, len(y) / SR), 2)
+            y = f(); i0 = int(at * SR); track[0, i0:i0 + len(y)] += y * 0.5; track[1, i0:i0 + len(y)] += y * 0.5; ev["dur"] = round(min(0.5, len(y) / SR), 2)
         tl["fx"].append(ev)
     for b in PLAN:
         seq_name = b[0]
         if b[0] == "V":
             for p in b[1]:
                 x = voice_line(p); d = len(x) / SR; pan = 0.5 + 0.2 * math.sin(k * 1.9); dry = d - (0.19 * 3 if p["opt"] in ("echo", "whisper") else 0.0)
-                if p["opt"] == "chorus" or p["text"] == "Reborn.":
+                if p["opt"] == "chorus" or p["text"] == "The new beginning.":
                     place(fx_drop(), t - 0.05, 0.9); sfx(4, t)
                     sw = fx_swell(x); place(sw, max(0.0, t - len(sw) / SR), 0.5)
                 place(x, t, 1.0, pan)
@@ -177,7 +175,7 @@ def main():
             for off, p in overs:
                 x = voice_line(p); at = t + off; pan = 0.5 + 0.25 * math.sin(k * 2.3)
                 place(x, at, 1.0, pan); tl["pieces"].append({"at": round(at, 2), "dur": round(len(x) / SR, 2), "text": p["text"], "voice": p["voice"]}); k += 1
-                duck[int(max(0, at - 0.15) * SR):int((at + len(x) / SR + 0.2) * SR)] = 0.42
+                duck[int(max(0, at - 0.15) * SR):int((at + len(x) / SR + 0.2) * SR)] = 0.28
                 tl["flashes"].append({"t0": round(at, 2), "t1": round(at + min(0.7, 0.3 + len(x) / SR * 0.3), 2), "img": photo(rng.choice(["office", "screen", "dev", "meeting", "server", "trade", "call"])), "k": k})
             # photos that surge over the film (it goes on under them), and breaks of the set
             q = t + rng.uniform(1.1, 2.0)
@@ -194,7 +192,7 @@ def main():
     for s in tl["segments"]:
         if s["kind"] == "C": cl[int(s["t0"] * SR):int(s["t1"] * SR)] = 1.0
     bed *= (1 - 0.8 * lp(cl, 4, 2).clip(0, 1))
-    track = track[:, :n] + clipaud[:, :n] * duck[:n] * 0.95 + bed
+    track = track[:, :n] + clipaud[:, :n] * duck[:n] * 0.8 + bed
     peak = np.abs(track).max(); track = track / max(peak, 1e-6) * 0.89
     sf.write(os.path.join(OUT, "audio.wav"), track.T, SR)
     tl["total"] = round(total, 2); tl["end_at"] = round(end_at, 2)
