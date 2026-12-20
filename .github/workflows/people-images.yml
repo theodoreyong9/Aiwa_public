@@ -9,6 +9,9 @@ on:
       queries:
         description: 'Queries separated by | (empty: the people at work of the first film)'
         default: ''
+      minw:
+        description: 'Minimum width of a picture, in pixels'
+        default: '1280'
       branch:
         description: 'Branch that receives the pictures'
         default: 'film-people'
@@ -25,6 +28,7 @@ jobs:
       - run: node docs/videos/aiwa-dystopie/fetch-images.mjs people ${{ inputs.per_query }}
         env:
           QUERIES: ${{ inputs.queries }}
+          MINW: ${{ inputs.minw }}
       # the session that makes the film cannot download an artifact (its storage host changes at each run): the pictures go to a branch of their own, which git carries
       - name: Put the pictures on a branch
         run: |
