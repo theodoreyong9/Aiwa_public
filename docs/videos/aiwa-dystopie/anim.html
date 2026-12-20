@@ -110,6 +110,10 @@ window.TOTAL_SECONDS=(window.APLAN&&window.APLAN.total)||60;
 window.render=async function(t){c.setTransform(1,0,0,1,0,0);c.fillStyle='#050408';c.fillRect(0,0,W,H);
   const w=(window.APLAN?window.APLAN.windows:[]).find(x=>t>=x.t0&&t<x.t1);if(!w)return;const l=t-w.t0,d=w.t1-w.t0,p=clamp(l/d);
   items=[];S[w.scene](l,d,p);flush();
+  // the same header as the presentation film (the title, a thin line), and a little more light: the two have the same look
+  c.save();c.filter='brightness(1.32) contrast(1.04) saturate(1.1)';c.drawImage(cv,0,0);c.filter='none';c.restore();
+  c.save();const hg=c.createLinearGradient(0,0,W,0);hg.addColorStop(0,rgba(PINK));hg.addColorStop(.5,rgba(VIOLET));hg.addColorStop(1,rgba(CYAN));c.globalAlpha=.55;c.fillStyle=hg;c.fillRect(0,0,W,3);c.globalAlpha=1;
+  c.font='400 20px GeistMono, monospace';c.letterSpacing='3px';c.fillStyle='rgba(244,239,230,.5)';c.textAlign='left';c.fillText('AIWA \u2014 YOUR UNIVERSE. YOUR WILL.',44,48);c.restore();
   c.save();c.globalAlpha=.07;c.globalCompositeOperation='overlay';c.fillStyle=c.createPattern(noise,'repeat');const f=Math.floor(t*24);c.translate((f*37)%256,(f*91)%256);c.fillRect(-256,-256,W+512,H+512);c.restore();
   const v=c.createRadialGradient(W/2,H/2,H*.35,W/2,H/2,H*.95);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.55)');c.fillStyle=v;c.fillRect(0,0,W,H);
   const fi=1-P(l,0,.12),fo=P(l,d-.15,d);const fa=Math.max(fi,fo);if(fa>0){c.fillStyle=`rgba(5,4,8,${fa})`;c.fillRect(0,0,W,H)}};

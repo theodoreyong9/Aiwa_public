@@ -71,6 +71,7 @@ GLITCHES = []
 _TLP = os.environ.get("AIWA_TL"); _TLJ = json.load(open(_TLP)) if _TLP else None
 V3 = bool(_TLJ and "segments" in _TLJ)
 DYN = bool(_TLJ and _TLJ.get("dynamic"))
+UNI = bool(_TLJ and _TLJ.get("uniform"))      # one look, the presentation film's: the television only when it comes on and when it goes off
 PICS_DIR = os.environ.get("AIWA_PICS") or (os.path.join(SRC, "pics") if SRC else None)
 if _TLJ and not V3:        # the montage in pieces (remix.py): the sequences, the pictures, the inserts and the breaks of the voice come from it
     TL = _TLJ
@@ -368,7 +369,7 @@ def draw_unit(u, t, rng):
         im = cv2.imread(os.path.join(ANIM_DIR, "%05d.jpg" % (int(round(tc * FPS)) + 1)))
         base = cv2.cvtColor(cv2.resize(im, (W, H)), cv2.COLOR_BGR2RGB) if im is not None else scene(d if "img" in d else shot_at(tc), tc)
     else: base = scene(d, tc)
-    return tv(base, tc, level(tc), rng)
+    return base if UNI else tv(base, tc, level(tc), rng)
 
 def _scale_about(f, s, cx=0.5, cy=0.5):
     M = np.float32([[s, 0, W * cx * (1 - s)], [0, s, H * cy * (1 - s)]]); return cv2.warpAffine(f, M, (W, H), borderMode=cv2.BORDER_REFLECT)
@@ -405,6 +406,7 @@ def trans(A, B, kind, p):
     return B if p >= 0.5 else A
 
 _TYPES = ["cut"] * 14 + ["slideL", "slideR", "whipL", "whipR", "zoomin", "zoomout", "iris", "flash", "wipeH", "wipeD", "spin", "slideU", "slideD"]
+if UNI: _TYPES = ["cut"] * 26 + ["slideL", "slideR", "whipL", "whipR", "zoomin", "iris", "wipeH"]
 HALF = 0.14
 TRANS = []
 if V3:
@@ -417,7 +419,7 @@ if V3:
             # not twice the same, a cut between two photographs, a slide rather than a cut where a piece of the film begins or ends
             _k = _ri.choice(_TYPES)
             while _k == _last and _k != "cut": _k = _ri.choice(_TYPES)
-            if _k == "cut" and "C" in (_u[0], _prev[0]) and _ri.random() < 0.2: _k = _ri.choice(["slideL", "slideR", "whipL", "whipR", "zoomin", "iris", "wipeH"])
+            if _k == "cut" and not UNI and "C" in (_u[0], _prev[0]) and _ri.random() < 0.2: _k = _ri.choice(["slideL", "slideR", "whipL", "whipR", "zoomin", "iris", "wipeH"])
             if _k != "cut": TRANS.append((_t, _k, _prev, _u))
             _last = _k; _prev = _u
 
@@ -435,6 +437,7 @@ def render3(i):
             w = (v - 0.30) / 0.70; f = np.zeros((H, W, 3), np.uint8); cv2.circle(f, (W // 2, H // 2), int(max(0, 24 * (1 - w) ** 2)), (255, 255, 255), -1, cv2.LINE_AA)
             f = cv2.GaussianBlur(f, (0, 0), 4 + 2 * (1 - w)); f = (f.astype(np.float32) * (1 - w) ** 1.2).astype(np.uint8)
         return f
+    if UNI and t < 1.0: return tv(draw_unit(unit_at(t), t, rng), t, 1.0 - (t - 0.5) * 2, rng)      # the television comes on
     tr = next((x for x in TRANS if x[0] - HALF <= t < x[0] + HALF), None)
     if tr:
         A = draw_unit(tr[2], t, rng); B = draw_unit(tr[3], t, rng)

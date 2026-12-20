@@ -60,8 +60,11 @@ _dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=
 END = round(_dur - 0.05, 2)
 # the film in two parts: first everything that is not the presentation film (the voices and their animations, nothing else), then the presentation film of Aiwa, whole, clean, to its end
 LINES = [L1, L2, L3, L4, L5a, L5b, L6, L7, L8, L9, L10, L11, L12, L13]
-CUT = round(SENT[6][1] + 0.1, 2)      # just after « Forget mails, meetings, CRM, workflows. » (the 7th sentence of the film; « Just ask for the result » is gone)
-PLAN = [("V", LINES[:8]), ("C", 0.0, CUT, [], True, True), ("V", LINES[8:]), ("C", CUT, END, [], True, True)]      # the lines from « Science no longer concerned us » come after the presentation film
+# the film in four blocks: the opening lines (their animations), the presentation film up to « Forget mails… », three lines (the old world, and what is given), the presentation film up to « Just grow with her. »,
+# three lines (the amplification, the new beginning, for everyone), the end of the presentation film. All in the style of the presentation film.
+CUT1 = round(SENT[6][1] + 0.1, 2)      # after « Forget mails, meetings, CRM, workflows. »
+CUT2 = round(SENT[8][1] + 0.1, 2)      # after « Just grow with her. »
+PLAN = [("V", LINES[:8]), ("C", 0.0, CUT1, [], True, True), ("V", [L8, L9, L10]), ("C", CUT1, CUT2, [], True, True), ("V", [L11, L12, L13]), ("C", CUT2, END, [], True, True)]
 GLITCH = {"V": 0.55, "C": 0.45}
 _used = {}
 
@@ -147,6 +150,8 @@ def fx_drop(d=1.3):
     n = int(SR * d); t = np.arange(n) / SR; return (np.sin(2 * np.pi * np.cumsum(90 * np.exp(-t * 2.2) + 28) / SR) * np.exp(-t * 2.4) * 0.8).astype(np.float32)
 def fx_static(d=0.3):
     n = int(SR * d); x = np.zeros(n, np.float32); idx = nrng.integers(0, n, n // 60); x[idx] = nrng.normal(0, 0.6, len(idx)); return (hp(x, 800) * 1.5 + nrng.normal(0, 0.04, n) * np.hanning(n)).astype(np.float32)
+def fx_ping(f=1500, d=0.9):
+    n = int(SR * d); tt = np.arange(n) / SR; return ((np.sin(2 * np.pi * f * tt) + 0.4 * np.sin(2 * np.pi * f * 2.01 * tt)) * np.minimum(1, tt / 0.004) * np.exp(-tt / 0.3) * 0.22).astype(np.float32)
 def fx_swell(x, d=0.9):
     tail = x[-int(SR * d):] if len(x) > SR * d else x; e = echo(tail, 0.12, 0.5, 4)[: int(SR * d * 1.4)]; return (e[::-1] * np.linspace(0, 1, len(e)) ** 1.5 * 0.7).astype(np.float32)
 def tape_stop(x, d=0.4):
@@ -168,6 +173,8 @@ def main():
         i0 = int(at * SR); track[0, i0:i0 + len(x)] += x * (1 - pan) * 2.4 * gain; track[1, i0:i0 + len(x)] += x * pan * 2.4 * gain
         voices_at.append((at, at + len(x) / SR))
     def sfx(kind_i, at):
+        return
+    def sfx_old(kind_i, at):
         name, f = FXS[kind_i % len(FXS)]; ev = {"t": round(at, 2), "kind": name, "dur": 0.25}
         if f is not None:
             y = f(); i0 = int(at * SR); track[0, i0:i0 + len(y)] += y * 0.5; track[1, i0:i0 + len(y)] += y * 0.5; ev["dur"] = round(min(0.5, len(y) / SR), 2)
@@ -186,7 +193,7 @@ def main():
                 if p["opt"] == "chorus" or p["text"] == "The new beginning.":
                     place(fx_drop(), t - 0.05, 0.9); sfx(4, t)
                     sw = fx_swell(x); place(sw, max(0.0, t - len(sw) / SR), 0.5)
-                place(x, t, 1.0, pan)
+                place(x, t, 1.0, pan); place(fx_ping(), t - 0.02, 0.5)
                 roles = p["roles"] or ["office"]; n = len(roles); span = max(0.45 * n, dry)
                 for i, r in enumerate(roles):
                     tl["shots"].append({"t0": round(t + span * i / n, 2), "img": photo(r), "ghost": photo(roles[(i + 1) % n]) if n > 1 else None, "k": k + i})
@@ -239,7 +246,7 @@ def main():
     track = track[:, :n] + clipaud[:, :n] * duck[:n] * 1.0 + bed
     peak = np.abs(track).max(); track = track / max(peak, 1e-6) * 0.89
     sf.write(os.path.join(OUT, "audio.wav"), track.T, SR)
-    tl["total"] = round(total, 2); tl["end_at"] = round(end_at, 2); tl["dynamic"] = True
+    tl["total"] = round(total, 2); tl["end_at"] = round(end_at, 2); tl["dynamic"] = True; tl["uniform"] = True
     json.dump(tl, open(os.path.join(OUT, "tl.json"), "w"), indent=1, ensure_ascii=False)
     open(os.path.join(OUT, "anim-plan.js"), "w").write("window.APLAN = " + json.dumps({"total": tl["total"], "windows": tl["anim"]}) + ";\n")
     print("total", tl["total"], "pieces", len(tl["pieces"]), "shots", len(tl["shots"]), "flashes", len(tl["flashes"]), "fx", len(tl["fx"]))
