@@ -18,10 +18,10 @@ const rgba=(k,a=1)=>`rgba(${k[0]|0},${k[1]|0},${k[2]|0},${a})`;
 const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,b)=>clamp((t-a)/(b-a));
 const E={o3:x=>1-Math.pow(1-x,3),o5:x=>1-Math.pow(1-x,5),io:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,oe:x=>x>=1?1:1-Math.pow(2,-10*x),back:x=>{const k=1.9;return 1+(k+1)*Math.pow(x-1,3)+k*Math.pow(x-1,2)}};
-const SCENES={hook:0,sell:5.0847,each:12.2033,want:19.322,give:23.3898,ctx:27.4576,mandates:30.5084,os:39.4084,aiwa:45.5101,free:49.5779};
-const TOTAL=56.696;
+const SCENES={hook:0,sell:5.0847,each:12.2033,want:19.322,give:23.3898,ctx:27.4576,mandates:30.5084,os:34.1084,aiwa:40.2101,free:44.2779};
+const TOTAL=51.396;
 // the beats of the cut: every scene start and the words that land
-const HITS=[...Object.values(SCENES),1.2,1.85,2.9,2.5,5.98,9.78,13.71,16.61,18.01,19.81,20.81,21.51,22.31,23.91,25.11,26.11,28.01,28.71,31.43,32.03,32.63,33.13,34.6,35.1,35.6,36.1,36.6,37.6,40.71,42.71,45.91,46.71,47.61,50.01,51.61,52.81];
+const HITS=[...Object.values(SCENES),1.2,1.85,2.9,2.5,5.98,9.78,13.71,16.61,18.01,19.81,20.81,21.51,22.31,23.91,25.11,26.11,28.01,28.71,31.43,32.03,32.63,33.13,35.41,37.41,40.61,41.41,42.31,44.71,46.31,47.51];
 window.CUTS=Object.values(SCENES);window.TOTAL_SECONDS=TOTAL;
 // the real screens of the application (phone-views), if there are any
 const BASED={hook:1,sell:1,each:1,want:1,give:1,os:1,aiwa:1};let BASE=null;
@@ -162,16 +162,11 @@ function sAiwa(l,t){baseDraw();glowBase(.45,30);shade(H*.45,H,0,.78);const k=E.o
   T('Your universe.',W/2,905,110,{align:'center',t:l-1.2,stagger:.025,dur:.4,color:rgba(INK,.95),serif:1,track:-.01*110});
   T('YOUR WILL.',W/2,1020,92,{align:'center',t:l-2.1,stagger:.03,dur:.4,color:rgba(PINK),track:-.03*92,bold:1})}
 // « Forget mails, meetings, CRM, workflows. Just ask for the result. Five agent mandates for your entire life. Just grow with her. » (the voice: 0.4, 3.9, 6.0, 9.2 s into the scene)
-function sMandates(l,t){if(l>=3.4)l+=2.1;backdrop(t,VIOLET,.9);glowRect(W/2,H*.55,820,VIOLET,.1);
-  const off=1-P(l,2.95,3.35);
+// « Forget mails, meetings, CRM, workflows. » (the voice: 0.4 s into the scene); what came after it is gone
+function sMandates(l,t){backdrop(t,VIOLET,.9);glowRect(W/2,H*.55,820,VIOLET,.1);
+  const off=1-P(l,3.2,3.6);
   if(off>0){c.save();c.globalAlpha=off;font(30,{mono:1,track:5});c.fillStyle=rgba(PINK);c.textAlign='left';c.globalAlpha=off*E.o3(P(l,.3,.7));c.fillText('FORGET',150,300);c.globalAlpha=off;
-    [['MAILS',1.0],['MEETINGS',1.5],['CRM',2.1],['WORKFLOWS',2.6]].forEach(([w,at],i)=>{const y=470+i*150;T(w,150,y,124,{t:l-(at-.45),stagger:.03,dur:.4,bold:1,color:rgba(INK,.9)});font(124,{bold:1});const wd=c.measureText(w).width;strike(150,y-44,wd,P(l,at,at+.3),PINK,10)});c.restore()}
-  const m=P(l,5.9,6.2)*(1-P(l,8.9,9.2));if(m>0){const cx=W/2,cy=640;c.save();c.globalAlpha=m;T('FIVE AGENT MANDATES.',W/2,215,96,{align:'center',t:l-5.95,stagger:.02,bold:1});
-    T('FOR YOUR ENTIRE LIFE.',W/2,310,52,{align:'center',t:l-7.4,stagger:.02,mono:1,color:rgba(INK,.8),track:3});orb(cx,cy,120,PINK,{t,a:1});
-    ['ACTS FOR YOU','REACTS WITH YOU','DISCOVERS WITH YOU','THINKS WITH YOU','CONNECTS YOU'].forEach((s,i)=>{const at=6.15+i*.5,a=E.o5(P(l,at,at+.5)),ang=-Math.PI/2+i*Math.PI*2/5+l*.05,R=420;const x=cx+Math.cos(ang)*R*1.35,y=cy+Math.sin(ang)*R*.62+40;
-      c.globalAlpha=m*a;const col=[PINK,CYAN,VIOLET,GOLD,CYAN][i];link(cx,cy,x,y,col,a,{a:.45});ring(x,y,34,col,a,{w:4});chip(s,x,y+(i==0?-70:62),col,m*a,26)});c.restore()}
-  const g=E.o5(P(l,9.0,10.4));if(g>0){const r=lerp0(150,430,g);orb(W/2,520,r,PINK,{t,amp:1.5});[[CYAN,0],[GOLD,2.1],[VIOLET,4.2]].forEach(([col,ph],i)=>{const a=l*1.1+ph;ring(W/2,560,r*1.5,col,E.o3(P(l,9.4,10.2)),{a:.6,w:3});orb(W/2+Math.cos(a)*r*1.5,560+Math.sin(a)*r*.42,46*g,col,{t:t+i})});
-    T('Just grow with her.',W/2,965,120,{align:'center',serif:1,t:l-9.2,stagger:.03,color:rgba(INK),track:-.01*120})}}
+    [['MAILS',1.0],['MEETINGS',1.5],['CRM',2.1],['WORKFLOWS',2.6]].forEach(([w,at],i)=>{const y=470+i*150;T(w,150,y,124,{t:l-(at-.45),stagger:.03,dur:.4,bold:1,color:rgba(INK,.9)});font(124,{bold:1});const wd=c.measureText(w).width;strike(150,y-44,wd,P(l,at,at+.3),PINK,10)});c.restore()}}
 function lerp0(a,b,t){return a+(b-a)*t}
 const LIST=[['hook',sHook],['sell',sSell],['each',sEach],['want',sWant],['give',sGive],['ctx',sCtx],['mandates',sMandates],['os',sOs],['aiwa',sAiwa],['free',sFree]];
 window.render=async function(t){t=clamp(t,0,TOTAL-.001);let i=0;while(i+1<LIST.length&&t>=SCENES[LIST[i+1][0]])i++;const name=LIST[i][0],l=t-SCENES[name];
