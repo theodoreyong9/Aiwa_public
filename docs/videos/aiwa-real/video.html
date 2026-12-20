@@ -18,13 +18,13 @@ const rgba=(k,a=1)=>`rgba(${k[0]|0},${k[1]|0},${k[2]|0},${a})`;
 const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,b)=>clamp((t-a)/(b-a));
 const E={o3:x=>1-Math.pow(1-x,3),o5:x=>1-Math.pow(1-x,5),io:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,oe:x=>x>=1?1:1-Math.pow(2,-10*x),back:x=>{const k=1.9;return 1+(k+1)*Math.pow(x-1,3)+k*Math.pow(x-1,2)}};
-const SCENES={hook:0,recruit:5.0847,sell:12.2034,notbot:19.322,each:23.3898,want:30.5085,give:34.5763,ctx:38.6441,os:41.6949,aiwa:47.7966,free:51.8644};
-const TOTAL=58.983;
+const SCENES={hook:0,sell:5.0847,notbot:12.2033,each:16.2711,want:23.3898,give:27.4576,ctx:31.5254,mandates:34.5762,os:45.5762,aiwa:51.6779,free:55.7457};
+const TOTAL=62.864;
 // the beats of the cut: every scene start and the words that land
-const HITS=[...Object.values(SCENES),1.2,1.85,2.9,2.5,6.0,9.0,13.1,16.9,20.0,20.9,22.0,24.9,27.8,29.2,31.0,32.0,32.7,33.5,35.1,36.3,37.3,39.2,39.9,43.0,45.0,48.2,49.0,49.9,52.3,53.9,55.1];
+const HITS=[...Object.values(SCENES),1.2,1.85,2.9,2.5,5.98,9.78,12.88,13.78,14.88,17.78,20.68,22.08,23.88,24.88,25.58,26.38,27.98,29.18,30.18,32.08,32.78,35.5,36.1,36.7,37.2,38.5,40.8,41.3,41.8,42.3,42.8,43.8,46.88,48.88,52.08,52.88,53.78,56.18,57.78,58.98];
 window.CUTS=Object.values(SCENES);window.TOTAL_SECONDS=TOTAL;
 // the real screens of the application (phone-views), if there are any
-const BASED={hook:1,recruit:1,sell:1,notbot:1,each:1,want:1,give:1,os:1,aiwa:1};let BASE=null;
+const BASED={hook:1,sell:1,notbot:1,each:1,want:1,give:1,os:1,aiwa:1};let BASE=null;
 const loadImg=src=>new Promise(r=>{const im=new Image();im.onload=()=>r(im);im.onerror=()=>r(null);im.src=src});
 const SHOT_FILES=['shots/s1.png','shots/s2.png','shots/s3.png'];const SHOTS=[];
 // the six screens the author gave (shots-user/u1..u6.jpg: kept out of the repository); when they are there they replace the three above, each phone turning from one to the next
@@ -161,7 +161,22 @@ function sAiwa(l,t){baseDraw();glowBase(.45,30);shade(H*.45,H,0,.78);const k=E.o
   T('AIWA',W/2,H/2+190,470,{align:'center',t:l-.35,stagger:.06,dur:.5,bold:1,track:-.07*470});
   T('Your universe.',W/2,905,110,{align:'center',t:l-1.2,stagger:.025,dur:.4,color:rgba(INK,.95),serif:1,track:-.01*110});
   T('YOUR WILL.',W/2,1020,92,{align:'center',t:l-2.1,stagger:.03,dur:.4,color:rgba(PINK),track:-.03*92,bold:1})}
-const LIST=[['hook',sHook],['recruit',sRecruit],['sell',sSell],['notbot',sNotbot],['each',sEach],['want',sWant],['give',sGive],['ctx',sCtx],['os',sOs],['aiwa',sAiwa],['free',sFree]];
+// « Forget mails, meetings, CRM, workflows. Just ask for the result. Five agent mandates for your entire life. Just grow with her. » (the voice: 0.4, 3.9, 6.0, 9.2 s into the scene)
+function sMandates(l,t){backdrop(t,VIOLET,.9);glowRect(W/2,H*.55,820,VIOLET,.1);
+  const off=1-P(l,3.3,3.7);
+  if(off>0){c.save();c.globalAlpha=off;font(30,{mono:1,track:5});c.fillStyle=rgba(PINK);c.textAlign='left';c.globalAlpha=off*E.o3(P(l,.3,.7));c.fillText('FORGET',150,300);c.globalAlpha=off;
+    [['MAILS',1.0],['MEETINGS',1.5],['CRM',2.1],['WORKFLOWS',2.6]].forEach(([w,at],i)=>{const y=470+i*150;T(w,150,y,124,{t:l-(at-.45),stagger:.03,dur:.4,bold:1,color:rgba(INK,.9)});font(124,{bold:1});const wd=c.measureText(w).width;strike(150,y-44,wd,P(l,at,at+.3),PINK,10)});c.restore()}
+  const b=P(l,3.8,4.3);if(b>0&&l<5.9){c.save();c.globalAlpha=E.o3(b)*(1-P(l,5.5,5.9));T('JUST ASK',W/2,430,150,{align:'center',t:l-3.8,stagger:.03,bold:1});T('FOR THE RESULT.',W/2,600,150,{align:'center',t:l-4.15,stagger:.03,bold:1,color:rgba(CYAN)});
+    orb(W/2-520,780,70,PINK,{t,a:E.o5(P(l,4.2,4.8))});c.restore();
+    const k=E.o3(P(l,4.6,5.4));if(k>0){c.save();c.globalAlpha=k*(1-P(l,5.5,5.9));packet(W/2,830,92,CYAN,{lock:1,a:1});c.restore()}}
+  const m=P(l,5.9,6.2)*(1-P(l,8.9,9.2));if(m>0){const cx=W/2,cy=640;c.save();c.globalAlpha=m;T('FIVE AGENT MANDATES.',W/2,215,96,{align:'center',t:l-5.95,stagger:.02,bold:1});
+    T('FOR YOUR ENTIRE LIFE.',W/2,310,52,{align:'center',t:l-7.4,stagger:.02,mono:1,color:rgba(INK,.8),track:3});orb(cx,cy,120,PINK,{t,a:1});
+    ['ACTS FOR YOU','REACTS WITH YOU','DISCOVERS WITH YOU','THINKS WITH YOU','CONNECTS YOU'].forEach((s,i)=>{const at=6.15+i*.5,a=E.o5(P(l,at,at+.5)),ang=-Math.PI/2+i*Math.PI*2/5+l*.05,R=420;const x=cx+Math.cos(ang)*R*1.35,y=cy+Math.sin(ang)*R*.62+40;
+      c.globalAlpha=m*a;const col=[PINK,CYAN,VIOLET,GOLD,CYAN][i];link(cx,cy,x,y,col,a,{a:.45});ring(x,y,34,col,a,{w:4});chip(s,x,y+(i==0?-70:62),col,m*a,26)});c.restore()}
+  const g=E.o5(P(l,9.0,10.4));if(g>0){const r=lerp0(150,430,g);orb(W/2,520,r,PINK,{t,amp:1.5});[[CYAN,0],[GOLD,2.1],[VIOLET,4.2]].forEach(([col,ph],i)=>{const a=l*1.1+ph;ring(W/2,560,r*1.5,col,E.o3(P(l,9.4,10.2)),{a:.6,w:3});orb(W/2+Math.cos(a)*r*1.5,560+Math.sin(a)*r*.42,46*g,col,{t:t+i})});
+    T('Just grow with her.',W/2,965,120,{align:'center',serif:1,t:l-9.2,stagger:.03,color:rgba(INK),track:-.01*120})}}
+function lerp0(a,b,t){return a+(b-a)*t}
+const LIST=[['hook',sHook],['sell',sSell],['notbot',sNotbot],['each',sEach],['want',sWant],['give',sGive],['ctx',sCtx],['mandates',sMandates],['os',sOs],['aiwa',sAiwa],['free',sFree]];
 window.render=async function(t){t=clamp(t,0,TOTAL-.001);let i=0;while(i+1<LIST.length&&t>=SCENES[LIST[i+1][0]])i++;const name=LIST[i][0],l=t-SCENES[name];
   BASE=null;if(BASED[name]){const li=Math.max(0,Math.round(t*30)-Math.round(SCENES[name]*30));BASE=await loadImg(`base/${name}/${String(li).padStart(5,'0')}.jpg`)}
   c.setTransform(1,0,0,1,0,0);const [sx,sy]=shake(t);c.save();c.translate(sx,sy);const z=1+.012*l;c.translate(W/2,H/2);c.scale(z,z);c.translate(-W/2,-H/2);LIST[i][1](l,t);c.restore();post(t);hud(t);
