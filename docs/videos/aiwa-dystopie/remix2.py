@@ -42,12 +42,28 @@ def burst(roles, d): return dict(text=None, voice="story", roles=roles, opt="bur
 # over the clip: (offset in the piece, piece)
 # the presentation film, whole and in order. Its own sentences are never cut: the film plays them through (a few begin with a stutter: the first word, a burst of photographs, then the whole sentence again).
 # Only its silences are cut into short pieces, between which photographs burst in; the lines of the author come at the silences, never over the voice of the film.
-SENT = [(1.26, 3.82), (5.66, 8.16), (12.78, 15.62), (19.88, 23.16), (23.94, 29.4), (31.06, 34.12), (35.12, 38.32), (39.2, 40.94), (42.26, 47.06), (48.26, 50.34), (52.32, 55.54)]   # measured on the voice of the film
-END = 58.97; STUTTER = {3, 9}
+def speech_segments(path):
+    """Where the voice of the presentation film speaks (measured on its voice track alone), sentence by sentence."""
+    y, sr = sf.read(path); y = y if y.ndim == 1 else y.mean(1)
+    fr = int(sr * 0.02); e = np.array([np.sqrt(np.mean(y[i:i + fr] ** 2)) for i in range(0, len(y) - fr, fr)]); v = e > max(e.max() * 0.04, 1e-4)
+    segs = []; i = 0; n = len(v)
+    while i < n:
+        if v[i]:
+            j = i
+            while j < n and (v[j] or (j + 9 < n and v[j:j + 9].any())): j += 1
+            segs.append((round(i * 0.02, 2), round(j * 0.02, 2))); i = j
+        else: i += 1
+    return segs
+_VO = os.environ.get("AIWA_REAL_VO") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "aiwa-real", "vo.wav")
+SENT = speech_segments(_VO)
+_dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", REAL], capture_output=True, text=True).stdout.strip())
+END = round(_dur - 0.05, 2)
+_scale = lambda i: round(i * (len(SENT)) / 11)        # a place of the first list of eleven sentences, on the one of this film
+STUTTER = {_scale(3), _scale(9)}
 _roles = ["office", "screen", "dev", "meeting", "server", "trade", "call", "home", "team", "crowd"]
 def burst(roles, d): return dict(text=None, voice="story", roles=roles, opt="burst", dur=d)
-LINE_AT = {0: [L1, L2], 2: [L3, L4], 3: [L5a, L5b], 5: [L6, L7], 8: [L8, L9], 9: [L10], 10: [L11, L12]}      # before the silence of this number (0 = the first, before the film)
-OVER_AT = {11: (0.3, L13)}                                      # over the silence of this number
+LINE_AT = {0: [L1, L2], _scale(2): [L3, L4], _scale(3): [L5a, L5b], _scale(5): [L6, L7], _scale(8): [L8, L9], _scale(9): [L10], _scale(10): [L11, L12]}      # before the silence of this number (0 = the first, before the film)
+OVER_AT = {len(SENT): (0.3, L13)}                                      # over the silence of this number
 PLAN = []; _b = 0
 bounds = [(0.0, SENT[0][0] - 0.06)] + [(SENT[i][1] + 0.08, SENT[i + 1][0] - 0.06) for i in range(len(SENT) - 1)] + [(SENT[-1][1] + 0.08, END)]
 for si, (sa, sb) in enumerate(bounds):
