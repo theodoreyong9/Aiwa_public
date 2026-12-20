@@ -18,10 +18,10 @@ const rgba=(k,a=1)=>`rgba(${k[0]|0},${k[1]|0},${k[2]|0},${a})`;
 const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,b)=>clamp((t-a)/(b-a));
 const E={o3:x=>1-Math.pow(1-x,3),o5:x=>1-Math.pow(1-x,5),io:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,oe:x=>x>=1?1:1-Math.pow(2,-10*x),back:x=>{const k=1.9;return 1+(k+1)*Math.pow(x-1,3)+k*Math.pow(x-1,2)}};
-const SCENES={hook:0,sell:5.0847,each:12.2033,want:19.322,give:23.3898,ctx:27.4576,mandates:30.5084,os:41.5084,aiwa:47.6101,free:51.6779};
-const TOTAL=58.796;
+const SCENES={hook:0,sell:5.0847,each:12.2033,want:19.322,give:23.3898,ctx:27.4576,mandates:30.5084,os:39.4084,aiwa:45.5101,free:49.5779};
+const TOTAL=56.696;
 // the beats of the cut: every scene start and the words that land
-const HITS=[...Object.values(SCENES),1.2,1.85,2.9,2.5,5.98,9.78,13.71,16.61,18.01,19.81,20.81,21.51,22.31,23.91,25.11,26.11,28.01,28.71,31.43,32.03,32.63,33.13,34.43,36.73,37.23,37.73,38.23,38.73,39.73,42.81,44.81,48.01,48.81,49.71,52.11,53.71,54.91];
+const HITS=[...Object.values(SCENES),1.2,1.85,2.9,2.5,5.98,9.78,13.71,16.61,18.01,19.81,20.81,21.51,22.31,23.91,25.11,26.11,28.01,28.71,31.43,32.03,32.63,33.13,34.6,35.1,35.6,36.1,36.6,37.6,40.71,42.71,45.91,46.71,47.61,50.01,51.61,52.81];
 window.CUTS=Object.values(SCENES);window.TOTAL_SECONDS=TOTAL;
 // the real screens of the application (phone-views), if there are any
 const BASED={hook:1,sell:1,each:1,want:1,give:1,os:1,aiwa:1};let BASE=null;
@@ -162,13 +162,10 @@ function sAiwa(l,t){baseDraw();glowBase(.45,30);shade(H*.45,H,0,.78);const k=E.o
   T('Your universe.',W/2,905,110,{align:'center',t:l-1.2,stagger:.025,dur:.4,color:rgba(INK,.95),serif:1,track:-.01*110});
   T('YOUR WILL.',W/2,1020,92,{align:'center',t:l-2.1,stagger:.03,dur:.4,color:rgba(PINK),track:-.03*92,bold:1})}
 // « Forget mails, meetings, CRM, workflows. Just ask for the result. Five agent mandates for your entire life. Just grow with her. » (the voice: 0.4, 3.9, 6.0, 9.2 s into the scene)
-function sMandates(l,t){backdrop(t,VIOLET,.9);glowRect(W/2,H*.55,820,VIOLET,.1);
-  const off=1-P(l,3.3,3.7);
+function sMandates(l,t){if(l>=3.4)l+=2.1;backdrop(t,VIOLET,.9);glowRect(W/2,H*.55,820,VIOLET,.1);
+  const off=1-P(l,2.95,3.35);
   if(off>0){c.save();c.globalAlpha=off;font(30,{mono:1,track:5});c.fillStyle=rgba(PINK);c.textAlign='left';c.globalAlpha=off*E.o3(P(l,.3,.7));c.fillText('FORGET',150,300);c.globalAlpha=off;
     [['MAILS',1.0],['MEETINGS',1.5],['CRM',2.1],['WORKFLOWS',2.6]].forEach(([w,at],i)=>{const y=470+i*150;T(w,150,y,124,{t:l-(at-.45),stagger:.03,dur:.4,bold:1,color:rgba(INK,.9)});font(124,{bold:1});const wd=c.measureText(w).width;strike(150,y-44,wd,P(l,at,at+.3),PINK,10)});c.restore()}
-  const b=P(l,3.8,4.3);if(b>0&&l<5.9){c.save();c.globalAlpha=E.o3(b)*(1-P(l,5.5,5.9));T('JUST ASK',W/2,430,150,{align:'center',t:l-3.8,stagger:.03,bold:1});T('FOR THE RESULT.',W/2,600,150,{align:'center',t:l-4.15,stagger:.03,bold:1,color:rgba(CYAN)});
-    orb(W/2-520,780,70,PINK,{t,a:E.o5(P(l,4.2,4.8))});c.restore();
-    const k=E.o3(P(l,4.6,5.4));if(k>0){c.save();c.globalAlpha=k*(1-P(l,5.5,5.9));packet(W/2,830,92,CYAN,{lock:1,a:1});c.restore()}}
   const m=P(l,5.9,6.2)*(1-P(l,8.9,9.2));if(m>0){const cx=W/2,cy=640;c.save();c.globalAlpha=m;T('FIVE AGENT MANDATES.',W/2,215,96,{align:'center',t:l-5.95,stagger:.02,bold:1});
     T('FOR YOUR ENTIRE LIFE.',W/2,310,52,{align:'center',t:l-7.4,stagger:.02,mono:1,color:rgba(INK,.8),track:3});orb(cx,cy,120,PINK,{t,a:1});
     ['ACTS FOR YOU','REACTS WITH YOU','DISCOVERS WITH YOU','THINKS WITH YOU','CONNECTS YOU'].forEach((s,i)=>{const at=6.15+i*.5,a=E.o5(P(l,at,at+.5)),ang=-Math.PI/2+i*Math.PI*2/5+l*.05,R=420;const x=cx+Math.cos(ang)*R*1.35,y=cy+Math.sin(ang)*R*.62+40;
