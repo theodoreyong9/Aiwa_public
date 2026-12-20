@@ -1,0 +1,98 @@
+# Credits of the photographs
+
+- 001-office.jpg: « Moscow - 6-2026 - Prosecutor General’s Office of the Russian Federation (panorama).jpg », Юрий Д.К., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Moscow_-_6-2026_-_Prosecutor_General%E2%80%99s_Office_of_the_Russian_Federation_(panorama).jpg
+- 002-office.jpg: « Guiteau cartoon2.jpg », Published by Keppler &amp; Schwarzmann, signed by James Albert Wales with his reversed initials, Public domain, https://commons.wikimedia.org/wiki/File:Guiteau_cartoon2.jpg
+- 003-office.jpg: « Typhoid inoculation2.jpg », John Vachon(w) for the United States Farm Security Administration(w), Public domain, https://commons.wikimedia.org/wiki/File:Typhoid_inoculation2.jpg
+- 004-office.jpg: « Roundhouse wipers.jpg », Jack Delano, Public domain, https://commons.wikimedia.org/wiki/File:Roundhouse_wipers.jpg
+- 005-office.jpg: « Locomotives-Roundhouse2.jpg », Jack Delano, Public domain, https://commons.wikimedia.org/wiki/File:Locomotives-Roundhouse2.jpg
+- 006-office.jpg: « Rescue workers near the semi-collapsed ten-story Uranus Building on Xuanyuan Road after the 2024 Hualien earthquake.jpg », 總統府 / Official Photo by Shufu Liu / Office of the President
+
+Perspective correction made by Basile Morin from the original version., CC BY 2.0, https://commons.wikimedia.org/wiki/File:Rescue_workers_near_the_semi-collapsed_ten-story_Uranus_Building_on_Xuanyuan_Road_after_the_2024_Hualien_earthquake.jpg
+- 007-computer.jpg: « ComputerHotline - Lepidoptera sp. (by) (30).jpg », Thomas Bresson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:ComputerHotline_-_Lepidoptera_sp._(by)_(30).jpg
+- 008-computer.jpg: « ComputerHotline - Fort de Bourlemont (by) (8).jpg », Thomas Bresson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:ComputerHotline_-_Fort_de_Bourlemont_(by)_(8).jpg
+- 009-computer.jpg: « ComputerHotline - Chalcolestes viridis (by).jpg », Thomas Bresson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:ComputerHotline_-_Chalcolestes_viridis_(by).jpg
+- 010-computer.jpg: « Pieris brassicae (6).jpg », Thomas Bresson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pieris_brassicae_(6).jpg
+- 011-computer.jpg: « ComputerHotline - Caelifera sp. (by).jpg », Thomas Bresson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:ComputerHotline_-_Caelifera_sp._(by).jpg
+- 012-computer.jpg: « Anthocharis-cardamines.jpg », Thomas Bresson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Anthocharis-cardamines.jpg
+- 013-programmer.jpg: « Victoria Harbour skyscrapers.jpg », Wilfredo Rodríguez (Wilfredor), CC0, https://commons.wikimedia.org/wiki/File:Victoria_Harbour_skyscrapers.jpg
+- 014-programmer.jpg: « Mixed-breed dogs in Serles.jpg », Wilfredo Rodríguez (Wilfredor), CC0, https://commons.wikimedia.org/wiki/File:Mixed-breed_dogs_in_Serles.jpg
+- 015-programmer.jpg: « Phoenicopterus ruber in São Paulo Zoo.jpg », Wilfredo Rodríguez (Wilfredor), CC0, https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg
+- 016-programmer.jpg: « Matryoshka from Hungary.jpg », Wilfredo Rodríguez (Wilfredor), CC0, https://commons.wikimedia.org/wiki/File:Matryoshka_from_Hungary.jpg
+- 017-programmer.jpg: « Parc du réservoir Beaudet.jpg », Wilfredo Rodríguez (Wilfredor), CC0, https://commons.wikimedia.org/wiki/File:Parc_du_r%C3%A9servoir_Beaudet.jpg
+- 018-programmer.jpg: « Ice sculpture in Quebec city downtown.jpg », Wilfredo Rodríguez (Wilfredor), CC0, https://commons.wikimedia.org/wiki/File:Ice_sculpture_in_Quebec_city_downtown.jpg
+- 019-call-center.jpg: « Turgot map of Paris, sheet 18-19 - Norman B. Leventhal Map Center.jpg », Louis Bretez / Claude Lucas, Public domain, https://commons.wikimedia.org/wiki/File:Turgot_map_of_Paris,_sheet_18-19_-_Norman_B._Leventhal_Map_Center.jpg
+- 020-call-center.jpg: « Cellarius ptolemaic system.jpg », Jan van Loon, Public domain, https://commons.wikimedia.org/wiki/File:Cellarius_ptolemaic_system.jpg
+- 021-call-center.jpg: « Turgot map of Paris, sheet 2 - Norman B. Leventhal Map Center.jpg », Louis Bretez / Claude Lucas, Public domain, https://commons.wikimedia.org/wiki/File:Turgot_map_of_Paris,_sheet_2_-_Norman_B._Leventhal_Map_Center.jpg
+- 022-call-center.jpg: « Turgot map of Paris, sheet 3 - Norman B. Leventhal Map Center.jpg », Louis Bretez / Claude Lucas, Public domain, https://commons.wikimedia.org/wiki/File:Turgot_map_of_Paris,_sheet_3_-_Norman_B._Leventhal_Map_Center.jpg
+- 023-call-center.jpg: « Turgot map of Paris, general map - Norman B. Leventhal Map Center.jpg », Louis Bretez / Claude Lucas, Public domain, https://commons.wikimedia.org/wiki/File:Turgot_map_of_Paris,_general_map_-_Norman_B._Leventhal_Map_Center.jpg
+- 024-call-center.jpg: « Turgot map of Paris, sheet 1 - Norman B. Leventhal Map Center.jpg », Louis Bretez / Claude Lucas, Public domain, https://commons.wikimedia.org/wiki/File:Turgot_map_of_Paris,_sheet_1_-_Norman_B._Leventhal_Map_Center.jpg
+- 025-server-room.jpg: « A Brazilian family in Rio de Janeiro by Jean-Baptiste Debret 1839.jpg », Jean-Baptiste Debret, Public domain, https://commons.wikimedia.org/wiki/File:A_Brazilian_family_in_Rio_de_Janeiro_by_Jean-Baptiste_Debret_1839.jpg
+- 026-trading-floor.jpg: « Trading Floor in the Chicago Board of Trade Building.png », Fixedsun, CC0, https://commons.wikimedia.org/wiki/File:Trading_Floor_in_the_Chicago_Board_of_Trade_Building.png
+- 027-trading-floor.jpg: « 80th floor of 3 World Trade Center - OHNY 13.jpg », Aude, CC BY 4.0, https://commons.wikimedia.org/wiki/File:80th_floor_of_3_World_Trade_Center_-_OHNY_13.jpg
+- 028-trading-floor.jpg: « 80th floor of 3 World Trade Center - OHNY 8.jpg », Aude, CC BY 4.0, https://commons.wikimedia.org/wiki/File:80th_floor_of_3_World_Trade_Center_-_OHNY_8.jpg
+- 029-trading-floor.jpg: « 80th floor of 3 World Trade Center - October 2025.jpg », Aude, CC BY 4.0, https://commons.wikimedia.org/wiki/File:80th_floor_of_3_World_Trade_Center_-_October_2025.jpg
+- 030-trading-floor.jpg: « 80th floor of 3 World Trade Center - OHNY.jpg », Aude, CC BY 4.0, https://commons.wikimedia.org/wiki/File:80th_floor_of_3_World_Trade_Center_-_OHNY.jpg
+- 031-trading-floor.jpg: « 80th floor of 3 World Trade Center - OHNY 11.jpg », Aude, CC BY 4.0, https://commons.wikimedia.org/wiki/File:80th_floor_of_3_World_Trade_Center_-_OHNY_11.jpg
+- 032-open-plan-office.jpg: « Btv1b530849639 plan du port et de la ville de Brest 1855 restored.jpg », L. Magado (Dessinateur des travaux hydrauliques du port de Brest), Public domain, https://commons.wikimedia.org/wiki/File:Btv1b530849639_plan_du_port_et_de_la_ville_de_Brest_1855_restored.jpg
+- 033-open-plan-office.jpg: « F. Müllhaupt's Militarische & Verkehrs-Karte der Deutsch-Französischen Grenze...jpg », Müllhaupt, Fritz (1846-1917), Public domain, https://commons.wikimedia.org/wiki/File:F._M%C3%BCllhaupt%27s_Militarische_%26_Verkehrs-Karte_der_Deutsch-Franz%C3%B6sischen_Grenze...jpg
+- 034-open-plan-office.jpg: « Wooden house (window shutters), Riga.jpg », Photograph:  Radomianin, Public domain, https://commons.wikimedia.org/wiki/File:Wooden_house_(window_shutters),_Riga.jpg
+- 035-open-plan-office.jpg: « Pieter Brueghel the Elder - The Dutch Proverbs - Google Art Project.jpg », Pieter Bruegel the Elder, Public domain, https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg
+- 036-open-plan-office.jpg: « Trier Meisner (1625).jpg », engraved by Eberhard Kieser, published by Daniel Meisner, reproduced from an original copper plate print (1625) by Palauenc05, Public domain, https://commons.wikimedia.org/wiki/File:Trier_Meisner_(1625).jpg
+- 037-open-plan-office.jpg: « Stroop Report - Warsaw Ghetto Uprising 06b.jpg », Unknown authorUnknown author (Franz Konrad confessed to taking some of the photographs, the rest was probably taken by photographers from Propaganda Kompanie nr 689.[1][2]), Public domain, https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_06b.jpg
+- 038-business-people.jpg: « MoU signing in Australia (13253033934).jpg », Department of Foreign Affairs and Trade, CC BY 2.0, https://commons.wikimedia.org/wiki/File:MoU_signing_in_Australia_(13253033934).jpg
+- 039-business-people.jpg: « People standing on a balcony - DPLA - f334ab6e4a5587795a676885367cbc85.jpg », David E. Lucas, Public domain, https://commons.wikimedia.org/wiki/File:People_standing_on_a_balcony_-_DPLA_-_f334ab6e4a5587795a676885367cbc85.jpg
+- 040-business-people.jpg: « Business people discussing in the cafe (44876336845).jpg », Rawpixel Ltd, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Business_people_discussing_in_the_cafe_(44876336845).jpg
+- 041-typing.jpg: « Metal movable type.jpg », Willi Heidelbach, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg
+- 042-typing.jpg: « Chinese honor guard in column 070322-F-0193C-014.JPEG », Staff Sgt. D. Myles Cullen (USAF), Public domain, https://commons.wikimedia.org/wiki/File:Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG
+- 043-typing.jpg: « Autor nieznany, św. Anna - fragment postaci. Malowidło ścienne.jpg », Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:Autor_nieznany,_%C5%9Bw._Anna_-_fragment_postaci._Malowid%C5%82o_%C5%9Bcienne.jpg
+- 044-typing.jpg: « 1375 Atlas Catalan Abraham Cresques.jpg », Cresques Abraham, Public domain, https://commons.wikimedia.org/wiki/File:1375_Atlas_Catalan_Abraham_Cresques.jpg
+- 045-typing.jpg: « Everest-3D-Map-Type-EN.jpg », Tom Patterson, CC0, https://commons.wikimedia.org/wiki/File:Everest-3D-Map-Type-EN.jpg
+- 046-typing.jpg: « Galerie Colbert.jpg », Benh LIEU SONG, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Galerie_Colbert.jpg
+- 047-keyboard.jpg: « IBM Model M Spanish Keyboard.jpg », Wilfredo Rodríguez (Wilfredor), CC0, https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_Keyboard.jpg
+- 048-keyboard.jpg: « Église Saint-Ignace-de-Loyola 002.jpg », Wilfredo Rodríguez (Wilfredor), CC0, https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Ignace-de-Loyola_002.jpg
+- 049-keyboard.jpg: « Card puncher - NARA - 513295.jpg », Unknown authorUnknown author or not provided, Public domain, https://commons.wikimedia.org/wiki/File:Card_puncher_-_NARA_-_513295.jpg
+- 050-keyboard.jpg: « Sidney Hall - Urania's Mirror - Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis.jpg », Sidney Hall / Adam Cuerden, Public domain, https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Bootes,_Canes_Venatici,_Coma_Berenices,_and_Quadrans_Muralis.jpg
+- 051-data-center.jpg: « Uetliberg LCD.jpg », Murdockcrc, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Uetliberg_LCD.jpg
+- 052-data-center.jpg: « Apollo 11 Crew.jpg », NASA, Public domain, https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg
+- 053-data-center.jpg: « ISS March 2009.jpg », National Aeronautics and Space Administration, Public domain, https://commons.wikimedia.org/wiki/File:ISS_March_2009.jpg
+- 054-data-center.jpg: « PIA21465 - North Polar Layers.jpg », NASA/JPL-Caltech/Univ. of Arizona, Public domain, https://commons.wikimedia.org/wiki/File:PIA21465_-_North_Polar_Layers.jpg
+- 055-data-center.jpg: « Saturn during Equinox.jpg », NASA / JPL / Space Science Institute, Public domain, https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg
+- 056-data-center.jpg: « Mount Tambora Volcano, Sumbawa Island, Indonesia.jpg », This image was taken by the NASA Expedition 20 crew., Public domain, https://commons.wikimedia.org/wiki/File:Mount_Tambora_Volcano,_Sumbawa_Island,_Indonesia.jpg
+- 057-workstation.jpg: « Micron MTC40F204681RC48BA1R 20240407 076.jpg », PantheraLeo1359531, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Micron_MTC40F204681RC48BA1R_20240407_076.jpg
+- 058-workstation.jpg: « Xerox Star 8010 ViewPoint.jpg », Abdulla Al Muhairi, CC0, https://commons.wikimedia.org/wiki/File:Xerox_Star_8010_ViewPoint.jpg
+- 059-workstation.jpg: « Scientist working with personal computer, 2013 (Dell Precision T3500 Workstation).jpeg », Flickr user ipasadelaide (artist: Jennie Groom), CC BY 2.0, https://commons.wikimedia.org/wiki/File:Scientist_working_with_personal_computer,_2013_(Dell_Precision_T3500_Workstation).jpeg
+- 060-workstation.jpg: « SGI Octane Graphics Workstation with Unix (Iris), and SGI CRT monitor (cropped).jpg », Jonathan Konrath, CC BY 2.0, https://commons.wikimedia.org/wiki/File:SGI_Octane_Graphics_Workstation_with_Unix_(Iris),_and_SGI_CRT_monitor_(cropped).jpg
+- 061-workstation.jpg: « Desktop icons for Xerox Star 8010.jpg », J R, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Desktop_icons_for_Xerox_Star_8010.jpg
+- 062-workstation.jpg: « Coding workstation (Unsplash).jpg », Farzad Nazifi euwars, CC0, https://commons.wikimedia.org/wiki/File:Coding_workstation_(Unsplash).jpg
+- 063-monitor.jpg: « Desert Monitor Eating Lizard Aliyah reserve Kuwait.jpg », Mohdalsaleh, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Desert_Monitor_Eating_Lizard_Aliyah_reserve_Kuwait.jpg
+- 064-monitor.jpg: « Calliphora vicina, u, Face, DC 2014-04-24 -17.46.02 ZS PMax - USGS Bee Inventory and Monitoring Laboratory.jpg », USGS Bee Inventory and Monitoring Lab, Beltsville, Maryland, United States, Public domain, https://commons.wikimedia.org/wiki/File:Calliphora_vicina,_u,_Face,_DC_2014-04-24_-17.46.02_ZS_PMax_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg
+- 065-monitor.jpg: « Varanus komodoensis, Komodo Island, Indonesia, 20250822 1332 2808.jpg », Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Varanus_komodoensis,_Komodo_Island,_Indonesia,_20250822_1332_2808.jpg
+- 066-monitor.jpg: « Varanus komodoensis, Komodo Island, Indonesia, 20250822 1319 2749.jpg », Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Varanus_komodoensis,_Komodo_Island,_Indonesia,_20250822_1319_2749.jpg
+- 067-monitor.jpg: « Spodoptera eridania (Southern armyworm) pupae lateral view.jpg », USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA, Public domain, https://commons.wikimedia.org/wiki/File:Spodoptera_eridania_(Southern_armyworm)_pupae_lateral_view.jpg
+- 068-monitor.jpg: « Velvetbean caterpillar, eggs 2014-06-06-14.48.01 ZS PMax (15753693807).jpg », USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA, Public domain, https://commons.wikimedia.org/wiki/File:Velvetbean_caterpillar,_eggs_2014-06-06-14.48.01_ZS_PMax_(15753693807).jpg
+- 069-conference.jpg: « Solvay conference 1927 Version2.jpg », Benjamin Couprie, Public domain, https://commons.wikimedia.org/wiki/File:Solvay_conference_1927_Version2.jpg
+- 070-conference.jpg: « Shikara - Sukhna Lake - Chandigarh 2016-08-07 (edit).jpg », Original:  Biswarup Ganguly
+
+Derivative work:  UnpetitproleX, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Shikara_-_Sukhna_Lake_-_Chandigarh_2016-08-07_(edit).jpg
+- 071-conference.jpg: « Joseph Stalin, Franklin D Roosevelt and Winston Churchill, in Teheran, 1943, edit.jpg », Dennis Charles Oulds, Public domain, https://commons.wikimedia.org/wiki/File:Joseph_Stalin,_Franklin_D_Roosevelt_and_Winston_Churchill,_in_Teheran,_1943,_edit.jpg
+- 072-conference.jpg: « Obama and Biden await updates on bin Laden.jpg », Pete Souza, Public domain, https://commons.wikimedia.org/wiki/File:Obama_and_Biden_await_updates_on_bin_Laden.jpg
+- 073-conference.jpg: « Black hole - Messier 87.jpg », Event Horizon Telescope, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg
+- 074-conference.jpg: « Wikipedia 25 conference 02.jpg », NurAy, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Wikipedia_25_conference_02.jpg
+- 075-desk.jpg: « Abbotsford House Study Room.jpg », Michael D Beckwith, CC0, https://commons.wikimedia.org/wiki/File:Abbotsford_House_Study_Room.jpg
+- 076-desk.jpg: « 14-02-02-straszburg-RalfR-113.jpg », Ralf Roletschek, CC BY 3.0, https://commons.wikimedia.org/wiki/File:14-02-02-straszburg-RalfR-113.jpg
+- 077-desk.jpg: « Adams The Tetons and the Snake River.jpg », Ansel Adams, Public domain, https://commons.wikimedia.org/wiki/File:Adams_The_Tetons_and_the_Snake_River.jpg
+- 078-desk.jpg: « The Geography Lesson or "The Black Spot".jpg », Albert Bettannier, Public domain, https://commons.wikimedia.org/wiki/File:The_Geography_Lesson_or_%22The_Black_Spot%22.jpg
+- 079-desk.jpg: « Larry the cat lying on a desk next to a coffee mug (DSC 0055).jpg », Trougnouf (Benoit Brummer), CC BY 4.0, https://commons.wikimedia.org/wiki/File:Larry_the_cat_lying_on_a_desk_next_to_a_coffee_mug_(DSC_0055).jpg
+- 080-desk.jpg: « Larry the cat lying on a desk next to a coffee mug (DSC 0063).jpg », Trougnouf (Benoit Brummer), CC BY 4.0, https://commons.wikimedia.org/wiki/File:Larry_the_cat_lying_on_a_desk_next_to_a_coffee_mug_(DSC_0063).jpg
+- 081-secretary.jpg: « Secretary bird flies in - Kgalagadi, South Africa.jpg », Kandukuru Nagarjun from Bangalore, India, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Secretary_bird_flies_in_-_Kgalagadi,_South_Africa.jpg
+- 082-secretary.jpg: « Isabella Lövin signing climate law referral.jpg », Johan Schiff/Miljöpartiet de gröna, CC0, https://commons.wikimedia.org/wiki/File:Isabella_L%C3%B6vin_signing_climate_law_referral.jpg
+- 083-secretary.jpg: « President Barack Obama with full cabinet 09-10-09.jpg », Chuck Kennedy, Public domain, https://commons.wikimedia.org/wiki/File:President_Barack_Obama_with_full_cabinet_09-10-09.jpg
+- 084-secretary.jpg: « Fall Of Baghdad (Diez Albums).jpg », 14th century artist, Public domain, https://commons.wikimedia.org/wiki/File:Fall_Of_Baghdad_(Diez_Albums).jpg
+- 085-secretary.jpg: « Mahatma Gandhi leaves Presidency Jail in Calcutta.jpg », Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:Mahatma_Gandhi_leaves_Presidency_Jail_in_Calcutta.jpg
+- 086-secretary.jpg: « Sgt. Samuel Smith, African American soldier in Union uniform with wife and two daughters.jpg », unattributed, Public domain, https://commons.wikimedia.org/wiki/File:Sgt._Samuel_Smith,_African_American_soldier_in_Union_uniform_with_wife_and_two_daughters.jpg
+- 087-employees.jpg: « Ramstein AB Airmen honor U.S. veterans in Belgium 171111-F-ZF730-0486.jpg », U.S. Air Force photo by airman 1st Class Joshua Magbanua, 86th Airlift Wing Public Affairs, Public domain, https://commons.wikimedia.org/wiki/File:Ramstein_AB_Airmen_honor_U.S._veterans_in_Belgium_171111-F-ZF730-0486.jpg
+- 088-employees.jpg: « WomanFactory1940s.jpg », Howard R. Hollem, Public domain, https://commons.wikimedia.org/wiki/File:WomanFactory1940s.jpg
+- 089-employees.jpg: « R-1830 engine on C-47 at factory 1942.jpg », Alfred T. Palmer, Public domain, https://commons.wikimedia.org/wiki/File:R-1830_engine_on_C-47_at_factory_1942.jpg
+- 090-employees.jpg: « US Air Force A-10 Thunderbolt II formation flight over Wake Island - June 2025.jpg », Senior Airman Audree Campbell, USAF, Public domain, https://commons.wikimedia.org/wiki/File:US_Air_Force_A-10_Thunderbolt_II_formation_flight_over_Wake_Island_-_June_2025.jpg
+- 091-employees.jpg: « US Army soldier welding two metal pieces, Fort Gregg-Adams, Virginia, March 2025.jpg », Juan F. Jimenez, Army, Public domain, https://commons.wikimedia.org/wiki/File:US_Army_soldier_welding_two_metal_pieces,_Fort_Gregg-Adams,_Virginia,_March_2025.jpg
+- 092-employees.jpg: « USNavy air-cushioned landing craft about to dock aboard USS Iwo Jima-2025.jpg », SN Andrew Eggert, USN, Public domain, https://commons.wikimedia.org/wiki/File:USNavy_air-cushioned_landing_craft_about_to_dock_aboard_USS_Iwo_Jima-2025.jpg
