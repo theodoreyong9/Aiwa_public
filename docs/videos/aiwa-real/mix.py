@@ -2,7 +2,7 @@ import json,subprocess,sys,wave
 import numpy as np
 SR=44100
 total=float(sys.argv[1]); N=int(total*SR); rng=np.random.default_rng(5)
-M={'hook':0,'sell':5.0847,'notbot':12.2033,'each':16.2711,'want':23.3898,'give':27.4576,'ctx':31.5254,'mandates':34.5762,'os':45.5762,'aiwa':51.6779,'free':55.7457}   # the scenes of video.html
+M={'hook':0,'sell':5.0847,'each':12.2033,'want':19.322,'give':23.3898,'ctx':27.4576,'mandates':30.5084,'os':41.5084,'aiwa':47.6101,'free':51.6779}   # the scenes of video.html
 def load(path,start=0.0):
     raw=subprocess.run(['ffmpeg','-loglevel','error','-ss',str(start),'-i',path,'-t',str(total+2),'-ac','2','-ar',str(SR),'-f','s16le','-'],capture_output=True).stdout
     a=np.frombuffer(raw,dtype=np.int16).astype(float).reshape(-1,2)/32768
@@ -11,7 +11,7 @@ def envdb(points):
     t=np.arange(N)/SR; return 10**(np.interp(t,[p[0] for p in points],[p[1] for p in points])/20)
 mus=load('music.mp3',0.405)
 # the music: quiet ignition, then the pulse; ducked under the voice later
-mus*=envdb([(0,-40),(1.0,-30),(2.6,-9),(5.0,-15),(9,-14),(12.2,-20),(15.4,-12),(16.3,-9),(23.4,-6),(27.5,-4),(31.5,1),(34.5,-8),(40,-9),(45.5,-9),(51.4,-3),(55.7,-4),(59.9,-8),(62.8,-40)])[:,None]
+mus*=envdb([(0,-40),(1.0,-30),(2.6,-9),(5.0,-15),(9,-14),(12.2,-9),(19.3,-6),(23.4,-4),(27.4,1),(30.5,-8),(36,-9),(41.4,-9),(47.3,-3),(51.6,-4),(55.8,-8),(58.7,-40)])[:,None]
 fx=np.zeros((N,2))
 def put(sig,t,g=1.0,pan=0.0):
     i=int(t*SR)
@@ -32,9 +32,8 @@ def ping(t,g=.35,f=1560,pan=0):
     n=int(1.5*SR); tt=np.arange(n)/SR; put((np.sin(2*np.pi*f*tt)+.4*np.sin(2*np.pi*f*2.01*tt))*np.minimum(1,tt/.004)*np.exp(-tt/.35),t,g,pan)
 room=bandfft(rng.standard_normal(N),40,400)*.012+bandfft(rng.standard_normal(N),300,2200)*.004; fx+=room[:,None]
 riser(0.2,2.4,.3); boom(1.2,.6); boom(1.85,.5); boom(2.5,.7); boom(2.9,.5)
-for k in ['sell','notbot','each','want','give','ctx','mandates','os','aiwa','free']: whoosh(M[k]-.25,.4,.28)
+for k in ['sell','each','want','give','ctx','mandates','os','aiwa','free']: whoosh(M[k]-.25,.4,.28)
 for k in ['sell']: ping(M[k]+3.7+.9,.3,1300,.5); ping(M[k]+3.7+1.6,.25,1700,-.4)
-riser(M['notbot']-2.0,M['notbot'],.2); boom(M['notbot']+1.5,.45); boom(M['notbot']+2.9,.5)
 for i,c in enumerate([1.5,4.4,5.8]): ping(M['each']+c,.4,1100+i*260,(i-1)*.5)
 for i,c in enumerate([0,1.0,1.8,2.6]): tick(M['want']+c,.55,1200+i*180); boom(M['want']+c,.35)
 ping(M['give']+.5,.35,1500); ping(M['give']+1.7,.35,1800); ping(M['give']+2.9,.35,2100,-.4)
