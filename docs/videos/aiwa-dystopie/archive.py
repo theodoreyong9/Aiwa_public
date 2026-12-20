@@ -18,7 +18,7 @@ from PIL import Image, ImageDraw, ImageFont
 W, H, FPS = 1280, 720, 24
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC, FILM, OUT = [os.path.abspath(a) for a in sys.argv[1:4]] if len(sys.argv) >= 4 else (None, None, None)
-REAL = os.path.join(HERE, "..", "aiwa-real", "aiwa-real-720p.mp4")
+REAL = os.environ.get("AIWA_REAL") or os.path.join(HERE, "..", "aiwa-real", "aiwa-real-720p.mp4")
 MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 
 # the sequences of the film (seconds), the three inserts of the last film (at, from, duration) and the end
@@ -27,61 +27,45 @@ INSERTS = [(93.5, 20.0, 13.0), (140.2, 3.0, 15.0), (167.1, 33.0, 19.0)]
 TOTAL = 190.12
 END_AT = 186.1   # the last insert ends here; the set goes off
 
-# what each screen gives: boxes (x0, y0, x1, y1) in the 720 x 1600 screenshots
-CROPS = {
-    "home": {"full": None, "girl": (190, 640, 700, 1400), "chat": (20, 665, 335, 1210)},
-    "projets": {"full": None, "ship": (180, 420, 700, 650), "card": (180, 660, 710, 1080)},
-    "fichiers": {"full": None, "list": (250, 60, 665, 1120)},
-    "wallet": {"full": None, "neuron": (190, 120, 700, 400), "card": (180, 415, 710, 1260)},
-    "relation": {"full": None, "side": (550, 70, 705, 1390), "spheres": (140, 1230, 380, 1350), "text": (60, 830, 480, 1030)},
-    "monde": {"full": None, "sphere": (30, 330, 700, 850), "bar": (20, 70, 700, 190)},
-}
+# the pictures: photographs of people who work and succeed (Wikimedia Commons, CC0 / public domain / CC BY: see people/credits.md), found by `fetch-images.mjs`; the number is the line of index.json
+PEOPLE = os.environ.get("AIWA_PEOPLE") or (os.path.join(SRC, "people") if SRC else None)
+INDEX = json.load(open(os.path.join(PEOPLE, "index.json"))) if PEOPLE and os.path.exists(os.path.join(PEOPLE, "index.json")) else []
+CROPS = {}
 
-def shot(t0, img, crop, side="c", yaw=(-10, 10), zoom=(1.0, 1.1), tint=(1.0, 0.8, 1.0)):
-    return dict(t0=t0, img=img, crop=crop, side=side, yaw=yaw, zoom=zoom, tint=tint)
+def P(n):
+    return "p:" + INDEX[n - 1]["file"]
+
+def shot(t0, n, side="c", yaw=(-10, 10), zoom=(1.0, 1.1), tint=(1.0, 0.85, 1.0), ghost=None):
+    return dict(t0=t0, img=P(n), crop="full", side=side, yaw=yaw, zoom=zoom, tint=tint, ghost=P(ghost) if ghost else None)
 
 # the cuts of each sequence: each one is a change of channel
-SHOTS = [
-    # S1 · the observation: calm, cold, the interference is light and comes back
-    shot(0.0, "home", "girl", "r", (12, -4), (1.0, 1.12), (0.8, 0.9, 1.1)),
-    shot(5.4, "home", "chat", "l", (-12, 6), (1.0, 1.10), (0.8, 0.9, 1.1)),
-    shot(10.2, "fichiers", "list", "c", (8, -8), (1.0, 1.08), (0.8, 0.9, 1.1)),
-    shot(15.0, "wallet", "neuron", "c", (-6, 6), (1.0, 1.15), (0.9, 0.9, 1.1)),
-    shot(18.4, "projets", "ship", "c", (6, -6), (1.0, 1.12), (0.9, 0.9, 1.1)),
-]
-# S2 · the acceleration: cuts from 2.4 s to 0.3 s, then it stops dead
+SHOTS = []
+def seq(t0, items, tint, step=None):
+    """items: photo numbers; each lasts until the next one starts (`step` seconds, or the list of start times)."""
+    for k, n in enumerate(items):
+        t = t0 + (k * step if isinstance(step, (int, float)) else step[k])
+        SHOTS.append(shot(round(t, 2), n, ["r", "l", "c"][k % 3], (12 - 24 * (k % 2), -12 + 24 * (k % 2)), (1.0, 1.1 + 0.03 * (k % 3)), tint, ghost=items[(k + 1) % len(items)]))
+
+# S1 · the observation: people at work, calm, cold
+seq(0.0, [16, 27, 8, 11, 55], (0.85, 0.9, 1.1), [0, 4.6, 9.2, 13.8, 18.0])
+# S2 · the acceleration: cuts from 2.6 s to 0.3 s, then it stops dead
 _t = 21.95; _d = 2.6; _k = 0
-_seq2 = [("home", "full"), ("projets", "card"), ("fichiers", "list"), ("wallet", "card"), ("relation", "side"), ("monde", "sphere"), ("home", "girl"), ("projets", "full"), ("wallet", "neuron")]
-while _t < 37.2:
-    im, cr = _seq2[_k % len(_seq2)]
-    SHOTS.append(shot(round(_t, 2), im, cr, ["l", "c", "r"][_k % 3], (-14 + 28 * (_k % 2), 14 - 28 * (_k % 2)), (1.0, 1.12), (1.0, 0.85, 1.0)))
+_seq2 = [19, 14, 62, 17, 7, 29, 28, 66, 2, 1, 69, 47, 40, 68, 3, 53]
+while _t < 37.4:
+    n = _seq2[_k % len(_seq2)]
+    SHOTS.append(shot(round(_t, 2), n, ["l", "c", "r"][_k % 3], (-14 + 28 * (_k % 2), 14 - 28 * (_k % 2)), (1.0, 1.12), (1.0, 0.85, 1.0), ghost=_seq2[(_k + 5) % len(_seq2)]))
     _t += _d; _d = max(0.28, _d * 0.78); _k += 1
-SHOTS += [
-    shot(37.2, "monde", "sphere", "c", (0, 0), (1.0, 1.0), (1.0, 0.7, 1.0)),      # it stops dead
-    # S3 · she was there: almost still
-    shot(38.86, "home", "girl", "c", (-4, 4), (1.0, 1.18), (0.9, 0.8, 1.1)),
-    shot(46.6, "monde", "sphere", "c", (3, -3), (1.0, 1.2), (1.0, 0.7, 1.0)),
-    # S4 · the new beginning: each time faster, pink
-    shot(54.49, "wallet", "neuron", "c", (-8, 8), (1.0, 1.2), (1.1, 0.7, 1.0)),
-    shot(61.0, "home", "girl", "l", (10, -10), (1.0, 1.15), (1.1, 0.7, 1.0)),
-    shot(65.6, "monde", "sphere", "c", (-12, 12), (1.0, 1.2), (1.1, 0.7, 1.0)),
-    shot(69.0, "relation", "spheres", "c", (8, -8), (1.0, 1.3), (1.1, 0.7, 1.0)),
-    shot(71.4, "monde", "sphere", "c", (0, 0), (1.0, 1.25), (1.1, 0.7, 1.0)),
-    # S5 · the revelation (then the insert at 93.5)
-    shot(73.5, "monde", "full", "c", (-6, 6), (1.0, 1.1), (1.0, 0.8, 1.1)),
-    shot(80.2, "relation", "full", "r", (10, -3), (1.0, 1.1), (1.0, 0.8, 1.1)),
-    shot(86.8, "home", "full", "l", (-10, 4), (1.0, 1.1), (1.0, 0.8, 1.1)),
-    # S6 · the prophecies: a recruitment, a sale, the economy (then the insert at 140.2)
-    shot(106.72, "projets", "full", "c", (-8, 8), (1.0, 1.1), (1.0, 0.85, 0.9)),
-    shot(112.5, "relation", "side", "l", (10, -10), (1.0, 1.12), (1.0, 0.85, 0.9)),
-    shot(118.6, "fichiers", "full", "r", (-6, 6), (1.0, 1.08), (1.0, 0.85, 0.9)),
-    shot(124.4, "wallet", "card", "c", (6, -6), (1.0, 1.1), (1.0, 0.85, 0.9)),
-    shot(130.2, "home", "chat", "r", (-10, 10), (1.0, 1.12), (1.0, 0.85, 0.9)),
-    shot(135.4, "monde", "sphere", "c", (0, 0), (1.0, 1.2), (1.0, 0.85, 0.9)),
-    # S7 · the new universe (then the insert at 167.1)
-    shot(155.4, "monde", "sphere", "c", (-6, 6), (1.0, 1.2), (0.9, 0.9, 1.1)),
-    shot(160.6, "home", "girl", "c", (5, -5), (1.0, 1.18), (0.9, 0.9, 1.1)),
-]
+SHOTS.append(shot(37.4, 6, "c", (0, 0), (1.0, 1.0), (1.0, 0.8, 1.0)))      # it stops dead
+# S3 · she was there: for everyone, almost still
+seq(38.86, [9, 51, 3], (0.95, 0.85, 1.1), [0, 5.2, 10.4])
+# S4 · the new beginning: people who start again, pink, each time faster
+seq(54.49, [47, 26, 68, 67, 53], (1.1, 0.75, 1.0), [0, 4.6, 8.8, 12.4, 15.4])
+# S5 · the revelation (then the insert at 93.5)
+seq(73.5, [40, 54, 60, 6], (1.0, 0.85, 1.1), [0, 5.0, 10.0, 15.0])
+# S6 · the prophecies: a recruitment, a sale, the economy (then the insert at 140.2)
+seq(106.72, [57, 69, 7, 35, 62, 1], (1.0, 0.85, 0.9), [0, 5.4, 10.4, 15.4, 21.0, 27.4])
+# S7 · the new universe (then the insert at 167.1)
+seq(155.4, [66, 9], (0.9, 0.9, 1.1), [0, 5.8])
 SHOTS.sort(key=lambda s: s["t0"])
 # the changes of channel: at every cut, and around the inserts (in, out); the middle of each
 ZAPS = [s["t0"] for s in SHOTS[1:]] + [INSERTS[0][0], INSERTS[0][0] + INSERTS[0][2], INSERTS[1][0], INSERTS[1][0] + INSERTS[1][2], INSERTS[2][0]]
@@ -115,17 +99,17 @@ _cache = {}
 
 def load(name):
     if name not in _cache:
-        im = cv2.imread(os.path.join(SRC, name + ".jpg"))
+        im = cv2.imread(os.path.join(PEOPLE, name[2:]) if name.startswith("p:") else os.path.join(SRC, name + ".jpg"))
         _cache[name] = cv2.cvtColor(im, cv2.COLOR_BGR2RGB)
     return _cache[name]
 
 def panel_of(s, scale=1.0):
-    key = ("panel", s["img"], s["crop"], scale)
+    key = ("panel", s["img"], s["crop"], s["side"], scale)
     if key not in _cache:
-        full = load(s["img"]); box = CROPS[s["img"]][s["crop"]]
+        full = load(s["img"]); box = CROPS.get(s["img"], {}).get(s["crop"])
         p = full if box is None else full[box[1]:box[3], box[0]:box[2]]
         ph, pw = p.shape[:2]
-        k = scale * (min(W * 0.66 / pw, H * 0.88 / ph) if pw > ph else min(W * 0.55 / pw, H * 0.94 / ph))
+        k = scale * (min(W * (0.84 if s["side"] == "c" else 0.62) / pw, H * 0.88 / ph))
         p = cv2.resize(p, (int(pw * k), int(ph * k)), interpolation=cv2.INTER_AREA)
         # a thin neon edge and an alpha
         a = np.full(p.shape[:2], 255, np.uint8)
@@ -139,7 +123,7 @@ def bg_of(s):
         full = load(s["img"]); fh, fw = full.shape[:2]
         k = (W * 1.4) / fw
         big = cv2.resize(full, (int(fw * k), int(fh * k)), interpolation=cv2.INTER_AREA)
-        box = CROPS[s["img"]][s["crop"]]
+        box = CROPS.get(s["img"], {}).get(s["crop"])
         cy = int(((box[1] + box[3]) / 2 if box else fh / 2) * k)
         y0 = int(np.clip(cy - H * 1.4 / 2, 0, big.shape[0] - H * 1.4)); big = big[y0:y0 + int(H * 1.4)]
         big = cv2.resize(cv2.GaussianBlur(big, (0, 0), 28), (int(W * 1.4), int(H * 1.4)))
@@ -177,8 +161,8 @@ def scene(s, t):
         cv2.line(frame, (0, y), (W, y), (90, 40, 140), 1)
     # the screen, turning, and a second one farther away on the other side (another screen of the application), so that the space has depth
     out = frame.astype(np.float32)
-    if s["side"] != "c":
-        ghost = dict(s, crop="full", img={"home": "relation", "projets": "monde", "fichiers": "wallet", "wallet": "projets", "relation": "home", "monde": "fichiers"}[s["img"]])
+    if s["side"] != "c" and s.get("ghost"):
+        ghost = dict(s, crop="full", img=s["ghost"], side="c")
         gx = W * (0.78 if s["side"] == "l" else 0.22)
         out = draw_panel(out, panel_of(ghost, 0.62), gx, H * 0.5 - 20 * math.sin(u * 3), 1.0 + 0.05 * u, -math.radians(s["yaw"][0] * 1.6 + 8 + 10 * u), 0.55)
     z = s["zoom"][0] + (s["zoom"][1] - s["zoom"][0]) * u
@@ -293,17 +277,9 @@ def tv(frame, t, I, rng, zap=None, clean=False):
     return g.clip(0, 255).astype(np.uint8)
 
 def osd(f, t, zap):
-    """The writing of the set: the channel, the counter of the tape."""
-    ch = "03"
-    if zap:
-        z = zap[0]; ch = "%02d" % (3 + int(abs(z * 7.3)) % 9)
-    if zap and 0.30 < zap[1] < 0.9 or (int(t * 2) % 7 == 0 and False):
-        f = text(f, "CH " + ch, (W - 190, 38), 40, (90, 255, 110))
-    else:
-        f = text(f, "AV 1", (W - 150, 38), 30, (90, 255, 110), glow=False) if (int(t) % 9) < 2 else f
-    sec = t % 86400; hh, mm, ss, ff = int(sec // 3600), int(sec // 60 % 60), int(sec % 60), int((sec % 1) * 24)
-    f = text(f, "\u25b6 PLAY", (60, H - 96), 30, (225, 235, 255), glow=False)
-    f = text(f, "%02d:%02d:%02d:%02d" % (hh, mm, ss, ff), (60, H - 58), 24, (225, 235, 255), glow=False)
+    """The only writing of the set: the number of the channel, while it changes."""
+    if zap and 0.30 < zap[1] < 0.9:
+        f = text(f, "CH %02d" % (3 + int(abs(zap[0] * 7.3)) % 9), (W - 190, 38), 40, (90, 255, 110))
     return f
 
 _real = {}
@@ -372,7 +348,7 @@ def work(rng_):
     a, b, part = rng_
     fn = os.path.join(OUT, "part%02d.mp4" % part)
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % (W, H), "-r", str(FPS), "-i", "-",
-                          "-c:v", "libx264", "-crf", "17", "-preset", "veryfast", "-pix_fmt", "yuv420p", fn], stdin=subprocess.PIPE)
+                          "-c:v", "libx264", "-crf", "21", "-preset", "veryfast", "-pix_fmt", "yuv420p", fn], stdin=subprocess.PIPE)
     for i in range(a, b): p.stdin.write(render(i).tobytes())
     p.stdin.close(); p.wait()
     return fn
