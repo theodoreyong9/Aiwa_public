@@ -60,7 +60,8 @@ _dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=
 END = round(_dur - 0.05, 2)
 # the film in two parts: first everything that is not the presentation film (the voices and their animations, nothing else), then the presentation film of Aiwa, whole, clean, to its end
 LINES = [L1, L2, L3, L4, L5a, L5b, L6, L7, L8, L9, L10, L11, L12, L13]
-PLAN = [("V", LINES[:8]), ("C", 0.0, END, [], True, True), ("V", LINES[8:])]      # the lines from « Science no longer concerned us » come after the presentation film
+CUT = round(SENT[7][1] + 0.1, 2)      # just after « Just ask for the result. » (the 8th sentence of the film)
+PLAN = [("V", LINES[:8]), ("C", 0.0, CUT, [], True, True), ("V", LINES[8:]), ("C", CUT, END, [], True, True)]      # the lines from « Science no longer concerned us » come after the presentation film
 GLITCH = {"V": 0.55, "C": 0.45}
 _used = {}
 
