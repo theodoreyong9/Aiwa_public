@@ -66,11 +66,23 @@ seq(73.5, [40, 54, 60, 6], (1.0, 0.85, 1.1), [0, 5.0, 10.0, 15.0])
 seq(106.72, [57, 69, 7, 35, 62, 1], (1.0, 0.85, 0.9), [0, 5.4, 10.4, 15.4, 21.0, 27.4])
 # S7 · the new universe (then the insert at 167.1)
 seq(155.4, [66, 9], (0.9, 0.9, 1.1), [0, 5.8])
+TINT = {"S1": (0.85, 0.9, 1.1), "S2": (1.0, 0.85, 1.0), "S3": (0.95, 0.85, 1.1), "S4": (1.1, 0.75, 1.0), "S5": (1.0, 0.85, 1.1), "S6": (1.0, 0.85, 0.9), "S7": (0.9, 0.9, 1.1)}
+GLITCHES = []
+if os.environ.get("AIWA_TL"):        # the montage in pieces (remix.py): the sequences, the pictures, the inserts and the breaks of the voice come from it
+    TL = json.load(open(os.environ["AIWA_TL"]))
+    SEQ = {k: tuple(v) for k, v in TL["seqs"].items()}; INSERTS = [tuple(x) for x in TL["inserts"]]; TOTAL = TL["total"]; END_AT = TL["end_at"]; GLITCHES = TL["glitches"]
+    SHOTS.clear()
+    for sh in TL["shots"]:
+        k = sh["k"]
+        SHOTS.append(shot(sh["t0"], sh["n"], ["r", "l", "c"][k % 3], (12 - 24 * (k % 2), -12 + 24 * (k % 2)), (1.0, 1.1 + 0.03 * (k % 3)), TINT[sh["seq"]], ghost=sh["ghost"]))
 SHOTS.sort(key=lambda s: s["t0"])
 # the changes of channel: at every cut, and around the inserts (in, out); the middle of each
-ZAPS = [s["t0"] for s in SHOTS[1:]] + [INSERTS[0][0], INSERTS[0][0] + INSERTS[0][2], INSERTS[1][0], INSERTS[1][0] + INSERTS[1][2], INSERTS[2][0]]
-ZAPS += [63.1, 66.8, 70.2]   # extra, in the fourth sequence (the new beginning breaks and forms again)
-ZAPS = sorted(set(round(z, 2) for z in ZAPS))
+_cuts = [s["t0"] for s in SHOTS[1:]] + [x for a_, f_, d_ in INSERTS for x in (a_, a_ + d_)]
+if not os.environ.get("AIWA_TL"): _cuts += [63.1, 66.8, 70.2]   # extra, in the fourth sequence (the first montage)
+ZAPS = []; HARD = []
+for z in sorted(set(round(z, 2) for z in _cuts)):
+    if not ZAPS or z - ZAPS[-1] >= 0.75: ZAPS.append(z)
+    else: HARD.append(z)
 ZAP_BEFORE, ZAP_AFTER = 0.22, 0.34
 
 
@@ -83,6 +95,8 @@ def level(t):
             base = {"S1": 0.22 + 0.1 * u, "S2": 0.4 + 0.55 * u, "S3": 0.1 + 0.05 * math.sin(u * 6), "S4": 0.3 + 0.5 * u, "S5": 0.18, "S6": 0.4, "S7": 0.28 - 0.15 * u}[name]
     slow = 0.12 * math.sin(t * 0.9) + 0.08 * math.sin(t * 2.3 + 1.0)
     burst = max(0.0, math.sin(t * 7.1)) ** 24 * 0.5
+    for g in GLITCHES + HARD:
+        if g - 0.04 <= t <= g + 0.16: burst = max(burst, 0.7)
     return float(np.clip(base + slow + burst, 0.02, 1.0))
 
 
@@ -296,6 +310,8 @@ def insert_frame(t, at, frm, dur):
 def render(i):
     t = i / FPS
     rng = np.random.default_rng(i * 7919 + 13)
+    if t < 0.5:
+        return tv(snow(rng, 1.0 - t), t, 1.0, rng)
     zap = zap_phase(t)
     ins = next(((a, f, d) for a, f, d in INSERTS if a <= t < a + d), None)
     if t >= END_AT:
