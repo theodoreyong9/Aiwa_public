@@ -28,8 +28,8 @@ L2 = Pc("Then that interface allowed direct exchange.", "adam", ["screen", "call
 L3 = Pc("Then the interface disappeared.", "emma", ["screen", "office"], "slow", anim="vanish")
 L4 = Pc("Then the exchange itself.", "george", ["home", "dev"], "slow", anim="itself")
 L5a = Pc("What is on the server stays on the server.", "onyx", ["server", "dev"], anim="server")
-L5b = Pc("What is with the user stays with the user.", "nicole", ["home", "office", "team"], anim="server")
-L6 = Pc("Only inference crosses.", "echo", ["server", "trade"], anim="inference")
+L5b = Pc("What is with the user stays with the user.", "emma", ["home", "office", "team"], anim="server")
+L6 = Pc("Only inference crosses.", "adam", ["server", "trade"], anim="inference")
 L7 = Pc("Unpredictable.", "sky", ["trade", "crowd"], "echo", anim="unpredictable")
 L8 = Pc("Science no longer concerned us.", "george", ["meeting", "server"], anim="science")
 L9 = Pc("Only the economy mattered.", "onyx", ["trade", "meeting"], "echo", anim="economy")
@@ -60,7 +60,7 @@ _dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=
 END = round(_dur - 0.05, 2)
 # the film in two parts: first everything that is not the presentation film (the voices and their animations, nothing else), then the presentation film of Aiwa, whole, clean, to its end
 LINES = [L1, L2, L3, L4, L5a, L5b, L6, L7, L8, L9, L10, L11, L12, L13]
-PLAN = [("V", LINES), ("C", 0.0, END, [], True, True)]
+PLAN = [("V", LINES[:8]), ("C", 0.0, END, [], True, True), ("V", LINES[8:])]      # the lines from « Science no longer concerned us » come after the presentation film
 GLITCH = {"V": 0.55, "C": 0.45}
 _used = {}
 
@@ -111,6 +111,13 @@ def echo(x, d=0.19, g=0.34, k=3):
     for i in range(1, k + 1): o = int(SR * d * i); y[o:o + len(x)] += x * (g ** i)
     return y
 
+def match(x, whisper=False):
+    """The same loudness for every line (a line spoken softly was not heard): the level of the voice itself, not of the silences."""
+    v = x[np.abs(x) > 0.02]
+    if len(v) < 100: return x
+    r = float(np.sqrt(np.mean(v ** 2))); g = (0.105 if whisper else 0.17) / max(r, 1e-4)
+    return (np.tanh(x * g * 1.4) / 1.4 * 1.15).astype(np.float32)
+
 def voice_line(p):
     v = p["voice"]
     if v == "chorus":      # several people at once, a little apart
@@ -121,7 +128,7 @@ def voice_line(p):
         for o, x in parts: y[int(o * SR):int(o * SR) + len(x)] += x
         return echo(y, 0.23, 0.4, 3)
     sid, sp, how = VOICES[v]
-    x = fade(treat(trim(raw(p["text"], sid, sp * (0.93 if p["opt"] == "slow" else 1.0))), how))
+    x = match(fade(treat(trim(raw(p["text"], sid, sp * (0.93 if p["opt"] == "slow" else 1.0))), how)), p["opt"] == "whisper")
     if p["opt"] == "x": x = np.concatenate([x, np.zeros(int(SR * 0.08), np.float32), x * 0.85])
     if p["opt"] in ("echo", "whisper"): x = echo(x, 0.19 if p["opt"] == "echo" else 0.3, 0.34, 3)
     return x
@@ -210,9 +217,15 @@ def main():
                 if rng.random() < 0.25: sfx(rng.randint(0, 5), q)
                 q += rng.uniform(0.9, 1.8)
             t += dur
+    vs = []; cur = 0.5
+    for sg in tl["segments"]:
+        if sg["kind"] == "V": vs.append((cur, sg["t1"]))
+        cur = sg["t1"]
     for i_ in range(len(tl["anim"]) - 1):
-        if tl["anim"][i_ + 1]["t0"] > tl["anim"][i_]["t1"]: tl["anim"][i_]["t1"] = tl["anim"][i_ + 1]["t0"]
-    if tl["anim"]: tl["anim"][-1]["t1"] = round(max(tl["anim"][-1]["t1"], [x for x in tl["segments"] if x["kind"] == "V"][-1]["t1"]), 2)
+        if 0 < tl["anim"][i_ + 1]["t0"] - tl["anim"][i_]["t1"] < 1.0: tl["anim"][i_]["t1"] = tl["anim"][i_ + 1]["t0"]
+    for (va, vb) in vs:
+        w_ = [x for x in tl["anim"] if va <= x["t0"] < vb]
+        if w_: w_[-1]["t1"] = round(vb, 2)
     end_at = t; total = end_at + 3.0
     # the bed: a drone that rises and falls with the disorder, nothing under the clip but its own music, a heart that accelerates in the second part
     n = int(total * SR); tt = np.arange(n) / SR; bed = np.zeros(n, np.float32)

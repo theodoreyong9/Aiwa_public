@@ -427,7 +427,7 @@ def render3(i):
     if t < 0.5: return tv(snow(rng, 1.0 - t), t, 1.0, rng)
     cs = [x for x in SEGL if x[2] == "C"]
     if t >= END_AT:
-        v = (t - END_AT) / (TOTAL - END_AT); a, b, _, src = cs[-1]; last = clip_frame(src + (b - a) - 0.05)
+        v = (t - END_AT) / (TOTAL - END_AT); last = draw_unit(unit_at(END_AT - 0.05), END_AT - 0.05, rng)
         if v < 0.12: f = tv(snow(rng, 0.8) if v < 0.04 else last, t, 0.9 - v * 5, rng)
         elif v < 0.30:
             w = (v - 0.12) / 0.18; hh = max(2, int(H * (1 - w) ** 3)); f = np.zeros((H, W, 3), np.uint8); y = (H - hh) // 2; f[y:y + hh] = cv2.resize(last, (W, hh)); f = tv(f, t, 0.3, rng)
