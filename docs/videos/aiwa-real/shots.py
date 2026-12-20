@@ -2,7 +2,7 @@
   python3.13 shots.py -- --shot hook|give|aiwa|want --out shots3d/hook --width 1280 --height 720 --samples 24 [--still 40]
 Every shot is rendered at 12 images a second (`--frames` is that count) and brought to 30 afterwards. The orbs are the AIs (one colour per person), the cube with a keyhole is a sealed context,
 the ring is the rights, the card is the result: drawings of the mechanism in real light, not captures of anything."""
-import math, os, sys
+import math, os, random, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../skills/kit/video-kit/shots/blender'))
 import bpy, mathutils
 import kit
@@ -11,7 +11,7 @@ PINK, VIOLET, CYAN, GOLD = '#f47bcb', '#8b50d8', '#55d9ed', '#ffc46e'
 HERE = os.path.dirname(os.path.abspath(__file__))
 HDR = os.path.join(HERE, 'assets/hdri/monochrome_studio_03_1k.hdr')
 shot = kit.args('shot', 'hook')
-FRAMES = {'hook': 61, 'give': 49, 'aiwa': 49, 'aiwaloop': 150, 'want': 49, 'recruit': 86, 'sell': 86, 'notbot': 49, 'each': 86, 'campaign': 86, 'recruitc': 86}[shot]
+FRAMES = {'hook': 61, 'give': 49, 'aiwa': 49, 'aiwaloop': 150, 'want': 49, 'recruit': 86, 'sell': 86, 'notbot': 49, 'each': 86, 'campaign': 86, 'recruitc': 86, 'interface': 30, 'direct': 34, 'vanish': 28, 'itself': 32, 'server': 60, 'inference': 24, 'unpredictable': 20, 'science': 30, 'economy': 26, 'amplify': 26}[shot]
 
 
 def ease(t): t = max(0.0, min(1.0, t)); return t * t * (3 - 2 * t)
@@ -271,4 +271,162 @@ elif shot == 'campaign':
         for f, sc in [(f0 + 10, 1.0), (f0 + 13, 1.16), (f0 + 22, 1.0)]: key(targets[i], f, scale=sc)
     accent((-3.2, -3.5, 2.5), PINK, 520); accent((3.5, -3, 1.5), CYAN, 380)
     cam_at((0.0, 0, 0.0), (0, -12.4, 0.8), (0, -11.4, 0.6), FRAMES, lens=36, fstop=3.0)
+
+# ---------------------------------------------------------------- the shots of the dystopian film (« Le recommencement »): the same kit, the same orbs, sealed contexts, rings and light, in the same world
+def slab(name, loc, w, h, color, lines=3):
+    """An interface: a thin bevelled plate of light with a few dark lines on the face that looks at the camera."""
+    bpy.ops.mesh.primitive_cube_add(size=1, location=loc); o = bpy.context.active_object; o.name = name; o.scale = (w, 0.06, h)
+    b = o.modifiers.new('b', 'BEVEL'); b.width = 0.03; b.segments = 4; bpy.ops.object.shade_smooth()
+    o.data.materials.append(kit.material(name, color, rough=0.3, emit=color, emit_strength=0.55))
+    dark = kit.material(name + 'l', '#0a0714', rough=0.5)
+    for i in range(lines):
+        bpy.ops.mesh.primitive_cube_add(size=1, location=(0, -0.6, 0)); l = bpy.context.active_object; l.data.materials.append(dark); l.parent = o
+        l.location = (-0.08 * (i % 2), -0.55, 0.28 - 0.26 * i); l.scale = (0.62 - 0.14 * (i % 2), 0.5, 0.07)
+    return o
+
+
+def cam_orbit(target, r, z0, z1, a0, a1, frames, lens=40, fstop=2.6):
+    bpy.ops.object.empty_add(location=target); t = bpy.context.active_object; t.name = 'target'
+    cam = kit.camera(lens=lens, target=t, fstop=fstop)
+    for f in range(frames):
+        e = ease(f / max(1, frames - 1)); a = lerp(a0, a1, e); cam.location = (target[0] + math.sin(a) * r, target[1] - math.cos(a) * r, lerp(z0, z1, e)); cam.keyframe_insert('location', frame=f)
+    return cam, t
+
+
+def server_layout(frames, calm=1.0):
+    """The server on the left (sealed contexts under their rights), the user on the right (three AIs with their own), and a pane of light between."""
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, 0.2)); pn = bpy.context.active_object; pn.scale = (0.05, 1.2, 4.2); pn.name = 'pane'
+    pn.data.materials.append(kit.material('pane', '#150f2a', rough=0.15, emit=VIOLET, emit_strength=0.5 * calm))
+    stack = []
+    for i in range(5):
+        c = packet('sv%d' % i, (-3.0, 0, -0.95 + i * 0.95), 0.8, VIOLET); stack.append(c)
+        for f, sc in [(0, 0.01), (2 + i * 2, 1.0)]: key(c, f, scale=sc)
+        r1 = ring('sr%d' % i, (-3.0, 0, -0.95 + i * 0.95), 0.74, 0.02, GOLD, 3.0)
+        for f, sc in [(0, 0.01), (6 + i * 2, 1.0)]: key(r1, f, scale=sc)
+        for f in range(0, frames, 4): r1.rotation_euler = (math.pi / 2 + 0.2 * math.sin(f / 5.0 + i), 0, f * 0.06); r1.keyframe_insert('rotation_euler', frame=f)
+    users = []
+    for i, (c, z) in enumerate([(PINK, 1.4), (CYAN, -0.1), (VIOLET, -1.5)]):
+        o = orb('us%d' % i, (3.2, 0, z), 0.62, c, ign=1.0, phase=i * 2.0); spin_waves(o, frames, 0.7); users.append(o)
+        for f, sc in [(0, 0.01), (8 + 3 * i, 1.0)]: key(o, f, scale=sc)
+        k = packet('uk%d' % i, (2.1, 0, z), 0.36, c)
+        for f, sc in [(0, 0.01), (10 + 3 * i, 1.0)]: key(k, f, scale=sc)
+    return pn, stack, users
+
+
+if shot == 'interface':
+    stage(floor_z=-1.3)
+    a = orb('a', (-4.2, 5.0, 0.4), 1.0, PINK, ign=1.0); b = orb('b', (4.2, 5.0, 0.4), 1.0, CYAN, ign=1.0, phase=2.0); spin_waves(a, FRAMES, 0.8); spin_waves(b, FRAMES, -0.8)
+    cols = [PINK, CYAN, VIOLET, GOLD, PINK, CYAN]
+    for i in range(6):
+        x = (i % 3 - 1) * 2.7; z = 1.0 - (i // 3) * 1.9; sl = slab('s%d' % i, (x, 0.0 + 0.4 * (i % 2), z), 2.2, 1.45, cols[i], lines=3)
+        for f, sc in [(0, 0.01), (2 + i * 3, 1.0)]: key(sl, f, scale=(sc, sc, sc))
+        for f in range(0, FRAMES, 3): sl.location = (x, 0.4 * (i % 2), z + 0.09 * math.sin(f / 4.0 + i)); sl.keyframe_insert('location', frame=f)
+    accent((-3, -4, 3), PINK, 520); accent((3.5, -3, 2), CYAN, 420)
+    cam_at((0, 0, 0.2), (0.8, -11.5, 1.2), (-0.4, -8.6, 0.7), FRAMES, lens=40, fstop=2.8)
+elif shot == 'direct':
+    stage(floor_z=-1.1)
+    a = orb('a', (-3.8, 0, 0.2), 0.95, PINK, ign=1.0); b = orb('b', (3.8, 0, 0.2), 0.95, CYAN, ign=1.0, phase=2.0); spin_waves(a, FRAMES, 1.0); spin_waves(b, FRAMES, -1.0)
+    for i in range(6):
+        x = (i % 3 - 1) * 2.4; z = 1.0 - (i // 3) * 1.8; sl = slab('s%d' % i, (x, 0, z), 2.0, 1.3, [PINK, CYAN, VIOLET][i % 3], lines=2)
+        for f, loc, sc in [(0, (x, 0, z), 1.0), (6 + i, (x, 0, z), 1.0), (16 + i, (x + (i % 3 - 1) * 3.0, 0, z + 5.0), 0.01)]: key(sl, f, loc=loc, scale=(sc, sc, sc))
+    for k in range(7):
+        f0 = 8 + k * 3
+        if f0 + 9 >= FRAMES: break
+        pk = packet('pk%d' % k, (-3.0, 0, 0.2), 0.42, [PINK, CYAN, GOLD][k % 3])
+        up = 1.8 + 0.5 * (k % 3)
+        for f, loc, sc in [(f0 - 1, (-3.0, 0, 0.2), 0.01), (f0, (-2.8, 0, 0.3), 1.0), (f0 + 4, (0.0, 0, 0.2 + up), 1.0), (f0 + 8, (2.8, 0, 0.3), 1.0), (f0 + 9, (2.9, 0, 0.3), 0.01)]: key(pk, f, loc=loc, scale=sc)
+    kit.signal((-2.9, 0, 0.1), (2.9, 0, 0.1), color=PINK, count=16, size=0.035, cycles=1.5, frames=FRAMES, strength=8)
+    accent((-2, -3.5, 2.5), PINK, 480); accent((3.5, -3, 1.5), CYAN, 380)
+    cam_orbit((0, 0, 0.3), 9.0, 0.9, 0.6, 0.35, -0.3, FRAMES, lens=40, fstop=2.8)
+elif shot == 'vanish':
+    stage(floor_z=-1.1)
+    a = orb('a', (-3.6, 0, 0.2), 0.9, PINK, ign=1.0); b = orb('b', (3.6, 0, 0.2), 0.9, CYAN, ign=1.0, phase=2.0); spin_waves(a, FRAMES, 1.0); spin_waves(b, FRAMES, -1.0)
+    kit.signal((-2.7, 0, 0.1), (2.7, 0, 0.1), color=PINK, count=18, size=0.03, cycles=1.0, frames=FRAMES, strength=7)
+    for i in range(6):
+        x = (i % 3 - 1) * 2.4; z = 1.0 - (i // 3) * 1.8; sl = slab('s%d' % i, (x, -0.3, z), 2.0, 1.3, [PINK, CYAN, VIOLET][i % 3], lines=2)
+        for f, loc, sc, rot in [(0, (x, -0.3, z), 1.0, (0, 0, 0)), (4 + i, (x, -0.3, z), 1.0, (0, 0, 0)), (20 + i, (x + 0.6 * (i % 3 - 1), -0.3, z - 3.4), 0.01, (0.9, 0.5, 0.3 * (i % 3 - 1)))]: key(sl, f, loc=loc, scale=(sc, sc, sc), rot=rot)
+    accent((-2, -3.5, 2.5), PINK, 480); accent((3.5, -3, 1.5), CYAN, 380)
+    cam_orbit((0, 0, 0.3), 9.5, 0.7, 0.5, -0.3, 0.25, FRAMES, lens=40, fstop=2.8)
+elif shot == 'itself':
+    stage(floor_z=-1.1)
+    a = orb('a', (-3.6, 0, 0.2), 0.9, PINK, ign=1.0); b = orb('b', (3.6, 0, 0.2), 0.9, CYAN, ign=1.0, phase=2.0); spin_waves(a, FRAMES, 1.0); spin_waves(b, FRAMES, -1.0)
+    for o in (a, b):
+        for f, v in [(0, 1.0), (6, 1.0), (24, 0.04)]: set_ign(o, f, v)
+        for f, sc in [(0, 1.0), (8, 1.0), (26, 0.01)]: key(o, f, scale=sc)
+    sg = kit.signal((-2.7, 0, 0.1), (2.7, 0, 0.1), color=PINK, count=18, size=0.03, cycles=1.0, frames=14, strength=6)
+    for k in range(3):
+        r = ring('w%d' % k, (0, 0, 0.2), 0.4, 0.02, PINK, 3.0, rot=(math.pi / 2, 0, 0))
+        for f, sc in [(0, 0.01), (6 + 4 * k, 0.5), (FRAMES - 1, 9.0)]: key(r, f, scale=sc)
+    accent((-2, -3.5, 2.5), PINK, 420); accent((3.5, -3, 1.5), CYAN, 320)
+    cam_at((0, 0, 0.2), (0, -9.0, 0.7), (0, -7.4, 0.6), FRAMES, lens=40, fstop=2.8)
+elif shot == 'server':
+    stage(floor_z=-1.3)
+    pn, stack, users = server_layout(FRAMES)
+    accent((-4, -4, 3), VIOLET, 600); accent((4, -3.5, 2.5), CYAN, 460); accent((0, -5, 1.0), GOLD, 260)
+    cam_orbit((0, 0, 0.2), 11.0, 1.4, 0.4, -0.55, 0.45, FRAMES, lens=38, fstop=3.0)
+elif shot == 'inference':
+    stage(floor_z=-1.3)
+    pn, stack, users = server_layout(FRAMES, 0.6)
+    sg = orb('sg', (-3.0, 0, 0.2), 0.2, PINK, ign=3.0)
+    for f, x, sc in [(0, -3.0, 0.01), (3, -3.0, 1.0), (12, 0.0, 1.0), (20, 3.0, 1.0), (22, 3.0, 0.01)]: key(sg, f, loc=(x, 0, 0.2), scale=sc)
+    kit.signal((-2.9, 0, 0.2), (2.9, 0, 0.2), color=PINK, count=14, size=0.04, cycles=1.0, frames=FRAMES, strength=10)
+    rg = ring('gate', (0, 0, 0.2), 0.7, 0.04, PINK, 5.0, rot=(0, math.pi / 2, 0))
+    for f, sc in [(0, 0.01), (8, 0.01), (11, 1.0), (14, 1.3), (17, 0.01)]: key(rg, f, scale=sc)
+    accent((-4, -4, 3), VIOLET, 500); accent((4, -3.5, 2.5), CYAN, 400)
+    cam_orbit((0, 0, 0.2), 10.0, 1.0, 0.5, -0.25, 0.25, FRAMES, lens=40, fstop=3.0)
+elif shot == 'unpredictable':
+    stage(floor_z=-1.2)
+    o = orb('lone', (0, 0, 0.3), 0.8, PINK, ign=1.5); spin_waves(o, FRAMES, 2.0)
+    rnd = random.Random(7)
+    for f in range(0, FRAMES, 2):
+        key(o, f, loc=(rnd.uniform(-4.2, 4.2), rnd.uniform(-1.5, 1.5), rnd.uniform(-0.4, 1.6)), scale=rnd.uniform(0.55, 1.35)); set_ign(o, f, rnd.choice([0.4, 1.4, 3.0]))
+    for i in range(8):
+        f0 = 2 + i * 2; pk = packet('u%d' % i, (rnd.uniform(-4, 4), rnd.uniform(-1, 3), rnd.uniform(-0.5, 2.2)), 0.4, [CYAN, VIOLET, GOLD, PINK][i % 4])
+        for f, sc in [(f0 - 1, 0.01), (f0, 1.0), (f0 + 4, 0.01)]: key(pk, f, scale=sc)
+    accent((-3, -3, 3), PINK, 520); accent((3.5, -3, 1.5), CYAN, 420); accent((0, -4, 3), GOLD, 360)
+    cam, tg = cam_at((0, 0, 0.3), (0, -9.5, 0.8), (0, -8.0, 0.6), FRAMES, lens=36, fstop=2.6)
+    for f in range(FRAMES): cam.location = (rnd.uniform(-0.25, 0.25), -9.5 + 0.08 * f + rnd.uniform(-0.2, 0.2), 0.7 + rnd.uniform(-0.18, 0.18)); cam.keyframe_insert('location', frame=f)
+elif shot == 'science':
+    stage(floor_z=-1.6)
+    pts = []
+    for i in range(4):
+        for j in range(4):
+            for k in range(3):
+                x, y, z = (i - 1.5) * 1.6, (k - 1) * 1.5, (j - 1.5) * 1.2 + 0.4
+                o = orb('l%d%d%d' % (i, j, k), (x, y, z), 0.16, [CYAN, VIOLET][(i + j + k) % 2], ign=1.0, phase=i + j); pts.append((o, x, y, z))
+    rnd = random.Random(3)
+    for o, x, y, z in pts:
+        d = (rnd.uniform(-5, 5), rnd.uniform(-3, 5), rnd.uniform(-1, 4))
+        for f, loc, sc in [(0, (x, y, z), 1.0), (9, (x, y, z), 1.0), (FRAMES - 1, (x + d[0], y + d[1], z + d[2]), 0.01)]: key(o, f, loc=loc, scale=sc)
+    nu = orb('nu', (0, 0, 0.4), 0.28, GOLD, ign=2.0)
+    for f, sc in [(0, 1.0), (10, 1.0), (FRAMES - 1, 0.01)]: key(nu, f, scale=sc)
+    for i, (c, al) in enumerate([(PINK, 20), (CYAN, 70), (VIOLET, 120)]):
+        r = ring('at%d' % i, (0, 0, 0.4), 1.5, 0.012, c, 2.4, rot=(math.radians(al), 0, 0))
+        for f, sc in [(0, 1.0), (10, 1.0), (FRAMES - 1, 0.01)]: key(r, f, scale=sc)
+        for f in range(0, FRAMES, 3): r.rotation_euler = (math.radians(al), 0.15 * i, f * (0.08 + 0.03 * i)); r.keyframe_insert('rotation_euler', frame=f)
+    accent((-3, -3.5, 3), CYAN, 480); accent((3.5, -3, 2.5), VIOLET, 420)
+    cam_orbit((0, 0, 0.3), 10.5, 2.4, 1.0, -0.7, 0.7, FRAMES, lens=38, fstop=3.2)
+elif shot == 'economy':
+    stage(floor_z=-1.4)
+    hts = [2, 4, 3, 6, 4, 5, 3]
+    for c in range(7):
+        x = (c - 3) * 1.15
+        for k in range(hts[c]):
+            pk = packet('g%d_%d' % (c, k), (x, 0, -0.95 + k * 0.62), 0.55, GOLD); f0 = 1 + c * 2 + k * 2
+            for f, loc, sc in [(f0 - 1, (x, 0, 4.2), 0.01), (f0, (x, 0, 4.2), 1.0), (f0 + 4, (x, 0, -0.95 + k * 0.62), 1.0)]: key(pk, f, loc=loc, scale=sc)
+    for i, (c, z) in enumerate([(PINK, 2.0), (CYAN, 2.6), (VIOLET, 3.2)]):
+        o = orb('m%d' % i, (-5.0, 3.0, z), 0.4, c, ign=1.2, phase=i); spin_waves(o, FRAMES, 1.0)
+        for f, x in [(0, -5.2 + i), (FRAMES - 1, 5.2 + i)]: key(o, f, loc=(x, 3.0, z))
+    accent((-3, -4, 3), GOLD, 640); accent((3.5, -3, 2), PINK, 380)
+    cam_orbit((0, 0, 0.9), 10.0, 0.4, 3.2, -0.55, 0.5, FRAMES, lens=36, fstop=3.0)
+elif shot == 'amplify':
+    stage(floor_z=-1.4)
+    first = orb('o0', (0, 0, 0.3), 1.0, PINK, ign=1.3); spin_waves(first, FRAMES, 1.0)
+    cols = [CYAN, VIOLET, GOLD, PINK]
+    for gen, (n, rr, f0) in enumerate([(2, 1.9, 4), (4, 3.4, 10), (8, 5.0, 16)]):
+        for i in range(n):
+            a = i / n * 6.2832 + gen * 0.5; o = orb('g%d_%d' % (gen, i), (math.cos(a) * rr, math.sin(a) * rr * 0.55, 0.3 + math.sin(a * 2) * 0.5), 0.8 - gen * 0.17, cols[(i + gen) % 4], ign=1.2, phase=i); spin_waves(o, FRAMES, 0.8)
+            for f, loc, sc in [(f0 - 1, (0, 0, 0.3), 0.01), (f0 + 5, (math.cos(a) * rr, math.sin(a) * rr * 0.55, 0.3 + math.sin(a * 2) * 0.5), 1.0)]: key(o, f, loc=loc, scale=sc)
+    accent((-3, -3.5, 3), PINK, 520); accent((3.5, -3, 2.5), CYAN, 460)
+    cam_at((0, 0.5, 0.3), (0, -9.0, 1.6), (0, -15.5, 3.0), FRAMES, lens=36, fstop=3.0)
 kit.render(kit.args('out', 'shots3d/' + shot), frames=FRAMES)
