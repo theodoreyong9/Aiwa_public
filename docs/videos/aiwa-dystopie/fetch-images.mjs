@@ -11,7 +11,7 @@ const PER = Number(process.argv[3] || 6);
 const UA = 'aiwa-footage/1 (https://github.com/theodoreyong9/Aiwa_public)';
 const KEEP = /^(cc0|public domain|pd[ -].*|cc[ -]by( [0-9.]+)?( [a-z]+)?|cc-by-[0-9.]+)$/i;
 const NOT = /sa|nc|nd/i; // « CC BY-SA », « CC BY-NC »: not kept, the credit and the share-alike would follow the film
-const QUERIES = [
+const QUERIES = process.env.QUERIES ? process.env.QUERIES.split('|') : [
   'workers at work', 'entrepreneur at work', 'market vendor selling', 'construction workers building', 'farmers harvesting', 'factory workers assembly line',
   'team celebrating success', 'graduation ceremony students', 'craftsman workshop', 'fishermen at work', 'engineers working together', 'women working together',
   'small business owner shop', 'bakery baker at work', 'tailor sewing workshop', 'crowd of people walking city street', 'office team meeting', 'doctors nurses at work',

@@ -6,6 +6,12 @@ on:
       per_query:
         description: 'Pictures kept for each of the queries'
         default: '5'
+      queries:
+        description: 'Queries separated by | (empty: the people at work of the first film)'
+        default: ''
+      branch:
+        description: 'Branch that receives the pictures'
+        default: 'film-people'
 permissions:
   contents: write
 jobs:
@@ -17,10 +23,12 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - run: node docs/videos/aiwa-dystopie/fetch-images.mjs people ${{ inputs.per_query }}
+        env:
+          QUERIES: ${{ inputs.queries }}
       # the session that makes the film cannot download an artifact (its storage host changes at each run): the pictures go to a branch of their own, which git carries
-      - name: Put the pictures on the branch film-people
+      - name: Put the pictures on a branch
         run: |
           cp -r people /tmp/people-out
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git checkout --orphan film-people && git rm -rf . --quiet
-          cp -r /tmp/people-out/. . && git add -A && git commit -qm "Photographs of people who work (Wikimedia Commons, CC0 / public domain / CC BY): see credits.md" && git push -f origin film-people
+          git checkout --orphan out-branch && git rm -rf . --quiet
+          cp -r /tmp/people-out/. . && git add -A && git commit -qm "Photographs of people who work (Wikimedia Commons, CC0 / public domain / CC BY): see credits.md" && git push -f origin out-branch:${{ inputs.branch }}
