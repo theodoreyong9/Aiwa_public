@@ -24,17 +24,17 @@ mkdirSync(OUT, { recursive: true });
 const seen = new Set(); const rows = [];
 for (const q of QUERIES) {
   let kept = 0;
-  for (const prefix of ['incategory:"Featured pictures on Wikimedia Commons" ', 'incategory:"Quality images" ', '']) {
+  for (const prefix of ['incategory:"Featured pictures on Wikimedia Commons" ', 'incategory:"Quality images" ', 'incategory:"Valued images" ', '']) {
     if (kept >= PER) break;
     try {
-      const j = await (await get(api('action=query&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch=' + encodeURIComponent(prefix + 'filetype:bitmap ' + q) + '&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=1600'))).json();
+      const j = await (await get(api('action=query&generator=search&gsrnamespace=6&gsrlimit=50&gsrsearch=' + encodeURIComponent(prefix + 'filetype:bitmap ' + q) + '&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=1600'))).json();
       const pages = Object.values(j.query?.pages || {}).sort((a, b) => (a.index || 0) - (b.index || 0));
       for (const p of pages) {
         if (kept >= PER) break;
         const ii = p.imageinfo?.[0]; if (!ii || seen.has(p.title)) continue;
         const md = ii.extmetadata || {}; const lic = (md.LicenseShortName?.value || '').replace(/<[^>]+>/g, '').trim();
         if (!KEEP.test(lic) || (/^cc/i.test(lic) && NOT.test(lic.replace(/^cc[ -]by/i, '')))) continue;
-        if (!/jpe?g|png/.test(ii.mime || '') || ii.width < 1600 || ii.height < 900 || ii.width < ii.height * 1.15) continue;   // wide pictures only: they fill the screen of the set
+        if (!/jpe?g|png/.test(ii.mime || '') || ii.width < 1280 || ii.height < 720 || ii.width < ii.height * 1.2) continue;   // wide pictures only: they fill the screen of the set
         const url = ii.thumburl || ii.url; const buf = Buffer.from(await (await get(url)).arrayBuffer());
         const name = String(rows.length + 1).padStart(3, '0') + '-' + q.replace(/[^a-z]+/gi, '-').toLowerCase() + '.jpg';
         writeFileSync(join(OUT, name), buf);
