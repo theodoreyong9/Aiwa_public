@@ -8,6 +8,7 @@ import { join } from 'node:path';
 
 const OUT = process.argv[2] || 'people';
 const PER = Number(process.argv[3] || 6);
+const MINW = Number(process.env.MINW || 1280);
 const UA = 'aiwa-footage/1 (https://github.com/theodoreyong9/Aiwa_public)';
 const KEEP = /^(cc0|public domain|pd[ -].*|cc[ -]by( [0-9.]+)?( [a-z]+)?|cc-by-[0-9.]+)$/i;
 const NOT = /sa|nc|nd/i; // « CC BY-SA », « CC BY-NC »: not kept, the credit and the share-alike would follow the film
@@ -34,7 +35,7 @@ for (const q of QUERIES) {
         const ii = p.imageinfo?.[0]; if (!ii || seen.has(p.title)) continue;
         const md = ii.extmetadata || {}; const lic = (md.LicenseShortName?.value || '').replace(/<[^>]+>/g, '').trim();
         if (!KEEP.test(lic) || (/^cc/i.test(lic) && NOT.test(lic.replace(/^cc[ -]by/i, '')))) continue;
-        if (!/jpe?g|png/.test(ii.mime || '') || ii.width < 1280 || ii.height < 720 || ii.width < ii.height * 1.2) continue;   // wide pictures only: they fill the screen of the set
+        if (!/jpe?g|png/.test(ii.mime || '') || ii.width < MINW || ii.height < MINW * 0.56 || ii.width < ii.height * 1.1) continue;   // wide pictures only: they fill the screen of the set
         const url = ii.thumburl || ii.url; const buf = Buffer.from(await (await get(url)).arrayBuffer());
         const name = String(rows.length + 1).padStart(3, '0') + '-' + q.replace(/[^a-z]+/gi, '-').toLowerCase() + '.jpg';
         writeFileSync(join(OUT, name), buf);
