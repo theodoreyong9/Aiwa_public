@@ -36,7 +36,7 @@ L9 = Pc("Only the economy mattered.", "onyx", ["trade", "meeting"], "echo", anim
 L10 = Pc("To give, and to forgive.", "emma", ["team", "meeting"], anim="give")
 L11 = Pc("Self-amplification.", "nova", ["screen", "trade", "server"], anim="amplify")
 L12 = Pc("The new beginning.", "chorus", ["team", "dev"], "chorus", anim="begin")
-L13 = Pc("For everyone.", "story", ["crowd", "office", "team"], "slow")
+L13 = Pc("For everyone.", "story", ["crowd"], "slow", anim="everyone")
 def burst(roles, d): return dict(text=None, voice="story", roles=roles, opt="burst", dur=d)
 
 # over the clip: (offset in the piece, piece)
@@ -58,28 +58,9 @@ _VO = os.environ.get("AIWA_REAL_VO") or os.path.join(os.path.dirname(os.path.abs
 SENT = speech_segments(_VO)
 _dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", REAL], capture_output=True, text=True).stdout.strip())
 END = round(_dur - 0.05, 2)
-# the mixing is only the first part of the film: the voices, the photographs and the animations, with pieces of the presentation film cut between them; then the presentation film goes on to its end, clean
-SPLIT = 7 if len(SENT) == 14 else len(SENT) // 2          # the first sentence of the part that is left whole (« Forget mails… »)
-STUTTER = {3}
-_roles = ["office", "screen", "dev", "meeting", "server", "trade", "call", "home", "team", "crowd"]
-def burst(roles, d): return dict(text=None, voice="story", roles=roles, opt="burst", dur=d)
-LINE_AT = {0: [L1, L2], 1: [L3, L4], 2: [L5a, L5b], 3: [L6, L7], 4: [L8, L9], 5: [L10], 6: [L11, L12], 7: [L13]}      # before the silence of this number (0 = the first, before the film)
-PLAN = []; _b = 0
-bounds = [(0.0, SENT[0][0] - 0.06)] + [(SENT[i][1] + 0.08, SENT[i + 1][0] - 0.06) for i in range(len(SENT) - 1)] + [(SENT[-1][1] + 0.08, END)]
-for si in range(SPLIT + 1):
-    sa, sb = bounds[si]
-    if si in LINE_AT: PLAN.append(("V", LINE_AT[si]))
-    if si == SPLIT: break
-    n_ = max(1, round((sb - sa) / 1.5))
-    for i_ in range(n_):
-        pa, pb = round(sa + (sb - sa) * i_ / n_, 2), round(sa + (sb - sa) * (i_ + 1) / n_, 2)
-        if i_ > 0: PLAN.append(("V", [burst([_roles[(_b * 3) % 10], _roles[(_b * 3 + 4) % 10]], 0.7)])); _b += 1
-        PLAN.append(("C", pa, pb, [], False))
-    ta, tb = SENT[si][0] - 0.06, SENT[si][1] + 0.08      # the sentence of the film, whole
-    if si in STUTTER:
-        PLAN.append(("C", round(ta, 2), round(ta + 0.5, 2), [], True)); PLAN.append(("V", [burst([_roles[(_b * 3 + 1) % 10]], 0.45)])); _b += 1
-    PLAN.append(("C", round(ta, 2), round(tb, 2), [], True))
-PLAN.append(("C", round(SENT[SPLIT][0] - 0.06, 2), END, [], True, True))      # the rest of the film, whole and clean
+# the film in two parts: first everything that is not the presentation film (the voices and their animations, nothing else), then the presentation film of Aiwa, whole, clean, to its end
+LINES = [L1, L2, L3, L4, L5a, L5b, L6, L7, L8, L9, L10, L11, L12, L13]
+PLAN = [("V", LINES), ("C", 0.0, END, [], True, True)]
 GLITCH = {"V": 0.55, "C": 0.45}
 _used = {}
 
@@ -229,6 +210,9 @@ def main():
                 if rng.random() < 0.25: sfx(rng.randint(0, 5), q)
                 q += rng.uniform(0.9, 1.8)
             t += dur
+    for i_ in range(len(tl["anim"]) - 1):
+        if tl["anim"][i_ + 1]["t0"] > tl["anim"][i_]["t1"]: tl["anim"][i_]["t1"] = tl["anim"][i_ + 1]["t0"]
+    if tl["anim"]: tl["anim"][-1]["t1"] = round(max(tl["anim"][-1]["t1"], [x for x in tl["segments"] if x["kind"] == "V"][-1]["t1"]), 2)
     end_at = t; total = end_at + 3.0
     # the bed: a drone that rises and falls with the disorder, nothing under the clip but its own music, a heart that accelerates in the second part
     n = int(total * SR); tt = np.arange(n) / SR; bed = np.zeros(n, np.float32)
