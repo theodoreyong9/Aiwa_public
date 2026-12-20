@@ -2,16 +2,17 @@ import json,subprocess,sys,wave
 import numpy as np
 SR=44100
 total=float(sys.argv[1]); N=int(total*SR); rng=np.random.default_rng(5)
-M={'hook':0,'sell':5.0847,'each':12.2033,'want':19.322,'give':23.3898,'ctx':27.4576,'mandates':30.5084,'os':34.1084,'aiwa':40.2101,'free':44.2779}   # the scenes of video.html
+D=2.7   # the scene « Meet Aiwa. » comes first
+M={'hook':D,'sell':5.0847+D,'each':12.2033+D,'want':19.322+D,'give':23.3898+D,'ctx':27.4576+D,'mandates':30.5084+D,'os':34.1084+D,'aiwa':40.2101+D,'free':44.2779+D}   # the scenes of video.html
 def load(path,start=0.0):
     raw=subprocess.run(['ffmpeg','-loglevel','error','-ss',str(start),'-i',path,'-t',str(total+2),'-ac','2','-ar',str(SR),'-f','s16le','-'],capture_output=True).stdout
     a=np.frombuffer(raw,dtype=np.int16).astype(float).reshape(-1,2)/32768
     o=np.zeros((N,2)); n=min(N,len(a)); o[:n]=a[:n]; return o
 def envdb(points):
     t=np.arange(N)/SR; return 10**(np.interp(t,[p[0] for p in points],[p[1] for p in points])/20)
-mus=load('music.mp3',0.405)
+mus=load('music.mp3',0.405); mus=np.concatenate([np.zeros((int(2.7*SR),2)),mus])[:N]   # the music starts with the hook
 # the music: quiet ignition, then the pulse; ducked under the voice later
-mus*=envdb([(0,-40),(1.0,-30),(2.6,-9),(5.0,-15),(9,-14),(12.2,-9),(19.3,-6),(23.4,-4),(27.4,1),(30.5,-8),(34.1,-9),(40.2,-3),(44.3,-4),(48.4,-8),(51.3,-40)])[:,None]
+mus*=envdb([(0, -40), (1.0, -33), (2.5, -31), (3.7, -30), (5.3, -9), (7.7, -15), (11.7, -14), (14.9, -9), (22.0, -6), (26.1, -4), (30.1, 1), (33.2, -8), (36.8, -9), (42.9, -3), (47.0, -4), (51.1, -8), (54.0, -40)])[:,None]
 fx=np.zeros((N,2))
 def put(sig,t,g=1.0,pan=0.0):
     i=int(t*SR)
@@ -31,7 +32,7 @@ def riser(t0,t1,g=.28):
 def ping(t,g=.35,f=1560,pan=0):
     n=int(1.5*SR); tt=np.arange(n)/SR; put((np.sin(2*np.pi*f*tt)+.4*np.sin(2*np.pi*f*2.01*tt))*np.minimum(1,tt/.004)*np.exp(-tt/.35),t,g,pan)
 room=bandfft(rng.standard_normal(N),40,400)*.012+bandfft(rng.standard_normal(N),300,2200)*.004; fx+=room[:,None]
-riser(0.2,2.4,.07); boom(1.2,.6); boom(1.85,.5); boom(2.5,.7); boom(2.9,.5)
+boom(0.75,.45); ping(1.0,.25,1500); riser(0.2+D,2.4+D,.07); boom(1.2+D,.6); boom(1.85+D,.5); boom(2.5+D,.7); boom(2.9+D,.5)
 for k in ['sell','each','want','give','ctx','mandates','os','aiwa','free']: whoosh(M[k]-.25,.4,.28)
 for k in ['sell']: ping(M[k]+3.7+.9,.3,1300,.5); ping(M[k]+3.7+1.6,.25,1700,-.4)
 for i,c in enumerate([1.5,4.4,5.8]): ping(M['each']+c,.4,1100+i*260,(i-1)*.5)
