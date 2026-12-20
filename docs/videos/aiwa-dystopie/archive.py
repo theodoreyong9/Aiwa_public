@@ -68,16 +68,32 @@ seq(106.72, [57, 69, 7, 35, 62, 1], (1.0, 0.85, 0.9), [0, 5.4, 10.4, 15.4, 21.0,
 seq(155.4, [66, 9], (0.9, 0.9, 1.1), [0, 5.8])
 TINT = {"S1": (0.85, 0.9, 1.1), "S2": (1.0, 0.85, 1.0), "S3": (0.95, 0.85, 1.1), "S4": (1.1, 0.75, 1.0), "S5": (1.0, 0.85, 1.1), "S6": (1.0, 0.85, 0.9), "S7": (0.9, 0.9, 1.1)}
 GLITCHES = []
-if os.environ.get("AIWA_TL"):        # the montage in pieces (remix.py): the sequences, the pictures, the inserts and the breaks of the voice come from it
-    TL = json.load(open(os.environ["AIWA_TL"]))
+_TLP = os.environ.get("AIWA_TL"); _TLJ = json.load(open(_TLP)) if _TLP else None
+V3 = bool(_TLJ and "segments" in _TLJ)
+PICS_DIR = os.environ.get("AIWA_PICS") or (os.path.join(SRC, "pics") if SRC else None)
+if _TLJ and not V3:        # the montage in pieces (remix.py): the sequences, the pictures, the inserts and the breaks of the voice come from it
+    TL = _TLJ
     SEQ = {k: tuple(v) for k, v in TL["seqs"].items()}; INSERTS = [tuple(x) for x in TL["inserts"]]; TOTAL = TL["total"]; END_AT = TL["end_at"]; GLITCHES = TL["glitches"]
     SHOTS.clear()
     for sh in TL["shots"]:
         k = sh["k"]
         SHOTS.append(shot(sh["t0"], sh["n"], ["r", "l", "c"][k % 3], (12 - 24 * (k % 2), -12 + 24 * (k % 2)), (1.0, 1.1 + 0.03 * (k % 3)), TINT[sh["seq"]], ghost=sh["ghost"]))
+FLASHES, FXE, SEGL = [], [], []
+if V3:
+    TL = _TLJ; TOTAL = TL["total"]; END_AT = TL["end_at"]; INSERTS = []; SEQ = {}; FLASHES = TL["flashes"]; FXE = TL["fx"]
+    _c = 0.5
+    for sg in TL["segments"]:
+        if sg["kind"] == "V": SEGL.append((_c, sg["t1"], "V", 0.0)); _c = sg["t1"]
+        else: SEGL.append((sg["t0"], sg["t1"], "C", sg["src"])); _c = sg["t1"]
+    SHOTS.clear()
+    for sh in TL["shots"]:
+        k = sh["k"]
+        SHOTS.append(dict(t0=sh["t0"], img=sh["img"], crop="full", side=["r", "l", "c"][k % 3], yaw=(12 - 24 * (k % 2), -12 + 24 * (k % 2)), zoom=(1.0, 1.1 + 0.03 * (k % 3)),
+                          tint=[(0.9, 0.9, 1.1), (1.1, 0.8, 1.0), (1.0, 0.9, 0.9)][k % 3], ghost=sh["ghost"]))
+    GLITCHES = [e["t"] for e in FXE]
 SHOTS.sort(key=lambda s: s["t0"])
 # the changes of channel: at every cut, and around the inserts (in, out); the middle of each
-_cuts = [s["t0"] for s in SHOTS[1:]] + [x for a_, f_, d_ in INSERTS for x in (a_, a_ + d_)]
+_cuts = [s["t0"] for s in SHOTS[1:]] + [x for a_, f_, d_ in INSERTS for x in (a_, a_ + d_)] + ([x for a_, b_, k_, f_ in SEGL for x in (a_, b_) if k_ == "C"] if V3 else [])
 if not os.environ.get("AIWA_TL"): _cuts += [63.1, 66.8, 70.2]   # extra, in the fourth sequence (the first montage)
 ZAPS = []; HARD = []
 for z in sorted(set(round(z, 2) for z in _cuts)):
@@ -89,6 +105,8 @@ ZAP_BEFORE, ZAP_AFTER = 0.22, 0.34
 def level(t):
     """How much the set is disturbed, 0..1, at the time t: it follows the sequences, comes and goes slowly, and has short bursts."""
     base = 0.28
+    if V3:
+        base = 0.1 if any(a <= t < b and k == "C" for a, b, k, f in SEGL) else 0.5
     for name, (a, b) in SEQ.items():
         if a <= t < b:
             u = (t - a) / (b - a)
@@ -113,7 +131,7 @@ _cache = {}
 
 def load(name):
     if name not in _cache:
-        im = cv2.imread(os.path.join(PEOPLE, name[2:]) if name.startswith("p:") else os.path.join(SRC, name + ".jpg"))
+        im = cv2.imread(os.path.join(PICS_DIR, name[2:]) if name.startswith("f:") else os.path.join(PEOPLE, name[2:]) if name.startswith("p:") else os.path.join(SRC, name + ".jpg"))
         _cache[name] = cv2.cvtColor(im, cv2.COLOR_BGR2RGB)
     return _cache[name]
 
@@ -162,7 +180,7 @@ def draw_panel(out, p, cx, cy, z, th, opacity):
 
 def scene(s, t):
     """The picture of one shot, as it looks at the time t: far blurred background, the screen turning in space, near dust and streaks."""
-    u = float(np.clip((t - s["t0"]) / max(0.2, next_t0(s) - s["t0"]), 0, 1))
+    u = float(np.clip((t - s["t0"]) / max(0.2, (s.get("dur") or next_t0(s) - s["t0"])), 0, 1))
     # far layer
     bg = bg_of(s); k = 1.0 + 0.10 * u
     M = np.float32([[k, 0, -(bg.shape[1] * (k - 1) / 2) - 18 * (u - 0.5) * 2], [0, k, -(bg.shape[0] * (k - 1) / 2)]])
@@ -298,7 +316,7 @@ def osd(f, t, zap):
 
 _real = {}
 def insert_frame(t, at, frm, dur):
-    key = (at,)
+    key = (round(at, 3),)
     if key not in _real:
         cap = cv2.VideoCapture(REAL); _real[key] = cap
     cap = _real[key]; cap.set(cv2.CAP_PROP_POS_MSEC, (frm + (t - at)) * 1000.0)
@@ -307,7 +325,61 @@ def insert_frame(t, at, frm, dur):
     return cv2.cvtColor(cv2.resize(im, (W, H)), cv2.COLOR_BGR2RGB)
 
 
+def apply_fx(f, ev, t, rng):
+    """One of the ways the set breaks, chosen with the sound that goes with it."""
+    k = ev["kind"]; f = f.copy()
+    if k == "mosaic":
+        b = int(rng.choice([16, 24, 40])); f = cv2.resize(cv2.resize(f, (W // b, H // b), interpolation=cv2.INTER_AREA), (W, H), interpolation=cv2.INTER_NEAREST)
+    elif k == "blockshift":
+        for _ in range(int(rng.integers(8, 20))):
+            x = int(rng.integers(0, W - 120)); y = int(rng.integers(0, H - 60)); w = int(rng.integers(60, 360)); h = int(rng.integers(16, 90)); dx = int(rng.integers(-90, 90))
+            w = min(w, W - x); h = min(h, H - y); blk = f[y:y + h, x:x + w].copy(); xs = int(np.clip(x + dx, 0, W - w)); f[y:y + h, xs:xs + w] = blk[:, :, ::-1] if rng.random() < 0.4 else blk
+    elif k == "wave":
+        amp = 18 + 40 * float(rng.random()); mx = (xx + amp * np.sin(yy / 22.0 + t * 25.0)).astype(np.float32); f = cv2.remap(f, mx, yy.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    elif k == "rgbsplit":
+        d = int(rng.integers(18, 48)); f[:, :, 0] = np.roll(f[:, :, 0], d, axis=1); f[:, :, 2] = np.roll(f[:, :, 2], -d, axis=1); f[:, :, 1] = np.roll(f[:, :, 1], d // 3, axis=0)
+    elif k == "negative":
+        f = 255 - f
+    elif k == "posterize":
+        f = ((f >> 6) << 6).astype(np.uint8); f = np.clip(f.astype(np.float32) * np.array([1.3, 0.8, 1.3], np.float32), 0, 255).astype(np.uint8)
+    return f
+
+def clip_frame(src_t):
+    return insert_frame(src_t, 0.0, 0.0, 0.0)
+
+def render3(i):
+    t = i / FPS
+    rng = np.random.default_rng(i * 7919 + 13)
+    if t < 0.5: return tv(snow(rng, 1.0 - t), t, 1.0, rng)
+    cs = [x for x in SEGL if x[2] == "C"]
+    if t >= END_AT:
+        v = (t - END_AT) / (TOTAL - END_AT); a, b, _, src = cs[-1]; last = clip_frame(src + (b - a) - 0.05)
+        if v < 0.12: f = tv(snow(rng, 0.8) if v < 0.04 else last, t, 0.9 - v * 5, rng)
+        elif v < 0.30:
+            w = (v - 0.12) / 0.18; hh = max(2, int(H * (1 - w) ** 3)); f = np.zeros((H, W, 3), np.uint8); y = (H - hh) // 2; f[y:y + hh] = cv2.resize(last, (W, hh)); f = tv(f, t, 0.3, rng)
+        else:
+            w = (v - 0.30) / 0.70; f = np.zeros((H, W, 3), np.uint8); cv2.circle(f, (W // 2, H // 2), int(max(0, 24 * (1 - w) ** 2)), (255, 255, 255), -1, cv2.LINE_AA)
+            f = cv2.GaussianBlur(f, (0, 0), 4 + 2 * (1 - w)); f = (f.astype(np.float32) * (1 - w) ** 1.2).astype(np.uint8)
+        return f
+    ev = next((e for e in FXE if e["t"] <= t < e["t"] + max(0.14, e["dur"])), None)
+    te = t
+    if ev and ev["kind"] in ("rgbsplit", "mosaic", "blockshift"): te = math.floor(t * 9) / 9          # the picture steps, stuck
+    zap = zap_phase(t); seg = next((x for x in SEGL if x[0] <= t < x[1]), None)
+    if seg and seg[2] == "C": base = clip_frame(seg[3] + (te - seg[0])); onclip = True
+    else: base = scene(shot_at(te), te); onclip = False
+    fl = next((x for x in FLASHES if x["t0"] <= t < x["t1"]), None)
+    if fl and fl.get("img"):
+        s2 = dict(t0=fl["t0"], img=fl["img"], crop="full", side=["c", "l", "r"][fl["k"] % 3], yaw=(8 - 16 * (fl["k"] % 2), 0), zoom=(1.0, 1.15), tint=(1.0, 0.85, 1.0), ghost=None, dur=max(0.3, fl["t1"] - fl["t0"]))
+        ph = scene(s2, t); a = 0.88 if onclip else 1.0
+        base = (base.astype(np.float32) * (1 - a) + ph.astype(np.float32) * a).astype(np.uint8)
+    if onclip and not zap and not ev and not fl: return base
+    f = tv(base, t, max(level(t), 0.5 if (fl or ev) else 0.0), rng, zap)
+    if ev: f = apply_fx(f, ev, t, rng)
+    return osd(f, t, zap)
+
+
 def render(i):
+    if V3: return render3(i)
     t = i / FPS
     rng = np.random.default_rng(i * 7919 + 13)
     if t < 0.5:
@@ -382,6 +454,6 @@ if __name__ == "__main__":
     noise_track(os.path.join(OUT, "tv-noise.wav"))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(OUT, "list.txt"), "-c", "copy", os.path.join(OUT, "video.mp4")], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(OUT, "video.mp4"), "-i", FILM, "-i", os.path.join(OUT, "tv-noise.wav"),
-                    "-filter_complex", "[1:a]aresample=48000[a];[2:a]aresample=48000[n];[a][n]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.89:level=0[m]",
+                    "-filter_complex", "[1:a]aresample=48000[a];[2:a]aresample=48000[n];[a][n]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-16:TP=-1.5:LRA=11[m]",
                     "-map", "0:v", "-map", "[m]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", os.path.join(OUT, "le-recommencement-archive.mp4")], check=True)
     print("ok", os.path.join(OUT, "le-recommencement-archive.mp4"))

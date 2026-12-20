@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""« Le recommencement », version 3 : la voix est en anglais et c'est celle de plusieurs personnes (femmes et hommes, américains et britanniques, une voix radio, un robot, un souffle),
+par bouts coupés dans le texte de l'auteur (traduit sans rien ajouter), mêlée à la vidéo de présentation d'Aiwa (aiwa-real) qui est là en entier, dans l'ordre, découpée en morceaux entre
+lesquels le montage de photos passe, et sous lesquels des voix parlent. Des photos de bureaux et d'ordinateurs surgissent par-dessus. Les effets visuels et sonores sont de plusieurs sortes
+et partent ensemble (mosaïque + modem, bande qui saute + bruit numérique, vague + balayage radio, arrêt de bande + image qui gèle…).
+  python3 remix2.py OUT AIWA_REAL_FILM PICS_JSON    -> OUT/audio.wav, OUT/tl.json
+PICS_JSON: { "role": ["file.jpg", …] }, les photos étant dans le dossier PICS de archive.py.
+"""
+import os, sys, json, subprocess, math, random
+import numpy as np, soundfile as sf
+from scipy import signal
+
+OUT = os.path.abspath(sys.argv[1]); REAL = os.path.abspath(sys.argv[2]); PICS = json.load(open(sys.argv[3])); os.makedirs(OUT, exist_ok=True)
+SR = 48000
+rng = random.Random(23); nrng = np.random.default_rng(23)
+
+# the voices: (speaker of Kokoro, speed, how it is treated). 3 = a warm woman who tells a story (the lead), the others are other people
+VOICES = {
+    "story": (3, 1.10, "warm"), "adam": (11, 1.05, "warm"), "emma": (21, 1.08, "warm"), "onyx": (17, 1.0, "deep"), "george": (26, 1.04, "warm"), "nova": (7, 1.1, "warm"),
+    "puck": (18, 1.1, "warm"), "lewis": (27, 1.04, "radio"), "sky": (10, 1.1, "warm"), "echo": (12, 1.0, "robot"), "nicole": (6, 0.95, "whisper"),
+}
+# the pieces: (text — a cut of the author's lines, in English —, voice, photo roles, option)
+def Pc(text, voice, roles, opt=""): return dict(text=text, voice=voice, roles=roles, opt=opt)
+
+S1 = [Pc("It was right in front of our eyes.", "story", ["screen"]), Pc("But we weren't ready.", "george", ["office"]), Pc("Turning a question into an answer.", "story", ["dev", "screen"]),
+      Pc("Nothing to do with automation.", "emma", ["server", "old"]), Pc("Nobody knows the result in advance.", "onyx", ["trade", "office"], "echo")]
+S2a = [Pc("Compressing the time between an idea and a creation.", "story", ["dev"])]
+S2b = [Pc("With an unlimited ratio.", "adam", ["server"])]
+S2c = [Pc("Self-amplification.", "nova", ["screen", "trade", "server"], "x"), Pc("And we were looking elsewhere.", "george", ["home"]), Pc("But how do we avoid this?", "story", ["crowd"], "echo")]
+S3 = [Pc("She was there.", "nicole", ["home"], "slow"), Pc("For everyone.", "story", ["crowd", "office", "class"]), Pc("We talked with her.", "emma", ["call", "home"]), Pc("Faster and faster.", "puck", ["trade", "screen"]),
+      Pc("Even before speaking. Even after. Even without.", "sky", ["home", "dev", "office"], "echo")]
+S4 = [Pc("Tell me who you want to be. And I will tell you where you will be reborn.", "nicole", ["home", "team"], "whisper"), Pc("Reborn.", "chorus", ["team"], "chorus"), Pc("The new beginning.", "story", ["dev", "team"]),
+      Pc("At zero cost.", "echo", ["server"]), Pc("The total annihilation of the fear of starting over.", "emma", ["office", "team", "crowd"], "echo")]
+S5 = [Pc("That's how she was born.", "story", ["class"]), Pc("We began to speak humanity itself.", "adam", ["class", "call", "crowd"]), Pc("At the speed of thought.", "nova", ["screen", "trade"]),
+      Pc("To give, and to forgive.", "emma", ["team"]), Pc("We had finally understood.", "onyx", ["meeting", "team"], "slow")]
+S6b = [Pc("The economy had become what it always was.", "george", ["trade", "meeting", "office"])]
+S6c = [Pc("Our religion.", "lewis", ["crowd"], "slow")]
+
+# over the clip: (offset in the piece, piece)
+PLAN = [
+    ("V", S1),
+    ("C", 0.00, 2.60, [(0.25, S2a[0])]), ("C", 2.60, 5.08, [(0.10, S2b[0])]),
+    ("V", S2c), ("V", S3), ("V", S4), ("V", S5),
+    ("C", 5.08, 8.70, [(0.30, Pc("All the prophecies announced the same thing.", "george", []))]),
+    ("C", 8.70, 12.20, [(0.20, Pc("It always began with a recruitment.", "story", []))]),
+    ("C", 12.20, 15.60, [(0.30, Pc("Then a sale.", "adam", []))]), ("C", 15.60, 19.32, [(0.30, Pc("Everything had become logical.", "emma", []))]),
+    ("V", S6b + S6c),
+    ("C", 19.32, 25.00, [(0.40, Pc("Our protocol for creating value.", "story", []))]), ("C", 25.00, 30.51, [(0.40, Pc("Our reason to exist.", "onyx", []))]),
+    ("C", 30.51, 34.58, [(1.2, Pc("Even before speaking. Even after.", "nicole", [], "whisper"))]), ("C", 34.58, 38.64, []), ("C", 38.64, 41.69, []),
+    ("C", 41.69, 47.80, [(0.40, Pc("A system that composes with multiple temporal realities.", "story", []))]),
+    ("C", 47.80, 51.86, [(0.30, Pc("Interplanetary.", "lewis", []))]), ("C", 51.86, 58.97, [(1.2, Pc("Universal.", "chorus", [], "chorus"))]),
+]
+GLITCH = {"V": 0.55, "C": 0.45}
+_used = {}
+
+def photo(role):
+    L = PICS.get(role) or PICS.get("office") or []
+    k = _used.get(role, 0); _used[role] = k + 1
+    return "f:" + L[k % len(L)] if L else None
+
+
+# --------------------------------------------------------------------------- the voices
+def load_tts():
+    import sherpa_onnx as so
+    d = os.path.join(os.path.expanduser("~"), ".cache", "aiwa-video", "kokoro-multi-lang-v1_0")
+    k = so.OfflineTtsKokoroModelConfig(model=os.path.join(d, "model.onnx"), voices=os.path.join(d, "voices.bin"), tokens=os.path.join(d, "tokens.txt"), data_dir=os.path.join(d, "espeak-ng-data"),
+                                       dict_dir=os.path.join(d, "dict"), lexicon=os.path.join(d, "lexicon-us-en.txt") + "," + os.path.join(d, "lexicon-zh.txt"), lang="en-us")
+    return so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(kokoro=k, num_threads=4), max_num_sentences=1))
+TTS = load_tts()
+
+def raw(text, sid, speed):
+    a = TTS.generate(text, sid=sid, speed=speed); x = np.array(a.samples, np.float32)
+    return signal.resample_poly(x, SR, a.sample_rate).astype(np.float32) if a.sample_rate != SR else x
+
+def trim(x, thr=0.012):
+    i = np.where(np.abs(x) > thr)[0]
+    return x[max(0, i[0] - 120): i[-1] + 480] if len(i) else x
+
+def lp(x, f, o=2): return signal.sosfilt(signal.butter(o, f, "lp", fs=SR, output="sos"), x)
+def hp(x, f, o=2): return signal.sosfilt(signal.butter(o, f, "hp", fs=SR, output="sos"), x)
+def bp(x, a, b, o=2): return signal.sosfilt(signal.butter(o, [a, b], "bp", fs=SR, output="sos"), x)
+
+def treat(x, how):
+    """What makes a voice another person: a warm one, a deep one, a voice on the radio, a machine, a breath."""
+    x = hp(x, 75)
+    if how == "warm": x = x + 0.35 * lp(x, 260); x = lp(x, 7600)
+    elif how == "deep": x = x + 0.6 * lp(x, 200); x = lp(x, 5200)
+    elif how == "radio": x = np.tanh(bp(x, 380, 3300) * 4.0) * 0.5 + nrng.normal(0, 0.01, len(x))
+    elif how == "robot":
+        t = np.arange(len(x)) / SR; x = x * (0.55 + 0.45 * np.sign(np.sin(2 * np.pi * 70 * t))); x = np.round(x * 12) / 12; x = bp(x, 200, 5000)
+    elif how == "whisper": x = hp(x, 400) * 1.4 + hp(nrng.normal(0, 0.012, len(x)), 3000) * np.abs(x) * 7
+    env = np.maximum(np.abs(x), 1e-4); g = np.minimum(1.0, 0.25 / (lp(env, 12, 1) + 1e-3)) ** 0.6
+    return (np.tanh(x * g * 1.8) * 0.6).astype(np.float32)
+
+def fade(x, a=64, b=96):
+    x = x.copy(); x[:a] *= np.linspace(0, 1, a); x[-b:] *= np.linspace(1, 0, b); return x
+
+def echo(x, d=0.19, g=0.34, k=3):
+    y = np.concatenate([x, np.zeros(int(SR * d * k), np.float32)])
+    for i in range(1, k + 1): o = int(SR * d * i); y[o:o + len(x)] += x * (g ** i)
+    return y
+
+def voice_line(p):
+    v = p["voice"]
+    if v == "chorus":      # several people at once, a little apart
+        parts = []
+        for j, name in enumerate(["story", "adam", "emma", "onyx"]):
+            sid, sp, how = VOICES[name]; x = fade(treat(trim(raw(p["text"], sid, sp)), how)); parts.append((j * 0.045, x * (0.9 - 0.08 * j)))
+        n = max(int(o * SR) + len(x) for o, x in parts); y = np.zeros(n, np.float32)
+        for o, x in parts: y[int(o * SR):int(o * SR) + len(x)] += x
+        return echo(y, 0.23, 0.4, 3)
+    sid, sp, how = VOICES[v]
+    x = fade(treat(trim(raw(p["text"], sid, sp * (0.93 if p["opt"] == "slow" else 1.0))), how))
+    if p["opt"] == "x": x = np.concatenate([x, np.zeros(int(SR * 0.08), np.float32), x * 0.85])
+    if p["opt"] in ("echo", "whisper"): x = echo(x, 0.19 if p["opt"] == "echo" else 0.3, 0.34, 3)
+    return x
+
+
+# --------------------------------------------------------------------------- the sounds of a set that breaks, and the picture that goes with each
+def fx_dialup(d=0.45):
+    n = int(SR * d); t = np.arange(n) / SR; step = (t // 0.035).astype(int); f = np.where(step % 2 == 0, 1200, 2200) + 400 * (step % 3)
+    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.25 * np.hanning(n)).astype(np.float32)
+def fx_sweep(d=0.4):
+    n = int(SR * d); t = np.arange(n) / SR; f = 300 * (10 ** (t / d)); return ((np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.2 + nrng.normal(0, 0.05, n)) * np.hanning(n)).astype(np.float32)
+def fx_digital(d=0.18):
+    n = int(SR * d); x = np.sign(nrng.normal(0, 1, n // 40 + 1)).repeat(40)[:n] * 0.25; return (np.round(x * 4) / 4 * np.hanning(n)).astype(np.float32)
+def fx_drop(d=1.3):
+    n = int(SR * d); t = np.arange(n) / SR; return (np.sin(2 * np.pi * np.cumsum(90 * np.exp(-t * 2.2) + 28) / SR) * np.exp(-t * 2.4) * 0.8).astype(np.float32)
+def fx_static(d=0.3):
+    n = int(SR * d); x = np.zeros(n, np.float32); idx = nrng.integers(0, n, n // 60); x[idx] = nrng.normal(0, 0.6, len(idx)); return (hp(x, 800) * 1.5 + nrng.normal(0, 0.04, n) * np.hanning(n)).astype(np.float32)
+def fx_swell(x, d=0.9):
+    tail = x[-int(SR * d):] if len(x) > SR * d else x; e = echo(tail, 0.12, 0.5, 4)[: int(SR * d * 1.4)]; return (e[::-1] * np.linspace(0, 1, len(e)) ** 1.5 * 0.7).astype(np.float32)
+def tape_stop(x, d=0.4):
+    n = int(SR * d); head, tail = x[:-n], x[-n:]
+    if len(tail) < n: return x
+    pos = np.cumsum(np.linspace(1.0, 0.25, n)); pos = pos[pos < len(tail) - 1]
+    return np.concatenate([head, np.interp(pos, np.arange(len(tail)), tail).astype(np.float32) * np.linspace(1, 0.2, len(pos))])
+FXS = [("mosaic", fx_dialup), ("blockshift", fx_digital), ("wave", fx_sweep), ("rgbsplit", fx_static), ("negative", fx_drop), ("posterize", None)]
+
+
+def main():
+    tl = {"segments": [], "shots": [], "flashes": [], "fx": [], "pieces": []}
+    total_guess = 260; track = np.zeros((2, int(SR * total_guess)), np.float32); clipaud = np.zeros((2, int(SR * total_guess)), np.float32); duck = np.ones(int(SR * total_guess), np.float32)
+    # the whole presentation film, its own sound
+    tmp = os.path.join(OUT, "real.wav"); subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", REAL, "-vn", "-ac", "2", "-ar", str(SR), tmp], check=True)
+    real, _ = sf.read(tmp, dtype="float32")
+    t = 0.5; k = 0; voices_at = []      # half a second of snow first
+    def place(x, at, gain=1.0, pan=0.5):
+        i0 = int(at * SR); track[0, i0:i0 + len(x)] += x * (1 - pan) * 1.3 * gain; track[1, i0:i0 + len(x)] += x * pan * 1.3 * gain
+        voices_at.append((at, at + len(x) / SR))
+    def sfx(kind_i, at):
+        name, f = FXS[kind_i % len(FXS)]; ev = {"t": round(at, 2), "kind": name, "dur": 0.25}
+        if f is not None:
+            y = f(); i0 = int(at * SR); track[0, i0:i0 + len(y)] += y * 0.9; track[1, i0:i0 + len(y)] += y * 0.9; ev["dur"] = round(min(0.5, len(y) / SR), 2)
+        tl["fx"].append(ev)
+    for b in PLAN:
+        seq_name = b[0]
+        if b[0] == "V":
+            for p in b[1]:
+                x = voice_line(p); d = len(x) / SR; pan = 0.5 + 0.2 * math.sin(k * 1.9); dry = d - (0.19 * 3 if p["opt"] in ("echo", "whisper") else 0.0)
+                if p["opt"] == "chorus" or p["text"] == "Reborn.":
+                    place(fx_drop(), t - 0.05, 0.9); sfx(4, t)
+                    sw = fx_swell(x); place(sw, max(0.0, t - len(sw) / SR), 0.5)
+                place(x, t, 1.0, pan)
+                roles = p["roles"] or ["office"]; n = len(roles); span = max(0.55 * n, dry)
+                for i, r in enumerate(roles):
+                    tl["shots"].append({"t0": round(t + span * i / n, 2), "img": photo(r), "ghost": photo(roles[(i + 1) % n]) if n > 1 else None, "k": k + i})
+                tl["pieces"].append({"at": round(t, 2), "dur": round(d, 2), "text": p["text"], "voice": p["voice"]})
+                if rng.random() < GLITCH["V"] * 0.7: sfx(rng.randint(0, 5), t + rng.uniform(0.2, max(0.3, dry - 0.2)))
+                if rng.random() < 0.18: x2 = tape_stop(x); place(x2[len(x) - int(SR * 0.4):], t + (d - 0.4), 0.0)
+                t += dry + rng.choice([0.08, 0.14, 0.2, 0.26]) + (0.3 if p["opt"] == "slow" else 0); k += 1
+            tl["segments"].append({"kind": "V", "t1": round(t, 2)})
+        else:
+            _, a, bb, overs = b; dur = bb - a; i0 = int(t * SR); y = real[int(a * SR):int(bb * SR)]
+            clipaud[0, i0:i0 + len(y)] += y[:, 0]; clipaud[1, i0:i0 + len(y)] += y[:, 1]
+            tl["segments"].append({"kind": "C", "t0": round(t, 2), "t1": round(t + dur, 2), "src": a})
+            for off, p in overs:
+                x = voice_line(p); at = t + off; pan = 0.5 + 0.25 * math.sin(k * 2.3)
+                place(x, at, 1.0, pan); tl["pieces"].append({"at": round(at, 2), "dur": round(len(x) / SR, 2), "text": p["text"], "voice": p["voice"]}); k += 1
+                duck[int(max(0, at - 0.15) * SR):int((at + len(x) / SR + 0.2) * SR)] = 0.42
+                tl["flashes"].append({"t0": round(at, 2), "t1": round(at + min(0.7, 0.3 + len(x) / SR * 0.3), 2), "img": photo(rng.choice(["office", "screen", "dev", "meeting", "server", "trade", "call"])), "k": k})
+            # photos that surge over the film (it goes on under them), and breaks of the set
+            q = t + rng.uniform(1.1, 2.0)
+            while q < t + dur - 0.6:
+                tl["flashes"].append({"t0": round(q, 2), "t1": round(q + rng.uniform(0.25, 0.55), 2), "img": photo(rng.choice(["office", "screen", "dev", "meeting", "server", "trade", "call", "home"])), "k": k + int(q * 10)})
+                sfx(rng.randint(0, 5), q); q += rng.uniform(1.8, 3.2)
+            t += dur
+    end_at = t; total = end_at + 3.0
+    # the bed: a drone that rises and falls with the disorder, nothing under the clip but its own music, a heart that accelerates in the second part
+    n = int(total * SR); tt = np.arange(n) / SR; bed = np.zeros(n, np.float32)
+    vsegs = [s for s in tl["segments"] if s["kind"] == "V"]
+    bed += (np.sin(2 * np.pi * 55 * tt) + 0.6 * np.sin(2 * np.pi * 82.4 * tt + 1.3)) * 0.045 * (0.8 + 0.2 * np.sin(tt * 0.31))
+    cl = np.zeros(n, np.float32)
+    for s in tl["segments"]:
+        if s["kind"] == "C": cl[int(s["t0"] * SR):int(s["t1"] * SR)] = 1.0
+    bed *= (1 - 0.8 * lp(cl, 4, 2).clip(0, 1))
+    track = track[:, :n] + clipaud[:, :n] * duck[:n] * 0.95 + bed
+    peak = np.abs(track).max(); track = track / max(peak, 1e-6) * 0.89
+    sf.write(os.path.join(OUT, "audio.wav"), track.T, SR)
+    tl["total"] = round(total, 2); tl["end_at"] = round(end_at, 2)
+    json.dump(tl, open(os.path.join(OUT, "tl.json"), "w"), indent=1, ensure_ascii=False)
+    print("total", tl["total"], "pieces", len(tl["pieces"]), "shots", len(tl["shots"]), "flashes", len(tl["flashes"]), "fx", len(tl["fx"]))
+
+
+if __name__ == "__main__":
+    main()
