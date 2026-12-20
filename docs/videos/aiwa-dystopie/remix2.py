@@ -36,7 +36,7 @@ L9 = Pc("Only the economy mattered.", "onyx", ["trade", "meeting"], "echo", anim
 L10 = Pc("To give, and to forgive.", "emma", ["team", "meeting"], anim="give")
 L11 = Pc("Self-amplification.", "nova", ["screen", "trade", "server"], anim="amplify")
 L12 = Pc("The new beginning.", "chorus", ["team", "dev"], "chorus", anim="begin")
-L13 = Pc("For everyone.", "story", [], "slow")
+L13 = Pc("For everyone.", "story", ["crowd", "office", "team"], "slow")
 def burst(roles, d): return dict(text=None, voice="story", roles=roles, opt="burst", dur=d)
 
 # over the clip: (offset in the piece, piece)
@@ -58,27 +58,28 @@ _VO = os.environ.get("AIWA_REAL_VO") or os.path.join(os.path.dirname(os.path.abs
 SENT = speech_segments(_VO)
 _dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", REAL], capture_output=True, text=True).stdout.strip())
 END = round(_dur - 0.05, 2)
-_scale = lambda i: round(i * (len(SENT)) / 11)        # a place of the first list of eleven sentences, on the one of this film
-STUTTER = {_scale(3), _scale(9)}
+# the mixing is only the first part of the film: the voices, the photographs and the animations, with pieces of the presentation film cut between them; then the presentation film goes on to its end, clean
+SPLIT = 7 if len(SENT) == 14 else len(SENT) // 2          # the first sentence of the part that is left whole (« Forget mails… »)
+STUTTER = {3}
 _roles = ["office", "screen", "dev", "meeting", "server", "trade", "call", "home", "team", "crowd"]
 def burst(roles, d): return dict(text=None, voice="story", roles=roles, opt="burst", dur=d)
-LINE_AT = {0: [L1, L2], _scale(2): [L3, L4], _scale(3): [L5a, L5b], _scale(5): [L6, L7], _scale(8): [L8, L9], _scale(9): [L10], _scale(10): [L11, L12]}      # before the silence of this number (0 = the first, before the film)
-OVER_AT = {len(SENT): (0.3, L13)}                                      # over the silence of this number
+LINE_AT = {0: [L1, L2], 1: [L3, L4], 2: [L5a, L5b], 3: [L6, L7], 4: [L8, L9], 5: [L10], 6: [L11, L12], 7: [L13]}      # before the silence of this number (0 = the first, before the film)
 PLAN = []; _b = 0
 bounds = [(0.0, SENT[0][0] - 0.06)] + [(SENT[i][1] + 0.08, SENT[i + 1][0] - 0.06) for i in range(len(SENT) - 1)] + [(SENT[-1][1] + 0.08, END)]
-for si, (sa, sb) in enumerate(bounds):
-    # the silence si, in short pieces
+for si in range(SPLIT + 1):
+    sa, sb = bounds[si]
     if si in LINE_AT: PLAN.append(("V", LINE_AT[si]))
+    if si == SPLIT: break
     n_ = max(1, round((sb - sa) / 1.5))
     for i_ in range(n_):
         pa, pb = round(sa + (sb - sa) * i_ / n_, 2), round(sa + (sb - sa) * (i_ + 1) / n_, 2)
         if i_ > 0: PLAN.append(("V", [burst([_roles[(_b * 3) % 10], _roles[(_b * 3 + 4) % 10]], 0.7)])); _b += 1
-        PLAN.append(("C", pa, pb, [OVER_AT[si]] if (si == len(bounds) - 1 and i_ == 0) else [], False))
-    if si < len(SENT):       # the sentence of the film, whole
-        ta, tb = SENT[si][0] - 0.06, SENT[si][1] + 0.08
-        if si in STUTTER:
-            PLAN.append(("C", round(ta, 2), round(ta + 0.5, 2), [], True)); PLAN.append(("V", [burst([_roles[(_b * 3 + 1) % 10]], 0.45)])); _b += 1
-        PLAN.append(("C", round(ta, 2), round(tb, 2), [], True))
+        PLAN.append(("C", pa, pb, [], False))
+    ta, tb = SENT[si][0] - 0.06, SENT[si][1] + 0.08      # the sentence of the film, whole
+    if si in STUTTER:
+        PLAN.append(("C", round(ta, 2), round(ta + 0.5, 2), [], True)); PLAN.append(("V", [burst([_roles[(_b * 3 + 1) % 10]], 0.45)])); _b += 1
+    PLAN.append(("C", round(ta, 2), round(tb, 2), [], True))
+PLAN.append(("C", round(SENT[SPLIT][0] - 0.06, 2), END, [], True, True))      # the rest of the film, whole and clean
 GLITCH = {"V": 0.55, "C": 0.45}
 _used = {}
 
@@ -210,16 +211,17 @@ def main():
                 t += max(dry + rng.choice([0.08, 0.14, 0.2, 0.26]) + (0.3 if p["opt"] == "slow" else 0), 1.2 if p.get("anim") else 0); k += 1
             tl["segments"].append({"kind": "V", "t1": round(t, 2)})
         else:
-            _, a, bb, overs = b[:4]; insent = len(b) > 4 and b[4]; dur = bb - a; i0 = int(t * SR); y = real[int(a * SR):int(bb * SR)]
+            _, a, bb, overs = b[:4]; insent = len(b) > 4 and b[4]; clean = len(b) > 5 and b[5]; dur = bb - a; i0 = int(t * SR); y = real[int(a * SR):int(bb * SR)]
             clipaud[0, i0:i0 + len(y)] += y[:, 0]; clipaud[1, i0:i0 + len(y)] += y[:, 1]
-            tl["segments"].append({"kind": "C", "t0": round(t, 2), "t1": round(t + dur, 2), "src": a})
+            tl["segments"].append({"kind": "C", "t0": round(t, 2), "t1": round(t + dur, 2), "src": a, "clean": bool(clean)})
             for off, p in overs:
                 x = voice_line(p); at = t + off; pan = 0.5 + 0.25 * math.sin(k * 2.3)
                 place(x, at, 1.0, pan); tl["pieces"].append({"at": round(at, 2), "dur": round(len(x) / SR, 2), "text": p["text"], "voice": p["voice"]}); k += 1
                 duck[int(max(0, at - 0.15) * SR):int((at + len(x) / SR + 0.2) * SR)] = 0.28
                 tl["flashes"].append({"t0": round(at, 2), "t1": round(at + min(0.7, 0.3 + len(x) / SR * 0.3), 2), "img": photo(rng.choice(["office", "screen", "dev", "meeting", "server", "trade", "call"])), "k": k})
             q = t + rng.uniform(0.3, 0.6)
-            if insent:
+            if clean: q = t + dur + 1
+            elif insent:
                 if rng.random() < 0.7: sfx(rng.choice([3, 5]), t + dur * 0.5)      # a break of the picture only, no photograph over the words
                 q = t + dur + 1
             while q < t + dur - 0.3:

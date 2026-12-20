@@ -79,14 +79,16 @@ if _TLJ and not V3:        # the montage in pieces (remix.py): the sequences, th
     for sh in TL["shots"]:
         k = sh["k"]
         SHOTS.append(shot(sh["t0"], sh["n"], ["r", "l", "c"][k % 3], (12 - 24 * (k % 2), -12 + 24 * (k % 2)), (1.0, 1.1 + 0.03 * (k % 3)), TINT[sh["seq"]], ghost=sh["ghost"]))
-FLASHES, FXE, SEGL, ANIM = [], [], [], []
+FLASHES, FXE, SEGL, ANIM, CLEAN = [], [], [], [], []
 ANIM_DIR = os.environ.get("AIWA_ANIM")
 if V3:
     TL = _TLJ; TOTAL = TL["total"]; END_AT = TL["end_at"]; INSERTS = []; SEQ = {}; FLASHES = TL["flashes"]; FXE = TL["fx"]; ANIM = TL.get("anim", []) if ANIM_DIR else []
     _c = 0.5
     for sg in TL["segments"]:
         if sg["kind"] == "V": SEGL.append((_c, sg["t1"], "V", 0.0)); _c = sg["t1"]
-        else: SEGL.append((sg["t0"], sg["t1"], "C", sg["src"])); _c = sg["t1"]
+        else:
+            SEGL.append((sg["t0"], sg["t1"], "C", sg["src"])); _c = sg["t1"]
+            if sg.get("clean"): CLEAN.append((sg["t0"], sg["t1"]))
     SHOTS.clear()
     for sh in TL["shots"]:
         k = sh["k"]
@@ -437,6 +439,7 @@ def render3(i):
     if tr:
         A = draw_unit(tr[2], t, rng); B = draw_unit(tr[3], t, rng)
         return trans(A, B, tr[1], (t - (tr[0] - HALF)) / (2 * HALF))
+    if any(a_ <= t < b_ for a_, b_ in CLEAN): return draw_unit(unit_at(t), t, rng)      # the rest of the presentation film: whole, nothing on it
     ev = next((e for e in FXE if e["t"] <= t < e["t"] + max(0.14, e["dur"])), None)
     te = t
     if ev and ev["kind"] == "mosaic": te = math.floor(t * 9) / 9          # the picture steps, stuck
