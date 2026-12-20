@@ -62,9 +62,8 @@ END = round(_dur - 0.05, 2)
 LINES = [L1, L2, L3, L4, L5a, L5b, L6, L7, L8, L9, L10, L11, L12, L13]
 # the film in four blocks: the opening lines (their animations), the presentation film up to « Forget mails… », three lines (the old world, and what is given), the presentation film up to « Just grow with her. »,
 # three lines (the amplification, the new beginning, for everyone), the end of the presentation film. All in the style of the presentation film.
-CUT1 = round(SENT[6][1] + 0.1, 2)      # after « Forget mails, meetings, CRM, workflows. »
-CUT2 = round(SENT[8][1] + 0.1, 2)      # after « Just grow with her. »
-PLAN = [("V", LINES[:8]), ("C", 0.0, CUT1, [], True, True), ("V", [L8, L9, L10]), ("C", CUT1, CUT2, [], True, True), ("V", [L11, L12, L13]), ("C", CUT2, END, [], True, True)]
+# the film: the opening lines with their scenes, then the presentation film, whole (what lay between « Forget mails… » and « Discover a social and economic operating system » is gone)
+PLAN = [("V", LINES[:8]), ("C", 0.0, END, [], True, True)]
 GLITCH = {"V": 0.55, "C": 0.45}
 _used = {}
 

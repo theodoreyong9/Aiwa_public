@@ -2,7 +2,7 @@ import json,subprocess,sys,wave
 import numpy as np
 SR=44100
 total=float(sys.argv[1]); N=int(total*SR); rng=np.random.default_rng(5)
-M={'hook':0,'sell':5.0847,'each':12.2033,'want':19.322,'give':23.3898,'ctx':27.4576,'mandates':30.5084,'os':39.4084,'aiwa':45.5101,'free':49.5779}   # the scenes of video.html
+M={'hook':0,'sell':5.0847,'each':12.2033,'want':19.322,'give':23.3898,'ctx':27.4576,'mandates':30.5084,'os':34.1084,'aiwa':40.2101,'free':44.2779}   # the scenes of video.html
 def load(path,start=0.0):
     raw=subprocess.run(['ffmpeg','-loglevel','error','-ss',str(start),'-i',path,'-t',str(total+2),'-ac','2','-ar',str(SR),'-f','s16le','-'],capture_output=True).stdout
     a=np.frombuffer(raw,dtype=np.int16).astype(float).reshape(-1,2)/32768
@@ -11,7 +11,7 @@ def envdb(points):
     t=np.arange(N)/SR; return 10**(np.interp(t,[p[0] for p in points],[p[1] for p in points])/20)
 mus=load('music.mp3',0.405)
 # the music: quiet ignition, then the pulse; ducked under the voice later
-mus*=envdb([(0,-40),(1.0,-30),(2.6,-9),(5.0,-15),(9,-14),(12.2,-9),(19.3,-6),(23.4,-4),(27.4,1),(30.5,-8),(34,-9),(39.3,-9),(45.2,-3),(49.5,-4),(53.7,-8),(56.6,-40)])[:,None]
+mus*=envdb([(0,-40),(1.0,-30),(2.6,-9),(5.0,-15),(9,-14),(12.2,-9),(19.3,-6),(23.4,-4),(27.4,1),(30.5,-8),(34.1,-9),(40.2,-3),(44.3,-4),(48.4,-8),(51.3,-40)])[:,None]
 fx=np.zeros((N,2))
 def put(sig,t,g=1.0,pan=0.0):
     i=int(t*SR)
@@ -39,8 +39,6 @@ for i,c in enumerate([0,1.0,1.8,2.6]): tick(M['want']+c,.55,1200+i*180); boom(M[
 ping(M['give']+.5,.35,1500); ping(M['give']+1.7,.35,1800); ping(M['give']+2.9,.35,2100,-.4)
 boom(M['ctx']+.1,.8); riser(M['os']-1.6,M['os']+.1,.25); boom(M['ctx']+2.3,.4)
 for i,c in enumerate([1.0,1.5,2.1,2.6]): tick(M['mandates']+c,.5,900+i*150)      # the four old tools struck out
-for i in range(5): tick(M['mandates']+4.05+i*.5,.5,1000+i*180); ping(M['mandates']+4.05+i*.5,.25,1200+i*200,(i-2)*.4)
-riser(M['mandates']+6.1,M['mandates']+7.1,.18); boom(M['mandates']+7.1,.9)
 boom(M['aiwa']+.35,.95); boom(M['free']+.35,.8); boom(M['free']+2.0,.6)
 for i,c in enumerate([3.9,4.05,4.2,4.35]): tick(M['free']+c,.3,1500+i*120)
 ping(M['free']+4.55,.4,2000)
