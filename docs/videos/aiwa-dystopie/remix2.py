@@ -189,7 +189,9 @@ def main():
                 if p["text"] is None:
                     roles = p["roles"]; n = len(roles); d = p["dur"]
                     for i, r in enumerate(roles): tl["shots"].append({"t0": round(t + d * i / n, 2), "img": photo(r), "ghost": None, "k": k + i})
-                    sfx(rng.choice([0, 1, 2, 3, 5]), t + 0.05); t += d; k += 1; continue
+                    
+                    if rng.random() < 0.2: sfx(rng.choice([0, 1, 5]), t + 0.05)
+                    t += d; k += 1; continue
                 x = voice_line(p); d = len(x) / SR; pan = 0.5 + 0.2 * math.sin(k * 1.9); dry = d - (0.19 * 3 if p["opt"] in ("echo", "whisper") else 0.0)
                 if p["opt"] == "chorus" or p["text"] == "The new beginning.":
                     place(fx_drop(), t - 0.05, 0.9); sfx(4, t)
@@ -203,7 +205,7 @@ def main():
                     t1a = t + max(dry + 0.15, 1.2)
                     if tl["anim"] and tl["anim"][-1]["scene"] == p["anim"] and abs(tl["anim"][-1]["t1"] - t) < 0.5: tl["anim"][-1]["t1"] = round(t1a, 2)
                     else: tl["anim"].append({"t0": round(t, 2), "t1": round(t1a, 2), "scene": p["anim"]})
-                if rng.random() < GLITCH["V"] * 0.7: sfx(rng.randint(0, 5), t + rng.uniform(0.2, max(0.3, dry - 0.2)))
+                if rng.random() < 0.25: sfx(rng.randint(0, 5), t + rng.uniform(0.2, max(0.3, dry - 0.2)))
                 if rng.random() < 0.18: x2 = tape_stop(x); place(x2[len(x) - int(SR * 0.4):], t + (d - 0.4), 0.0)
                 t += max(dry + rng.choice([0.08, 0.14, 0.2, 0.26]) + (0.3 if p["opt"] == "slow" else 0), 1.2 if p.get("anim") else 0); k += 1
             tl["segments"].append({"kind": "V", "t1": round(t, 2)})
@@ -222,8 +224,8 @@ def main():
                 q = t + dur + 1
             while q < t + dur - 0.3:
                 tl["flashes"].append({"t0": round(q, 2), "t1": round(q + rng.uniform(0.18, 0.4), 2), "img": photo(rng.choice(["office", "screen", "dev", "meeting", "server", "trade", "call", "home"])), "k": k + int(q * 10)})
-                if rng.random() < 0.6: sfx(rng.randint(0, 5), q)
-                q += rng.uniform(0.5, 1.0)
+                if rng.random() < 0.25: sfx(rng.randint(0, 5), q)
+                q += rng.uniform(0.9, 1.8)
             t += dur
     end_at = t; total = end_at + 3.0
     # the bed: a drone that rises and falls with the disorder, nothing under the clip but its own music, a heart that accelerates in the second part
