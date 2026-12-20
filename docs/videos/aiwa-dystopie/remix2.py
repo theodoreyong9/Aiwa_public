@@ -22,29 +22,24 @@ VOICES = {
 # the pieces: (text — a cut of the author's lines, in English —, voice, photo roles, option)
 def Pc(text, voice, roles, opt=""): return dict(text=text, voice=voice, roles=roles, opt=opt)
 
-# the lines the author kept, in his order, in English; each short block of voice and photographs comes between two scenes of the presentation film, which are laid out evenly
-Q = [Pc("Turning a predictable question", "story", ["dev", "screen"]), Pc("into an unpredictable answer.", "emma", ["server", "trade"])]
-Cmp = [Pc("Compressing time. Between an idea and an execution.", "george", ["dev", "screen", "office"])]
-Amp = [Pc("Self-amplification.", "nova", ["screen", "trade", "server"], "x")]
-Evr = [Pc("For everyone.", "nicole", ["crowd", "office", "call"], "slow"), Pc("The new beginning.", "chorus", ["team", "dev"], "chorus")]
-Zero = [Pc("At zero cost.", "echo", ["server", "trade"])]
-Eco = [Pc("Science no longer concerned us.", "george", ["meeting", "server"]), Pc("Only the economy mattered now.", "onyx", ["trade", "meeting"], "echo")]
-Giv = [Pc("To give, and to forgive.", "emma", ["team"]), Pc("To be equal.", "adam", ["team", "meeting"], "slow")]
-Mir = [Pc("To exist in her mirror.", "nicole", ["home", "dev", "screen"], "echo")]
+# the ten lines the author kept, in his order, in English: voice and photographs only between two scenes of the presentation film, never over it
+V1 = [Pc("Turning a question into an answer.", "story", ["dev", "screen", "server"])]
+V2 = [Pc("Self-amplification.", "nova", ["screen", "trade", "server"], "x")]
+V3 = [Pc("Science no longer concerned us.", "george", ["meeting", "server"]), Pc("Only the economy mattered.", "onyx", ["trade", "meeting"], "echo")]
+V5 = [Pc("To give, and to forgive.", "emma", ["team"]), Pc("To be equal.", "adam", ["team", "meeting"], "slow")]
+V7 = [Pc("To exist in her mirror.", "nicole", ["home", "dev", "screen"], "echo")]
+V8 = [Pc("The new beginning.", "chorus", ["team", "dev"], "chorus"), Pc("For everyone.", "sky", ["crowd", "office", "call"], "slow")]
+V10 = [Pc("Thanks to her.", "story", ["home", "dev", "team"])]
 
 # over the clip: (offset in the piece, piece)
 PLAN = [
-    ("V", Q), ("C", 0.00, 5.08, []),
-    ("V", Cmp), ("C", 5.08, 12.20, []),
-    ("V", Amp), ("C", 12.20, 19.32, []),
-    ("V", Evr), ("C", 19.32, 23.39, []),
-    ("V", Zero), ("C", 23.39, 30.51, []),
-    ("V", Eco), ("C", 30.51, 34.58, []),
-    ("V", Giv), ("C", 34.58, 38.64, []),
-    ("V", Mir), ("C", 38.64, 41.69, []),
-    ("C", 41.69, 47.80, [(0.40, Pc("Crossing time and space.", "story", []))]),
-    ("C", 47.80, 51.86, [(0.30, Pc("Building before even understanding.", "lewis", []))]),
-    ("C", 51.86, 58.97, [(1.2, Pc("The universal tool.", "chorus", [], "chorus"))]),
+    ("V", V1), ("C", 0.00, 5.08, []),
+    ("V", V2), ("C", 5.08, 12.20, []), ("C", 12.20, 19.32, []),
+    ("V", V3), ("C", 19.32, 23.39, []), ("C", 23.39, 30.51, []),
+    ("V", V5), ("C", 30.51, 34.58, []),
+    ("V", V7), ("C", 34.58, 38.64, []), ("C", 38.64, 41.69, []),
+    ("V", V8), ("C", 41.69, 47.80, []), ("C", 47.80, 51.86, []),
+    ("V", V10), ("C", 51.86, 58.97, []),
 ]
 GLITCH = {"V": 0.55, "C": 0.45}
 _used = {}
@@ -175,11 +170,6 @@ def main():
                 place(x, at, 1.0, pan); tl["pieces"].append({"at": round(at, 2), "dur": round(len(x) / SR, 2), "text": p["text"], "voice": p["voice"]}); k += 1
                 duck[int(max(0, at - 0.15) * SR):int((at + len(x) / SR + 0.2) * SR)] = 0.28
                 tl["flashes"].append({"t0": round(at, 2), "t1": round(at + min(0.7, 0.3 + len(x) / SR * 0.3), 2), "img": photo(rng.choice(["office", "screen", "dev", "meeting", "server", "trade", "call"])), "k": k})
-            # photos that surge over the film (it goes on under them), and breaks of the set
-            q = t + rng.uniform(1.1, 2.0)
-            while q < t + dur - 0.6:
-                tl["flashes"].append({"t0": round(q, 2), "t1": round(q + rng.uniform(0.25, 0.55), 2), "img": photo(rng.choice(["office", "screen", "dev", "meeting", "server", "trade", "call", "home"])), "k": k + int(q * 10)})
-                sfx(rng.randint(0, 5), q); q += rng.uniform(1.8, 3.2)
             t += dur
     end_at = t; total = end_at + 3.0
     # the bed: a drone that rises and falls with the disorder, nothing under the clip but its own music, a heart that accelerates in the second part
@@ -190,7 +180,7 @@ def main():
     for s in tl["segments"]:
         if s["kind"] == "C": cl[int(s["t0"] * SR):int(s["t1"] * SR)] = 1.0
     bed *= (1 - 0.8 * lp(cl, 4, 2).clip(0, 1))
-    track = track[:, :n] + clipaud[:, :n] * duck[:n] * 0.8 + bed
+    track = track[:, :n] + clipaud[:, :n] * duck[:n] * 1.0 + bed
     peak = np.abs(track).max(); track = track / max(peak, 1e-6) * 0.89
     sf.write(os.path.join(OUT, "audio.wav"), track.T, SR)
     tl["total"] = round(total, 2); tl["end_at"] = round(end_at, 2)
