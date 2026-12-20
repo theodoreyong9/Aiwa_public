@@ -32,20 +32,29 @@ LF = Pc("For everyone.", "story", [], "slow")
 def burst(roles, d): return dict(text=None, voice="story", roles=roles, opt="burst", dur=d)
 
 # over the clip: (offset in the piece, piece)
-# the presentation film, whole and in order, cut in short pieces (about 2 s) between which photographs burst in; the lines come between and over
-SCENES = [(0, 5.08), (5.08, 12.2), (12.2, 19.32), (19.32, 23.39), (23.39, 30.51), (30.51, 34.58), (34.58, 38.64), (38.64, 41.69), (41.69, 47.8), (47.8, 51.86), (51.86, 58.97)]
-PCS = []
-for a_, b_ in SCENES:
-    n_ = max(1, round((b_ - a_) / 2.0))
-    for i_ in range(n_): PCS.append((round(a_ + (b_ - a_) * i_ / n_, 2), round(a_ + (b_ - a_) * (i_ + 1) / n_, 2)))
-BEFORE = {0: [LA], 5: [LB], 10: [LC], len(PCS) - 11: [LE]}          # a line with its photographs, before this piece
-OVER = {len(PCS) - 15: (0.15, LD), len(PCS) - 4: (0.3, LF)}          # a line over this piece
+# the presentation film, whole and in order. Its own sentences are never cut: the film plays them through (a few begin with a stutter: the first word, a burst of photographs, then the whole sentence again).
+# Only its silences are cut into short pieces, between which photographs burst in; the lines of the author come at the silences, never over the voice of the film.
+SENT = [(1.26, 3.82), (5.66, 8.16), (12.78, 15.62), (19.88, 23.16), (23.94, 29.4), (31.06, 34.12), (35.12, 38.32), (39.2, 40.94), (42.26, 47.06), (48.26, 50.34), (52.32, 55.54)]   # measured on the voice of the film
+END = 58.97; STUTTER = {1, 3, 5, 8, 9}
 _roles = ["office", "screen", "dev", "meeting", "server", "trade", "call", "home", "team", "crowd"]
-PLAN = []
-for i_, (a_, b_) in enumerate(PCS):
-    if i_ in BEFORE: PLAN.append(("V", BEFORE[i_]))
-    elif i_ > 0 and i_ % 2 == 0: PLAN.append(("V", [burst([_roles[(i_ * 3) % 10], _roles[(i_ * 3 + 4) % 10]], 0.8)]))
-    PLAN.append(("C", a_, b_, [OVER[i_]] if i_ in OVER else []))
+def burst(roles, d): return dict(text=None, voice="story", roles=roles, opt="burst", dur=d)
+LINE_AT = {0: [LA], 2: [LB], 3: [LC], 8: [LD], 10: [LE]}      # before the silence of this number (0 = the first, before the film)
+OVER_AT = {11: (0.3, LF)}                                      # over the silence of this number
+PLAN = []; _b = 0
+bounds = [(0.0, SENT[0][0] - 0.06)] + [(SENT[i][1] + 0.08, SENT[i + 1][0] - 0.06) for i in range(len(SENT) - 1)] + [(SENT[-1][1] + 0.08, END)]
+for si, (sa, sb) in enumerate(bounds):
+    # the silence si, in short pieces
+    if si in LINE_AT: PLAN.append(("V", LINE_AT[si]))
+    n_ = max(1, round((sb - sa) / 1.5))
+    for i_ in range(n_):
+        pa, pb = round(sa + (sb - sa) * i_ / n_, 2), round(sa + (sb - sa) * (i_ + 1) / n_, 2)
+        if i_ > 0: PLAN.append(("V", [burst([_roles[(_b * 3) % 10], _roles[(_b * 3 + 4) % 10]], 0.7)])); _b += 1
+        PLAN.append(("C", pa, pb, [OVER_AT[si]] if (si == len(bounds) - 1 and i_ == 0) else [], False))
+    if si < len(SENT):       # the sentence of the film, whole
+        ta, tb = SENT[si][0] - 0.06, SENT[si][1] + 0.08
+        if si in STUTTER:
+            PLAN.append(("C", round(ta, 2), round(ta + 0.5, 2), [], True)); PLAN.append(("V", [burst([_roles[(_b * 3 + 1) % 10]], 0.45)])); _b += 1
+        PLAN.append(("C", round(ta, 2), round(tb, 2), [], True))
 GLITCH = {"V": 0.55, "C": 0.45}
 _used = {}
 
@@ -162,7 +171,7 @@ def main():
                     place(fx_drop(), t - 0.05, 0.9); sfx(4, t)
                     sw = fx_swell(x); place(sw, max(0.0, t - len(sw) / SR), 0.5)
                 place(x, t, 1.0, pan)
-                roles = p["roles"] or ["office"]; n = len(roles); span = max(0.55 * n, dry)
+                roles = p["roles"] or ["office"]; n = len(roles); span = max(0.45 * n, dry)
                 for i, r in enumerate(roles):
                     tl["shots"].append({"t0": round(t + span * i / n, 2), "img": photo(r), "ghost": photo(roles[(i + 1) % n]) if n > 1 else None, "k": k + i})
                 tl["pieces"].append({"at": round(t, 2), "dur": round(d, 2), "text": p["text"], "voice": p["voice"]})
@@ -171,7 +180,7 @@ def main():
                 t += dry + rng.choice([0.08, 0.14, 0.2, 0.26]) + (0.3 if p["opt"] == "slow" else 0); k += 1
             tl["segments"].append({"kind": "V", "t1": round(t, 2)})
         else:
-            _, a, bb, overs = b; dur = bb - a; i0 = int(t * SR); y = real[int(a * SR):int(bb * SR)]
+            _, a, bb, overs = b[:4]; insent = len(b) > 4 and b[4]; dur = bb - a; i0 = int(t * SR); y = real[int(a * SR):int(bb * SR)]
             clipaud[0, i0:i0 + len(y)] += y[:, 0]; clipaud[1, i0:i0 + len(y)] += y[:, 1]
             tl["segments"].append({"kind": "C", "t0": round(t, 2), "t1": round(t + dur, 2), "src": a})
             for off, p in overs:
@@ -179,11 +188,14 @@ def main():
                 place(x, at, 1.0, pan); tl["pieces"].append({"at": round(at, 2), "dur": round(len(x) / SR, 2), "text": p["text"], "voice": p["voice"]}); k += 1
                 duck[int(max(0, at - 0.15) * SR):int((at + len(x) / SR + 0.2) * SR)] = 0.28
                 tl["flashes"].append({"t0": round(at, 2), "t1": round(at + min(0.7, 0.3 + len(x) / SR * 0.3), 2), "img": photo(rng.choice(["office", "screen", "dev", "meeting", "server", "trade", "call"])), "k": k})
-            q = t + rng.uniform(0.4, 0.8)
+            q = t + rng.uniform(0.3, 0.6)
+            if insent:
+                if rng.random() < 0.7: sfx(rng.choice([3, 5]), t + dur * 0.5)      # a break of the picture only, no photograph over the words
+                q = t + dur + 1
             while q < t + dur - 0.3:
                 tl["flashes"].append({"t0": round(q, 2), "t1": round(q + rng.uniform(0.18, 0.4), 2), "img": photo(rng.choice(["office", "screen", "dev", "meeting", "server", "trade", "call", "home"])), "k": k + int(q * 10)})
                 if rng.random() < 0.6: sfx(rng.randint(0, 5), q)
-                q += rng.uniform(0.7, 1.4)
+                q += rng.uniform(0.5, 1.0)
             t += dur
     end_at = t; total = end_at + 3.0
     # the bed: a drone that rises and falls with the disorder, nothing under the clip but its own music, a heart that accelerates in the second part
