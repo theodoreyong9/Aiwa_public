@@ -20,22 +20,22 @@ VOICES = {
     "puck": (18, 1.1, "warm"), "lewis": (27, 1.04, "radio"), "sky": (10, 1.1, "warm"), "echo": (12, 1.0, "robot"), "nicole": (6, 0.95, "whisper"),
 }
 # the pieces: (text — a cut of the author's lines, in English —, voice, photo roles, option)
-def Pc(text, voice, roles, opt=""): return dict(text=text, voice=voice, roles=roles, opt=opt)
+def Pc(text, voice, roles, opt="", anim=None): return dict(text=text, voice=voice, roles=roles, opt=opt, anim=anim)
 
 # the lines the author gave (his last list), in his order, in English
-L1 = Pc("It began with an exchange interface.", "story", ["dev", "screen"])
-L2 = Pc("Then that interface allowed direct exchange.", "adam", ["screen", "call"])
-L3 = Pc("Then the interface disappeared.", "emma", ["screen", "office"], "slow")
-L4 = Pc("Then the exchange itself.", "george", ["home", "dev"], "slow")
-L5a = Pc("What is on the server stays on the server.", "onyx", ["server", "dev"])
-L5b = Pc("What is with the user stays with the user.", "nicole", ["home", "office", "team"])
-L6 = Pc("Only inference crosses.", "echo", ["server", "trade"])
-L7 = Pc("Unpredictable.", "sky", ["trade", "crowd"], "echo")
-L8 = Pc("Science no longer concerned us.", "george", ["meeting", "server"])
-L9 = Pc("Only the economy mattered.", "onyx", ["trade", "meeting"], "echo")
-L10 = Pc("To give, and to forgive.", "emma", ["team", "meeting"])
-L11 = Pc("Self-amplification.", "nova", ["screen", "trade", "server"])
-L12 = Pc("The new beginning.", "chorus", ["team", "dev"], "chorus")
+L1 = Pc("It began with an exchange interface.", "story", ["dev", "screen"], anim="interface")
+L2 = Pc("Then that interface allowed direct exchange.", "adam", ["screen", "call"], anim="direct")
+L3 = Pc("Then the interface disappeared.", "emma", ["screen", "office"], "slow", anim="vanish")
+L4 = Pc("Then the exchange itself.", "george", ["home", "dev"], "slow", anim="itself")
+L5a = Pc("What is on the server stays on the server.", "onyx", ["server", "dev"], anim="server")
+L5b = Pc("What is with the user stays with the user.", "nicole", ["home", "office", "team"], anim="server")
+L6 = Pc("Only inference crosses.", "echo", ["server", "trade"], anim="inference")
+L7 = Pc("Unpredictable.", "sky", ["trade", "crowd"], "echo", anim="unpredictable")
+L8 = Pc("Science no longer concerned us.", "george", ["meeting", "server"], anim="science")
+L9 = Pc("Only the economy mattered.", "onyx", ["trade", "meeting"], "echo", anim="economy")
+L10 = Pc("To give, and to forgive.", "emma", ["team", "meeting"], anim="give")
+L11 = Pc("Self-amplification.", "nova", ["screen", "trade", "server"], anim="amplify")
+L12 = Pc("The new beginning.", "chorus", ["team", "dev"], "chorus", anim="begin")
 L13 = Pc("For everyone.", "story", [], "slow")
 def burst(roles, d): return dict(text=None, voice="story", roles=roles, opt="burst", dur=d)
 
@@ -152,7 +152,7 @@ FXS = [("mosaic", fx_dialup), ("blockshift", fx_digital), ("wave", None), ("rgbs
 
 
 def main():
-    tl = {"segments": [], "shots": [], "flashes": [], "fx": [], "pieces": []}
+    tl = {"segments": [], "shots": [], "flashes": [], "fx": [], "pieces": [], "anim": []}
     total_guess = 260; track = np.zeros((2, int(SR * total_guess)), np.float32); clipaud = np.zeros((2, int(SR * total_guess)), np.float32); duck = np.ones(int(SR * total_guess), np.float32)
     # the whole presentation film, its own sound
     tmp = os.path.join(OUT, "real.wav"); subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", REAL, "-vn", "-ac", "2", "-ar", str(SR), tmp], check=True)
@@ -183,9 +183,13 @@ def main():
                 for i, r in enumerate(roles):
                     tl["shots"].append({"t0": round(t + span * i / n, 2), "img": photo(r), "ghost": photo(roles[(i + 1) % n]) if n > 1 else None, "k": k + i})
                 tl["pieces"].append({"at": round(t, 2), "dur": round(d, 2), "text": p["text"], "voice": p["voice"]})
+                if p.get("anim"):
+                    t1a = t + max(dry + 0.15, 1.2)
+                    if tl["anim"] and tl["anim"][-1]["scene"] == p["anim"] and abs(tl["anim"][-1]["t1"] - t) < 0.5: tl["anim"][-1]["t1"] = round(t1a, 2)
+                    else: tl["anim"].append({"t0": round(t, 2), "t1": round(t1a, 2), "scene": p["anim"]})
                 if rng.random() < GLITCH["V"] * 0.7: sfx(rng.randint(0, 5), t + rng.uniform(0.2, max(0.3, dry - 0.2)))
                 if rng.random() < 0.18: x2 = tape_stop(x); place(x2[len(x) - int(SR * 0.4):], t + (d - 0.4), 0.0)
-                t += dry + rng.choice([0.08, 0.14, 0.2, 0.26]) + (0.3 if p["opt"] == "slow" else 0); k += 1
+                t += max(dry + rng.choice([0.08, 0.14, 0.2, 0.26]) + (0.3 if p["opt"] == "slow" else 0), 1.2 if p.get("anim") else 0); k += 1
             tl["segments"].append({"kind": "V", "t1": round(t, 2)})
         else:
             _, a, bb, overs = b[:4]; insent = len(b) > 4 and b[4]; dur = bb - a; i0 = int(t * SR); y = real[int(a * SR):int(bb * SR)]
@@ -219,6 +223,7 @@ def main():
     sf.write(os.path.join(OUT, "audio.wav"), track.T, SR)
     tl["total"] = round(total, 2); tl["end_at"] = round(end_at, 2); tl["dynamic"] = True
     json.dump(tl, open(os.path.join(OUT, "tl.json"), "w"), indent=1, ensure_ascii=False)
+    open(os.path.join(OUT, "anim-plan.js"), "w").write("window.APLAN = " + json.dumps({"total": tl["total"], "windows": tl["anim"]}) + ";\n")
     print("total", tl["total"], "pieces", len(tl["pieces"]), "shots", len(tl["shots"]), "flashes", len(tl["flashes"]), "fx", len(tl["fx"]))
 
 
