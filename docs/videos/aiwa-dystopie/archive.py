@@ -364,7 +364,7 @@ def render3(i):
         return f
     ev = next((e for e in FXE if e["t"] <= t < e["t"] + max(0.14, e["dur"])), None)
     te = t
-    if ev and ev["kind"] in ("rgbsplit", "mosaic", "blockshift"): te = math.floor(t * 9) / 9          # the picture steps, stuck
+    if ev and ev["kind"] == "mosaic": te = math.floor(t * 9) / 9          # the picture steps, stuck
     zap = zap_phase(t); seg = next((x for x in SEGL if x[0] <= t < x[1]), None)
     if seg and seg[2] == "C": base = clip_frame(seg[3] + (te - seg[0])); onclip = True
     else: base = scene(shot_at(te), te); onclip = False

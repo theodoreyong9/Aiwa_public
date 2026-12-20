@@ -22,24 +22,32 @@ VOICES = {
 # the pieces: (text — a cut of the author's lines, in English —, voice, photo roles, option)
 def Pc(text, voice, roles, opt=""): return dict(text=text, voice=voice, roles=roles, opt=opt)
 
-# the six lines the author kept, in his order, in English
-LA = Pc("Science no longer concerned us.", "george", ["meeting", "server"])
-LB = Pc("Self-amplification.", "nova", ["screen", "trade", "server"], "x")
-LC = Pc("Only the economy mattered.", "onyx", ["trade", "meeting"], "echo")
-LD = Pc("To give, and to forgive.", "emma", [])
-LE = Pc("The new beginning.", "chorus", ["team", "dev"], "chorus")
-LF = Pc("For everyone.", "story", [], "slow")
+# the lines the author gave (his last list), in his order, in English
+L1 = Pc("It began with an exchange interface.", "story", ["dev", "screen"])
+L2 = Pc("Then that interface allowed direct exchange.", "adam", ["screen", "call"])
+L3 = Pc("Then the interface disappeared.", "emma", ["screen", "office"], "slow")
+L4 = Pc("Then the exchange itself.", "george", ["home", "dev"], "slow")
+L5a = Pc("What is on the server stays on the server.", "onyx", ["server", "dev"])
+L5b = Pc("What is with the user stays with the user.", "nicole", ["home", "office", "team"])
+L6 = Pc("Only inference crosses.", "echo", ["server", "trade"])
+L7 = Pc("Unpredictable.", "sky", ["trade", "crowd"], "echo")
+L8 = Pc("Science no longer concerned us.", "george", ["meeting", "server"])
+L9 = Pc("Only the economy mattered.", "onyx", ["trade", "meeting"], "echo")
+L10 = Pc("To give, and to forgive.", "emma", ["team", "meeting"])
+L11 = Pc("Self-amplification.", "nova", ["screen", "trade", "server"])
+L12 = Pc("The new beginning.", "chorus", ["team", "dev"], "chorus")
+L13 = Pc("For everyone.", "story", [], "slow")
 def burst(roles, d): return dict(text=None, voice="story", roles=roles, opt="burst", dur=d)
 
 # over the clip: (offset in the piece, piece)
 # the presentation film, whole and in order. Its own sentences are never cut: the film plays them through (a few begin with a stutter: the first word, a burst of photographs, then the whole sentence again).
 # Only its silences are cut into short pieces, between which photographs burst in; the lines of the author come at the silences, never over the voice of the film.
 SENT = [(1.26, 3.82), (5.66, 8.16), (12.78, 15.62), (19.88, 23.16), (23.94, 29.4), (31.06, 34.12), (35.12, 38.32), (39.2, 40.94), (42.26, 47.06), (48.26, 50.34), (52.32, 55.54)]   # measured on the voice of the film
-END = 58.97; STUTTER = {1, 3, 5, 8, 9}
+END = 58.97; STUTTER = {3, 9}
 _roles = ["office", "screen", "dev", "meeting", "server", "trade", "call", "home", "team", "crowd"]
 def burst(roles, d): return dict(text=None, voice="story", roles=roles, opt="burst", dur=d)
-LINE_AT = {0: [LA], 2: [LB], 3: [LC], 8: [LD], 10: [LE]}      # before the silence of this number (0 = the first, before the film)
-OVER_AT = {11: (0.3, LF)}                                      # over the silence of this number
+LINE_AT = {0: [L1, L2], 2: [L3, L4], 3: [L5a, L5b], 5: [L6, L7], 8: [L8, L9], 9: [L10], 10: [L11, L12]}      # before the silence of this number (0 = the first, before the film)
+OVER_AT = {11: (0.3, L13)}                                      # over the silence of this number
 PLAN = []; _b = 0
 bounds = [(0.0, SENT[0][0] - 0.06)] + [(SENT[i][1] + 0.08, SENT[i + 1][0] - 0.06) for i in range(len(SENT) - 1)] + [(SENT[-1][1] + 0.08, END)]
 for si, (sa, sb) in enumerate(bounds):
