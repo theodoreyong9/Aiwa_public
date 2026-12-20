@@ -420,14 +420,8 @@ def noise_track(path, sr=48000):
     t = np.arange(n) / sr
     lvl = np.array([level(x) for x in np.arange(0, TOTAL, 0.1)], np.float32)
     env = np.interp(t, np.arange(0, TOTAL, 0.1), lvl)
-    y += (rng.normal(0, 1, n) * (0.004 + 0.018 * env)).astype(np.float32)        # the hiss of the tape
-    y += (np.sin(2 * np.pi * 50 * t) * (0.002 + 0.010 * env)).astype(np.float32)  # the hum
-    for z in ZAPS:
-        i0 = int((z - ZAP_BEFORE + 0.06) * sr); L = int(0.26 * sr)
-        if i0 + L > n: continue
-        e = np.hanning(L).astype(np.float32) ** 0.6
-        y[i0:i0 + L] += (rng.normal(0, 1, L) * 0.11 * e).astype(np.float32)
-        y[i0:i0 + L] += (np.sin(2 * np.pi * (900 + 400 * np.sin(np.linspace(0, 6, L))) * np.arange(L) / sr) * 0.03 * e).astype(np.float32)
+    y += (rng.normal(0, 1, n) * (0.0015 + 0.006 * env)).astype(np.float32)        # the hiss of the tape
+    y += (np.sin(2 * np.pi * 50 * t) * (0.001 + 0.004 * env)).astype(np.float32)  # the hum
     import soundfile as sf
     sf.write(path, y.clip(-0.6, 0.6), sr)
 
