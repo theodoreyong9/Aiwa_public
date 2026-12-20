@@ -10,7 +10,7 @@ auquel s'ajoutent le souffle de la bande et la neige de chaque changement de cha
 Les images des écrans ne sont PAS dans le dépôt : `python3 archive.py SRC FILM OUT` où SRC est un dossier avec home.jpg projets.jpg fichiers.jpg wallet.jpg relation.jpg monde.jpg,
 FILM le film dont on garde la voix et le son (mp4), OUT le dossier de sortie.
 """
-import os, sys, subprocess, math, json
+import os, sys, subprocess, math, json, random
 import numpy as np, cv2
 from multiprocessing import Pool
 from PIL import Image, ImageDraw, ImageFont
@@ -349,6 +349,76 @@ def apply_fx(f, ev, t, rng):
 def clip_frame(src_t):
     return insert_frame(src_t, 0.0, 0.0, 0.0)
 
+# ------------------------------------------------------------------ the transitions: a cut most of the time, else one of many (slides to the left or the right, whips, zooms, an iris, a flash, wipes, a turn)
+def unit_at(t):
+    """What the picture is at the time t: a piece of the presentation film, an animation, or a photograph."""
+    seg = next((x for x in SEGL if x[0] <= t < x[1]), SEGL[-1])
+    if seg[2] == "C": return ("C", seg[0], seg[1], seg)
+    aw = next((x for x in ANIM if x["t0"] <= t < x["t1"]), None)
+    if aw: return ("A", max(aw["t0"], seg[0]), min(aw["t1"], seg[1]), aw)
+    sh = shot_at(t); i = SHOTS.index(sh); u1 = SHOTS[i + 1]["t0"] if i + 1 < len(SHOTS) else seg[1]
+    return ("V", max(sh["t0"], seg[0]), min(u1, seg[1]), sh)
+
+def draw_unit(u, t, rng):
+    k, a, b, d = u; tc = min(max(t, a), max(a, b - 1.0 / FPS))
+    if k == "C": return clip_frame(d[3] + (tc - d[0]))
+    if k == "A":
+        im = cv2.imread(os.path.join(ANIM_DIR, "%05d.jpg" % (int(round(tc * FPS)) + 1)))
+        base = cv2.cvtColor(cv2.resize(im, (W, H)), cv2.COLOR_BGR2RGB) if im is not None else scene(d if "img" in d else shot_at(tc), tc)
+    else: base = scene(d, tc)
+    return tv(base, tc, level(tc), rng)
+
+def _scale_about(f, s, cx=0.5, cy=0.5):
+    M = np.float32([[s, 0, W * cx * (1 - s)], [0, s, H * cy * (1 - s)]]); return cv2.warpAffine(f, M, (W, H), borderMode=cv2.BORDER_REFLECT)
+
+def trans(A, B, kind, p):
+    q = p * p * (3 - 2 * p)
+    if kind in ("slideL", "slideR"):
+        x = int(q * W); out = np.empty_like(A)
+        if kind == "slideL": out[:, :W - x] = A[:, x:]; out[:, W - x:] = B[:, :x]
+        else: out[:, x:] = A[:, :W - x]; out[:, :x] = B[:, W - x:]
+        return out
+    if kind in ("slideU", "slideD"):
+        y = int(q * H); out = np.empty_like(A)
+        if kind == "slideU": out[:H - y] = A[y:]; out[H - y:] = B[:y]
+        else: out[y:] = A[:H - y]; out[:y] = B[H - y:]
+        return out
+    if kind in ("whipL", "whipR"):
+        sgn = -1 if kind == "whipL" else 1; src = A if p < 0.5 else B; off = int(sgn * (q - 0.5) * W * 0.9)
+        out = np.roll(src, off, axis=1); k = int(8 + 120 * math.sin(math.pi * p)) | 1
+        return cv2.blur(out, (k, 1))
+    if kind == "zoomin":
+        a = _scale_about(A, 1 + q * 0.9); b = _scale_about(B, 1.3 - 0.3 * q); return (a.astype(np.float32) * (1 - q) + b.astype(np.float32) * q).astype(np.uint8)
+    if kind == "zoomout":
+        b = _scale_about(B, 0.55 + 0.45 * q); a = _scale_about(A, 1 - 0.2 * q); out = a.copy(); w = max(1, int(q * 255)); out = (a.astype(np.float32) * (1 - q) + b.astype(np.float32) * q).astype(np.uint8); return out
+    if kind == "iris":
+        yy2, xx2 = np.mgrid[0:H, 0:W]; r = q * math.hypot(W, H) / 2 * 1.05; m = ((xx2 - W / 2) ** 2 + (yy2 - H / 2) ** 2 < r * r)[:, :, None]; return np.where(m, B, A)
+    if kind == "flash":
+        w = 1 - abs(2 * p - 1); base = A if p < 0.5 else B; return np.clip(base.astype(np.float32) * (1 - w) + 255 * w, 0, 255).astype(np.uint8)
+    if kind in ("wipeH", "wipeD"):
+        yy2, xx2 = np.mgrid[0:H, 0:W]; u = (xx2 / W) if kind == "wipeH" else ((xx2 / W + yy2 / H) / 2); e = q * 1.2 - 0.1; m = np.clip((e - u) / 0.1, 0, 1)[:, :, None]; return (A * (1 - m) + B * m).astype(np.uint8)
+    if kind == "spin":
+        ang = 25 * (q if p < 0.5 else q - 1); src = A if p < 0.5 else B; M = cv2.getRotationMatrix2D((W / 2, H / 2), ang, 1 + 0.5 * abs(math.sin(math.pi * p))); out = cv2.warpAffine(src, M, (W, H), borderMode=cv2.BORDER_REFLECT)
+        return np.clip(out.astype(np.float32) * (1 - 0.5 * math.sin(math.pi * p)), 0, 255).astype(np.uint8)
+    return B if p >= 0.5 else A
+
+_TYPES = ["cut"] * 14 + ["slideL", "slideR", "whipL", "whipR", "zoomin", "zoomout", "iris", "flash", "wipeH", "wipeD", "spin", "slideU", "slideD"]
+HALF = 0.14
+TRANS = []
+if V3:
+    _prev = unit_at(0.5); _ri = random.Random(5); _last = None
+    for _i in range(int(0.5 * FPS) + 1, int(TOTAL * FPS)):
+        _t = _i / FPS
+        if _t >= END_AT: break
+        _u = unit_at(_t)
+        if (_u[0], _u[1]) != (_prev[0], _prev[1]):
+            # not twice the same, a cut between two photographs, a slide rather than a cut where a piece of the film begins or ends
+            _k = _ri.choice(_TYPES)
+            while _k == _last and _k != "cut": _k = _ri.choice(_TYPES)
+            if _k == "cut" and "C" in (_u[0], _prev[0]) and _ri.random() < 0.2: _k = _ri.choice(["slideL", "slideR", "whipL", "whipR", "zoomin", "iris", "wipeH"])
+            if _k != "cut": TRANS.append((_t, _k, _prev, _u))
+            _last = _k; _prev = _u
+
 def render3(i):
     t = i / FPS
     rng = np.random.default_rng(i * 7919 + 13)
@@ -363,27 +433,24 @@ def render3(i):
             w = (v - 0.30) / 0.70; f = np.zeros((H, W, 3), np.uint8); cv2.circle(f, (W // 2, H // 2), int(max(0, 24 * (1 - w) ** 2)), (255, 255, 255), -1, cv2.LINE_AA)
             f = cv2.GaussianBlur(f, (0, 0), 4 + 2 * (1 - w)); f = (f.astype(np.float32) * (1 - w) ** 1.2).astype(np.uint8)
         return f
+    tr = next((x for x in TRANS if x[0] - HALF <= t < x[0] + HALF), None)
+    if tr:
+        A = draw_unit(tr[2], t, rng); B = draw_unit(tr[3], t, rng)
+        return trans(A, B, tr[1], (t - (tr[0] - HALF)) / (2 * HALF))
     ev = next((e for e in FXE if e["t"] <= t < e["t"] + max(0.14, e["dur"])), None)
     te = t
     if ev and ev["kind"] == "mosaic": te = math.floor(t * 9) / 9          # the picture steps, stuck
-    zap = zap_phase(t); seg = next((x for x in SEGL if x[0] <= t < x[1]), None)
-    if seg and seg[2] == "C": base = clip_frame(seg[3] + (te - seg[0])); onclip = True
-    else:
-        onclip = False; aw = next((x for x in ANIM if x["t0"] <= t < x["t1"]), None)
-        if aw:        # an animation of the presentation's style (anim.html)
-            im = cv2.imread(os.path.join(ANIM_DIR, "%05d.jpg" % (int(round(te * FPS)) + 1)))
-            base = cv2.cvtColor(cv2.resize(im, (W, H)), cv2.COLOR_BGR2RGB) if im is not None else scene(shot_at(te), te)
-        else: base = scene(shot_at(te), te)
+    u = unit_at(te); onclip = u[0] == "C"; base = draw_unit(u, te, rng)
     fl = next((x for x in FLASHES if x["t0"] <= t < x["t1"]), None)
     if fl and fl.get("img"):
         s2 = dict(t0=fl["t0"], img=fl["img"], crop="full", side=["c", "l", "r"][fl["k"] % 3], yaw=(8 - 16 * (fl["k"] % 2), 0), zoom=(1.0, 1.15), tint=(1.0, 0.85, 1.0), ghost=None, dur=max(0.3, fl["t1"] - fl["t0"]))
         ph = scene(s2, t); a = 0.88 if onclip else 1.0
         base = (base.astype(np.float32) * (1 - a) + ph.astype(np.float32) * a).astype(np.uint8)
     if onclip and not DYN: return base      # (the montage that never covers the film)
-    if onclip and not zap and not ev and not fl: return base
-    f = tv(base, t, max(level(t), 0.5 if (fl or ev) else 0.0), rng, zap)
+    if onclip and not ev and not fl: return base
+    f = tv(base, t, 0.5, rng) if onclip else base
     if ev: f = apply_fx(f, ev, t, rng)
-    return osd(f, t, zap)
+    return f
 
 
 def render(i):
