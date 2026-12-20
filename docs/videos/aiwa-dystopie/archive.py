@@ -79,9 +79,10 @@ if _TLJ and not V3:        # the montage in pieces (remix.py): the sequences, th
     for sh in TL["shots"]:
         k = sh["k"]
         SHOTS.append(shot(sh["t0"], sh["n"], ["r", "l", "c"][k % 3], (12 - 24 * (k % 2), -12 + 24 * (k % 2)), (1.0, 1.1 + 0.03 * (k % 3)), TINT[sh["seq"]], ghost=sh["ghost"]))
-FLASHES, FXE, SEGL = [], [], []
+FLASHES, FXE, SEGL, ANIM = [], [], [], []
+ANIM_DIR = os.environ.get("AIWA_ANIM")
 if V3:
-    TL = _TLJ; TOTAL = TL["total"]; END_AT = TL["end_at"]; INSERTS = []; SEQ = {}; FLASHES = TL["flashes"]; FXE = TL["fx"]
+    TL = _TLJ; TOTAL = TL["total"]; END_AT = TL["end_at"]; INSERTS = []; SEQ = {}; FLASHES = TL["flashes"]; FXE = TL["fx"]; ANIM = TL.get("anim", []) if ANIM_DIR else []
     _c = 0.5
     for sg in TL["segments"]:
         if sg["kind"] == "V": SEGL.append((_c, sg["t1"], "V", 0.0)); _c = sg["t1"]
@@ -367,7 +368,12 @@ def render3(i):
     if ev and ev["kind"] == "mosaic": te = math.floor(t * 9) / 9          # the picture steps, stuck
     zap = zap_phase(t); seg = next((x for x in SEGL if x[0] <= t < x[1]), None)
     if seg and seg[2] == "C": base = clip_frame(seg[3] + (te - seg[0])); onclip = True
-    else: base = scene(shot_at(te), te); onclip = False
+    else:
+        onclip = False; aw = next((x for x in ANIM if x["t0"] <= t < x["t1"]), None)
+        if aw:        # an animation of the presentation's style (anim.html)
+            im = cv2.imread(os.path.join(ANIM_DIR, "%05d.jpg" % (int(round(te * FPS)) + 1)))
+            base = cv2.cvtColor(cv2.resize(im, (W, H)), cv2.COLOR_BGR2RGB) if im is not None else scene(shot_at(te), te)
+        else: base = scene(shot_at(te), te)
     fl = next((x for x in FLASHES if x["t0"] <= t < x["t1"]), None)
     if fl and fl.get("img"):
         s2 = dict(t0=fl["t0"], img=fl["img"], crop="full", side=["c", "l", "r"][fl["k"] % 3], yaw=(8 - 16 * (fl["k"] % 2), 0), zoom=(1.0, 1.15), tint=(1.0, 0.85, 1.0), ghost=None, dur=max(0.3, fl["t1"] - fl["t0"]))
