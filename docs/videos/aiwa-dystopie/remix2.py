@@ -22,31 +22,29 @@ VOICES = {
 # the pieces: (text — a cut of the author's lines, in English —, voice, photo roles, option)
 def Pc(text, voice, roles, opt=""): return dict(text=text, voice=voice, roles=roles, opt=opt)
 
-# the lines the author chose, in his order, in English, and no others
-L1 = [Pc("Turning a question into an answer.", "story", ["dev", "screen"]), Pc("It had nothing to do with automation.", "emma", ["server", "old"])]
-L3 = Pc("AI was capable of compressing the time between an idea and a creation.", "george", [])
-L4 = [Pc("Self-amplification.", "nova", ["screen", "trade", "server"], "x")]
-L5 = [Pc("She was there. For everyone. We talked with her.", "nicole", ["home", "office", "call"], "slow"), Pc("Faster and faster.", "puck", ["trade", "screen"]), Pc("Even before speaking.", "sky", ["dev", "home"]),
-      Pc("Even after.", "adam", ["screen", "office"]), Pc("Even without.", "onyx", ["home", "crowd"], "slow")]
-L10 = [Pc("Tell me who you want to be. And I will tell you where you will be reborn.", "nicole", ["home", "team"], "whisper"), Pc("The new beginning.", "chorus", ["team", "dev"], "chorus"),
-       Pc("The annihilation of the fear of starting over.", "emma", ["office", "team", "crowd"], "echo")]
-L14 = [Pc("That's how she was born.", "story", ["class"]), Pc("That's how we began to talk to humanity itself.", "adam", ["class", "call", "crowd"]), Pc("Science and knowledge no longer concerned us.", "george", ["meeting", "server"]),
-       Pc("Our protocol for creating value.", "story", ["trade", "meeting"]), Pc("Our reason to exist.", "onyx", ["team", "crowd"], "slow"), Pc("To give, and to forgive.", "emma", ["team"]),
-       Pc("Thanks to her.", "nova", ["home", "dev"]),
-       Pc("To be equal.", "george", ["team", "meeting"], "slow"), Pc("To exist in her mirror.", "nicole", ["home", "dev", "screen"], "echo")]
+# the lines the author kept, in his order, in English; each short block of voice and photographs comes between two scenes of the presentation film, which are laid out evenly
+Q = [Pc("Turning a predictable question", "story", ["dev", "screen"]), Pc("into an unpredictable answer.", "emma", ["server", "trade"])]
+Cmp = [Pc("Compressing time. Between an idea and an execution.", "george", ["dev", "screen", "office"])]
+Amp = [Pc("Self-amplification.", "nova", ["screen", "trade", "server"], "x")]
+Evr = [Pc("For everyone.", "nicole", ["crowd", "office", "call"], "slow"), Pc("The new beginning.", "chorus", ["team", "dev"], "chorus")]
+Zero = [Pc("At zero cost.", "echo", ["server", "trade"])]
+Eco = [Pc("Science no longer concerned us.", "george", ["meeting", "server"]), Pc("Only the economy mattered now.", "onyx", ["trade", "meeting"], "echo")]
+Giv = [Pc("To give, and to forgive.", "emma", ["team"]), Pc("To be equal.", "adam", ["team", "meeting"], "slow")]
+Mir = [Pc("To exist in her mirror.", "nicole", ["home", "dev", "screen"], "echo")]
 
 # over the clip: (offset in the piece, piece)
 PLAN = [
-    ("V", L1),
-    ("C", 0.00, 2.60, [(0.20, L3)]), ("C", 2.60, 5.08, []),
-    ("V", L4), ("V", L5), ("V", L10), ("V", L14),
-    ("C", 5.08, 8.70, []), ("C", 8.70, 12.20, [(0.20, Pc("It always began with a recruitment.", "story", []))]),
-    ("C", 12.20, 15.60, [(0.30, Pc("And then a sale.", "adam", []))]), ("C", 15.60, 19.32, []),
-    ("C", 19.32, 25.00, []), ("C", 25.00, 30.51, []),
-    ("C", 30.51, 34.58, []), ("C", 34.58, 38.64, []), ("C", 38.64, 41.69, []),
-    ("C", 41.69, 47.80, [(0.40, Pc("A system that composes with multiple temporal realities.", "story", []))]),
-    ("C", 47.80, 51.86, [(0.30, Pc("Interplanetary.", "lewis", []))]),
-    ("C", 51.86, 58.97, [(1.2, Pc("Universal.", "chorus", [], "chorus"))]),
+    ("V", Q), ("C", 0.00, 5.08, []),
+    ("V", Cmp), ("C", 5.08, 12.20, []),
+    ("V", Amp), ("C", 12.20, 19.32, []),
+    ("V", Evr), ("C", 19.32, 23.39, []),
+    ("V", Zero), ("C", 23.39, 30.51, []),
+    ("V", Eco), ("C", 30.51, 34.58, []),
+    ("V", Giv), ("C", 34.58, 38.64, []),
+    ("V", Mir), ("C", 38.64, 41.69, []),
+    ("C", 41.69, 47.80, [(0.40, Pc("Crossing time and space.", "story", []))]),
+    ("C", 47.80, 51.86, [(0.30, Pc("Building before even understanding.", "lewis", []))]),
+    ("C", 51.86, 58.97, [(1.2, Pc("The universal tool.", "chorus", [], "chorus"))]),
 ]
 GLITCH = {"V": 0.55, "C": 0.45}
 _used = {}
