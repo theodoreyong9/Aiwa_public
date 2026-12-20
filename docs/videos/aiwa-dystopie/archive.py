@@ -93,7 +93,7 @@ if V3:
     GLITCHES = [e["t"] for e in FXE]
 SHOTS.sort(key=lambda s: s["t0"])
 # the changes of channel: at every cut, and around the inserts (in, out); the middle of each
-_cuts = [s["t0"] for s in SHOTS[1:]] + [x for a_, f_, d_ in INSERTS for x in (a_, a_ + d_)] + ([x for a_, b_, k_, f_ in SEGL for x in (a_, b_) if k_ == "C"] if V3 else [])
+_cuts = [s["t0"] for s in SHOTS[1:]] + [x for a_, f_, d_ in INSERTS for x in (a_, a_ + d_)] + ([z for i_, (a_, b_, k_, f_) in enumerate(SEGL) if k_ == "C" for z in ((a_ - 0.34,) if i_ > 0 and SEGL[i_ - 1][2] == "V" else ()) + ((b_ + 0.22,) if i_ + 1 < len(SEGL) and SEGL[i_ + 1][2] == "V" else ())] if V3 else [])
 if not os.environ.get("AIWA_TL"): _cuts += [63.1, 66.8, 70.2]   # extra, in the fourth sequence (the first montage)
 ZAPS = []; HARD = []
 for z in sorted(set(round(z, 2) for z in _cuts)):
@@ -372,7 +372,7 @@ def render3(i):
         s2 = dict(t0=fl["t0"], img=fl["img"], crop="full", side=["c", "l", "r"][fl["k"] % 3], yaw=(8 - 16 * (fl["k"] % 2), 0), zoom=(1.0, 1.15), tint=(1.0, 0.85, 1.0), ghost=None, dur=max(0.3, fl["t1"] - fl["t0"]))
         ph = scene(s2, t); a = 0.88 if onclip else 1.0
         base = (base.astype(np.float32) * (1 - a) + ph.astype(np.float32) * a).astype(np.uint8)
-    if onclip and not zap and not ev and not fl: return base
+    if onclip: return base      # the film of the presentation is never covered
     f = tv(base, t, max(level(t), 0.5 if (fl or ev) else 0.0), rng, zap)
     if ev: f = apply_fx(f, ev, t, rng)
     return osd(f, t, zap)
