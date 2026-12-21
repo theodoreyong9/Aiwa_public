@@ -13,18 +13,16 @@ html,body{margin:0;background:#050408;overflow:hidden}canvas{display:block}
 <script src="anim-plan.js"></script>
 <script>
 const W=1920,H=1080,cv=document.getElementById('c'),c=cv.getContext('2d');
-// the palette of the film: turquoise on graphite (the colours of the logo), steel and bone for the others
-const PINK=[0,255,213],VIOLET=[150,160,172],CYAN=[120,255,235],INK=[244,239,230],GOLD=[214,220,226];
+const PINK=[244,123,203],VIOLET=[139,80,216],CYAN=[85,217,237],INK=[244,239,230],GOLD=[255,196,110];
 const rgba=(k,a=1)=>`rgba(${k[0]|0},${k[1]|0},${k[2]|0},${a})`;
 const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,b)=>clamp((t-a)/(b-a));
 const E={o3:x=>1-Math.pow(1-x,3),o5:x=>1-Math.pow(1-x,5),io:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,oe:x=>x>=1?1:1-Math.pow(2,-10*x),back:x=>{const k=1.9;return 1+(k+1)*Math.pow(x-1,3)+k*Math.pow(x-1,2)}};
 const noise=document.createElement('canvas');noise.width=noise.height=256;{const n=noise.getContext('2d'),d=n.createImageData(256,256);let s=7;for(let i=0;i<d.data.length;i+=4){s=(s*1664525+1013904223)>>>0;const v=s>>>24;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}n.putImageData(d,0,0)}
 let HITS=[];let TOTAL=60;
 const loadImg=src=>new Promise(r=>{const im=new Image();im.onload=()=>r(im);im.onerror=()=>r(null);im.src=src});
 let BASE=null;
 window.READY=Promise.all([document.fonts.load('600 40px Geist'),document.fonts.load('400 30px GeistMono')]);
-const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
-const WIPES=[[0,'lin'],[-.55,'lin'],[3.1416,'lin'],[0,'iris'],[1.1,'lin'],[2.5,'lin'],[0,'iris'],[3.9,'lin']];
 function glowRect(x,y,r,col,a){c.save();c.globalCompositeOperation='lighter';const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,rgba(col,a));g.addColorStop(1,rgba(col,0));c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r);c.restore()}
 function orb(x,y,r,col,o={}){const a=o.a??1,t=o.t||0,amp=o.amp??1,gl=o.glow??1;if(a<=0||r<=0)return;
   c.save();c.globalAlpha=a;glowRect(x,y,r*3,col,.34*gl);
@@ -79,38 +77,20 @@ function tracksNow(set,l){const i=Math.round(l*30);return set.tracks.map((tr,id)
 function netLinks(ns,max,reach,t,col,a=.3){let n=0;for(let i=0;i<ns.length;i++){const A=ns[i];const near=ns.map((B,j)=>({j,d:Math.hypot(A.x-B.x,A.y-B.y)})).filter(o=>o.j>i&&o.d<reach).sort((p,q)=>p.d-q.d).slice(0,max);
   for(const o of near){const B=ns[o.j],al=Math.min(A.a,B.a);c.strokeStyle=rgba(col,a*al*(1-o.d/reach*.5));c.lineWidth=1.4;c.beginPath();c.moveTo(A.x,A.y);c.lineTo(B.x,B.y);c.stroke();n++;
     if((A.id+B.id)%3==0){const q=((t*.45+(A.id*7+B.id*3)*.137)%1);c.fillStyle=rgba(A.id%2?CYAN:PINK,.95*al);c.fillRect(A.x+(B.x-A.x)*q-3,A.y+(B.y-A.y)*q-3,6,6)}}}return n}
-function liquidWipe(drawA,drawB,p,k,t){
-  const [ang,kind]=WIPES[k%WIPES.length],q=E.io(clamp(p)),sw=Math.sin(Math.PI*q);drawA();
-  const ribbon=(pts,w)=>{c.save();c.lineCap='round';c.lineJoin='round';c.beginPath();pts.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));
-    c.strokeStyle=rgba(PINK,.95);c.lineWidth=w;c.shadowColor=rgba(PINK,.9);c.shadowBlur=34;c.stroke();c.shadowBlur=0;
-    c.beginPath();pts.forEach(([x,y],i)=>i?c.lineTo(x-w*.18,y-w*.1):c.moveTo(x-w*.18,y-w*.1));c.strokeStyle='rgba(225,255,250,.8)';c.lineWidth=Math.max(2,w*.12);c.stroke();c.restore()};
-  if(kind==='iris'){const R=Math.hypot(W,H)*.52*q,pts=[];for(let a=0;a<=72;a++){const th=a/72*Math.PI*2,rr=R+Math.sin(th*6+t*8)*26*sw;pts.push([W/2+Math.cos(th)*rr,H/2+Math.sin(th)*rr])}
-    c.save();c.beginPath();pts.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath();c.clip();drawB();c.restore();ribbon(pts,130*sw+6);return}
-  const ext=Math.hypot(W,H)/2+220,xf=-ext+2*ext*q,pts=[];for(let y=-ext;y<=ext;y+=18)pts.push([xf+70*Math.sin(y/75+t*9)*sw,y]);
-  c.save();c.translate(W/2,H/2);c.rotate(ang);
-  c.save();c.beginPath();c.moveTo(-ext-400,-ext);pts.forEach(([x,y])=>c.lineTo(x,y));c.lineTo(-ext-400,ext);c.closePath();c.clip();c.rotate(-ang);c.translate(-W/2,-H/2);drawB();c.restore();
-  ribbon(pts,150*sw+6);
-  for(let j=0;j<9;j++){const y=-ext+((j*0.123+.07)%1)*2*ext,x=xf-60-(j*37%90)*sw+70*Math.sin(y/75+t*9)*sw,r=(6+(j*13%16))*sw;c.fillStyle=rgba(PINK,.9);c.shadowColor=rgba(PINK,.8);c.shadowBlur=14;c.beginPath();c.arc(x,y,r,0,7);c.fill()}
-  c.restore()}
 // ---------- the scenes: the 3D shot of each line, and what the page of the presentation film puts over its own (nothing but its light, grain, vignette, shake and header)
 const SCN={
   interface:{dir:'base-dys',n:78},direct:{dir:'base-dys',n:88},vanish:{dir:'base-dys',n:73},itself:{dir:'base-dys',n:83},server:{dir:'base-dys',n:153},inference:{dir:'base-dys',n:63},
   unpredictable:{dir:'base-dys',n:53},science:{dir:'base-dys',n:78},economy:{dir:'base-dys',n:68},amplify:{dir:'base-dys',n:68},
-  give:{dir:'../aiwa-real/base-metal',name:'give',n:125,off:.8},begin:{dir:'../aiwa-real/base-metal',name:'aiwa',n:125,off:.4},everyone:{dir:'../aiwa-real/base',name:'os',n:186,off:.3}};
+  give:{dir:'../aiwa-real/base',name:'give',n:118,off:.8},begin:{dir:'../aiwa-real/base',name:'aiwa',n:118,off:.4},everyone:{dir:'../aiwa-real/base',name:'os',n:186,off:.3}};
 function drawScene(name,l,t){
   if(name==='everyone'){baseDraw();c.fillStyle='rgba(5,4,8,.2)';c.fillRect(0,0,W,H);glowBase(.5,20);
     const ns=tracksNow(TRACKS.chi,l);c.save();netLinks(ns,3,260,t,CYAN,.5);
     for(const n of ns){const col=[PINK,CYAN,VIOLET,GOLD][n.id%4],r=6+Math.min(8,(n.b-150)/12);orb(n.x,n.y,r,col,{a:n.a*E.o3(P(l,n.id*.004,n.id*.004+.3)||1),t:t+n.id,amp:1,glow:.9})}c.restore();return}
   baseDraw();glowBase(.35,24);shade(0,260,.3,0);shade(H*.7,H,0,.5)}
 window.TOTAL_SECONDS=(window.APLAN&&window.APLAN.total)||60;
-const baseOf=async(w,t)=>{const sc=SCN[w.scene],l=t-w.t0,li=Math.max(0,Math.min(sc.n-1,Math.round((l+(sc.off||0))*30)));return loadImg(`${sc.dir}/${sc.name||w.scene}/${String(li).padStart(5,'0')}.jpg`)};
 window.render=async function(t){c.setTransform(1,0,0,1,0,0);c.fillStyle='#050408';c.fillRect(0,0,W,H);
   const A=window.APLAN||{windows:[]};TOTAL=A.total||60;HITS=A.windows.map(w=>w.t0);
-  const ws=A.windows,HW=.22;let k=-1;for(let j=1;j<ws.length;j++){if(Math.abs(t-ws[j].t0)<HW&&Math.abs(ws[j].t0-ws[j-1].t1)<.6){k=j;break}}
-  const w=ws.find(x=>t>=x.t0&&t<x.t1);if(!w&&k<0)return;
-  const [sx,sy]=shake(t);
-  const mk=(ww,img)=>()=>{BASE=img;const l=Math.max(0,t-ww.t0);c.save();c.translate(sx,sy);const z=1+.014*l;c.translate(W/2,H/2);c.scale(z,z);c.translate(-W/2,-H/2);drawScene(ww.scene,l,t);c.restore()};
-  if(k>0){const a=await baseOf(ws[k-1],t),b=await baseOf(ws[k],t);liquidWipe(mk(ws[k-1],a),mk(ws[k],b),(t-(ws[k].t0-HW))/(2*HW),k+2,t)}
-  else{const img=await baseOf(w,t);mk(w,img)()}
-  post(t);hud(t)};
+  const w=A.windows.find(x=>t>=x.t0&&t<x.t1);if(!w)return;const l=t-w.t0,d=w.t1-w.t0,sc=SCN[w.scene];
+  const li=Math.max(0,Math.min(sc.n-1,Math.round((l+(sc.off||0))*30)));BASE=await loadImg(`${sc.dir}/${sc.name||w.scene}/${String(li).padStart(5,'0')}.jpg`);
+  const [sx,sy]=shake(t);c.save();c.translate(sx,sy);const z=1+.014*l;c.translate(W/2,H/2);c.scale(z,z);c.translate(-W/2,-H/2);drawScene(w.scene,l,t);c.restore();post(t);hud(t)};
 </script></body></html>

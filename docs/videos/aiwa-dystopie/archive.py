@@ -81,6 +81,7 @@ if _TLJ and not V3:        # the montage in pieces (remix.py): the sequences, th
         k = sh["k"]
         SHOTS.append(shot(sh["t0"], sh["n"], ["r", "l", "c"][k % 3], (12 - 24 * (k % 2), -12 + 24 * (k % 2)), (1.0, 1.1 + 0.03 * (k % 3)), TINT[sh["seq"]], ghost=sh["ghost"]))
 FLASHES, FXE, SEGL, ANIM, CLEAN = [], [], [], [], []
+OPEN_END = 0.0
 ANIM_DIR = os.environ.get("AIWA_ANIM")
 if V3:
     TL = _TLJ; TOTAL = TL["total"]; END_AT = TL["end_at"]; INSERTS = []; SEQ = {}; FLASHES = TL["flashes"]; FXE = TL["fx"]; ANIM = TL.get("anim", []) if ANIM_DIR else []
@@ -90,6 +91,7 @@ if V3:
         else:
             SEGL.append((sg["t0"], sg["t1"], "C", sg["src"])); _c = sg["t1"]
             if sg.get("clean"): CLEAN.append((sg["t0"], sg["t1"]))
+    OPEN_END = next((x[0] for x in SEGL if x[2] == "C"), TOTAL)
     SHOTS.clear()
     for sh in TL["shots"]:
         k = sh["k"]
@@ -362,6 +364,11 @@ def unit_at(t):
     sh = shot_at(t); i = SHOTS.index(sh); u1 = SHOTS[i + 1]["t0"] if i + 1 < len(SHOTS) else seg[1]
     return ("V", max(sh["t0"], seg[0]), min(u1, seg[1]), sh)
 
+def crescendo(t):
+    """How much the set is breaking at the time t of the opening: 0.07 at the start, 0.95 at the end."""
+    r = min(1.0, max(0.0, (t - 1.0) / max(1.0, OPEN_END - 1.0)))
+    return 0.07 + 0.88 * r ** 1.6
+
 def draw_unit(u, t, rng):
     k, a, b, d = u; tc = min(max(t, a), max(a, b - 1.0 / FPS))
     if k == "C": return clip_frame(d[3] + (tc - d[0]))
@@ -369,7 +376,10 @@ def draw_unit(u, t, rng):
         im = cv2.imread(os.path.join(ANIM_DIR, "%05d.jpg" % (int(round(tc * FPS)) + 1)))
         base = cv2.cvtColor(cv2.resize(im, (W, H)), cv2.COLOR_BGR2RGB) if im is not None else scene(d if "img" in d else shot_at(tc), tc)
     else: base = scene(d, tc)
-    return base if UNI else tv(base, tc, level(tc), rng)
+    if UNI:
+        # the dystopia rises: from a faint tracking trouble to a set that tears itself, until the presentation film begins (clean)
+        return tv(base, tc, crescendo(tc), rng) if tc < OPEN_END else base
+    return tv(base, tc, level(tc), rng)
 
 def _scale_about(f, s, cx=0.5, cy=0.5):
     M = np.float32([[s, 0, W * cx * (1 - s)], [0, s, H * cy * (1 - s)]]); return cv2.warpAffine(f, M, (W, H), borderMode=cv2.BORDER_REFLECT)

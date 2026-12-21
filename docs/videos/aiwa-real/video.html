@@ -13,8 +13,7 @@ html,body{margin:0;background:#050408;overflow:hidden}canvas{display:block}
 <script src="tracks.js"></script>
 <script>
 const W=1920,H=1080,cv=document.getElementById('c'),c=cv.getContext('2d');
-// the palette of the film: turquoise on graphite (the colours of the logo), steel and bone for the others
-const PINK=[0,255,213],VIOLET=[150,160,172],CYAN=[120,255,235],INK=[244,239,230],GOLD=[214,220,226];
+const PINK=[244,123,203],VIOLET=[139,80,216],CYAN=[85,217,237],INK=[244,239,230],GOLD=[255,196,110];
 const rgba=(k,a=1)=>`rgba(${k[0]|0},${k[1]|0},${k[2]|0},${a})`;
 const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,b)=>clamp((t-a)/(b-a));
@@ -25,7 +24,7 @@ const TOTAL=54.096;
 const HITS=[...Object.values(SCENES),3.9,4.55,5.6,5.2,8.68,12.48,16.41,19.31,20.71,22.51,23.51,24.21,25.01,26.61,27.81,28.81,30.71,31.41,34.13,34.73,35.33,35.83,38.11,40.11,43.31,44.11,45.01,47.41,49.01,50.21,0.8,1.3];
 window.CUTS=Object.values(SCENES);window.TOTAL_SECONDS=TOTAL;
 // the real screens of the application (phone-views), if there are any
-const BASED={meet:1,hook:1,sell:1,each:1,want:1,give:1,os:1,aiwa:1};const NBASE={meet:84,hook:155,sell:217,each:217,want:125,give:125,os:186,aiwa:125};let BASE=null;
+const BASED={hook:1,sell:1,each:1,want:1,give:1,os:1,aiwa:1};let BASE=null;
 const loadImg=src=>new Promise(r=>{const im=new Image();im.onload=()=>r(im);im.onerror=()=>r(null);im.src=src});
 const SHOT_FILES=['shots/s1.png','shots/s2.png','shots/s3.png'];const SHOTS=[];
 // the six screens the author gave (shots-user/u1..u6.jpg: kept out of the repository); when they are there they replace the three above, each phone turning from one to the next
@@ -84,15 +83,16 @@ function shake(t){let h=0,k0=0;for(const k of HITS){const d=t-k;if(d>=0&&d<.3&&M
 function ctr(n){return String(Math.floor(n)).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
 function sPair(l,t,o){baseDraw();glowBase(.35,26);shade(0,260,.35,0);
   const tx=o.flip?900:110;
-  T(o.q,tx,430,128,{t:l-.45,stagger:.035,bold:1});
-  o.lines.forEach((s,i)=>{T(s,tx,575+i*92,70,{t:l-(1.3+i*.45),stagger:.02,dur:.4,color:i==o.lines.length-1?rgba(o.a):rgba(INK),track:-.03*70})});
+  T(o.q,tx,430,o.qs||128,{t:l-.45,stagger:.035,bold:1});
+  o.lines.forEach((s,i)=>{T(s,tx,575+i*92,o.ls||70,{t:l-(1.3+i*.45),stagger:.02,dur:.4,color:i==o.lines.length-1?rgba(o.a):rgba(INK),track:-.03*(o.ls||70)})});
   const cn=P(l,1.3,6)*P(l,1.3,6);font(30,{mono:1});c.fillStyle='rgba(244,239,230,.55)';c.textAlign='left';if(l>1.3)c.fillText(ctr(cn*48200)+'  '+o.unit,tx,575+o.lines.length*92+30);
   const ax=o.flip?670:1290,bx=o.flip?246:1690,ay=H/2+8;
   if(l>1.6){font(26,{mono:1});c.fillStyle=rgba(o.a);c.textAlign='center';c.globalAlpha=E.o3(P(l,1.6,2.2));c.fillText('YOU',ax,ay+250);c.globalAlpha=1}
   if(l>o.arrive+1.0){c.globalAlpha=E.o3(P(l,o.arrive+1.0,o.arrive+1.6));font(26,{mono:1});c.fillStyle=rgba(CYAN);c.textAlign='center';c.fillText(o.theirs,bx,ay+215);c.globalAlpha=1;bracket(bx,ay,64,CYAN,P(l,o.arrive+1.0,o.arrive+1.6),.8)}}
 
-function sRecruit(l,t){sPair(l,t,{a:PINK,q:'YOU RECRUIT?',lines:['UNLIMITED INTERVIEWS.'],unit:'interviews',arrive:3.7,theirs:'CANDIDATES',flip:0})}
-function sSell(l,t){sPair(l,t,{a:VIOLET,q:'YOU SELL?',lines:['UNLIMITED SALESPERSON.'],unit:'conversations',arrive:4.2,theirs:'CUSTOMERS',flip:1})}
+function sRecruit(l,t,flip=0){sPair(l,t,{a:PINK,q:'YOU RECRUIT?',lines:['UNLIMITED INTERVIEWER.'],unit:'interviews',arrive:1.6,theirs:'CANDIDATES',flip})}
+// one scene, two questions: « You sell? » then « You recruit? »
+function sSell(l,t){if(l<3.55)sPair(l,t,{a:VIOLET,q:'YOU SELL?',lines:['UNLIMITED SALESPERSON.'],unit:'conversations',arrive:2.2,theirs:'CUSTOMERS',flip:1});else sRecruit(l-3.55,t,1)}
 function sNotbot(l,t){baseDraw(.9,.56);glowBase(.35,24,.9,.56);shade(0,300,.55,0);
   T('NOT ONE MORE CHATBOT.',W/2,215,128,{align:'center',t:l-.35,stagger:.025,bold:1});
   strike(W/2-880,185,1760,P(l,1.5,1.9),PINK,10);
@@ -131,7 +131,7 @@ function netLinks(ns,max,reach,t,col,a=.3){let n=0;for(let i=0;i<ns.length;i++){
 function sHook(l,t){baseDraw(.72,.34);glowBase(.5,30,.72,.34);
   const lp=E.io(P(l,.3,1.15));if(l<2.6){c.save();c.strokeStyle=rgba(PINK);c.lineWidth=3;c.shadowColor=rgba(PINK);c.shadowBlur=26;c.beginPath();c.moveTo(W/2-700*lp,H/2);c.lineTo(W/2+700*lp,H/2);c.stroke();c.restore()}
   const out=E.io(P(l,4.3,5.0)),dy=230-out*700;
-  const words=[['FREE',1.2,300,INK,0],['UNLIMITED',1.85,230,INK,0],['AI interviews.',2.9,230,PINK,1]];
+  const words=[['FREE',1.2,300,INK,0],['UNLIMITED',1.85,230,INK,0],['AI interviewer.',2.9,230,PINK,1]];
   words.forEach(([w,at,sz,col,ser],i)=>{const nxt=words[i+1]?words[i+1][1]:99;if(l<at||l>nxt-.02&&i<2)return;const k=l-at,s=1+.22*Math.exp(-k*9);c.save();c.translate(W/2,H/2+dy);c.scale(s,s);
     T(w,0,sz*.34,sz,{align:'center',t:k,stagger:.02,dur:.35,color:rgba(col),bold:!ser,serif:!!ser,track:ser?-.02*sz:-.05*sz});c.restore()});
 }
@@ -169,33 +169,26 @@ function sMandates(l,t){backdrop(t,VIOLET,.9);glowRect(W/2,H*.55,820,VIOLET,.1);
   if(off>0){c.save();c.globalAlpha=off;font(30,{mono:1,track:5});c.fillStyle=rgba(PINK);c.textAlign='left';c.globalAlpha=off*E.o3(P(l,.3,.7));c.fillText('FORGET',150,300);c.globalAlpha=off;
     [['MAILS',1.0],['MEETINGS',1.5],['CRM',2.1],['WORKFLOWS',2.6]].forEach(([w,at],i)=>{const y=470+i*150;T(w,150,y,124,{t:l-(at-.45),stagger:.03,dur:.4,bold:1,color:rgba(INK,.9)});font(124,{bold:1});const wd=c.measureText(w).width;strike(150,y-44,wd,P(l,at,at+.3),PINK,10)});c.restore()}}
 function lerp0(a,b,t){return a+(b-a)*t}
-// « Meet Aiwa. » the logo in 3D (a shot of the kit: the disc of graphite, the wave of liquid turquoise that draws itself), the words over it; the voice says it at 0.5 s
-function sMeet(l,t){baseDraw();glowBase(.3,24);shade(H*.62,H,0,.8);
-  font(40,{mono:1,track:9});c.fillStyle=rgba(INK,.75*E.o3(P(l,.1,.5)));c.textAlign='center';c.fillText('MEET',W/2,150);
-  T('AIWA.',W/2,985,190,{align:'center',t:l-.55,stagger:.06,dur:.5,bold:1,track:-.04*190})}
-// a change of scene: a ribbon of liquid turquoise runs across the picture and the new scene lives behind it; the sweep turns (left, right, diagonals), or opens like an iris
-const WIPES=[[0,'lin'],[-.55,'lin'],[3.1416,'lin'],[0,'iris'],[1.1,'lin'],[2.5,'lin'],[0,'iris'],[3.9,'lin']];
-function liquidWipe(drawA,drawB,p,k,t){
-  const [ang,kind]=WIPES[k%WIPES.length],q=E.io(clamp(p)),sw=Math.sin(Math.PI*q);drawA();
-  const ribbon=(pts,w)=>{c.save();c.lineCap='round';c.lineJoin='round';c.beginPath();pts.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));
-    c.strokeStyle=rgba(PINK,.95);c.lineWidth=w;c.shadowColor=rgba(PINK,.9);c.shadowBlur=34;c.stroke();c.shadowBlur=0;
-    c.beginPath();pts.forEach(([x,y],i)=>i?c.lineTo(x-w*.18,y-w*.1):c.moveTo(x-w*.18,y-w*.1));c.strokeStyle='rgba(225,255,250,.8)';c.lineWidth=Math.max(2,w*.12);c.stroke();c.restore()};
-  if(kind==='iris'){const R=Math.hypot(W,H)*.52*q,pts=[];for(let a=0;a<=72;a++){const th=a/72*Math.PI*2,rr=R+Math.sin(th*6+t*8)*26*sw;pts.push([W/2+Math.cos(th)*rr,H/2+Math.sin(th)*rr])}
-    c.save();c.beginPath();pts.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath();c.clip();drawB();c.restore();ribbon(pts,130*sw+6);return}
-  const ext=Math.hypot(W,H)/2+220,xf=-ext+2*ext*q,pts=[];for(let y=-ext;y<=ext;y+=18)pts.push([xf+70*Math.sin(y/75+t*9)*sw,y]);
-  c.save();c.translate(W/2,H/2);c.rotate(ang);
-  c.save();c.beginPath();c.moveTo(-ext-400,-ext);pts.forEach(([x,y])=>c.lineTo(x,y));c.lineTo(-ext-400,ext);c.closePath();c.clip();c.rotate(-ang);c.translate(-W/2,-H/2);drawB();c.restore();
-  ribbon(pts,150*sw+6);
-  for(let j=0;j<9;j++){const y=-ext+((j*0.123+.07)%1)*2*ext,x=xf-60-(j*37%90)*sw+70*Math.sin(y/75+t*9)*sw,r=(6+(j*13%16))*sw;c.fillStyle=rgba(PINK,.9);c.shadowColor=rgba(PINK,.8);c.shadowBlur=14;c.beginPath();c.arc(x,y,r,0,7);c.fill()}
-  c.restore()}
+// « Meet Aiwa. » the logo (a disc of graphite crossed by one turquoise wave, its edge eroded), drawn by the page; the voice says it at 0.5 s
+const TURQ=[0,255,213];
+function logo(x,y,r,k,t){const e=E.o5(P(k,0,1));if(e<=0)return;c.save();c.translate(x,y);c.scale(.82+.18*e,.82+.18*e);c.globalAlpha=Math.min(1,e*1.6);
+  glowRect(0,0,r*2.4,TURQ,.12*e);
+  c.beginPath();c.arc(0,0,r,0,7);c.save();c.clip();const g=c.createRadialGradient(-r*.35,-r*.4,r*.1,0,0,r*1.05);g.addColorStop(0,'#46474d');g.addColorStop(.6,'#2f3034');g.addColorStop(1,'#1a1b1e');c.fillStyle=g;c.fillRect(-r,-r,2*r,2*r);
+  // the wave of the logo (centre line from the drawing, in the unit disc), drawn from its left end to its right end
+  const PT=[[170,498],[230,516],[290,497],[335,432],[378,404],[432,416],[482,410],[524,374],[558,322]].map(([px,py])=>[(px-310)/245*r,(py-305)/245*r]);
+  const w=P(k,.35,1),n=PT.length-1;c.lineCap='round';c.lineJoin='round';c.lineWidth=r*.2;c.strokeStyle=rgba(TURQ);c.shadowColor=rgba(TURQ,.9);c.shadowBlur=26;c.beginPath();
+  for(let i=0;i<=200*w;i++){const u=i/200*n,a=Math.min(n-1,Math.floor(u)),f=u-a,p0=PT[Math.max(0,a-1)],p1=PT[a],p2=PT[a+1],p3=PT[Math.min(n,a+2)];
+    const cr=(q0,q1,q2,q3)=>.5*((2*q1)+(-q0+q2)*f+(2*q0-5*q1+4*q2-q3)*f*f+(-q0+3*q1-3*q2+q3)*f*f*f);const X=cr(p0[0],p1[0],p2[0],p3[0]),Y=cr(p0[1],p1[1],p2[1],p3[1]);i?c.lineTo(X,Y):c.moveTo(X,Y)}c.stroke();
+  // the grit of its upper edge
+  c.shadowBlur=0;for(let i=0;i<150*w;i++){const u=(Math.sin(i*12.9898)*43758.5453)%1,v=(Math.sin(i*78.233)*12345.678)%1,s=Math.abs(u)*n*.98,a=Math.min(n-1,Math.floor(s)),f=s-a;const X=PT[a][0]+(PT[a+1][0]-PT[a][0])*f,Y=PT[a][1]+(PT[a+1][1]-PT[a][1])*f-r*(.14+Math.abs(v)*.12);c.fillStyle=Math.abs(v)<.3?rgba(TURQ,.85):'rgba(12,12,14,.9)';c.fillRect(X,Y,2+Math.abs(u)*3,2+Math.abs(v)*3)}
+  c.restore();c.lineWidth=2.5;c.strokeStyle='rgba(255,255,255,.14)';c.beginPath();c.arc(0,0,r,0,7);c.stroke();c.restore()}
+function sMeet(l,t){backdrop(t,TURQ,.8);glowRect(W/2,H*.5,900,TURQ,.08);
+  font(40,{mono:1,track:9});c.fillStyle=rgba(INK,.75*E.o3(P(l,.1,.5)));c.textAlign='center';c.fillText('MEET',W/2,170);
+  logo(W/2,500,235,P(l,.3,1.5),t);
+  T('AIWA.',W/2,960,200,{align:'center',t:l-.55,stagger:.06,dur:.5,bold:1,track:-.04*200})}
 const LIST=[['meet',sMeet],['hook',sHook],['sell',sSell],['each',sEach],['want',sWant],['give',sGive],['ctx',sCtx],['mandates',sMandates],['os',sOs],['aiwa',sAiwa],['free',sFree]];
-const baseFor=async(name,t)=>{if(!BASED[name])return null;const n=NBASE[name]||9999,li=Math.max(0,Math.min(n-1,Math.round(t*30)-Math.round(SCENES[name]*30)));return loadImg(`${name==='os'?'base':'base-metal'}/${name}/${String(li).padStart(5,'0')}.jpg`)};
-window.render=async function(t){t=clamp(t,0,TOTAL-.001);let i=0;while(i+1<LIST.length&&t>=SCENES[LIST[i+1][0]])i++;
-  const HW=.26;let k=-1;for(let j=1;j<LIST.length;j++){if(Math.abs(t-SCENES[LIST[j][0]])<HW){k=j;break}}
-  c.setTransform(1,0,0,1,0,0);const [sx,sy]=shake(t);
-  const mk=(ii,img)=>()=>{BASE=img;const nm=LIST[ii][0],ll=Math.max(0,t-SCENES[nm]);c.save();c.translate(sx,sy);const z=1+.012*ll;c.translate(W/2,H/2);c.scale(z,z);c.translate(-W/2,-H/2);LIST[ii][1](ll,t);c.restore()};
-  if(k>0){const A=await baseFor(LIST[k-1][0],t),B=await baseFor(LIST[k][0],t);liquidWipe(mk(k-1,A),mk(k,B),(t-(SCENES[LIST[k][0]]-HW))/(2*HW),k-1,t)}
-  else{const img=await baseFor(LIST[i][0],t);mk(i,img)()}
-  post(t);hud(t);
+window.render=async function(t){t=clamp(t,0,TOTAL-.001);let i=0;while(i+1<LIST.length&&t>=SCENES[LIST[i+1][0]])i++;const name=LIST[i][0],l=t-SCENES[name];
+  BASE=null;if(BASED[name]){const li=Math.max(0,Math.round(t*30)-Math.round(SCENES[name]*30));BASE=await loadImg(`base/${name}/${String(li).padStart(5,'0')}.jpg`)}
+  c.setTransform(1,0,0,1,0,0);const [sx,sy]=shake(t);c.save();c.translate(sx,sy);const z=1+.012*l;c.translate(W/2,H/2);c.scale(z,z);c.translate(-W/2,-H/2);LIST[i][1](l,t);c.restore();post(t);hud(t);
   const f=Math.max(1-P(t,0,.25),P(t,TOTAL-.6,TOTAL-.02));if(f>0){c.fillStyle=`rgba(0,0,0,${f})`;c.fillRect(0,0,W,H)}};
 </script></body></html>
