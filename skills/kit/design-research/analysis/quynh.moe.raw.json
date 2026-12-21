@@ -1,0 +1,1084 @@
+{
+  "url": "https://quynh.moe/",
+  "at": "2026-12-21T11:55:58.372Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 8114,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 719,
+      "typography": {
+        "families": [
+          [
+            "Helvetica Now Display",
+            38
+          ],
+          [
+            "JetBrains Mono",
+            24
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            31
+          ],
+          [
+            "600",
+            31
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            26
+          ]
+        ],
+        "sizeMin": 12,
+        "sizeMedian": 18,
+        "sizeMax": 24,
+        "sizeMaxVw": 1.7,
+        "scaleRatio": 1.3,
+        "letterSpacingMean": -0.01,
+        "loadedFonts": [
+          {
+            "family": "Helvetica Now Display",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Helvetica Now Display",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "JetBrains Mono",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 62
+      },
+      "color": {
+        "background": "rgb(7, 7, 7)",
+        "backgroundLuminance": 0.0021246888848418626,
+        "backgrounds": [
+          [
+            "rgb(7, 7, 7)",
+            1757
+          ],
+          [
+            "rgb(230, 225, 223)",
+            1296
+          ],
+          [
+            "rgb(255, 249, 247)",
+            1252
+          ],
+          [
+            "rgb(255, 255, 255)",
+            0
+          ],
+          [
+            "rgb(255, 86, 16)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(254, 243, 238)",
+            117
+          ],
+          [
+            "rgb(26, 9, 2)",
+            51
+          ],
+          [
+            "rgb(255, 255, 255)",
+            36
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            20
+          ],
+          [
+            "color(srgb 0.996078 0.952941 0.933333 / 0.6)",
+            6
+          ]
+        ],
+        "meanSaturation": 0.2,
+        "rootVars": {
+          "--chrome": "var(--color-ground)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 5,
+        "sticky": 0,
+        "fixed": 7,
+        "grid": 12,
+        "flex": 16,
+        "absolute": 105,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            32,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            80,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 1,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          340
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            620,
+            32
+          ],
+          [
+            200,
+            9
+          ],
+          [
+            460,
+            9
+          ],
+          [
+            300,
+            4
+          ],
+          [
+            420,
+            2
+          ]
+        ],
+        "keyframes": [
+          "theme-switch-out",
+          "theme-switch-in",
+          "film-grain",
+          "pt-overlap-old",
+          "pt-overlap-new",
+          "cookie-consent-in",
+          "cookie-consent-out",
+          "ob-spin",
+          "ob-unspin",
+          "ob-float",
+          "ob-bob",
+          "ob-seek",
+          "ob-wink",
+          "ob-ping",
+          "ob-type",
+          "ob-wave",
+          "ob-ripple",
+          "ob-breathe",
+          "mw-turn",
+          "mw-pulse"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 3,
+      "media": {
+        "canvases": [
+          {
+            "w": 529,
+            "h": 768,
+            "area": 0.31
+          },
+          {
+            "w": 1488,
+            "h": 948,
+            "area": 1.09
+          }
+        ],
+        "videos": [],
+        "svg": 11,
+        "images": 14,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 3
+        },
+        "raf": 547,
+        "io": 3,
+        "ro": 3,
+        "mo": 5,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Quynh Cao (Zizi) - Folio",
+      "lang": "en",
+      "description": "Portfolio of Quynh Cao (Zizi), a designer in Vietnam with 7 years across product, web, motion and design systems."
+    },
+    "featuresBeforeScroll": {
+      "elements": 719,
+      "canvases": 2,
+      "animations": 1,
+      "hidden": 3
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 2
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 6872000,
+        "layoutCount": 229,
+        "recalcStyleCount": 618,
+        "scriptDuration": 0.485955,
+        "taskDuration": 3.266931,
+        "nodes": 1768
+      },
+      "timing": {
+        "domContentLoaded": 265,
+        "load": 351,
+        "first-paint": 284,
+        "first-contentful-paint": 284
+      }
+    },
+    "network": [
+      {
+        "url": "https://quynh.moe/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 7463
+      },
+      {
+        "url": "https://quynh.moe/fonts/HelveticaNowDisplay-Bold.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 15572
+      },
+      {
+        "url": "https://quynh.moe/fonts/JetBrainsMono-Regular.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 21497
+      },
+      {
+        "url": "https://quynh.moe/media/chat-artify/chat-artify-hero-01-1280.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 151899
+      },
+      {
+        "url": "https://quynh.moe/assets/index-BMGH1kv9.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 145417
+      },
+      {
+        "url": "https://quynh.moe/assets/index-YC_y7RRC.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 3967
+      },
+      {
+        "url": "https://quynh.moe/assets/Home-Pt5HISbO.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 234661
+      },
+      {
+        "url": "https://quynh.moe/assets/Home-1lVZngk_.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 15345
+      },
+      {
+        "url": "https://quynh.moe/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 896
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10474
+      },
+      {
+        "url": "https://quynh.moe/fonts/HelveticaNowDisplay-Regular.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 14964
+      },
+      {
+        "url": "https://quynh.moe/media/hyundai-tc-motor/hyundai-tc-motor-hero-01-1280.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 42295
+      },
+      {
+        "url": "https://quynh.moe/media/yamaha-revzone/yamaha-revzone-hero-01-1280.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 83106
+      },
+      {
+        "url": "https://quynh.moe/media/trip-social/trip-social-hero-01-1280.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 43642
+      },
+      {
+        "url": "https://quynh.moe/media/run-x-ring/run-x-ring-hero-01-1280.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 17489
+      },
+      {
+        "url": "https://quynh.moe/media/monster-chat-app/monster-chat-app-hero-01-1280.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 21378
+      },
+      {
+        "url": "https://quynh.moe/media/travala-travel/travala-travel-hero-01-1280.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 21847
+      },
+      {
+        "url": "https://quynh.moe/cdn-cgi/rum?",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 437
+      },
+      {
+        "url": "https://quynh.moe/assets/The%20Earth%20Prelude-C69ddvHx.m4a",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script"
+      },
+      {
+        "url": "https://quynh.moe/assets/The%20Earth%20Prelude-C69ddvHx.m4a",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 200,
+        "mime": "audio/mp4",
+        "fromCache": false
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 340,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 620,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 620,
+        "delay": 50,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 620,
+        "delay": 100,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 620,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 620,
+        "delay": 200,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 620,
+        "delay": 250,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "WebAnimation",
+        "name": "",
+        "duration": 620,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "cookie-consent-in",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 420,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 420,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000B4160000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x361c023dc000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x361c023dc000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x361c023dc000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x361c023dc000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://quynh.moe/assets/The%20Earth%20Prelude-C69ddvHx.m4a",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://quynh.moe/assets/The%20Earth%20Prelude-C69ddvHx.m4a",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 2715,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 719,
+      "typography": {
+        "families": [
+          [
+            "Helvetica Now Display",
+            38
+          ],
+          [
+            "JetBrains Mono",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "600",
+            31
+          ],
+          [
+            "400",
+            9
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            4
+          ]
+        ],
+        "sizeMin": 13.46,
+        "sizeMedian": 14,
+        "sizeMax": 19.8,
+        "sizeMaxVw": 5.1,
+        "scaleRatio": 1.4,
+        "letterSpacingMean": -0.01,
+        "loadedFonts": [
+          {
+            "family": "Helvetica Now Display",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Helvetica Now Display",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "JetBrains Mono",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 40
+      },
+      "color": {
+        "background": "rgb(7, 7, 7)",
+        "backgroundLuminance": 0.0021246888848418626,
+        "backgrounds": [
+          [
+            "rgb(7, 7, 7)",
+            783
+          ],
+          [
+            "rgb(255, 249, 247)",
+            329
+          ],
+          [
+            "rgba(26, 9, 2, 0.6)",
+            17
+          ],
+          [
+            "rgba(255, 249, 247, 0.1)",
+            6
+          ],
+          [
+            "rgb(255, 86, 16)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(254, 243, 238)",
+            139
+          ],
+          [
+            "rgb(26, 9, 2)",
+            31
+          ],
+          [
+            "rgba(254, 243, 238, 0.6)",
+            4
+          ],
+          [
+            "rgb(255, 86, 16)",
+            4
+          ]
+        ],
+        "meanSaturation": 0.38,
+        "rootVars": {
+          "--chrome": "var(--color-ground)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 4,
+        "sticky": 0,
+        "fixed": 9,
+        "grid": 12,
+        "flex": 13,
+        "absolute": 104,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            8,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            32,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            20,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            620,
+            32
+          ],
+          [
+            200,
+            9
+          ],
+          [
+            460,
+            9
+          ],
+          [
+            300,
+            4
+          ],
+          [
+            420,
+            2
+          ]
+        ],
+        "keyframes": [
+          "theme-switch-out",
+          "theme-switch-in",
+          "film-grain",
+          "pt-overlap-old",
+          "pt-overlap-new",
+          "cookie-consent-in",
+          "cookie-consent-out",
+          "ob-spin",
+          "ob-unspin",
+          "ob-float",
+          "ob-bob",
+          "ob-seek",
+          "ob-wink",
+          "ob-ping",
+          "ob-type",
+          "ob-wave",
+          "ob-ripple",
+          "ob-breathe",
+          "mw-turn",
+          "mw-pulse"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 9,
+      "media": {
+        "canvases": [
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          },
+          {
+            "w": 300,
+            "h": 150,
+            "area": 0
+          }
+        ],
+        "videos": [],
+        "svg": 11,
+        "images": 14,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 2
+        },
+        "raf": 427,
+        "io": 3,
+        "ro": 1,
+        "mo": 4,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Quynh Cao (Zizi) - Folio",
+      "lang": "en",
+      "description": "Portfolio of Quynh Cao (Zizi), a designer in Vietnam with 7 years across product, web, motion and design systems."
+    },
+    "featuresBeforeScroll": {
+      "elements": 719,
+      "canvases": 2,
+      "animations": 0,
+      "hidden": 9
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 5236532,
+        "layoutCount": 163,
+        "recalcStyleCount": 189,
+        "scriptDuration": 0.15176,
+        "taskDuration": 0.468532,
+        "nodes": 1175
+      },
+      "timing": {
+        "domContentLoaded": 189,
+        "load": 297,
+        "first-paint": 176,
+        "first-contentful-paint": 176
+      }
+    },
+    "animationsReported": [],
+    "console": [],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://quynh.moe/media/hyundai-tc-motor/hyundai-tc-motor-hero-01-960.avif",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://quynh.moe/media/yamaha-revzone/yamaha-revzone-hero-01-960.avif",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://quynh.moe/media/travala-travel/travala-travel-hero-01-960.avif",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://quynh.moe/assets/The%20Earth%20Prelude-C69ddvHx.m4a",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://quynh.moe/assets/The%20Earth%20Prelude-C69ddvHx.m4a",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

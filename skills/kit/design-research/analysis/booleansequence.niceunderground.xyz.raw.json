@@ -1,0 +1,1401 @@
+{
+  "url": "https://booleansequence.niceunderground.xyz/",
+  "at": "2026-12-21T11:55:47.371Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 11857,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 865,
+      "typography": {
+        "families": [
+          [
+            "JetBrains Mono",
+            88
+          ],
+          [
+            "Archivo",
+            69
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            80
+          ],
+          [
+            "700",
+            43
+          ],
+          [
+            "800",
+            33
+          ],
+          [
+            "500",
+            1
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            27
+          ]
+        ],
+        "sizeMin": 9,
+        "sizeMedian": 17.28,
+        "sizeMax": 158.4,
+        "sizeMaxVw": 11,
+        "scaleRatio": 9.2,
+        "letterSpacingMean": -0.012,
+        "loadedFonts": [
+          {
+            "family": "Archivo",
+            "weight": "300 900",
+            "style": "normal"
+          },
+          {
+            "family": "JetBrains Mono",
+            "weight": "400 800",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 157
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            5460
+          ],
+          [
+            "rgb(0, 0, 255)",
+            74
+          ],
+          [
+            "rgb(0, 0, 0)",
+            2
+          ],
+          [
+            "rgb(255, 0, 191)",
+            2
+          ],
+          [
+            "rgb(255, 0, 0)",
+            1
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(0, 0, 255)",
+            708
+          ],
+          [
+            "rgb(255, 255, 255)",
+            31
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            11
+          ],
+          [
+            "rgb(0, 0, 0)",
+            4
+          ],
+          [
+            "rgb(255, 0, 0)",
+            1
+          ]
+        ],
+        "meanSaturation": 0.6,
+        "rootVars": {
+          "--t": "#0000ff",
+          "--f": "#ffffff",
+          "--err": "#ff0000",
+          "--fd": "\"Archivo\", \"Helvetica Neue\", Arial, sans-serif",
+          "--fm": "\"JetBrains Mono\", ui-monospace, \"SFMono-Regular\", Menlo, monospace",
+          "--pad": "clamp(16px, 2.2vw, 40px)",
+          "--hud": "clamp(30px, 2.4vw, 38px)",
+          "--ease": "cubic-bezier(.7, 0, .2, 1)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 7,
+        "sticky": 0,
+        "fixed": 5,
+        "grid": 424,
+        "flex": 52,
+        "absolute": 31,
+        "asymmetricGrids": 9,
+        "splitScreen": false,
+        "scrollHeight": 21110,
+        "pages": 23.5,
+        "spacing": [
+          [
+            7,
+            18
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 1,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          1200
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            450,
+            9
+          ],
+          [
+            200,
+            7
+          ],
+          [
+            300,
+            4
+          ]
+        ],
+        "keyframes": [
+          "blink"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 28,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 572,
+            "h": 572,
+            "area": 0.25
+          },
+          {
+            "w": 355,
+            "h": 646,
+            "area": 0.18
+          },
+          {
+            "w": 355,
+            "h": 646,
+            "area": 0.19
+          },
+          {
+            "w": 355,
+            "h": 646,
+            "area": 0.19
+          },
+          {
+            "w": 919,
+            "h": 567,
+            "area": 0.4
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          }
+        ],
+        "svg": 0,
+        "images": 3,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 201
+        },
+        "raf": 814,
+        "io": 8,
+        "ro": 20,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": true,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": true,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "booleanSequence · generative art by niceunderground",
+      "lang": "en",
+      "description": "booleanSequence by niceunderground: generative visuals built on two values and nothing else. A modern yin and yang of contrasts that swap positions and contaminate each other, but never merge."
+    },
+    "featuresBeforeScroll": {
+      "elements": 373,
+      "canvases": 7,
+      "animations": 1,
+      "hidden": 0
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 5
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 5048848,
+        "layoutCount": 829,
+        "recalcStyleCount": 2087,
+        "scriptDuration": 0.910768,
+        "taskDuration": 3.307133,
+        "nodes": 2346
+      },
+      "timing": {
+        "domContentLoaded": 321,
+        "load": 323,
+        "first-paint": 296,
+        "first-contentful-paint": 296
+      }
+    },
+    "network": [
+      {
+        "url": "https://booleansequence.niceunderground.xyz/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 8057
+      },
+      {
+        "url": "https://booleansequence.niceunderground.xyz/fonts/archivo-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 90575
+      },
+      {
+        "url": "https://booleansequence.niceunderground.xyz/fonts/jetbrains-mono-latin.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 31806
+      },
+      {
+        "url": "https://booleansequence.niceunderground.xyz/css/fonts.min.css?v=0fe9f5ff",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 703
+      },
+      {
+        "url": "https://booleansequence.niceunderground.xyz/css/style.min.css?v=befb39bb",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 6918
+      },
+      {
+        "url": "https://signal.niceunderground.xyz/ns.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5130
+      },
+      {
+        "url": "https://booleansequence.niceunderground.xyz/media/trip.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 74207
+      },
+      {
+        "url": "https://booleansequence.niceunderground.xyz/vendor/gsap.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 29618
+      },
+      {
+        "url": "https://booleansequence.niceunderground.xyz/vendor/ScrollTrigger.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 18628
+      },
+      {
+        "url": "https://booleansequence.niceunderground.xyz/vendor/SplitText.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 3833
+      },
+      {
+        "url": "https://booleansequence.niceunderground.xyz/vendor/lenis.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 4252
+      },
+      {
+        "url": "https://booleansequence.niceunderground.xyz/js/field.min.js?v=f4ead9ea",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2975
+      },
+      {
+        "url": "https://booleansequence.niceunderground.xyz/js/main.min.js?v=7a140c6e",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 8843
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10474
+      },
+      {
+        "url": "https://signal.niceunderground.xyz/api/ns",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 889
+      },
+      {
+        "url": "https://signal.niceunderground.xyz/api/ns",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 204,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://booleansequence.niceunderground.xyz/cdn-cgi/rum?",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 530
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 115.23187052144208,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 198.83055868233885,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 44.06253281223935,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 160.48067821196844,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 160.4806782119693,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 81.70211827110707,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 198.31754295239568,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 174.65948569233873,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 161.64290330864546,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 81.92281507778962,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 191.1602017808801,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 160.58000000000027,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 166.43823961927706,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 81.70211827110707,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 191.27141544390233,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 160.48067821196844,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 166.27419122021374,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 81.702118271109,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 191.3359260060386,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 160.58000000000027,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 166.23197387650973,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 7004,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 632,
+      "typography": {
+        "families": [
+          [
+            "JetBrains Mono",
+            82
+          ],
+          [
+            "Archivo",
+            64
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            68
+          ],
+          [
+            "700",
+            43
+          ],
+          [
+            "800",
+            34
+          ],
+          [
+            "500",
+            1
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            27
+          ]
+        ],
+        "sizeMin": 10,
+        "sizeMedian": 16,
+        "sizeMax": 56,
+        "sizeMaxVw": 14.4,
+        "scaleRatio": 3.5,
+        "letterSpacingMean": -0.011,
+        "loadedFonts": [
+          {
+            "family": "Archivo",
+            "weight": "300 900",
+            "style": "normal"
+          },
+          {
+            "family": "JetBrains Mono",
+            "weight": "400 800",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 146
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            1704
+          ],
+          [
+            "rgb(0, 0, 255)",
+            39
+          ],
+          [
+            "rgb(0, 0, 0)",
+            4
+          ],
+          [
+            "rgb(0, 255, 83)",
+            2
+          ],
+          [
+            "rgb(255, 0, 0)",
+            1
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(0, 0, 255)",
+            450
+          ],
+          [
+            "rgb(255, 255, 255)",
+            27
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            11
+          ],
+          [
+            "rgb(0, 0, 0)",
+            5
+          ],
+          [
+            "rgb(255, 0, 0)",
+            1
+          ]
+        ],
+        "meanSaturation": 0.6,
+        "rootVars": {
+          "--t": "#0000ff",
+          "--f": "#ffffff",
+          "--err": "#ff0000",
+          "--fd": "\"Archivo\", \"Helvetica Neue\", Arial, sans-serif",
+          "--fm": "\"JetBrains Mono\", ui-monospace, \"SFMono-Regular\", Menlo, monospace",
+          "--pad": "clamp(16px, 2.2vw, 40px)",
+          "--hud": "clamp(30px, 2.4vw, 38px)",
+          "--ease": "cubic-bezier(.7, 0, .2, 1)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 7,
+        "sticky": 0,
+        "fixed": 5,
+        "grid": 190,
+        "flex": 49,
+        "absolute": 32,
+        "asymmetricGrids": 7,
+        "splitScreen": false,
+        "scrollHeight": 18552,
+        "pages": 22,
+        "spacing": [
+          [
+            13,
+            17
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            7,
+            16
+          ],
+          [
+            4,
+            16
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            2,
+            10
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 1,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          1200
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            450,
+            9
+          ],
+          [
+            200,
+            7
+          ],
+          [
+            300,
+            4
+          ]
+        ],
+        "keyframes": [
+          "blink"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 28,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          },
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          },
+          {
+            "w": 716,
+            "h": 716,
+            "area": 0.39
+          },
+          {
+            "w": 522,
+            "h": 958,
+            "area": 0.38
+          },
+          {
+            "w": 522,
+            "h": 958,
+            "area": 0.38
+          },
+          {
+            "w": 522,
+            "h": 958,
+            "area": 0.38
+          },
+          {
+            "w": 676,
+            "h": 855,
+            "area": 0.44
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          }
+        ],
+        "svg": 0,
+        "images": 3,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 153
+        },
+        "raf": 824,
+        "io": 8,
+        "ro": 20,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": true,
+        "ScrollTrigger": true,
+        "THREE": false,
+        "Lenis": true,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": true,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "booleanSequence · generative art by niceunderground",
+      "lang": "en",
+      "description": "booleanSequence by niceunderground: generative visuals built on two values and nothing else. A modern yin and yang of contrasts that swap positions and contaminate each other, but never merge."
+    },
+    "featuresBeforeScroll": {
+      "elements": 373,
+      "canvases": 7,
+      "animations": 1,
+      "hidden": 0
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 4459452,
+        "layoutCount": 481,
+        "recalcStyleCount": 1074,
+        "scriptDuration": 0.447898,
+        "taskDuration": 1.582985,
+        "nodes": 1819
+      },
+      "timing": {
+        "domContentLoaded": 249,
+        "load": 251,
+        "first-paint": 256,
+        "first-contentful-paint": 256
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "blink",
+        "duration": 1200,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

@@ -1,0 +1,2124 @@
+{
+  "url": "https://doko.studio/",
+  "at": "2026-12-21T11:50:26.848Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 11764,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1167,
+      "typography": {
+        "families": [
+          [
+            "Hanken Grotesk",
+            210
+          ],
+          [
+            "Monigue",
+            15
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            183
+          ],
+          [
+            "600",
+            25
+          ],
+          [
+            "500",
+            8
+          ],
+          [
+            "700",
+            5
+          ],
+          [
+            "300",
+            4
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            22
+          ]
+        ],
+        "sizeMin": 11,
+        "sizeMedian": 16,
+        "sizeMax": 239.968,
+        "sizeMaxVw": 16.7,
+        "scaleRatio": 15,
+        "letterSpacingMean": 0.093,
+        "loadedFonts": [
+          {
+            "family": "Monigue",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Hanken Grotesk",
+            "weight": "100 900",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 225
+      },
+      "color": {
+        "background": "rgb(0, 0, 0)",
+        "backgroundLuminance": 0,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            3276
+          ],
+          [
+            "rgb(18, 18, 20)",
+            1198
+          ],
+          [
+            "rgb(217, 217, 217)",
+            1165
+          ],
+          [
+            "rgb(241, 151, 234)",
+            303
+          ],
+          [
+            "rgb(211, 255, 67)",
+            297
+          ],
+          [
+            "rgb(237, 64, 37)",
+            279
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            505
+          ],
+          [
+            "rgb(0, 0, 0)",
+            154
+          ],
+          [
+            "color(srgb 1 1 1 / 0.8)",
+            12
+          ],
+          [
+            "rgb(211, 255, 67)",
+            12
+          ],
+          [
+            "rgb(11, 11, 15)",
+            10
+          ]
+        ],
+        "meanSaturation": 0.34,
+        "rootVars": {
+          "--cta-lift": "0px",
+          "--cta-duration": ".3s",
+          "--cta-ease": "cubic-bezier(.34, 1.56, .64, 1)",
+          "--cta-font": ".875rem"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 9,
+        "sticky": 2,
+        "fixed": 8,
+        "grid": 39,
+        "flex": 248,
+        "absolute": 80,
+        "asymmetricGrids": 9,
+        "splitScreen": false,
+        "scrollHeight": 12679,
+        "pages": 14.1,
+        "spacing": [
+          [
+            16,
+            56
+          ],
+          [
+            8,
+            50
+          ],
+          [
+            12,
+            29
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            24,
+            23
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            20,
+            17
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 16,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 14,
+        "animationDurations": [
+          1000,
+          500,
+          4000,
+          4000,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          2400
+        ],
+        "easings": [
+          "cubic-bezier(0.55, 0, 0.1, 1)",
+          "cubic-bezier(0.35, 0, 0.1, 1)",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            500,
+            29
+          ],
+          [
+            200,
+            28
+          ],
+          [
+            250,
+            28
+          ],
+          [
+            450,
+            17
+          ],
+          [
+            300,
+            14
+          ]
+        ],
+        "keyframes": [
+          "nav-float",
+          "page-transition-failsafe",
+          "statement-flicker",
+          "plan-out",
+          "plan-in",
+          "tip-in"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 47,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 0
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/video/reel.av1.mp4?v=3404c6b7b186"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/img/services/craft.mp4?v=3b9d00b51840"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/img/services/code.mp4?v=09ba56cd5458"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/img/services/shield.mp4?v=6fbd9012673c"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/img/work/mentora/home-hover.av1.mp4?v=a608e83efeaf"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/img/work/puratrufa/home-hover.av1.mp4?v=082fb6bf3605"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/img/work/fonsbadal/home-hover.av1.mp4?v=50ad08c9dcca"
+          }
+        ],
+        "svg": 42,
+        "images": 34,
+        "iframes": 0,
+        "customCursor": true
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 2
+        },
+        "raf": 797,
+        "io": 6,
+        "ro": 1,
+        "mo": 2,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Doko Studio | Branding, software and cybersecurity",
+      "lang": "en",
+      "description": "A Valencia studio for branding, websites, apps, custom software and cybersecurity. All in one team, with public prices and a founder on the other end."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1167,
+      "canvases": 1,
+      "animations": 15,
+      "hidden": 77
+    },
+    "scrollReveal": 30,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 3956436,
+        "layoutCount": 380,
+        "recalcStyleCount": 1265,
+        "scriptDuration": 0.297591,
+        "taskDuration": 2.27142,
+        "nodes": 4655
+      },
+      "timing": {
+        "domContentLoaded": 1104,
+        "load": 1130,
+        "first-paint": 752,
+        "first-contentful-paint": 752
+      }
+    },
+    "network": [
+      {
+        "url": "https://doko.studio/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 48722
+      },
+      {
+        "url": "https://doko.studio/fonts/Monigue.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 23857
+      },
+      {
+        "url": "https://doko.studio/fonts/HankenGrotesk-VariableFont_wght.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 57958
+      },
+      {
+        "url": "https://doko.studio/_astro/GoogleAnalytics.astro_astro_type_script_index_0_lang.0A8NK8Zf.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 469
+      },
+      {
+        "url": "https://doko.studio/_astro/PageTransition.astro_astro_type_script_index_0_lang.C365MATO.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3331
+      },
+      {
+        "url": "https://doko.studio/_astro/ga.Boz5kWWC.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 815
+      },
+      {
+        "url": "https://doko.studio/img/hero/cerberus.w320.webp?v=9cd03dea31b8",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 14326
+      },
+      {
+        "url": "https://doko.studio/img/hero/glasses.w320.webp?v=92591c19499c",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10155
+      },
+      {
+        "url": "https://doko.studio/img/hero/door.w320.webp?v=99eee8449dd8",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8262
+      },
+      {
+        "url": "https://doko.studio/img/hero/magnet.w320.webp?v=0147a1dd3538",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12706
+      },
+      {
+        "url": "https://doko.studio/img/hero/laptop.w320.webp?v=7fe6f9efeaac",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13891
+      },
+      {
+        "url": "https://doko.studio/img/hero/cat.w320.webp?v=330d673f1dae",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12628
+      },
+      {
+        "url": "https://doko.studio/_astro/Hero.astro_astro_type_script_index_0_lang.BYA3s08W.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2365
+      },
+      {
+        "url": "https://doko.studio/img/intro/reel-poster.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4417
+      },
+      {
+        "url": "https://doko.studio/_astro/Reel.astro_astro_type_script_index_0_lang.G7UEs9iC.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1732
+      },
+      {
+        "url": "https://doko.studio/img/services/craft-poster.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12650
+      },
+      {
+        "url": "https://doko.studio/img/services/code-poster.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12505
+      },
+      {
+        "url": "https://doko.studio/img/services/shield-poster.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 9220
+      },
+      {
+        "url": "https://doko.studio/_astro/ServicesAccordion.astro_astro_type_script_index_0_lang.CK3febak.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2065
+      },
+      {
+        "url": "https://doko.studio/img/work/mentora/home-hover-poster.w800.webp?v=b2ae83603205",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 21598
+      },
+      {
+        "url": "https://doko.studio/img/work/puratrufa/home-hover-poster.w800.webp?v=3f009b61aae5",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 41660
+      },
+      {
+        "url": "https://doko.studio/img/work/fonsbadal/home-hover-poster.w800.webp?v=881cd3e33521",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19515
+      },
+      {
+        "url": "https://doko.studio/img/work/mentora/home.w800.webp?v=f3952dfd8e29",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57861
+      },
+      {
+        "url": "https://doko.studio/img/work/pillositio/home-cover.w800.webp?v=f29b6c1692b2",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 106806
+      },
+      {
+        "url": "https://doko.studio/img/work/puratrufa/hero.w800.webp?v=58bb69e3a01d",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 91197
+      },
+      {
+        "url": "https://doko.studio/img/work/fonsbadal/hero.w800.webp?v=3b70d9976972",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 47683
+      },
+      {
+        "url": "https://doko.studio/_astro/Plans.astro_astro_type_script_index_0_lang.BXc9Wofq.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1210
+      },
+      {
+        "url": "https://doko.studio/_astro/FAQ.astro_astro_type_script_index_0_lang._zpXrj9V.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 976
+      },
+      {
+        "url": "https://doko.studio/video/reel.av1.mp4?v=3404c6b7b186",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "parser",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 2.2 -0.9'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://doko.studio/img/intro/artwork.w480.webp?v=674a158f476c",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 27564
+      },
+      {
+        "url": "https://doko.studio/_astro/Insights.astro_astro_type_script_index_0_lang.dXcVJqEd.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 665
+      },
+      {
+        "url": "https://doko.studio/_astro/Contact.astro_astro_type_script_index_0_lang.azle9wgE.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 660
+      },
+      {
+        "url": "https://doko.studio/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1048
+      },
+      {
+        "url": "https://doko.studio/_astro/Footer.astro_astro_type_script_index_0_lang.Cae7_PPX.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1399
+      },
+      {
+        "url": "https://doko.studio/_astro/CookieBanner.astro_astro_type_script_index_0_lang.CpFDRl4b.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1642
+      },
+      {
+        "url": "https://doko.studio/_astro/Layout.astro_astro_type_script_index_0_lang.CPwXPJxG.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3168
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10474
+      },
+      {
+        "url": "https://doko.studio/_astro/tooltip.Bvxk95Y2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1627
+      },
+      {
+        "url": "https://doko.studio/_astro/index.xgxdCp6f.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 27251
+      },
+      {
+        "url": "https://doko.studio/_astro/page-entered.CuFZu1iU.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 730
+      },
+      {
+        "url": "https://doko.studio/_astro/ScrollTrigger.ak1EnQU5.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 18103
+      },
+      {
+        "url": "https://doko.studio/_astro/play-in-view.DM8Qe0Nv.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1260
+      },
+      {
+        "url": "https://doko.studio/_astro/insights.DBmtBzMb.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 840
+      },
+      {
+        "url": "data:image/svg+xml;charset=utf-8,%3Csvg%20width%3D%2261%22%20height%3D%2235%22%20viewBox%3D%220%200%2061%2035%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20id%3D%22logo%22%3E%0A%3Cpath%20d%3D%22M46.39%207.71818C46.8261%207.34133%2047.3167%206.91064%2047.8618%206.80297C48.407%206.69529%2049.2792%206.77605%2049.5245%207.12598C49.7698%207.47592%2049.7425%208.25654%2049.2792%208.7949C48.9794%209.14483%2048.5705%209.46785%2048.2162%209.81778C45.7358%2012.1058%2043.2282%2014.3938%2040.7206%2016.7088C41.7019%2017.8663%2042.3833%2018.5661%2042.9284%2019.3737C44.8636%2022.2539%2046.0629%2025.4302%2046.7988%2028.768C46.8806%2029.1987%2046.9079%2029.6832%2046.7988%2030.087C46.5263%2031.1099%2045.545%2031.3791%2044.8364%2030.5984C44.4275%2030.1678%2044.2367%2029.5217%2043.9914%2028.9565C42.9557%2026.4262%2041.2385%2020.8811%2039.3033%2019.3198C39.3305%2019.3467%2038.7854%2019.7236%2038.3221%2022.0385C37.5589%2025.8071%2037.0955%2029.1987%2036.3323%2032.9672C36.2778%2033.2902%2036.196%2033.6133%2036.1143%2033.9363C35.9235%2034.6631%2035.1603%2035.1476%2034.3971%2034.9592C33.5522%2034.7438%2033.2796%2034.0978%2033.4431%2033.2902C33.8247%2031.2714%2034.1245%2029.5217%2034.4789%2027.476C34.915%2025.0264%2035.2693%2022.227%2035.8962%2019.8043C37.3408%2014.3131%2038.9762%208.84873%2040.5571%203.38438C40.7751%202.60376%2041.0205%201.82314%2041.3203%201.09636C41.7291%200.100393%2042.6013%20-0.249541%2043.5553%200.181147C44.5365%200.638752%2044.373%201.39246%2044.0459%202.33458C42.7649%205.86084%2041.6474%209.41401%2040.4481%2012.9672C40.4208%2013.0479%2040.5026%2013.0749%2040.5571%2013.0479C42.4923%2011.2714%2044.4275%209.46785%2046.39%207.71818Z%22%20fill%3D%22%236130EB%22%2F%3E%0A%3Cpath%20d%3D%22M14.6089%2012.9672C14.7452%2014.017%2014.7452%2015.0937%2014.5544%2016.1435C14.2545%2017.7855%2013.7094%2019.3198%2012.8645%2020.7734C10.3296%2025.0803%207.03156%2028.7411%202.97033%2031.729C2.616%2031.9982%202.20715%2032.2404%201.77105%2032.3481C0.571758%2032.6442%20-0.218682%2031.8367%200.0538835%2030.6523C1.52574%2023.7613%203.02485%2016.8703%204.52396%209.97929C4.71475%209.06408%205.1236%208.39113%206.24112%208.44496C6.54094%208.47188%206.86802%208.33729%207.14058%208.2027C10.4931%206.69529%2013.3006%207.93352%2014.3091%2011.4598C14.4453%2011.9443%2014.5271%2012.4557%2014.6089%2012.9672ZM3.46095%2027.9067C4.52395%2026.7761%205.64147%2025.6994%206.67722%2024.515C8.83049%2022.0655%2010.8202%2019.5082%2011.6107%2016.2781C12.0195%2014.6361%2012.1285%2012.9941%2011.2563%2011.4329C10.5749%2010.1946%209.53916%209.8447%208.47615%2010.7599C7.68571%2011.4598%206.94979%2012.4557%206.67722%2013.4517C5.80501%2016.7357%205.15086%2020.0735%204.41493%2023.4114C4.08785%2024.8918%203.78803%2026.3992%203.46095%2027.9067Z%22%20fill%3D%22%236130EB%22%2F%3E%0A%3Cpath%20d%3D%22M19.3243%2023.3306C19.1607%2022.6038%2019.1607%2021.8501%2019.297%2021.1233C19.9784%2017.4086%2022.1317%2014.0977%2026.0021%2012.2404C28.6187%2010.9753%2030.7175%2012.0789%2030.4994%2014.7168C30.1996%2018.4046%2028.7278%2021.6617%2026.0021%2024.2458C25.4297%2024.7842%2024.721%2025.2956%2023.9851%2025.5917C21.8319%2026.5338%2019.8966%2025.6186%2019.3243%2023.3306ZM26.9016%2014.9591C24.1759%2016.4127%2021.8046%2020.235%2022.1044%2022.4961C22.1589%2022.873%2022.5405%2023.0614%2022.8676%2022.9268C25.1299%2021.877%2027.6375%2017.7586%2027.4194%2015.2552C27.4194%2014.986%2027.1469%2014.8514%2026.9016%2014.9591Z%22%20fill%3D%22%236130EB%22%2F%3E%0A%3Cpath%20d%3D%22M59.8002%2014.0708C60.8905%2015.6859%2061.2175%2017.7047%2060.8632%2019.6159C60.4544%2021.6886%2059.6367%2023.4114%2057.974%2024.7573C55.4664%2026.7761%2052.3592%2025.8071%2051.705%2022.6576C50.9418%2019.0237%2051.9776%2015.8205%2054.8395%2013.344C57.1563%2011.4329%2058.7645%2012.5365%2059.8002%2014.0708ZM56.6112%2015.6051C54.4852%2016.8703%2053.7765%2020.1543%2054.3762%2021.9847C54.7305%2023.1153%2055.2484%2023.3306%2056.1206%2022.6576C57.6197%2021.4733%2058.1921%2019.8043%2058.2466%2018.0278C58.2738%2017.2741%2058.0558%2014.7168%2056.6112%2015.6051Z%22%20fill%3D%22%236130EB%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://doko.studio/_astro/contact.hexIwF3Y.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1763
+      },
+      {
+        "url": "https://doko.studio/favicon/hand.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7251
+      },
+      {
+        "url": "https://doko.studio/favicon/eye.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 10929
+      },
+      {
+        "url": "https://doko.studio/favicon/bang.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 10251
+      },
+      {
+        "url": "https://doko.studio/favicon/heart.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 11599
+      },
+      {
+        "url": "https://doko.studio/cdn-cgi/rum?",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 454
+      },
+      {
+        "url": "https://doko.studio/video/reel.av1.mp4?v=3404c6b7b186",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": true
+      },
+      {
+        "url": "https://doko.studio/img/work/pillositio/home-hover.w480.webp?v=8b78a609e154",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16411
+      },
+      {
+        "url": "https://doko.studio/img/services/code.mp4?v=09ba56cd5458",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://doko.studio/img/faq/tablet.w480.webp?v=e24ff156c1eb",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12023
+      },
+      {
+        "url": "https://doko.studio/img/statement/campfire.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 15833
+      },
+      {
+        "url": "https://doko.studio/img/testimonials/carlos.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4333
+      },
+      {
+        "url": "https://doko.studio/img/testimonials/ana.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 3449
+      },
+      {
+        "url": "https://doko.studio/img/testimonials/marta.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4441
+      },
+      {
+        "url": "https://doko.studio/img/testimonials/ricardo.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 5068
+      },
+      {
+        "url": "https://doko.studio/img/testimonials/rafa.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4987
+      },
+      {
+        "url": "https://doko.studio/img/testimonials/juanjo.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 3374
+      },
+      {
+        "url": "https://doko.studio/img/testimonials/vicente.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 3999
+      },
+      {
+        "url": "https://doko.studio/img/testimonials/carla.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 4295
+      },
+      {
+        "url": "https://doko.studio/img/insights/creativepool-interview.w800.webp?v=dac25b5d0f44",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6192
+      },
+      {
+        "url": "https://doko.studio/img/insights/naming.w480.webp?v=b94b18b037e0",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10978
+      },
+      {
+        "url": "https://doko.studio/img/insights/one-app-many-brands.w480.webp?v=66c9df67da9b",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6824
+      },
+      {
+        "url": "https://doko.studio/img/insights/ai-brand.w480.webp?v=2ed314a00be1",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18111
+      },
+      {
+        "url": "https://doko.studio/img/menu-cat.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18145
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "page-transition-failsafe",
+        "duration": 0,
+        "delay": 5000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nav-float",
+        "duration": 4000,
+        "delay": -2000,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nav-float",
+        "duration": 4000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "statement-flicker",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "left",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "left",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "left",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "left",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "left",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "left",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "left",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "left",
+        "duration": 600,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.35, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 0,
+        "delay": 1000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.35, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 33.733367311817474,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 33.733367311817474,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "width",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 250,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nav-float",
+        "duration": 4000,
+        "delay": -2000,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "filter",
+        "duration": 450,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 550,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "nav-float",
+        "duration": 4000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://doko.studio/video/reel.av1.mp4?v=3404c6b7b186",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://doko.studio/img/services/code.mp4?v=09ba56cd5458",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 7298,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1166,
+      "typography": {
+        "families": [
+          [
+            "Hanken Grotesk",
+            207
+          ],
+          [
+            "Monigue",
+            16
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            171
+          ],
+          [
+            "600",
+            51
+          ],
+          [
+            "700",
+            1
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            24
+          ]
+        ],
+        "sizeMin": 10.2,
+        "sizeMedian": 16,
+        "sizeMax": 67.445,
+        "sizeMaxVw": 17.3,
+        "scaleRatio": 4.2,
+        "letterSpacingMean": 0.093,
+        "loadedFonts": [
+          {
+            "family": "Monigue",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Hanken Grotesk",
+            "weight": "100 900",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 223
+      },
+      "color": {
+        "background": "rgb(0, 0, 0)",
+        "backgroundLuminance": 0,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            934
+          ],
+          [
+            "rgb(18, 18, 20)",
+            669
+          ],
+          [
+            "rgb(217, 217, 217)",
+            603
+          ],
+          [
+            "rgb(255, 255, 255)",
+            259
+          ],
+          [
+            "rgb(211, 255, 67)",
+            252
+          ],
+          [
+            "rgb(241, 151, 234)",
+            183
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            488
+          ],
+          [
+            "rgb(0, 0, 0)",
+            161
+          ],
+          [
+            "color(srgb 1 1 1 / 0.8)",
+            12
+          ],
+          [
+            "rgb(211, 255, 67)",
+            12
+          ],
+          [
+            "rgb(11, 11, 15)",
+            10
+          ]
+        ],
+        "meanSaturation": 0.2,
+        "rootVars": {
+          "--cta-lift": "0px",
+          "--cta-duration": ".3s",
+          "--cta-ease": "cubic-bezier(.34, 1.56, .64, 1)",
+          "--cta-font": ".875rem"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 7,
+        "sticky": 0,
+        "fixed": 7,
+        "grid": 22,
+        "flex": 268,
+        "absolute": 56,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 8531,
+        "pages": 10.1,
+        "spacing": [
+          [
+            16,
+            60
+          ],
+          [
+            12,
+            60
+          ],
+          [
+            8,
+            53
+          ],
+          [
+            24,
+            40
+          ],
+          [
+            20,
+            31
+          ],
+          [
+            6,
+            19
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            4,
+            15
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 10,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 8,
+        "animationDurations": [
+          1000,
+          500,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          2400
+        ],
+        "easings": [
+          "cubic-bezier(0.55, 0, 0.1, 1)",
+          "cubic-bezier(0.35, 0, 0.1, 1)",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            500,
+            29
+          ],
+          [
+            250,
+            28
+          ],
+          [
+            200,
+            23
+          ],
+          [
+            300,
+            17
+          ],
+          [
+            700,
+            10
+          ]
+        ],
+        "keyframes": [
+          "nav-float",
+          "page-transition-failsafe",
+          "statement-flicker",
+          "plan-out",
+          "plan-in",
+          "tip-in"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 22,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 0
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/video/reel-mobile.av1.mp4?v=b7f6ba184694"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/img/services/craft.mp4?v=3b9d00b51840"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/img/services/code.mp4?v=09ba56cd5458"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/img/services/shield.mp4?v=6fbd9012673c"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/img/work/mentora/home-hover.av1.mp4?v=a608e83efeaf"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/img/work/puratrufa/home-hover.av1.mp4?v=082fb6bf3605"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://doko.studio/img/work/fonsbadal/home-hover.av1.mp4?v=50ad08c9dcca"
+          }
+        ],
+        "svg": 42,
+        "images": 34,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 2
+        },
+        "raf": 782,
+        "io": 6,
+        "ro": 1,
+        "mo": 2,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Doko Studio | Branding, software and cybersecurity",
+      "lang": "en",
+      "description": "A Valencia studio for branding, websites, apps, custom software and cybersecurity. All in one team, with public prices and a founder on the other end."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1166,
+      "canvases": 1,
+      "animations": 9,
+      "hidden": 69
+    },
+    "scrollReveal": 47,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 3207000,
+        "layoutCount": 195,
+        "recalcStyleCount": 916,
+        "scriptDuration": 0.18168,
+        "taskDuration": 1.376821,
+        "nodes": 4541
+      },
+      "timing": {
+        "domContentLoaded": 979,
+        "load": 1013,
+        "first-paint": 696,
+        "first-contentful-paint": 696
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "page-transition-failsafe",
+        "duration": 0,
+        "delay": 5000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "statement-flicker",
+        "duration": 2400,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "film-grain",
+        "duration": 600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.35, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 0,
+        "delay": 1000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.35, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 33.73336731181897,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "color",
+        "duration": 11.533238412568133,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://doko.studio/video/reel-mobile.av1.mp4?v=b7f6ba184694",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://doko.studio/img/services/code.mp4?v=09ba56cd5458",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

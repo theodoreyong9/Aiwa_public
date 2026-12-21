@@ -1,0 +1,3197 @@
+{
+  "url": "https://no.merci-michel.com/",
+  "at": "2026-12-21T11:56:28.889Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 24145,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 383,
+      "typography": {
+        "families": [
+          [
+            "UnitedSansCondensed",
+            17
+          ],
+          [
+            "Cetary",
+            2
+          ],
+          [
+            "UnitedSansRegular",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "900",
+            12
+          ],
+          [
+            "100",
+            9
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            19
+          ]
+        ],
+        "sizeMin": 11.2105,
+        "sizeMedian": 22.4211,
+        "sizeMax": 35,
+        "sizeMaxVw": 2.4,
+        "scaleRatio": 1.6,
+        "letterSpacingMean": 0.093,
+        "loadedFonts": [
+          {
+            "family": "Cetary",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "UnitedSansRegular",
+            "weight": "900",
+            "style": "normal"
+          },
+          {
+            "family": "UnitedSansCondensed",
+            "weight": "900",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 21
+      },
+      "color": {
+        "background": "rgb(62, 160, 241)",
+        "backgroundLuminance": 0.3251661820486524,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            685
+          ],
+          [
+            "rgb(89, 167, 211)",
+            5
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            48
+          ],
+          [
+            "rgb(85, 85, 85)",
+            31
+          ],
+          [
+            "rgb(0, 0, 0)",
+            6
+          ],
+          [
+            "rgb(70, 157, 206)",
+            5
+          ]
+        ],
+        "meanSaturation": 0.29,
+        "rootVars": {
+          "--base-text": "calc((22px) * var(--h-demult, 1))",
+          "--padding": "calc(var(--base-text))",
+          "--cursor-auto": "url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzMiIGhlaWdodD0iMzMiIHZpZXdCb3g9IjAgMCAzMyAzMyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzM0MzlfMTI0ODUpIj4KPHBhdGggZD0iTTEwLjg4MTIgMjYuNzY2NkwxNi4xMjUgMjMuNDA3TDE5Ljk1NDEgMjkuMzgzNkMyMC40MzA4IDMwLjEyNzcgMjEuNDIwNCAzMC4zNDQ0IDIyLjE2NDQgMjkuODY3N0wyNC41NjU5IDI4LjMyOTFDMjUuMzA5OSAyNy44NTI0IDI1LjUyNjYgMjYuODYyOCAyNS4wNDk5IDI2LjExODhMMjEuMjIwOSAyMC4xNDIyTDI2LjQ2NDcgMTYuNzgyNUMyNy40NjU1IDE2LjE0MTQgMjcuNDQyNiAxNC42NzE1IDI2LjQyMjMgMTQuMDYxOEw4LjYxNDY4IDMuNDIwNzJDNy40ODEyOCAyLjc0MzQ0IDYuMDYxNjIgMy42NTI5OSA2LjIwMzE4IDQuOTY1NzNMOC40MjcyOCAyNS41OTA5QzguNTU0NzEgMjYuNzcyNiA5Ljg4MDQ1IDI3LjQwNzggMTAuODgxMiAyNi43NjY2WiIgZmlsbD0id2hpdGUiIHN0cm9rZT0iI0Y5ODI0NCIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggb3BhY2l0eT0iMC40IiBkPSJNOS4wODI1MiA2LjEzOTE2TDIzLjg1MTUgMTUuMDk5NU0xOS41MjU2IDIxLjI3ODlMMjIuOTg2MSAyNi43Nzg2IiBzdHJva2U9IiNGOTgyNDQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzM0MzlfMTI0ODUiPgo8cmVjdCB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIGZpbGw9IndoaXRlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLjM2MDg0IDAuMjcyNDYxKSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo=) 8 2, auto",
+          "--cursor-pointer": "url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzMiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMyAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwLjY3MTIgMTguNDE0OEwxMC42Njk2IDE4LjQxNTdDMTAuNTI3MSAxOC40OTQxIDEwLjM1NzkgMTguNTAyOSAxMC4yMTAyIDE4LjQ0MzFMOC40MjgyNyAxNi40MzQ2QzcuOTk3NTIgMTUuODg2NSA2Ljg2NjQ1IDE1LjIzOSA1LjQxMTI1IDE2LjAyNTNDNC44NzQ1MSAxNi4zMTUzIDQuNTg1NDUgMTYuNzcwMyA0LjQ5NDYzIDE3LjI3OTJDNC40MDk0MyAxNy43NTY2IDQuNTAyNDQgMTguMjQ5MyA0LjY0MzE2IDE4LjY3MzFDNC45MjM3OCAxOS41MTgxIDUuNDcyNDYgMjAuMzE3NCA1Ljc4ODM2IDIwLjY2MTdDNi44MzM1MyAyMS44MDA5IDguNjYxMDQgMjQuMTY2MSA5LjQ1MTMzIDI1LjIxN0M5LjQ2NjIzIDI1LjIzNjkgOS40ODIzNSAyNS4yNTU3IDkuNDk5NTkgMjUuMjczNkMxMC4xNzYyIDI1Ljk3MzEgMTEuMjk0OSAyNy4wMTkzIDEyLjQ2NTggMjcuODk1NkMxMy4wNTExIDI4LjMzMzYgMTMuNjYyMyAyOC43Mzg5IDE0LjI0NzEgMjkuMDM3MkMxNC44MTg2IDI5LjMyODcgMTUuNDI2NyAyOS41NTA1IDE1Ljk4ODkgMjkuNTUwNUgxOS4zMjY1SDE5LjMyN0MyMS4yNTQ4IDI5LjU0OSAyMy4xMDMgMjguNzg4NSAyNC40NjcxIDI3LjQzODdMMjQuNDY3NiAyNy40MzgzQzI1LjgzMDMgMjYuMDg2OCAyNi42MDAyIDI0LjI1MzMgMjYuNjAxNyAyMi4zMzg1QzI2LjYwMTcgMjIuMzMyIDI2LjYwMTYgMjIuMzI1NSAyNi42MDE0IDIyLjMxOUwyNi4zMTM4IDEzLjI4MjNDMjYuMzA4MyAxMi4wMzcgMjUuMjg5NyAxMS4wMzk1IDI0LjA0NTEgMTEuMDM5NUMyMy4zNDQ5IDExLjAzOTUgMjIuODE1NyAxMS40MTYzIDIyLjQ4NDcgMTEuODk3OEMyMi4xNjg4IDEyLjM1NzUgMjIuMDEyIDEyLjkzNDQgMjIuMDA1MSAxMy40ODI3TDIxLjg3NTggMTQuNTUxMkMyMS44NzI5IDE0LjU3NTEgMjEuODcxNSAxNC41OTkyIDIxLjg3MTUgMTQuNjIzMkMyMS44NzE1IDE0LjgzNjQgMjEuODE3IDE0Ljk3MDkgMjEuNzY2MiAxNS4wMzcyQzIxLjczMDIgMTUuMDg0IDIxLjY3ODYgMTUuMTI1MyAyMS41NTE2IDE1LjEyNTNDMjEuMjYyOSAxNS4xMjUzIDIxLjAzOTEgMTQuODk1NCAyMS4wMzkxIDE0LjYyMzJDMjEuMDM5MSAxNC41OTUyIDIxLjAzNzEgMTQuNTY3MSAyMS4wMzMyIDE0LjUzOTRMMjAuNjE3MyAxMS41OTQxQzIwLjU5MjkgMTAuMzY1MyAxOS41ODE4IDkuMzg2MzYgMTguMzQ4OSA5LjM4NjM2QzE3LjYwMTYgOS4zODYzNiAxNy4wNzY5IDkuODYyNTkgMTYuNzcgMTAuMzY5QzE2LjQ2MjkgMTAuODc1NSAxNi4zMDg3IDExLjUwMzEgMTYuMzA4NyAxMi4wNTg2VjEzLjUyMDhDMTYuMzA4NyAxMy43MzQgMTYuMjU0MyAxMy44Njg2IDE2LjIwMzQgMTMuOTM0OEMxNi4xNjc1IDEzLjk4MTYgMTYuMTE1OSAxNC4wMjI5IDE1Ljk4ODkgMTQuMDIyOUMxNS43MDAzIDE0LjAyMjkgMTUuNDc2NCAxMy43OTMgMTUuNDc2NCAxMy41MjA4QzE1LjQ3NjQgMTMuNDg4OCAxNS40NzM4IDEzLjQ1NjggMTUuNDY4NyAxMy40MjUyTDE0LjE0MDggNS4yMDMzOUMxNC4xMTMxIDMuOTc3NTUgMTMuMTAzMyAzLjAwMjA1IDExLjg3MjYgMy4wMDIwNUMxMC42MjQ2IDMuMDAyMDUgOS42MDM3NyA0LjAwNTEyIDkuNjAzNzcgNS4yNTUxNUM5LjYwMzc3IDUuMjc2MDUgOS42MDQ4NiA1LjI5NjkzIDkuNjA3MDQgNS4zMTc3MUwxMC45Mzc0IDE4LjAwNzJDMTAuOTIzNiAxOC4xNzY0IDEwLjgyNDggMTguMzMwOSAxMC42NzEyIDE4LjQxNDhaIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjRjk4MjQ0IiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8cGF0aCBvcGFjaXR5PSIwLjQiIGQ9Ik0xMi4wNTA4IDUuMjAxOUwxMy40OTkxIDEzLjY2MDJNNi44MzA1NyAxNy41NDY3TDkuMDQwNzEgMjAuMTc1N00yMS40NjA4IDI2Ljg4MTJDMjMuNjI1IDI1Ljk5NzIgMjQuNDgzNCAyMy40MDEyIDI0LjUwODkgMjEuODUxOEwyNC4zNTcxIDEzLjY2MDFNMTguODM2MSAxMS4yMjQ0TDE5LjEwOTcgMTQuMDc3NiIgc3Ryb2tlPSIjRjk4MjQ0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==) 8 2, pointer",
+          "--cursor-pointerActive": "url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzMiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMyAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwLjMwMDcgMTYuNDEwMkwxMC4yOTkxIDE2LjQxMTFDMTAuMTk4NSAxNi40NjUgMTAuMDc4OCAxNi40NzMyIDkuOTczMiAxNi40MzY2TDguNDQwODggMTQuNzUyOUM4LjA0MjUyIDE0LjI2MDkgNy4wMjU5MSAxMy43MDY1IDUuNzMzMjYgMTQuMzg3M0M1LjI0NjI0IDE0LjY0MzggNC45NzY1MyAxNS4wNTIgNC44OTE5NCAxNS41MTRDNC44MTM0MiAxNS45NDI5IDQuODk5ODMgMTYuMzc5NSA1LjAyNDcyIDE2Ljc0NjFDNS4yNzM3MSAxNy40NzcgNS43NTgyNCAxOC4xNjQ5IDYuMDM5NjggMTguNDY0QzYuOTQzOTEgMTkuNDI0NyA4LjUyODQgMjEuNDIzNSA5LjIxNDkyIDIyLjMxMzVDOS4yMzAxMiAyMi4zMzMyIDkuMjQ2NTQgMjIuMzUxOSA5LjI2NDA3IDIyLjM2OTZDOS44NTQwNiAyMi45NjQyIDEwLjgyODkgMjMuODUyOSAxMS44NDk5IDI0LjU5NzhDMTIuMzYwMiAyNC45NzAxIDEyLjg5NDggMjUuMzE1OCAxMy40MDc4IDI1LjU3MDlDMTMuOTA3OSAyNS44MTk1IDE0LjQ0NzMgMjYuMDEyNyAxNC45NTA3IDI2LjAxMjdIMTcuODQ5MUgxNy44NDk1QzE5LjUzOTYgMjYuMDExNCAyMS4xNjI4IDI1LjM2MTcgMjIuMzYzMiAyNC4yMDM4TDIyLjM2MzcgMjQuMjAzM0MyMy41NjM1IDIzLjA0MzQgMjQuMjQ0NSAyMS40NjYzIDI0LjI0NTggMTkuODE1N0MyNC4yNDU4IDE5LjgwOSAyNC4yNDU3IDE5LjgwMjMgMjQuMjQ1NSAxOS43OTU2TDIzLjk5NTggMTIuMTQ3NEMyMy45ODk5IDExLjAyODQgMjMuMDU1MiAxMC4xNTg3IDIxLjk0NjYgMTAuMTU4N0MyMS4zMTQxIDEwLjE1ODcgMjAuODMyNCAxMC40OTE0IDIwLjUzMDcgMTAuOTE5M0MyMC4yNDUxIDExLjMyNDQgMjAuMTAzNiAxMS44MzA3IDIwLjA5NjMgMTIuMzExOEwxOS45ODQ3IDEzLjIxMDZDMTkuOTgxNyAxMy4yMzUxIDE5Ljk4MDIgMTMuMjU5OCAxOS45ODAyIDEzLjI4NDVDMTkuOTgwMiAxMy40NDc3IDE5LjkzNzQgMTMuNTM3NyAxOS45MDk2IDEzLjU3M0MxOS44OTc1IDEzLjU4ODMgMTkuODg2NyAxMy41OTYxIDE5Ljg3NTEgMTMuNjAxNkMxOS44NjMxIDEzLjYwNzMgMTkuODM1MyAxMy42MTc0IDE5Ljc4MTMgMTMuNjE3NEMxOS41NTkgMTMuNjE3NCAxOS40MTUyIDEzLjQ0OSAxOS40MTUyIDEzLjI4NDVDMTkuNDE1MiAxMy4yNTU3IDE5LjQxMzIgMTMuMjI3IDE5LjQwOSAxMy4xOTg1TDE5LjA0ODggMTAuNzExN0MxOS4wMjMxIDkuNjEwMjggMTguMDk2NyA4Ljc1OTM0IDE3LjAwMDIgOC43NTkzNEMxNi4zMjEgOC43NTkzNCAxNS44NDMyIDkuMTgyMzQgMTUuNTY1IDkuNjI5NjdDMTUuMjg4MiAxMC4wNzUgMTUuMTQ5NSAxMC42MjUyIDE1LjE0OTUgMTEuMTEzNVYxMi4zNTEzQzE1LjE0OTUgMTIuNTE0NiAxNS4xMDY3IDEyLjYwNDYgMTUuMDc5IDEyLjYzOThDMTUuMDY2OSAxMi42NTUxIDE1LjA1NjEgMTIuNjYyOSAxNS4wNDQ1IDEyLjY2ODRDMTUuMDMyNiAxMi42NzQgMTUuMDA0NyAxMi42ODQyIDE0Ljk1MDggMTIuNjg0MkMxNC43Mjg0IDEyLjY4NDIgMTQuNTg0NyAxMi41MTU4IDE0LjU4NDcgMTIuMzUxM0MxNC41ODQ3IDEyLjMxODQgMTQuNTgyIDEyLjI4NTYgMTQuNTc2NiAxMi4yNTMyTDEzLjQyNDYgNS4zMDA2NEMxMy4zOTUzIDQuMjAyNDYgMTIuNDcwNSAzLjM1NDk2IDExLjM3NjIgMy4zNTQ5NkMxMC4yNjQxIDMuMzU0OTYgOS4zMjY5OCA0LjIzMDIxIDkuMzI2OTggNS4zNTQzMkM5LjMyNjk4IDUuMzc1NzUgOS4zMjgxMyA1LjM5NzE3IDkuMzMwNDIgNS40MTg0OEwxMC40ODQ1IDE2LjE0OTVDMTAuNDcyNyAxNi4yNTIzIDEwLjQwOTEgMTYuMzUyNSAxMC4zMDA3IDE2LjQxMDJaIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjRjk4MjQ0IiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8cGF0aCBvcGFjaXR5PSIwLjQiIGQ9Ik0xMS41MzA4IDUuMzA5MkwxMi43ODg1IDEyLjQ2OTJNNi45OTc1NiAxNS43NTkyTDguOTE2ODMgMTcuOTg0Nk0xOS43MDI0IDIzLjY2MDlDMjEuNTgxNyAyMi45MTI2IDIyLjMyNzIgMjAuNzE1MSAyMi4zNDkzIDE5LjQwMzVMMjIuMjE3NSAxMi40NjkxTTE3LjQyMzEgMTAuNDA3M0wxNy42NjA3IDEyLjgyMjYiIHN0cm9rZT0iI0Y5ODI0NCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=) 8 2, pointer",
+          "--cursor-on": "url\\(\\a \\ \\ \\\t(\"data:image/png;base64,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\" ) 8 2, pointer",
+          "--cursor-off": "url\\(\\a \\ \\ \\\t(\"data:image/png;base64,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\" ) 8 2, pointer"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 0,
+        "fixed": 10,
+        "grid": 0,
+        "flex": 24,
+        "absolute": 34,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 8,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 8,
+        "animationDurations": [
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          4000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            1000,
+            11
+          ],
+          [
+            300,
+            6
+          ],
+          [
+            500,
+            3
+          ],
+          [
+            250,
+            2
+          ],
+          [
+            200,
+            2
+          ]
+        ],
+        "keyframes": [
+          "fadeIn",
+          "fadeOut",
+          "fadeOutScaleOut",
+          "reflection",
+          "brutalApparition",
+          "appearDot",
+          "appearFlash",
+          "introLeft",
+          "introRight",
+          "introVersus",
+          "inputShake",
+          "rotateLoader",
+          "shake",
+          "animBanner-b298ed6a",
+          "appearCTA",
+          "ctaEnter",
+          "ctaSlide",
+          "inputSlide",
+          "appearName",
+          "fadeInTranslateY"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 4,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 6,
+        "images": 2,
+        "iframes": 0,
+        "customCursor": true
+      },
+      "runtime": {
+        "contexts": {
+          "webgl": 2,
+          "webgl-experimental": 1,
+          "experimental-webgl": 1,
+          "2d": 20,
+          "webgl2": 1
+        },
+        "raf": 134,
+        "io": 0,
+        "ro": 1,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 4,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "No Mercy Michel",
+      "lang": "en",
+      "description": "You thought we were nice people...Step into the arena and fight! Spoiler: you'll lose."
+    },
+    "featuresBeforeScroll": {
+      "elements": 51,
+      "canvases": 0,
+      "animations": 7,
+      "hidden": 2
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 5,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 17254188,
+        "layoutCount": 13,
+        "recalcStyleCount": 188,
+        "scriptDuration": 0.169099,
+        "taskDuration": 21.503835,
+        "nodes": 917
+      },
+      "timing": {
+        "domContentLoaded": 207,
+        "load": 208,
+        "first-paint": 104,
+        "first-contentful-paint": 104
+      }
+    },
+    "network": [
+      {
+        "url": "https://no.merci-michel.com/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 30253
+      },
+      {
+        "url": "https://u.served.page/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser"
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/main.e978415037592b2b.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser"
+      },
+      {
+        "url": "https://no.merci-michel.com/en/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 30204
+      },
+      {
+        "url": "https://u.served.page/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2171
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/main.e978415037592b2b.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 425510
+      },
+      {
+        "url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzMiIGhlaWdodD0iMzMiIHZpZXdCb3g9IjAgMCAzMyAzMyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzM0MzlfMTI0ODUpIj4KPHBhdGggZD0iTTEwLjg4MTIgMjYuNzY2NkwxNi4xMjUgMjMuNDA3TDE5Ljk1NDEgMjkuMzgzNkMyMC40MzA4IDMwLjEyNzcgMjEuNDIwNCAzMC4zNDQ0IDIyLjE2NDQgMjkuODY3N0wyNC41NjU5IDI4LjMyOTFDMjUuMzA5OSAyNy44NTI0IDI1LjUyNjYgMjYuODYyOCAyNS4wNDk5IDI2LjExODhMMjEuMjIwOSAyMC4xNDIyTDI2LjQ2NDcgMTYuNzgyNUMyNy40NjU1IDE2LjE0MTQgMjcuNDQyNiAxNC42NzE1IDI2LjQyMjMgMTQuMDYxOEw4LjYxNDY4IDMuNDIwNzJDNy40ODEyOCAyLjc0MzQ0IDYuMDYxNjIgMy42NTI5OSA2LjIwMzE4IDQuOTY1NzNMOC40MjcyOCAyNS41OTA5QzguNTU0NzEgMjYuNzcyNiA5Ljg4MDQ1IDI3LjQwNzggMTAuODgxMiAyNi43NjY2WiIgZmlsbD0id2hpdGUiIHN0cm9rZT0iI0Y5ODI0NCIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggb3BhY2l0eT0iMC40IiBkPSJNOS4wODI1MiA2LjEzOTE2TDIzLjg1MTUgMTUuMDk5NU0xOS41MjU2IDIxLjI3ODlMMjIuOTg2MSAyNi43Nzg2IiBzdHJva2U9IiNGOTgyNDQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzM0MzlfMTI0ODUiPgo8cmVjdCB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIGZpbGw9IndoaXRlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLjM2MDg0IDAuMjcyNDYxKSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo=",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzMiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMyAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwLjY3MTIgMTguNDE0OEwxMC42Njk2IDE4LjQxNTdDMTAuNTI3MSAxOC40OTQxIDEwLjM1NzkgMTguNTAyOSAxMC4yMTAyIDE4LjQ0MzFMOC40MjgyNyAxNi40MzQ2QzcuOTk3NTIgMTUuODg2NSA2Ljg2NjQ1IDE1LjIzOSA1LjQxMTI1IDE2LjAyNTNDNC44NzQ1MSAxNi4zMTUzIDQuNTg1NDUgMTYuNzcwMyA0LjQ5NDYzIDE3LjI3OTJDNC40MDk0MyAxNy43NTY2IDQuNTAyNDQgMTguMjQ5MyA0LjY0MzE2IDE4LjY3MzFDNC45MjM3OCAxOS41MTgxIDUuNDcyNDYgMjAuMzE3NCA1Ljc4ODM2IDIwLjY2MTdDNi44MzM1MyAyMS44MDA5IDguNjYxMDQgMjQuMTY2MSA5LjQ1MTMzIDI1LjIxN0M5LjQ2NjIzIDI1LjIzNjkgOS40ODIzNSAyNS4yNTU3IDkuNDk5NTkgMjUuMjczNkMxMC4xNzYyIDI1Ljk3MzEgMTEuMjk0OSAyNy4wMTkzIDEyLjQ2NTggMjcuODk1NkMxMy4wNTExIDI4LjMzMzYgMTMuNjYyMyAyOC43Mzg5IDE0LjI0NzEgMjkuMDM3MkMxNC44MTg2IDI5LjMyODcgMTUuNDI2NyAyOS41NTA1IDE1Ljk4ODkgMjkuNTUwNUgxOS4zMjY1SDE5LjMyN0MyMS4yNTQ4IDI5LjU0OSAyMy4xMDMgMjguNzg4NSAyNC40NjcxIDI3LjQzODdMMjQuNDY3NiAyNy40MzgzQzI1LjgzMDMgMjYuMDg2OCAyNi42MDAyIDI0LjI1MzMgMjYuNjAxNyAyMi4zMzg1QzI2LjYwMTcgMjIuMzMyIDI2LjYwMTYgMjIuMzI1NSAyNi42MDE0IDIyLjMxOUwyNi4zMTM4IDEzLjI4MjNDMjYuMzA4MyAxMi4wMzcgMjUuMjg5NyAxMS4wMzk1IDI0LjA0NTEgMTEuMDM5NUMyMy4zNDQ5IDExLjAzOTUgMjIuODE1NyAxMS40MTYzIDIyLjQ4NDcgMTEuODk3OEMyMi4xNjg4IDEyLjM1NzUgMjIuMDEyIDEyLjkzNDQgMjIuMDA1MSAxMy40ODI3TDIxLjg3NTggMTQuNTUxMkMyMS44NzI5IDE0LjU3NTEgMjEuODcxNSAxNC41OTkyIDIxLjg3MTUgMTQuNjIzMkMyMS44NzE1IDE0LjgzNjQgMjEuODE3IDE0Ljk3MDkgMjEuNzY2MiAxNS4wMzcyQzIxLjczMDIgMTUuMDg0IDIxLjY3ODYgMTUuMTI1MyAyMS41NTE2IDE1LjEyNTNDMjEuMjYyOSAxNS4xMjUzIDIxLjAzOTEgMTQuODk1NCAyMS4wMzkxIDE0LjYyMzJDMjEuMDM5MSAxNC41OTUyIDIxLjAzNzEgMTQuNTY3MSAyMS4wMzMyIDE0LjUzOTRMMjAuNjE3MyAxMS41OTQxQzIwLjU5MjkgMTAuMzY1MyAxOS41ODE4IDkuMzg2MzYgMTguMzQ4OSA5LjM4NjM2QzE3LjYwMTYgOS4zODYzNiAxNy4wNzY5IDkuODYyNTkgMTYuNzcgMTAuMzY5QzE2LjQ2MjkgMTAuODc1NSAxNi4zMDg3IDExLjUwMzEgMTYuMzA4NyAxMi4wNTg2VjEzLjUyMDhDMTYuMzA4NyAxMy43MzQgMTYuMjU0MyAxMy44Njg2IDE2LjIwMzQgMTMuOTM0OEMxNi4xNjc1IDEzLjk4MTYgMTYuMTE1OSAxNC4wMjI5IDE1Ljk4ODkgMTQuMDIyOUMxNS43MDAzIDE0LjAyMjkgMTUuNDc2NCAxMy43OTMgMTUuNDc2NCAxMy41MjA4QzE1LjQ3NjQgMTMuNDg4OCAxNS40NzM4IDEzLjQ1NjggMTUuNDY4NyAxMy40MjUyTDE0LjE0MDggNS4yMDMzOUMxNC4xMTMxIDMuOTc3NTUgMTMuMTAzMyAzLjAwMjA1IDExLjg3MjYgMy4wMDIwNUMxMC42MjQ2IDMuMDAyMDUgOS42MDM3NyA0LjAwNTEyIDkuNjAzNzcgNS4yNTUxNUM5LjYwMzc3IDUuMjc2MDUgOS42MDQ4NiA1LjI5NjkzIDkuNjA3MDQgNS4zMTc3MUwxMC45Mzc0IDE4LjAwNzJDMTAuOTIzNiAxOC4xNzY0IDEwLjgyNDggMTguMzMwOSAxMC42NzEyIDE4LjQxNDhaIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjRjk4MjQ0IiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8cGF0aCBvcGFjaXR5PSIwLjQiIGQ9Ik0xMi4wNTA4IDUuMjAxOUwxMy40OTkxIDEzLjY2MDJNNi44MzA1NyAxNy41NDY3TDkuMDQwNzEgMjAuMTc1N00yMS40NjA4IDI2Ljg4MTJDMjMuNjI1IDI1Ljk5NzIgMjQuNDgzNCAyMy40MDEyIDI0LjUwODkgMjEuODUxOEwyNC4zNTcxIDEzLjY2MDFNMTguODM2MSAxMS4yMjQ0TDE5LjEwOTcgMTQuMDc3NiIgc3Ryb2tlPSIjRjk4MjQ0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Cetary.a076c9b537592b2b.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 21444
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/UnitedSansCondensedHeavy.dfcc432d37592b2b.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 17748
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/vendor.b00559ea37592b2b.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 199853
+      },
+      {
+        "url": "https://no.merci-michel.com/vendors/draco/draco_wasm_wrapper.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10613
+      },
+      {
+        "url": "https://no.merci-michel.com/vendors/draco/draco_decoder.wasm",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/wasm",
+        "fromCache": false,
+        "bytes": 65360
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/audiosprites.5665fa5537592b2b.m4a",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mp4",
+        "fromCache": false,
+        "bytes": 1634603
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/smoke.863350b037592b2b.vfx",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 13729
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/splash.4c8f9c3f37592b2b.vfx",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 2611
+      },
+      {
+        "url": "https://u.served.page/api/send",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 702
+      },
+      {
+        "url": "https://u.served.page/api/send",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 204,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://identitytoolkit.googleapis.com/v1/accounts:signUp?key=[secret removed]",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1187
+      },
+      {
+        "url": "https://identitytoolkit.googleapis.com/v1/accounts:signUp?key=[secret removed]",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=[secret removed]",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=[secret removed]",
+        "method": "POST",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 227
+      },
+      {
+        "url": "https://europe-west1-mm-10years.cloudfunctions.net/production-api/listIceServers",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1000
+      },
+      {
+        "url": "https://europe-west1-mm-10years.cloudfunctions.net/production-api/listIceServers",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://europe-west1-mm-10years.cloudfunctions.net/production-api/leaderboard/getLeaderboard",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 4340
+      },
+      {
+        "url": "https://europe-west1-mm-10years.cloudfunctions.net/production-api/leaderboard/getLeaderboard",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/sound-btn-on.67e1651637592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 14030
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/mini_logo.ed65b20437592b2b.avif",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 8420
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/perlin.f22cde4737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 90814
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/sprites.e69b7ee037592b2b.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 353083
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/UnitedSansRegularHeavy.89ce265237592b2b.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 18500
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/sprites.579ced6f37592b2b.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1807
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/sparks.7f5cb19c37592b2b.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 766
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/stars.ce333a9037592b2b.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 697
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/trail_1.a27bd9c337592b2b.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 770
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/trail_2.2490a38f37592b2b.json",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 765
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/envmap.61959e0037592b2b.hdr",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/vnd.radiance",
+        "fromCache": false,
+        "bytes": 325640
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/arm.c3f558d237592b2b.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 254772
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/ring.4c8e2fc537592b2b.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 97995
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/logo.98da83c937592b2b.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 12685
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/sparks.1b4804e137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 98080
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/stars.182277ac37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 31498
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/trail_1.2a4cb58137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 54475
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/trail_2.fd33493c37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 35258
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/blue-noise.5c5463f037592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 49130
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/base.a917b64137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 68734
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/needle.9bf295f237592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 45819
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/pivot.6fd587a237592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 104720
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/smoke.7812c2dd37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 214187
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/tone.49bc520737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 806448
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/normal.cacdf8d237592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 1520513
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/orm.637b38b137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 975887
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/veins.33b8c4b537592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 9216
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/bake.288b7c0937592b2b.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 679625
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/map.5e0ac2dc37592b2b.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 285520
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/michel.ca50093837592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 150223
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/data.2e1a4b9637592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 462
+      },
+      {
+        "url": "blob:https://no.merci-michel.com/b2b38905-0230-4356-93e8-fd0f4645f660",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://no.merci-michel.com/b2b38905-0230-4356-93e8-fd0f4645f660",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/heat-noise.4d0c988637592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 101547
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/accessories.6402c25a37592b2b.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 317820
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/bandage.423b9d0137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 35265
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/bandana.ba89572737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 62997
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/bracelet.f2ffe7cd37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 49330
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/chain.41fef2ba37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 61577
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/crown.a162bac737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 45017
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/diamond.0d74bbf337592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 39534
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/nails.44bf9a8137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 36221
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/pinkyring.3abe6d6937592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 70420
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/ring.5e30ea4e37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 53785
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/rolex.016f7ec237592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 65059
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/404.c208f95737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 10121
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Care.48bc241137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 12971
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Carp.376492d537592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 29710
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Cat.ac4b946e37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 18082
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Cat2.9ea3a16a37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 16657
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Champi.c79e519b37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 18195
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Coeur.cc590a9437592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 12349
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Dauphin.399f004537592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 11824
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Dead.8cdb96c837592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 17325
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Dice.6612d09837592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 17554
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Dogo.ec64c2eb37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 18549
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Elan.937c953437592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 14710
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Etchebest.f886e75837592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 18515
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Exigence.43ac6d4737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 9372
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/GameOver.51d266a337592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 16703
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Gamer.c2f5356f37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 15586
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Garance.8dcea75d37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 17001
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Ghost.057cfbb037592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 12930
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Ghost2.f5d51a0937592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 17717
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Groom.8969cd3037592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 19974
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Hermes2.136a9ac237592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 19396
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Invader.9b7e31d037592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 17343
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Invader2.8ebb174b37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 16603
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/KAIZEN.98945c4937592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 13143
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/LAGENCE.1079b54d37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 15336
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/LoveMichel.b4861aed37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 20927
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Majinboo.10b2c2c537592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 9565
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Majo.379ee90637592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 36400
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Marco.5073045437592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 21860
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Mario.6909721837592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 23531
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/MickeyHand.e1e45b8437592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 9994
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Minecraft.c7da9c6a37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 16129
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Nerd.443857d537592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 19005
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Nerd2.c3186f7f37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 21686
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Ordi.9a958aaf37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 22092
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Ouch.39d7667637592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 12135
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Papillon.660b20e837592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 16498
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Red.42fdf60837592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 12646
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/RedBull1.4fc92b6b37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 17362
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Sonic.682a31aa37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 17014
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Star.97539b0f37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 15150
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Sun.d6fb29f137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 13473
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Tired.6edebe1f37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 14213
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/UFO.a74e1fde37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 15945
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/USB.2e45410637592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 14555
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/aigle.8b176cc637592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 18981
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/anchor.c0fda85e37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 18707
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/bear.1648aec437592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 17828
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/bone.30aa293c37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 11568
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/croissant.37b93ee137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 13622
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/scorpio.fc6d77ae37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 16689
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/skull.d1cc5c2137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 22898
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/snake.4b1c81e937592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 23102
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Ad.39f25f5a37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 15243
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Antoine.7904429e37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 13537
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Antoine2.b417bacd37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 17057
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Arno.545aafe337592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 16695
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Astrid.3c6879b737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 15963
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Etidou.a52dc34937592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 11456
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Jael.a41c5c1e37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 27816
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Jean.6e54920937592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 29061
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Lou.a5d5392637592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 15991
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Marie.824cd3e437592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 28268
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Math.b31b834837592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 20856
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Nikita.a2263bf837592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 29814
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_PF.46a1ae6937592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 10449
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Paul.a52067eb37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 17807
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Roro.5f4a3bd437592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 16455
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Rorope.0d208eb637592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 28986
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Rorope2.2e0d99dc37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 20396
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Taz.b2f5904b37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 40760
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_Tonio.17f91e8337592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 16014
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_VictorC.739d3a3f37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 16861
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/team_VictorJ.608fb24e37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 10701
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/tribal.d273feca37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 16754
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Anchor.6b227d6537592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 4524
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/BadLuck.a05abfa837592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 8335
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Bandage.ddbdb16937592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7829
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/BarCode.9b53edda37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 10051
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Battery.bd80158637592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 4486
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Bird.92ee54ae37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5532
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Bonbon.4614421c37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 6963
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/CarpeDiem.a8a7488237592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 8171
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Croissantm.5ec0dc7f37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5781
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Crossed.4a682e0137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 6203
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Cube.50af2a7737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 9659
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Cupcake.0469b46337592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7440
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Diamond.4ca1dc6f37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7017
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Dogom.8816f88137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3477
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Doodle.118050a937592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5081
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Eye.9c99bb4f37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7293
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Flame-1.a4bad3db37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 8163
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Gameboy.46e1ea9637592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 9050
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Geek.65450d5837592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5031
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Glasses.591b661237592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 4007
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Kitty.441f0dc637592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7079
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Manette.8ea9df4137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 9370
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/NoRagrets.f26a18cb37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 6095
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Nopain.255fbf2437592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 6234
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Ordim.f679f23f37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 11293
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Peace.597e089e37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 8291
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Pizza.114a551437592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7727
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/RIP.d1c5aaa037592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7939
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Radium.c01f3d5937592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 9845
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Stars.894be28937592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 6010
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Switch.d04dcf0737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 6316
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Sword.072f6ddf37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 8139
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/ThumbUp.2ce552f237592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7129
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Time.5579ccdb37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 8187
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/TonioM.4beed1e537592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7389
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Triforce.d36c217937592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5784
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/USBm.e7a2d3b737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 6872
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Ufo.ffe3928b37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 6294
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Ufo2.fb777d5437592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 8328
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Vin.fddab27437592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7458
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Wifi.8b9a23eb37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7127
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/WolfCute.b9bc711337592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7107
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Zizipull.31ab72c137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 10458
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/bulles.434345a037592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5960
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/chinois.5cdb741c37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 6046
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/compass.2c8b80ca37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 8477
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/etidoum.f05246a237592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5562
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/eyes.ac6103bf37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5611
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/flame.57543b6b37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 5596
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/papillonm.4232b43137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7386
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/plumes.d09f657737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 6877
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/wolf.8641767137592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 7847
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Baguette.33b299ae37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2270
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Bithdate.3ae6562437592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2643
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Croissants.d73930f837592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2766
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Cursor.a7621abc37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2752
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Dices.b68f133e37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3858
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Escargot.b70fc3b337592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3544
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Flash.af46e83c37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 1617
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/MM.181b204037592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2706
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Pizza2.3662570637592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3833
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Skull2.c8985dc737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3604
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Switchs.c85ee8e337592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3291
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Vins.370f82e437592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3128
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/Vitality.5dea520f37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3098
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/coastal.e0aa2da837592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2453
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/coeur.7694ff6237592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2667
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/etidous.e71b862737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2613
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/fire.f41d4fba37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 2329
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/greenpark.c85e914737592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 4408
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/kode.7acb588f37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3294
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/moustache.82ccb9f537592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 1373
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/pico.837e9eeb37592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3716
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/seeds.f78c208337592b2b.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 3081
+      },
+      {
+        "url": "blob:https://no.merci-michel.com/b2b38905-0230-4356-93e8-fd0f4645f660",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://no.merci-michel.com/b2b38905-0230-4356-93e8-fd0f4645f660",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "spinner",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-1",
+        "duration": 1000,
+        "delay": 300,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-1",
+        "duration": 1000,
+        "delay": 300,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-1",
+        "duration": 1000,
+        "delay": 450,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-1",
+        "duration": 1000,
+        "delay": 150,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-1",
+        "duration": 1000,
+        "delay": 150,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-1",
+        "duration": 1000,
+        "delay": 450,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "animBanner-82bfcde3",
+        "duration": 4000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 700,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.55, 0, 0.1, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.645, 0.045, 0.355, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, -0.5, 0.65, 1.25)"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "appearCTAPreload",
+        "duration": 350,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000CC080000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A02000CC080000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2b6c02c2bc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2b6c02c2bc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2b6c02c2bc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x2b6c02c2bc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://u.served.page/script.js",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://no.merci-michel.com/assets/main.e978415037592b2b.js",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 4
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 5671,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 383,
+      "typography": {
+        "families": [
+          [
+            "UnitedSansCondensed",
+            17
+          ],
+          [
+            "Cetary",
+            2
+          ],
+          [
+            "UnitedSansRegular",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "900",
+            12
+          ],
+          [
+            "100",
+            9
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            19
+          ]
+        ],
+        "sizeMin": 10,
+        "sizeMedian": 14,
+        "sizeMax": 24.375,
+        "sizeMaxVw": 6.3,
+        "scaleRatio": 1.7,
+        "letterSpacingMean": 0.138,
+        "loadedFonts": [
+          {
+            "family": "Cetary",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "UnitedSansRegular",
+            "weight": "900",
+            "style": "normal"
+          },
+          {
+            "family": "UnitedSansCondensed",
+            "weight": "900",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 21
+      },
+      "color": {
+        "background": "rgb(62, 160, 241)",
+        "backgroundLuminance": 0.3251661820486524,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            346
+          ],
+          [
+            "rgb(89, 167, 211)",
+            2
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            48
+          ],
+          [
+            "rgb(85, 85, 85)",
+            29
+          ],
+          [
+            "rgb(0, 0, 0)",
+            6
+          ],
+          [
+            "rgb(70, 157, 206)",
+            5
+          ]
+        ],
+        "meanSaturation": 0.29,
+        "rootVars": {
+          "--base-text": "calc((22px) * var(--h-demult, 1))",
+          "--padding": "calc(var(--base-text))",
+          "--cursor-auto": "url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzMiIGhlaWdodD0iMzMiIHZpZXdCb3g9IjAgMCAzMyAzMyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzM0MzlfMTI0ODUpIj4KPHBhdGggZD0iTTEwLjg4MTIgMjYuNzY2NkwxNi4xMjUgMjMuNDA3TDE5Ljk1NDEgMjkuMzgzNkMyMC40MzA4IDMwLjEyNzcgMjEuNDIwNCAzMC4zNDQ0IDIyLjE2NDQgMjkuODY3N0wyNC41NjU5IDI4LjMyOTFDMjUuMzA5OSAyNy44NTI0IDI1LjUyNjYgMjYuODYyOCAyNS4wNDk5IDI2LjExODhMMjEuMjIwOSAyMC4xNDIyTDI2LjQ2NDcgMTYuNzgyNUMyNy40NjU1IDE2LjE0MTQgMjcuNDQyNiAxNC42NzE1IDI2LjQyMjMgMTQuMDYxOEw4LjYxNDY4IDMuNDIwNzJDNy40ODEyOCAyLjc0MzQ0IDYuMDYxNjIgMy42NTI5OSA2LjIwMzE4IDQuOTY1NzNMOC40MjcyOCAyNS41OTA5QzguNTU0NzEgMjYuNzcyNiA5Ljg4MDQ1IDI3LjQwNzggMTAuODgxMiAyNi43NjY2WiIgZmlsbD0id2hpdGUiIHN0cm9rZT0iI0Y5ODI0NCIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggb3BhY2l0eT0iMC40IiBkPSJNOS4wODI1MiA2LjEzOTE2TDIzLjg1MTUgMTUuMDk5NU0xOS41MjU2IDIxLjI3ODlMMjIuOTg2MSAyNi43Nzg2IiBzdHJva2U9IiNGOTgyNDQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzM0MzlfMTI0ODUiPgo8cmVjdCB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIGZpbGw9IndoaXRlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLjM2MDg0IDAuMjcyNDYxKSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo=) 8 2, auto",
+          "--cursor-pointer": "url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzMiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMyAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwLjY3MTIgMTguNDE0OEwxMC42Njk2IDE4LjQxNTdDMTAuNTI3MSAxOC40OTQxIDEwLjM1NzkgMTguNTAyOSAxMC4yMTAyIDE4LjQ0MzFMOC40MjgyNyAxNi40MzQ2QzcuOTk3NTIgMTUuODg2NSA2Ljg2NjQ1IDE1LjIzOSA1LjQxMTI1IDE2LjAyNTNDNC44NzQ1MSAxNi4zMTUzIDQuNTg1NDUgMTYuNzcwMyA0LjQ5NDYzIDE3LjI3OTJDNC40MDk0MyAxNy43NTY2IDQuNTAyNDQgMTguMjQ5MyA0LjY0MzE2IDE4LjY3MzFDNC45MjM3OCAxOS41MTgxIDUuNDcyNDYgMjAuMzE3NCA1Ljc4ODM2IDIwLjY2MTdDNi44MzM1MyAyMS44MDA5IDguNjYxMDQgMjQuMTY2MSA5LjQ1MTMzIDI1LjIxN0M5LjQ2NjIzIDI1LjIzNjkgOS40ODIzNSAyNS4yNTU3IDkuNDk5NTkgMjUuMjczNkMxMC4xNzYyIDI1Ljk3MzEgMTEuMjk0OSAyNy4wMTkzIDEyLjQ2NTggMjcuODk1NkMxMy4wNTExIDI4LjMzMzYgMTMuNjYyMyAyOC43Mzg5IDE0LjI0NzEgMjkuMDM3MkMxNC44MTg2IDI5LjMyODcgMTUuNDI2NyAyOS41NTA1IDE1Ljk4ODkgMjkuNTUwNUgxOS4zMjY1SDE5LjMyN0MyMS4yNTQ4IDI5LjU0OSAyMy4xMDMgMjguNzg4NSAyNC40NjcxIDI3LjQzODdMMjQuNDY3NiAyNy40MzgzQzI1LjgzMDMgMjYuMDg2OCAyNi42MDAyIDI0LjI1MzMgMjYuNjAxNyAyMi4zMzg1QzI2LjYwMTcgMjIuMzMyIDI2LjYwMTYgMjIuMzI1NSAyNi42MDE0IDIyLjMxOUwyNi4zMTM4IDEzLjI4MjNDMjYuMzA4MyAxMi4wMzcgMjUuMjg5NyAxMS4wMzk1IDI0LjA0NTEgMTEuMDM5NUMyMy4zNDQ5IDExLjAzOTUgMjIuODE1NyAxMS40MTYzIDIyLjQ4NDcgMTEuODk3OEMyMi4xNjg4IDEyLjM1NzUgMjIuMDEyIDEyLjkzNDQgMjIuMDA1MSAxMy40ODI3TDIxLjg3NTggMTQuNTUxMkMyMS44NzI5IDE0LjU3NTEgMjEuODcxNSAxNC41OTkyIDIxLjg3MTUgMTQuNjIzMkMyMS44NzE1IDE0LjgzNjQgMjEuODE3IDE0Ljk3MDkgMjEuNzY2MiAxNS4wMzcyQzIxLjczMDIgMTUuMDg0IDIxLjY3ODYgMTUuMTI1MyAyMS41NTE2IDE1LjEyNTNDMjEuMjYyOSAxNS4xMjUzIDIxLjAzOTEgMTQuODk1NCAyMS4wMzkxIDE0LjYyMzJDMjEuMDM5MSAxNC41OTUyIDIxLjAzNzEgMTQuNTY3MSAyMS4wMzMyIDE0LjUzOTRMMjAuNjE3MyAxMS41OTQxQzIwLjU5MjkgMTAuMzY1MyAxOS41ODE4IDkuMzg2MzYgMTguMzQ4OSA5LjM4NjM2QzE3LjYwMTYgOS4zODYzNiAxNy4wNzY5IDkuODYyNTkgMTYuNzcgMTAuMzY5QzE2LjQ2MjkgMTAuODc1NSAxNi4zMDg3IDExLjUwMzEgMTYuMzA4NyAxMi4wNTg2VjEzLjUyMDhDMTYuMzA4NyAxMy43MzQgMTYuMjU0MyAxMy44Njg2IDE2LjIwMzQgMTMuOTM0OEMxNi4xNjc1IDEzLjk4MTYgMTYuMTE1OSAxNC4wMjI5IDE1Ljk4ODkgMTQuMDIyOUMxNS43MDAzIDE0LjAyMjkgMTUuNDc2NCAxMy43OTMgMTUuNDc2NCAxMy41MjA4QzE1LjQ3NjQgMTMuNDg4OCAxNS40NzM4IDEzLjQ1NjggMTUuNDY4NyAxMy40MjUyTDE0LjE0MDggNS4yMDMzOUMxNC4xMTMxIDMuOTc3NTUgMTMuMTAzMyAzLjAwMjA1IDExLjg3MjYgMy4wMDIwNUMxMC42MjQ2IDMuMDAyMDUgOS42MDM3NyA0LjAwNTEyIDkuNjAzNzcgNS4yNTUxNUM5LjYwMzc3IDUuMjc2MDUgOS42MDQ4NiA1LjI5NjkzIDkuNjA3MDQgNS4zMTc3MUwxMC45Mzc0IDE4LjAwNzJDMTAuOTIzNiAxOC4xNzY0IDEwLjgyNDggMTguMzMwOSAxMC42NzEyIDE4LjQxNDhaIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjRjk4MjQ0IiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8cGF0aCBvcGFjaXR5PSIwLjQiIGQ9Ik0xMi4wNTA4IDUuMjAxOUwxMy40OTkxIDEzLjY2MDJNNi44MzA1NyAxNy41NDY3TDkuMDQwNzEgMjAuMTc1N00yMS40NjA4IDI2Ljg4MTJDMjMuNjI1IDI1Ljk5NzIgMjQuNDgzNCAyMy40MDEyIDI0LjUwODkgMjEuODUxOEwyNC4zNTcxIDEzLjY2MDFNMTguODM2MSAxMS4yMjQ0TDE5LjEwOTcgMTQuMDc3NiIgc3Ryb2tlPSIjRjk4MjQ0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==) 8 2, pointer",
+          "--cursor-pointerActive": "url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzMiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMyAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwLjMwMDcgMTYuNDEwMkwxMC4yOTkxIDE2LjQxMTFDMTAuMTk4NSAxNi40NjUgMTAuMDc4OCAxNi40NzMyIDkuOTczMiAxNi40MzY2TDguNDQwODggMTQuNzUyOUM4LjA0MjUyIDE0LjI2MDkgNy4wMjU5MSAxMy43MDY1IDUuNzMzMjYgMTQuMzg3M0M1LjI0NjI0IDE0LjY0MzggNC45NzY1MyAxNS4wNTIgNC44OTE5NCAxNS41MTRDNC44MTM0MiAxNS45NDI5IDQuODk5ODMgMTYuMzc5NSA1LjAyNDcyIDE2Ljc0NjFDNS4yNzM3MSAxNy40NzcgNS43NTgyNCAxOC4xNjQ5IDYuMDM5NjggMTguNDY0QzYuOTQzOTEgMTkuNDI0NyA4LjUyODQgMjEuNDIzNSA5LjIxNDkyIDIyLjMxMzVDOS4yMzAxMiAyMi4zMzMyIDkuMjQ2NTQgMjIuMzUxOSA5LjI2NDA3IDIyLjM2OTZDOS44NTQwNiAyMi45NjQyIDEwLjgyODkgMjMuODUyOSAxMS44NDk5IDI0LjU5NzhDMTIuMzYwMiAyNC45NzAxIDEyLjg5NDggMjUuMzE1OCAxMy40MDc4IDI1LjU3MDlDMTMuOTA3OSAyNS44MTk1IDE0LjQ0NzMgMjYuMDEyNyAxNC45NTA3IDI2LjAxMjdIMTcuODQ5MUgxNy44NDk1QzE5LjUzOTYgMjYuMDExNCAyMS4xNjI4IDI1LjM2MTcgMjIuMzYzMiAyNC4yMDM4TDIyLjM2MzcgMjQuMjAzM0MyMy41NjM1IDIzLjA0MzQgMjQuMjQ0NSAyMS40NjYzIDI0LjI0NTggMTkuODE1N0MyNC4yNDU4IDE5LjgwOSAyNC4yNDU3IDE5LjgwMjMgMjQuMjQ1NSAxOS43OTU2TDIzLjk5NTggMTIuMTQ3NEMyMy45ODk5IDExLjAyODQgMjMuMDU1MiAxMC4xNTg3IDIxLjk0NjYgMTAuMTU4N0MyMS4zMTQxIDEwLjE1ODcgMjAuODMyNCAxMC40OTE0IDIwLjUzMDcgMTAuOTE5M0MyMC4yNDUxIDExLjMyNDQgMjAuMTAzNiAxMS44MzA3IDIwLjA5NjMgMTIuMzExOEwxOS45ODQ3IDEzLjIxMDZDMTkuOTgxNyAxMy4yMzUxIDE5Ljk4MDIgMTMuMjU5OCAxOS45ODAyIDEzLjI4NDVDMTkuOTgwMiAxMy40NDc3IDE5LjkzNzQgMTMuNTM3NyAxOS45MDk2IDEzLjU3M0MxOS44OTc1IDEzLjU4ODMgMTkuODg2NyAxMy41OTYxIDE5Ljg3NTEgMTMuNjAxNkMxOS44NjMxIDEzLjYwNzMgMTkuODM1MyAxMy42MTc0IDE5Ljc4MTMgMTMuNjE3NEMxOS41NTkgMTMuNjE3NCAxOS40MTUyIDEzLjQ0OSAxOS40MTUyIDEzLjI4NDVDMTkuNDE1MiAxMy4yNTU3IDE5LjQxMzIgMTMuMjI3IDE5LjQwOSAxMy4xOTg1TDE5LjA0ODggMTAuNzExN0MxOS4wMjMxIDkuNjEwMjggMTguMDk2NyA4Ljc1OTM0IDE3LjAwMDIgOC43NTkzNEMxNi4zMjEgOC43NTkzNCAxNS44NDMyIDkuMTgyMzQgMTUuNTY1IDkuNjI5NjdDMTUuMjg4MiAxMC4wNzUgMTUuMTQ5NSAxMC42MjUyIDE1LjE0OTUgMTEuMTEzNVYxMi4zNTEzQzE1LjE0OTUgMTIuNTE0NiAxNS4xMDY3IDEyLjYwNDYgMTUuMDc5IDEyLjYzOThDMTUuMDY2OSAxMi42NTUxIDE1LjA1NjEgMTIuNjYyOSAxNS4wNDQ1IDEyLjY2ODRDMTUuMDMyNiAxMi42NzQgMTUuMDA0NyAxMi42ODQyIDE0Ljk1MDggMTIuNjg0MkMxNC43Mjg0IDEyLjY4NDIgMTQuNTg0NyAxMi41MTU4IDE0LjU4NDcgMTIuMzUxM0MxNC41ODQ3IDEyLjMxODQgMTQuNTgyIDEyLjI4NTYgMTQuNTc2NiAxMi4yNTMyTDEzLjQyNDYgNS4zMDA2NEMxMy4zOTUzIDQuMjAyNDYgMTIuNDcwNSAzLjM1NDk2IDExLjM3NjIgMy4zNTQ5NkMxMC4yNjQxIDMuMzU0OTYgOS4zMjY5OCA0LjIzMDIxIDkuMzI2OTggNS4zNTQzMkM5LjMyNjk4IDUuMzc1NzUgOS4zMjgxMyA1LjM5NzE3IDkuMzMwNDIgNS40MTg0OEwxMC40ODQ1IDE2LjE0OTVDMTAuNDcyNyAxNi4yNTIzIDEwLjQwOTEgMTYuMzUyNSAxMC4zMDA3IDE2LjQxMDJaIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjRjk4MjQ0IiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8cGF0aCBvcGFjaXR5PSIwLjQiIGQ9Ik0xMS41MzA4IDUuMzA5MkwxMi43ODg1IDEyLjQ2OTJNNi45OTc1NiAxNS43NTkyTDguOTE2ODMgMTcuOTg0Nk0xOS43MDI0IDIzLjY2MDlDMjEuNTgxNyAyMi45MTI2IDIyLjMyNzIgMjAuNzE1MSAyMi4zNDkzIDE5LjQwMzVMMjIuMjE3NSAxMi40NjkxTTE3LjQyMzEgMTAuNDA3M0wxNy42NjA3IDEyLjgyMjYiIHN0cm9rZT0iI0Y5ODI0NCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=) 8 2, pointer",
+          "--cursor-on": "url\\(\\a \\ \\ \\\t(\"data:image/png;base64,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\" ) 8 2, pointer",
+          "--cursor-off": "url\\(\\a \\ \\ \\\t(\"data:image/png;base64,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\" ) 8 2, pointer"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 3,
+        "sticky": 0,
+        "fixed": 10,
+        "grid": 0,
+        "flex": 23,
+        "absolute": 34,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            6,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 8,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 8,
+        "animationDurations": [
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          4000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            1000,
+            11
+          ],
+          [
+            300,
+            6
+          ],
+          [
+            500,
+            3
+          ],
+          [
+            250,
+            2
+          ],
+          [
+            200,
+            2
+          ]
+        ],
+        "keyframes": [
+          "fadeIn",
+          "fadeOut",
+          "fadeOutScaleOut",
+          "reflection",
+          "brutalApparition",
+          "appearDot",
+          "appearFlash",
+          "introLeft",
+          "introRight",
+          "introVersus",
+          "inputShake",
+          "rotateLoader",
+          "shake",
+          "animBanner-b298ed6a",
+          "appearCTA",
+          "ctaEnter",
+          "ctaSlide",
+          "inputSlide",
+          "appearName",
+          "fadeInTranslateY"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 3,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 6,
+        "images": 2,
+        "iframes": 0,
+        "customCursor": true
+      },
+      "runtime": {
+        "contexts": {
+          "webgl": 2,
+          "webgl-experimental": 1,
+          "experimental-webgl": 1,
+          "2d": 24,
+          "webgl2": 1
+        },
+        "raf": 138,
+        "io": 0,
+        "ro": 1,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 4,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": true,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "No Mercy Michel",
+      "lang": "en",
+      "description": "You thought we were nice people...Step into the arena and fight! Spoiler: you'll lose."
+    },
+    "featuresBeforeScroll": {
+      "elements": 383,
+      "canvases": 1,
+      "animations": 9,
+      "hidden": 4
+    },
+    "scrollReveal": 1,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 17885528,
+        "layoutCount": 12,
+        "recalcStyleCount": 149,
+        "scriptDuration": 0.057183,
+        "taskDuration": 3.254734,
+        "nodes": 902
+      },
+      "timing": {
+        "domContentLoaded": 146,
+        "load": 148,
+        "first-paint": 72,
+        "first-contentful-paint": 72
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "spinner",
+        "duration": 1000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-1",
+        "duration": 1000,
+        "delay": 300,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-1",
+        "duration": 1000,
+        "delay": 300,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-1",
+        "duration": 1000,
+        "delay": 450,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-1",
+        "duration": 1000,
+        "delay": 150,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-1",
+        "duration": 1000,
+        "delay": 150,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "dot-1",
+        "duration": 1000,
+        "delay": 450,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "animBanner-82bfcde3",
+        "duration": 4000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0A02000CC080000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D02000CC080000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://no.merci-michel.com/assets/main.e978415037592b2b.js",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://u.served.page/script.js",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 4
+    }
+  }
+}

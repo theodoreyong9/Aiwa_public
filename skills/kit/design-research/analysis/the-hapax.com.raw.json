@@ -1,0 +1,1429 @@
+{
+  "url": "https://the-hapax.com/en/",
+  "at": "2026-12-21T12:06:57.471Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 397670,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 215,
+      "typography": {
+        "families": [
+          [
+            "Maze Cossette Texte",
+            3
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            3
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 14,
+        "sizeMedian": 14,
+        "sizeMax": 16,
+        "sizeMaxVw": 1.1,
+        "scaleRatio": 1.1,
+        "letterSpacingMean": 0,
+        "loadedFonts": [
+          {
+            "family": "claus",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "Maze Cossette Texte",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Narrator-claus-light-title-10000",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "Narrator-claus-light",
+            "weight": "normal",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 3
+      },
+      "color": {
+        "background": "rgb(60, 63, 52)",
+        "backgroundLuminance": 0.047636057095829264,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            5184
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            23
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--font-dm-mono": "\"DM Mono\",ui-monospace,SFMono-Regular,Menlo,monospace",
+          "--base-font-size": "16px",
+          "--ease-elastic": "cubic-bezier(.32,1.259,.375,1.15)",
+          "--ease-snappy": "cubic-bezier(.694,.048,.335,1)",
+          "--ease-cubic-snap": "cubic-bezier(1,0,.175,1)",
+          "--ease-bounce": "cubic-bezier(.3,1.4,.5,.9)",
+          "--ease-power4": "cubic-bezier(.215,.61,.355,1)",
+          "--ease-soft": "cubic-bezier(.165,.84,.44,1)",
+          "--ease-snap": "cubic-bezier(0,.49,.09,.97)",
+          "--ease-sosoft": "cubic-bezier(.215,.61,.355,1)",
+          "--z-god": "420",
+          "--z-memory-transition": "1500",
+          "--z-stage-loading": "1550",
+          "--z-room-pause": "1600",
+          "--z-room-menu": "1650",
+          "--z-reward-overlay": "1700",
+          "--z-nav": "90",
+          "--z-default": "1",
+          "--z-behind": "-1",
+          "--font-inter-tight": "\"Maze Cossette Texte\",Arial,sans-serif",
+          "--font-inter": "var(--font-inter-tight)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 8,
+        "sticky": 0,
+        "fixed": 7,
+        "grid": 9,
+        "flex": 25,
+        "absolute": 29,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            11,
+            4
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            72,
+            1
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            29,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          30000,
+          30000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            500,
+            26
+          ],
+          [
+            350,
+            2
+          ],
+          [
+            620,
+            1
+          ],
+          [
+            900,
+            1
+          ],
+          [
+            300,
+            1
+          ]
+        ],
+        "keyframes": [
+          "SceneTitle_logoReveal__4VWlq",
+          "NicheRoomOverlay_nicheCloudDrift__5iLye",
+          "PaperInteractionIndicator_label-rise__mrg1z",
+          "PaperInteractionIndicator_appear__RuZNF",
+          "PaperInteractionIndicator_ring-appear__i2G1N",
+          "PaperInteractionIndicator_attention__qYO0H",
+          "AutomaticEclipse_islandCloudDrift__DTAwi"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 13,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 0
+          }
+        ],
+        "videos": [],
+        "svg": 4,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 3,
+          "2d": 1,
+          "webgl": 37
+        },
+        "raf": 303,
+        "io": 1,
+        "ro": 9,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 2,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "The Hapax",
+      "lang": "en",
+      "description": "Descend into the Baori beneath an eclipsing sun. Four rooms lead you through flying pages, night races, cosmic phenomena and the waters of Charon."
+    },
+    "featuresBeforeScroll": {
+      "elements": 171,
+      "canvases": 4,
+      "animations": 2,
+      "hidden": 10
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 15160880,
+        "layoutCount": 66,
+        "recalcStyleCount": 272,
+        "scriptDuration": 9.68692,
+        "taskDuration": 389.93841,
+        "nodes": 490
+      },
+      "timing": {
+        "domContentLoaded": 1338,
+        "load": 2460,
+        "first-paint": 1340,
+        "first-contentful-paint": 2532
+      }
+    },
+    "network": [
+      {
+        "url": "https://the-hapax.com/en/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 6723
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/media/d0a97cddb04cc9a2-s.p.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 16223
+      },
+      {
+        "url": "https://the-hapax.com/fonts/CossetteTexte-Regular.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 26932
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/css/b31f887d46547b3c.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 652
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/css/bab5de186bf78691.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 954
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/css/12da7169e7350f90.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 7952
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/css/89d6324c5753b755.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 6527
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/css/9eb75eb7be43a2e1.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1821
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/css/b3937ad4d6a4bfd8.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 5155
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/css/f4e54fa1af034eff.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 16389
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/webpack-4dc84cbc12b52e69.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4156
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/4bd1b696-94d31273b59fd8f1.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 65719
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/6220-d3f6ffd4f01cbf5f.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 77934
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/main-app-acc2ecfb827fb16e.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2304
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/c15bf2b0-b64c277cadcc1b77.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 21327
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/bd904a5c-af5dc39a7b1b7168.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 102877
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/b536a0f1-2ad02db56ac3ed8a.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 90427
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/4919-8ed1cd9b82a9f1eb.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 8952
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/2410-fcae2b7416e794cc.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2103
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/3981-36e7777f30f49ff3.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6325
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/4725-c6d565dcd4a4d624.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3232
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/5003-1b9556e1b0b55e33.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6065
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/5127-e7671beb2973ec75.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5430
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/8106-5e3658102a173136.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6577
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/579-0a09a2d7c93fd09c.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7216
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/2836-2b61de02521e4f04.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4361
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/7049-022c3c172fd95efc.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6707
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/1-e0c82e4b5a978933.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5904
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/app/%5Blocale%5D/layout-80d2e444e9a099a0.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 10424
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/5238-df516424da02551a.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4388
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/app/%5Blocale%5D/not-found-cd70479c23ca1dd2.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 791
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/3549-69a9c445025b222d.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3551
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/2476-7e36a4bc0abd9560.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7857
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/6554-1bba2292d48e49fc.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 11988
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/app/%5Blocale%5D/page-aa5579f059450127.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5486
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/css/f1fb96b4e31ebc3b.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1373
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/1259.477d3a3fc56e0829.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 17422
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/media/6fdd3fe0e2339bb3-s.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 68985
+      },
+      {
+        "url": "https://the-hapax.com/219413c95b3cb528/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7905
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/72c373f8.e692ccdae7026f58.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 48615
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/0f8af13e.f98cbb7dad472e30.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 29922
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/1446.bd6449445a22f668.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 27611
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/2541.af515cdf339c2338.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 1886
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/8550.cf89906fe79db554.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6808
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/7110.3723ff99b4438743.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16040
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/7998.1f27d332f099be19.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16659
+      },
+      {
+        "url": "https://the-hapax.com/_next/static/chunks/2909.2628655b67c93602.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 81096
+      },
+      {
+        "url": "https://the-hapax.com/models/jupiter-like-planet-lod-b.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 309531
+      },
+      {
+        "url": "https://the-hapax.com/models/temple/candles-runtime.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 25388
+      },
+      {
+        "url": "https://the-hapax.com/models/temple/torch-data512.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 504726
+      },
+      {
+        "url": "https://the-hapax.com/models/temple-web.glb?v=eb81879104a63f55c5351ec270d1ff0785cb41f8be00bc5ed84b5b74dd5611bf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 810701
+      },
+      {
+        "url": "https://the-hapax.com/models/temple-shadow-lod.glb?v=8543cdefb567b7ee18f1d3fed19577dd011d456c17e09339c80dbdedbe03b5d9",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 746534
+      },
+      {
+        "url": "https://the-hapax.com/paper/paper_2-home.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 89345
+      },
+      {
+        "url": "https://the-hapax.com/textures/temple/toorji-sandstone-albedo-web.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 399532
+      },
+      {
+        "url": "https://the-hapax.com/images/icons/arrow-icon.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 417
+      },
+      {
+        "url": "https://the-hapax.com/fonts/Claus-Light.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 68969
+      },
+      {
+        "url": "data:image/webp;base64,UklGRiIAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsD+JaQAA3AAAAAA",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://the-hapax.com/e974092b-23f4-4cee-a863-65c0e883276e",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://the-hapax.com/5d70f783-2da9-4553-a490-54a392a18282",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://the-hapax.com/b2cf8ea4-97df-4d4d-aec9-acd1a57c5b28",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://the-hapax.com/31c790c4-067c-4d7f-ad44-96d8a138cf70",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://the-hapax.com/3e835218-e232-4a49-8f2a-9e23eaf52815",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://the-hapax.com/c0360dd6-b1e0-472f-8704-4b3cf5ef8ead",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "eclipse-startup-timeout",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "eclipse-startup-help",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "eclipse-startup-timeout",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "eclipse-startup-help",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 700,
+        "delay": 3200,
+        "iterations": 1,
+        "easing": "ease-in-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 0,
+        "delay": 3200,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "SceneTitle_logoReveal__4VWlq",
+        "duration": 1200,
+        "delay": 2000,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "SceneTitle_logoReveal__4VWlq",
+        "duration": 1200,
+        "delay": 2500,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A07020001C160000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A00054021C160000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A03054021C160000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://the-hapax.com/_next/static/css/f1fb96b4e31ebc3b.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an app"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0C063141C160000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xc8c02642e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xc8c02639200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xc8c02639200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0xc8c02639200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 1
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 15679,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 171,
+      "typography": {
+        "families": [
+          [
+            "Maze Cossette Texte",
+            1
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            1
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 14,
+        "sizeMedian": 14,
+        "sizeMax": 14,
+        "sizeMaxVw": 3.6,
+        "scaleRatio": 1,
+        "letterSpacingMean": 0,
+        "loadedFonts": [
+          {
+            "family": "claus",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "Maze Cossette Texte",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Narrator-claus-light-title-10000",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "Narrator-claus-light",
+            "weight": "normal",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 1
+      },
+      "color": {
+        "background": "rgb(60, 63, 52)",
+        "backgroundLuminance": 0.047636057095829264,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            1316
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            38
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--font-dm-mono": "\"DM Mono\",ui-monospace,SFMono-Regular,Menlo,monospace",
+          "--base-font-size": "16px",
+          "--ease-elastic": "cubic-bezier(.32,1.259,.375,1.15)",
+          "--ease-snappy": "cubic-bezier(.694,.048,.335,1)",
+          "--ease-cubic-snap": "cubic-bezier(1,0,.175,1)",
+          "--ease-bounce": "cubic-bezier(.3,1.4,.5,.9)",
+          "--ease-power4": "cubic-bezier(.215,.61,.355,1)",
+          "--ease-soft": "cubic-bezier(.165,.84,.44,1)",
+          "--ease-snap": "cubic-bezier(0,.49,.09,.97)",
+          "--ease-sosoft": "cubic-bezier(.215,.61,.355,1)",
+          "--z-god": "420",
+          "--z-memory-transition": "1500",
+          "--z-stage-loading": "1550",
+          "--z-room-pause": "1600",
+          "--z-room-menu": "1650",
+          "--z-reward-overlay": "1700",
+          "--z-nav": "90",
+          "--z-default": "1",
+          "--z-behind": "-1",
+          "--font-inter-tight": "\"Maze Cossette Texte\",Arial,sans-serif",
+          "--font-inter": "var(--font-inter-tight)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 8,
+        "sticky": 0,
+        "fixed": 7,
+        "grid": 8,
+        "flex": 19,
+        "absolute": 21,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            8,
+            2
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            84,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          30000,
+          30000
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            350,
+            2
+          ],
+          [
+            900,
+            1
+          ],
+          [
+            300,
+            1
+          ],
+          [
+            650,
+            1
+          ],
+          [
+            450,
+            1
+          ]
+        ],
+        "keyframes": [
+          "SceneTitle_logoReveal__4VWlq",
+          "NicheRoomOverlay_nicheCloudDrift__5iLye",
+          "PaperInteractionIndicator_label-rise__mrg1z",
+          "PaperInteractionIndicator_appear__RuZNF",
+          "PaperInteractionIndicator_ring-appear__i2G1N",
+          "PaperInteractionIndicator_attention__qYO0H",
+          "AutomaticEclipse_islandCloudDrift__DTAwi"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 9,
+      "media": {
+        "canvases": [
+          {
+            "w": 390,
+            "h": 844,
+            "area": 1
+          },
+          {
+            "w": 448,
+            "h": 970,
+            "area": 1
+          },
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          },
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 0
+          }
+        ],
+        "videos": [],
+        "svg": 3,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 3,
+          "2d": 1,
+          "webgl": 1
+        },
+        "raf": 47,
+        "io": 1,
+        "ro": 9,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 2,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "The Hapax",
+      "lang": "en",
+      "description": "Descend into the Baori beneath an eclipsing sun. Four rooms lead you through flying pages, night races, cosmic phenomena and the waters of Charon."
+    },
+    "featuresBeforeScroll": {
+      "elements": 123,
+      "canvases": 1,
+      "animations": 2,
+      "hidden": 4
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 21708932,
+        "layoutCount": 29,
+        "recalcStyleCount": 103,
+        "scriptDuration": 6.177748,
+        "taskDuration": 15.30536,
+        "nodes": 420
+      },
+      "timing": {
+        "domContentLoaded": 413,
+        "load": 794,
+        "first-paint": 368,
+        "first-contentful-paint": 4984
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "eclipse-startup-timeout",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "eclipse-startup-help",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "eclipse-startup-timeout",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "eclipse-startup-help",
+        "duration": 30000,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A07020001C160000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://the-hapax.com/_next/static/css/f1fb96b4e31ebc3b.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an app"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D020001C160000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0B0050E1C160000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A07064171C160000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://the-hapax.com/_next/static/css/f1fb96b4e31ebc3b.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an app"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 1
+    }
+  }
+}

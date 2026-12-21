@@ -1,0 +1,2184 @@
+{
+  "url": "https://v2.tonami-komuro.com/en/",
+  "at": "2026-12-21T11:58:52.906Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 109532,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 125,
+      "typography": {
+        "families": [
+          [
+            "cormorant",
+            19
+          ]
+        ],
+        "weights": [
+          [
+            "300",
+            12
+          ],
+          [
+            "400",
+            7
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            3
+          ]
+        ],
+        "sizeMin": 10.6672,
+        "sizeMedian": 13.3328,
+        "sizeMax": 16,
+        "sizeMaxVw": 1.1,
+        "scaleRatio": 1.2,
+        "letterSpacingMean": 0.108,
+        "loadedFonts": [
+          {
+            "family": "ld-num",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "shippori-mincho",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "cormorant",
+            "weight": "normal",
+            "style": "italic"
+          },
+          {
+            "family": "cormorant",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "cormorant",
+            "weight": "normal",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 19
+      },
+      "color": {
+        "background": "rgb(206, 210, 214)",
+        "backgroundLuminance": 0.6407003796481232,
+        "backgrounds": [
+          [
+            "rgb(230, 233, 245)",
+            1296
+          ],
+          [
+            "rgb(10, 10, 12)",
+            1296
+          ],
+          [
+            "rgba(255, 255, 255, 0.3)",
+            1
+          ],
+          [
+            "rgb(136, 136, 136)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(136, 136, 136)",
+            28
+          ],
+          [
+            "rgb(16, 16, 16)",
+            22
+          ],
+          [
+            "rgb(0, 0, 0)",
+            5
+          ],
+          [
+            "rgb(244, 241, 234)",
+            3
+          ]
+        ],
+        "meanSaturation": 0.06,
+        "rootVars": {
+          "--color-plane": "#c8d2d7",
+          "--color-background": "#ced2d6",
+          "--color-black": "#101010",
+          "--color-white": "#fff",
+          "--color-gray": "#888",
+          "--font-en": "\"cormorant\",serif",
+          "--font-jp": "\"shippori-mincho\",serif",
+          "--font-base": "\"cormorant\",\"shippori-mincho\",serif",
+          "--font-sans": "var(--font-base)",
+          "--duration-hover": ".3s",
+          "--easing-default": "ease",
+          "--bottom-text-line": "9vh"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 7,
+        "sticky": 0,
+        "fixed": 15,
+        "grid": 1,
+        "flex": 21,
+        "absolute": 21,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            12,
+            4
+          ],
+          [
+            27,
+            4
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            28,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 3,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 3,
+        "animationDurations": [
+          1600,
+          2600,
+          1600
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            400,
+            8
+          ],
+          [
+            300,
+            6
+          ],
+          [
+            150,
+            4
+          ],
+          [
+            200,
+            4
+          ],
+          [
+            250,
+            3
+          ]
+        ],
+        "keyframes": [
+          "TransitionOverlay-module__XXKwJW__resize-spin",
+          "LoadingOverlay-module__ZE6faa__ld-mark-in",
+          "ScrollPrompt-module__bxrwaG__scroll-prompt-pulse",
+          "ScrollPrompt-module__bxrwaG__scroll-prompt-spin",
+          "page-module__hMpozW__portfolioBleed",
+          "page-module__hMpozW__portfolioBleedRing",
+          "page-module__hMpozW__cornerReveal"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 8,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 1,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": true
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 80,
+          "webgl2": 5
+        },
+        "raf": 166,
+        "io": 1,
+        "ro": 0,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 4,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Ergo [ ] — Tonami Komuro",
+      "lang": "en",
+      "description": "Portfolio ver.2 of Tonami Komuro, a web creator based in Sapporo. Into the interior of a mysterious wall."
+    },
+    "featuresBeforeScroll": {
+      "elements": 125,
+      "canvases": 1,
+      "animations": 3,
+      "hidden": 8
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 17752968,
+        "layoutCount": 82,
+        "recalcStyleCount": 105,
+        "scriptDuration": 4.271744,
+        "taskDuration": 108.932816,
+        "nodes": 430
+      },
+      "timing": {
+        "domContentLoaded": 259,
+        "load": 21213,
+        "first-paint": 240,
+        "first-contentful-paint": 240
+      }
+    },
+    "network": [
+      {
+        "url": "https://v2.tonami-komuro.com/en/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 8731
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/cdn-cgi/speculation",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "other",
+        "status": 200,
+        "mime": "application/speculationrules+json",
+        "fromCache": false,
+        "bytes": 474
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/56c91b12c7ea948d.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1454
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/ef15f995fe99fb34.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 11107
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/bf0ba5a5d70b64e8.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 2079
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/5bcee453cc4bce6d.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4046
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/76c064224d953678.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 12495
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/31674d9a34dac40b.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 32420
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/f2f58a7e93290fbb.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 70689
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/turbopack-77d88c08507dbf5c.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4667
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/42c428af6cff9e69.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3801
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/2f8ca92a31f2f80e.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 625765
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/88f731129797d263.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 10624
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/ff1a16fafef87110.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 750
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/d2be314c3ece3fbe.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7972
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/94eef503f07bd185.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3308
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/9bfb86ccb374a2fc.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4574
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10474
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10474
+      },
+      {
+        "url": "https://www.jma.go.jp/bosai/amedas/data/point/14163/20261221_18.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1730
+      },
+      {
+        "url": "https://www.jma.go.jp/bosai/amedas/data/point/14163/20261221_15.json",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/json",
+        "fromCache": false,
+        "bytes": 1751
+      },
+      {
+        "url": "https://use.typekit.net/yxc3npo.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 49633
+      },
+      {
+        "url": "data:font/woff2;base64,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",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 3964
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/works/anamnesis/thumb.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 131248
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/works/portfolio_ver1/thumb.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 125516
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/works/chrono_current/thumb.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 124016
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/works/wedding/thumb.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 176188
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/works/lackadaisicalism/thumb.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 259157
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/works/textural_typography/thumb.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 38983
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/works/petrichor/thumb.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 49225
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/works/portfolio_ver2/thumb.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 46770
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/defaults/background.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 841108
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/defaults/colophon-background.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 546476
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/defaults/sum-background.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 214533
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/defaults/material.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 428432
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/defaults/background.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/about/room/env-room.bin",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 688764
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/models/about/room/server.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 27384
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/models/about/room/dripper.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 84051
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/models/about/room/pot.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 40076
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/models/about/room/glasses.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 66822
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/models/about/room/chair.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 53786
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/models/about/ledge/cat-statue.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 210429
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/models/about/room/plant.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 738176
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/models/about/room/clock.glb",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 99816
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/about/room/portrait.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 30748
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/about/room/poster.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 190574
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/about/scenery/tree-bare-sway.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 89108
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/about/scenery/tree-bare.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 266636
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/floor/collection-floor.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 191160
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/defaults/collection-bg-paper.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 168024
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/collection/about-scrawl.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 27876
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/videos/cogito.webm",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "script",
+        "status": 200,
+        "mime": "video/webm",
+        "fromCache": false,
+        "bytes": 464578
+      },
+      {
+        "url": "https://p.typekit.net/p.gif?s=1&k=yxc3npo&ht=tk&h=v2.tonami-komuro.com&f=46458.54559.54560.54564&a=154795141&js=1.14.0&app=typekit&e=js&_=1797854210173",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/gif",
+        "fromCache": false,
+        "bytes": 205
+      },
+      {
+        "url": "https://use.typekit.net/af/dc3c40/0000000000000000774d21d9/31/l?unicode=AAAHygAAAAdhg4V2jXLgvTqablOmIuR90xJ6f7oYX7HHszHOhbuHChMcgQn5RM8D_2_09h-EDof5QbhEgbbA63nwPrW_c-fWpSq9I322wnPr2mXL5hwU9XCfpfCkLYjBT4lM8H7L4ONWX3ugfaTSwXm4HDcbyteaHuCpkuHywfcZB3Qmfrf-lhmtbmdiEYP1_3wmtwTqUe-84RpPif-WvZba-nUooF8x54v53DpQrOTj48ldu33mIr3t5_p7J-7EIbKWiAPI-6fOlmzgfKcT52EWvLAE-pP79aefMQlHioFliM5EGken-uDgxR0sm5rfhBd4WUTkH-l-gPs7g-WyugAAAb0&features=NONE&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 18379
+      },
+      {
+        "url": "https://use.typekit.net/af/edc26b/0000000000000000774d21e2/31/l?unicode=AAAHygAAAAdhg4V2jXLgvTqablOmIuR90xJ6f7oYX7HHszHOhbuHChMcgQn5RM8D_2_09h-EDof5QbhEgbbA63nwPrW_c-fWpSq9I322wnPr2mXL5hwU9XCfpfCkLYjBT4lM8H7L4ONWX3ugfaTSwXm4HDcbyteaHuCpkuHywfcZB3Qmfrf-lhmtbmdiEYP1_3wmtwTqUe-84RpPif-WvZba-nUooF8x54v53DpQrOTj48ldu33mIr3t5_p7J-7EIbKWiAPI-6fOlmzgfKcT52EWvLAE-pP79aefMQlHioFliM5EGken-uDgxR0sm5rfhBd4WUTkH-l-gPs7g-WyugAAAb0&features=ALL&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 49832
+      },
+      {
+        "url": "https://use.typekit.net/af/a05d4e/0000000000000000774d21de/31/l?unicode=AAAHygAAAAdhg4V2jXLgvTqablOmIuR90xJ6f7oYX7HHszHOhbuHChMcgQn5RM8D_2_09h-EDof5QbhEgbbA63nwPrW_c-fWpSq9I322wnPr2mXL5hwU9XCfpfCkLYjBT4lM8H7L4ONWX3ugfaTSwXm4HDcbyteaHuCpkuHywfcZB3Qmfrf-lhmtbmdiEYP1_3wmtwTqUe-84RpPif-WvZba-nUooF8x54v53DpQrOTj48ldu33mIr3t5_p7J-7EIbKWiAPI-6fOlmzgfKcT52EWvLAE-pP79aefMQlHioFliM5EGken-uDgxR0sm5rfhBd4WUTkH-l-gPs7g-WyugAAAb0&features=NONE&v=3",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/font-woff2",
+        "fromCache": false,
+        "bytes": 17434
+      },
+      {
+        "url": "https://use.typekit.net/af/ef841d/00000000000000007735e3ae/31/m?features=ALL&v=4&chunks=127.259&order=0",
+        "method": "GET",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 200,
+        "mime": "font/opentype",
+        "fromCache": false,
+        "bytes": 58222
+      },
+      {
+        "url": "https://cloudflareinsights.com/cdn-cgi/rum",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 36
+      },
+      {
+        "url": "https://cloudflareinsights.com/cdn-cgi/rum",
+        "method": "OPTIONS",
+        "type": "OTHER",
+        "initiator": "preflight",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/draco/draco_wasm_wrapper.js",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 12234
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/draco/draco_decoder.wasm",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/wasm",
+        "fromCache": false,
+        "bytes": 60221
+      },
+      {
+        "url": "blob:https://v2.tonami-komuro.com/a6bc6764-0835-4e42-8548-c3e91faad569",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://v2.tonami-komuro.com/8b40b51d-dfd3-4c3d-919f-a1e4d221cb12",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://v2.tonami-komuro.com/3c64fa5c-1d59-4066-88f2-9b8620fc10d8",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://v2.tonami-komuro.com/6faa7f38-0490-40a5-8aa3-0c80497c1f1a",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://v2.tonami-komuro.com/de935fab-be60-4766-a6af-6ff3567e6f2b",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://v2.tonami-komuro.com/12c329df-f687-4e6c-8fee-525d115047dc",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "blob:https://v2.tonami-komuro.com/7a37f752-7218-4191-9175-3f080f8b7444",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/textures/about/ledge/cat-statue-bicolor.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 63722
+      },
+      {
+        "url": "blob:https://v2.tonami-komuro.com/cd51a46c-c029-446a-8399-8c826578c25b",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://v2.tonami-komuro.com/cd51a46c-c029-446a-8399-8c826578c25b",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://v2.tonami-komuro.com/cd51a46c-c029-446a-8399-8c826578c25b",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "blob:https://v2.tonami-komuro.com/cd51a46c-c029-446a-8399-8c826578c25b",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/sum/",
+        "method": "HEAD",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/cogito/",
+        "method": "HEAD",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/about/",
+        "method": "HEAD",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/collection/",
+        "method": "HEAD",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/collection/__next._tree.txt?_rsc=eqsiq",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 875
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/sum/__next._tree.txt?_rsc=eqsiq",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 827
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/cogito/__next._tree.txt?_rsc=eqsiq",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 827
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/about/__next._tree.txt?_rsc=eqsiq",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 828
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/8017a87365e4b09f.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1156
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/8c5d759c67a563fd.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 4113
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/",
+        "method": "HEAD",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/105849ea6afd8433.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 2321
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/sum/__next._head.txt?_rsc=7uv4z",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1352
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/sum/__next._index.txt?_rsc=tqoh7",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 4537
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/f0ac4f52895827db.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1537
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/sum/__next.en.txt?_rsc=g7sam",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 795
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/__next._tree.txt?_rsc=eqsiq",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 815
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/sum/__next.en.sum.txt?_rsc=wo8k0",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 793
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/sum/__next.en.sum.__PAGE__.txt?_rsc=177f7",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1074
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/cogito/__next._head.txt?_rsc=7uv4z",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1363
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/cogito/__next.en.cogito.txt?_rsc=1q9b2",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 794
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/cogito/__next.en.cogito.__PAGE__.txt?_rsc=1gnyd",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1078
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/about/__next._head.txt?_rsc=7uv4z",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1370
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/about/__next.en.about.txt?_rsc=1xawt",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1063
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/b6537a7ba6755c2e.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5997
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/about/__next.en.about.__PAGE__.txt?_rsc=1fv80",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1102
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/collection/__next._head.txt?_rsc=7uv4z",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1419
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/73dcd15f72d1f8c1.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5666
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/20768d191d4134dd.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6922
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/collection/__next.en.collection.txt?_rsc=9d5h3",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 794
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/ee53a2f947c4809a.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4439
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/collection/__next.en.collection.__PAGE__.txt?_rsc=1du2t",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1101
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/__next._head.txt?_rsc=7uv4z",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1371
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/_next/static/chunks/0a034343d6b25458.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 6878
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/__next.en.__PAGE__.txt?_rsc=1i7rn",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 1082
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "ScrollPrompt-module__bxrwaG__scroll-prompt-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoadingOverlay-module__ZE6faa__ld-mark-in",
+        "duration": 800,
+        "delay": 100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ScrollPrompt-module__bxrwaG__scroll-prompt-spin",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "TransitionOverlay-module__XXKwJW__resize-spin",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "row-gap",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "column-gap",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 350,
+        "delay": 200,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.25, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 1000,
+        "delay": 350,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.25, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 10,
+        "delay": 1500,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "visibility",
+        "duration": 0,
+        "delay": 1510,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "page-module__hMpozW__portfolioBleed",
+        "duration": 1800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "page-module__hMpozW__portfolioBleed",
+        "duration": 1800,
+        "delay": 1260,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "page-module__hMpozW__portfolioBleedRing",
+        "duration": 1800,
+        "delay": 900,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "page-module__hMpozW__cornerReveal",
+        "duration": 1200,
+        "delay": 1800,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "page-module__hMpozW__portfolioBleed",
+        "duration": 1800,
+        "delay": 1080,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "page-module__hMpozW__portfolioBleed",
+        "duration": 1800,
+        "delay": 360,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "page-module__hMpozW__cornerReveal",
+        "duration": 1200,
+        "delay": 1800,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "page-module__hMpozW__portfolioBleedRing",
+        "duration": 1800,
+        "delay": 180,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "page-module__hMpozW__cornerReveal",
+        "duration": 1200,
+        "delay": 1800,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "page-module__hMpozW__portfolioBleed",
+        "duration": 1800,
+        "delay": 720,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "page-module__hMpozW__portfolioBleed",
+        "duration": 1800,
+        "delay": 540,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "page-module__hMpozW__cornerReveal",
+        "duration": 1200,
+        "delay": 1800,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "page-module__hMpozW__portfolioBleedRing",
+        "duration": 1800,
+        "delay": 1440,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000843E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x5f400135000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x5f400135000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x5f400135000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x5f400135000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://v2.tonami-komuro.com/videos/cogito.webm was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://v2.tonami-komuro.com/_next/static/chunks/56c91b12c7ea948d.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it "
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://v2.tonami-komuro.com/videos/cogito.webm was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://v2.tonami-komuro.com/_next/static/chunks/105849ea6afd8433.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it "
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://v2.tonami-komuro.com/_next/static/chunks/56c91b12c7ea948d.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it "
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://v2.tonami-komuro.com/_next/static/chunks/8017a87365e4b09f.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it "
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://v2.tonami-komuro.com/_next/static/chunks/f0ac4f52895827db.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it "
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://v2.tonami-komuro.com/_next/static/chunks/8c5d759c67a563fd.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it "
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://v2.tonami-komuro.com/en/collection/",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/sum/",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/cogito/",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/about/",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://v2.tonami-komuro.com/en/",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 4
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 34259,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 116,
+      "typography": {
+        "families": [
+          [
+            "cormorant",
+            19
+          ]
+        ],
+        "weights": [
+          [
+            "300",
+            12
+          ],
+          [
+            "400",
+            7
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            3
+          ]
+        ],
+        "sizeMin": 7.58705,
+        "sizeMedian": 11,
+        "sizeMax": 12,
+        "sizeMaxVw": 3.1,
+        "scaleRatio": 1.1,
+        "letterSpacingMean": 0.108,
+        "loadedFonts": [
+          {
+            "family": "ld-num",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "shippori-mincho",
+            "weight": "normal",
+            "style": "normal"
+          },
+          {
+            "family": "cormorant",
+            "weight": "normal",
+            "style": "italic"
+          },
+          {
+            "family": "cormorant",
+            "weight": "300",
+            "style": "normal"
+          },
+          {
+            "family": "cormorant",
+            "weight": "normal",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 19
+      },
+      "color": {
+        "background": "rgb(206, 210, 214)",
+        "backgroundLuminance": 0.6407003796481232,
+        "backgrounds": [
+          [
+            "rgb(230, 233, 245)",
+            329
+          ],
+          [
+            "rgb(10, 10, 12)",
+            329
+          ],
+          [
+            "rgba(255, 255, 255, 0.3)",
+            1
+          ],
+          [
+            "rgb(136, 136, 136)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(136, 136, 136)",
+            28
+          ],
+          [
+            "rgb(16, 16, 16)",
+            22
+          ],
+          [
+            "rgb(0, 0, 0)",
+            5
+          ],
+          [
+            "rgb(244, 241, 234)",
+            3
+          ]
+        ],
+        "meanSaturation": 0.06,
+        "rootVars": {
+          "--color-plane": "#c8d2d7",
+          "--color-background": "#ced2d6",
+          "--color-black": "#101010",
+          "--color-white": "#fff",
+          "--color-gray": "#888",
+          "--font-en": "\"cormorant\",serif",
+          "--font-jp": "\"shippori-mincho\",serif",
+          "--font-base": "\"cormorant\",\"shippori-mincho\",serif",
+          "--font-sans": "var(--font-base)",
+          "--duration-hover": ".3s",
+          "--easing-default": "ease",
+          "--bottom-text-line": "9vh"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 7,
+        "sticky": 0,
+        "fixed": 14,
+        "grid": 1,
+        "flex": 21,
+        "absolute": 18,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            6,
+            6
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            20,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 8,
+        "animationKinds": [
+          "CSSTransition",
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 3,
+        "animationDurations": [
+          400,
+          400,
+          400,
+          400,
+          400,
+          1600,
+          2600,
+          1600
+        ],
+        "easings": [
+          "ease",
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            400,
+            13
+          ],
+          [
+            300,
+            5
+          ],
+          [
+            150,
+            3
+          ],
+          [
+            250,
+            2
+          ],
+          [
+            200,
+            2
+          ]
+        ],
+        "keyframes": [
+          "TransitionOverlay-module__XXKwJW__resize-spin",
+          "LoadingOverlay-module__ZE6faa__ld-mark-in",
+          "ScrollPrompt-module__bxrwaG__scroll-prompt-pulse",
+          "ScrollPrompt-module__bxrwaG__scroll-prompt-spin",
+          "page-module__hMpozW__portfolioBleed",
+          "page-module__hMpozW__portfolioBleedRing",
+          "page-module__hMpozW__cornerReveal"
+        ],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 8,
+      "media": {
+        "canvases": [
+          {
+            "w": 585,
+            "h": 1266,
+            "area": 1
+          }
+        ],
+        "videos": [],
+        "svg": 0,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "2d": 80,
+          "webgl2": 5
+        },
+        "raf": 163,
+        "io": 1,
+        "ro": 0,
+        "mo": 3,
+        "startViewTransition": 0,
+        "workers": 4,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Ergo [ ] — Tonami Komuro",
+      "lang": "en",
+      "description": "Portfolio ver.2 of Tonami Komuro, a web creator based in Sapporo. Into the interior of a mysterious wall."
+    },
+    "featuresBeforeScroll": {
+      "elements": 116,
+      "canvases": 1,
+      "animations": 3,
+      "hidden": 8
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 16093420,
+        "layoutCount": 60,
+        "recalcStyleCount": 99,
+        "scriptDuration": 3.526981,
+        "taskDuration": 32.956517,
+        "nodes": 315
+      },
+      "timing": {
+        "domContentLoaded": 201,
+        "load": 16109,
+        "first-paint": 176,
+        "first-contentful-paint": 176
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "ScrollPrompt-module__bxrwaG__scroll-prompt-pulse",
+        "duration": 2600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "LoadingOverlay-module__ZE6faa__ld-mark-in",
+        "duration": 800,
+        "delay": 100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "ScrollPrompt-module__bxrwaG__scroll-prompt-spin",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "TransitionOverlay-module__XXKwJW__resize-spin",
+        "duration": 1600,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "row-gap",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "column-gap",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "height",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 400,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0702000843E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://v2.tonami-komuro.com/videos/cogito.webm was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://v2.tonami-komuro.com/_next/static/chunks/56c91b12c7ea948d.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it "
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 4
+    }
+  }
+}

@@ -1,0 +1,1912 @@
+{
+  "url": "https://discarchive.art/",
+  "at": "2026-12-21T12:10:56.914Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 228097,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 619,
+      "typography": {
+        "families": [
+          [
+            "Switzer",
+            9
+          ],
+          [
+            "Geist Mono",
+            4
+          ],
+          [
+            "Instrument Serif",
+            2
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            7
+          ],
+          [
+            "400",
+            7
+          ],
+          [
+            "600",
+            1
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 12,
+        "sizeMedian": 13,
+        "sizeMax": 98.5536,
+        "sizeMaxVw": 6.8,
+        "scaleRatio": 7.6,
+        "letterSpacingMean": -0.029,
+        "loadedFonts": [
+          {
+            "family": "Switzer",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Switzer",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Switzer",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Geist Mono",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Instrument Serif",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 15
+      },
+      "color": {
+        "background": "rgb(0, 0, 0)",
+        "backgroundLuminance": 0,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            2592
+          ],
+          [
+            "rgb(22, 22, 24)",
+            6
+          ],
+          [
+            "rgba(255, 255, 255, 0.06)",
+            4
+          ],
+          [
+            "rgb(44, 44, 48)",
+            2
+          ],
+          [
+            "rgb(255, 255, 255)",
+            0
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            75
+          ],
+          [
+            "rgba(255, 255, 255, 0.58)",
+            9
+          ],
+          [
+            "rgb(133, 133, 133)",
+            6
+          ]
+        ],
+        "meanSaturation": 0.03,
+        "rootVars": {
+          "--font-sans": "\"Switzer\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", sans-serif",
+          "--font-serif": "\"Instrument Serif\", Georgia, serif",
+          "--font-mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+          "--font-hand": "\"Caveat\", cursive",
+          "--text-display": "clamp(2.8rem, 5.2vw, 4.85rem)",
+          "--text-h1": "clamp(1.95rem, 3.2vw, 2.95rem)",
+          "--text-h2": "clamp(1.35rem, 2vw, 1.85rem)",
+          "--text-h3": "1.0625rem",
+          "--text-body": ".9375rem",
+          "--text-small": ".8125rem",
+          "--text-mono": ".75rem",
+          "--text-serif-figure": "clamp(2.5rem, 4.2vw, 3.75rem)",
+          "--text-serif-quote": "clamp(1.45rem, 2.2vw, 2rem)",
+          "--text-serif-note": "1.125rem",
+          "--grid-cols": "12",
+          "--grid-gap": "16px",
+          "--grid-margin": "20px",
+          "--control-height": "36px",
+          "--radius-control": "4px",
+          "--radius-sharp": "0px",
+          "--ds-bg": "#000000",
+          "--ds-surface": "#0c0c0c",
+          "--ds-surface-hover": "#141414",
+          "--ds-ink": "#ffffff",
+          "--ds-ink-soft": "rgba(255, 255, 255, .58)",
+          "--ds-ink-secondary": "#858585",
+          "--ds-ink-muted": "#5a5a5a",
+          "--ds-ink-inverse": "#000000",
+          "--ds-rule": "#222222",
+          "--ds-rule-strong": "#3a3a3a",
+          "--ds-glass-border": "rgba(255, 255, 255, .22)",
+          "--ds-green-bg": "rgba(77, 189, 38, .16)",
+          "--ds-green-fg": "#6ee747",
+          "--ds-seg-track": "#161618",
+          "--ds-seg-thumb": "#2c2c30",
+          "--ds-seg-shadow": "0 1px 2px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .08)",
+          "--ds-edge-fade": "rgb(0 0 0 / 26%)",
+          "--ds-grid-rail": "rgba(255, 255, 255, .045)",
+          "--ds-grid-rail-line": "rgba(255, 255, 255, .09)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 0,
+        "fixed": 4,
+        "grid": 71,
+        "flex": 59,
+        "absolute": 74,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            7,
+            62
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 0,
+        "animationKinds": [],
+        "infiniteAnimations": 0,
+        "animationDurations": [],
+        "easings": [],
+        "transitionDurationsMs": [
+          [
+            220,
+            123
+          ],
+          [
+            140,
+            5
+          ],
+          [
+            155,
+            5
+          ],
+          [
+            160,
+            4
+          ],
+          [
+            180,
+            2
+          ]
+        ],
+        "keyframes": [
+          "dsclFadeIn",
+          "dsclRise",
+          "dsclSpin",
+          "sfMaskRise",
+          "zwaveDotLock",
+          "zwaveHorizonDraw",
+          "zwaveCombGrow",
+          "zwaveYearRise",
+          "zwaveActiveYearRise",
+          "shelfTimelineEnter",
+          "theme-snapshot-hold",
+          "callout-pop",
+          "callout-draw",
+          "callout-wipe",
+          "stageDrawerIn"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 50,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 378,
+            "h": 900,
+            "area": 0.26
+          }
+        ],
+        "videos": [],
+        "svg": 6,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 2,
+          "2d": 32
+        },
+        "raf": 66,
+        "io": 0,
+        "ro": 3,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 1,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "DISC™ — Interactive 3D CD Archive",
+      "lang": "en",
+      "description": "An interactive 3D CD jewel-case archive celebrating the physical compact disc era — 16 AI-reimagined pressings in real-time WebGL with 360° inspection, refractive polystyrene optics, and editorial liner notes."
+    },
+    "featuresBeforeScroll": {
+      "elements": 605,
+      "canvases": 3,
+      "animations": 0,
+      "hidden": 53
+    },
+    "scrollReveal": 3,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 14326724,
+        "layoutCount": 21,
+        "recalcStyleCount": 73,
+        "scriptDuration": 4.847982,
+        "taskDuration": 218.579725,
+        "nodes": 1013
+      },
+      "timing": {
+        "domContentLoaded": 388,
+        "load": 389,
+        "first-paint": 328,
+        "first-contentful-paint": 328
+      }
+    },
+    "network": [
+      {
+        "url": "https://discarchive.art/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 2760
+      },
+      {
+        "url": "https://discarchive.art/cdn-cgi/speculation",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "other",
+        "status": 200,
+        "mime": "application/speculationrules+json",
+        "fromCache": false,
+        "bytes": 458
+      },
+      {
+        "url": "https://discarchive.art/models/cd-jewel-case.glb",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 900399
+      },
+      {
+        "url": "https://discarchive.art/models/cd-disc.glb",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromCache": false,
+        "bytes": 102814
+      },
+      {
+        "url": "https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700,900&display=swap",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1185
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 727
+      },
+      {
+        "url": "https://discarchive.art/assets/index-BWIknEGE.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 76751
+      },
+      {
+        "url": "https://discarchive.art/assets/vendor-three-D3gZV0S1.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 375448
+      },
+      {
+        "url": "https://discarchive.art/assets/index-WgUqvmAD.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 11444
+      },
+      {
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 10474
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/geistmono/v6/or3yQ6H-1_WfwkMZI_qYPLs1a-t7PU0AbeE9KJ5T.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 35906
+      },
+      {
+        "url": "https://cdn.fontshare.com/wf/OYB4CXKJQXKTNSLJMTDQOIVUL2V5EL7S/WYO2P7DQVV5RNXGMCUO2HL4RJP4VFUAS/6XPIMU23OJVRY676OG5YVJMWEHWICATX.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 20499
+      },
+      {
+        "url": "https://cdn.fontshare.com/wf/5SZVFDB7V52TI6ULVC6J3WQZQCIZVDV5/ODYPSTCUDMKSTYIPTV4CLQ7URIK7XYBJ/YS3VPNVO4B3TOJMEXDGFZQ4TLZGGSRZC.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 20574
+      },
+      {
+        "url": "https://cdn.fontshare.com/wf/BLNB4FAQFNK56DWWNF7PMGTCOTZHOEII/ST3WKSSDMBK2MIQQO3MAVYWLF4FTOLFV/6IN5WOLRCYP4G4MOCOHOMXNON6Q7MDAR.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 17661
+      },
+      {
+        "url": "https://discarchive.art/cdn-cgi/rum?",
+        "method": "POST",
+        "type": "XHR",
+        "initiator": "script",
+        "status": 204,
+        "mime": "text/plain",
+        "fromCache": false,
+        "bytes": 489
+      },
+      {
+        "url": "blob:https://discarchive.art/5fd2c1c3-09e2-4cca-870c-fcf34098d03f",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://discarchive.art/assets/loaderWire.worker-B2q2qrjI.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "other"
+      },
+      {
+        "url": "https://discarchive.art/textures/cd-studio.hdr",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "",
+        "fromCache": false,
+        "bytes": 523663
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/pablo-hum-fluorescent.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 250494
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/the-bent-strings-cover.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35960
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/ok-transmitter-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 44665
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/kid-b-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 112733
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/amnesiac-tape-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 79983
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/hail-to-the-static-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 125776
+      },
+      {
+        "url": "https://discarchive.art/artwork/in-afterglows-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 210857
+      },
+      {
+        "url": "https://discarchive.art/artwork/demon-nights-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 92805
+      },
+      {
+        "url": "https://discarchive.art/artwork/plastic-tide-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 64341
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/king-of-leaves-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 84291
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/moon-shaped-mirror-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 90869
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/human-frequencyz-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 128716
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/now-and-then-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 73458
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/signal-machine-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 124646
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/cracked-island-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 176025
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/mountain-echo-disc.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 85947
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/pablo-hum-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23156
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/the-bent-strings-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 10479
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/ok-transmitter-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12554
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/kid-b-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 17229
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/amnesiac-tape-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 12345
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/hail-to-the-static-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16515
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/in-afterglows-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23342
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/demon-nights-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 6778
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/plastic-tide-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 14120
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/king-of-leaves-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18235
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/moon-shaped-mirror-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13708
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/human-frequencyz-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 30791
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/now-and-then-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19462
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/signal-machine-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11781
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/cracked-island-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 15775
+      },
+      {
+        "url": "https://discarchive.art/artwork/stack/mountain-echo-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 11967
+      },
+      {
+        "url": "https://discarchive.art/textures/spine-paper-normal.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 193764
+      },
+      {
+        "url": "https://discarchive.art/textures/spine-paper-roughness.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 84814
+      },
+      {
+        "url": "https://discarchive.art/textures/spine-paper-wear.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 470710
+      },
+      {
+        "url": "https://discarchive.art/textures/case-aging-pack.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 99808
+      },
+      {
+        "url": "https://discarchive.art/textures/case-aging-normal.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 52688
+      },
+      {
+        "url": "https://discarchive.art/textures/case-cycles-baked.jpg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/jpeg",
+        "fromCache": false,
+        "bytes": 543257
+      },
+      {
+        "url": "https://discarchive.art/artwork/demon-nights-spine.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 8842
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/instrumentserif/v5/jizHRFtNs2ka5fXjeivQ4LroWlx-6zATiw.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 34357
+      },
+      {
+        "url": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20175%2053'%3e%3cpath%20fill='%23231f20'%20d='M%2054.035156%2036.539062%20C%2052.21875%2037.71875%2050.054688%2038.398438%2047.734375%2038.398438%20L%2037.734375%2038.398438%20L%2037.734375%2041.199219%20C%2037.734375%2047.605469%2032.539062%2052.800781%2026.132812%2052.800781%20C%2019.726562%2052.800781%2014.53125%2047.605469%2014.53125%2041.199219%20L%2014.53125%2038.398438%20L%2011.730469%2038.398438%20C%205.324219%2038.398438%200.132812%2033.207031%200.132812%2026.800781%20C%200.132812%2020.394531%205.324219%2015.199219%2011.730469%2015.199219%20L%2014.53125%2015.199219%20L%2014.53125%2012.398438%20C%2014.53125%205.992188%2019.726562%200.800781%2026.132812%200.800781%20L%2054.933594%200.800781%20C%2059.488281%200.800781%2063.414062%203.429688%2065.304688%207.207031%20L%2069.332031%2015.261719%20L%2073.339844%207.242188%20C%2075.230469%203.460938%2079.136719%200.800781%2083.734375%200.800781%20C%2088.289062%200.800781%2092.214844%203.429688%2094.105469%207.207031%20L%2098.132812%2015.261719%20L%20102.140625%207.242188%20C%20104.03125%203.460938%20107.9375%200.800781%20112.53125%200.800781%20L%20148.53125%200.800781%20C%20154.9375%200.800781%20160.132812%205.992188%20160.132812%2012.398438%20L%20160.132812%2015.199219%20L%20162.933594%2015.199219%20C%20169.339844%2015.199219%20174.53125%2020.394531%20174.53125%2026.800781%20C%20174.53125%2033.207031%20169.339844%2038.398438%20162.933594%2038.398438%20L%20160.132812%2038.398438%20L%20160.132812%2041.199219%20C%20160.132812%2047.605469%20154.9375%2052.800781%20148.53125%2052.800781%20L%20119.734375%2052.800781%20C%20114.84375%2052.800781%20110.660156%2049.773438%20108.953125%2045.496094%20L%20108.507812%2046.390625%20C%20106.613281%2050.171875%20102.6875%2052.800781%2098.132812%2052.800781%20C%2093.574219%2052.800781%2089.652344%2050.164062%2087.761719%2046.390625%20L%2083.734375%2038.339844%20L%2079.707031%2046.390625%20C%2077.8125%2050.171875%2073.886719%2052.800781%2069.332031%2052.800781%20C%2064.773438%2052.800781%2060.851562%2050.164062%2058.960938%2046.390625%20L%2054.035156%2036.539062%20'/%3e%3cpath%20fill='%23fff'%20d='M%20123.332031%2030.398438%20L%20123.332031%2037.597656%20L%20144.933594%2037.597656%20L%20144.933594%2030.398438%20Z%20M%20116.132812%2026.800781%20C%20116.132812%2024.8125%20117.746094%2023.199219%20119.734375%2023.199219%20L%20144.933594%2023.199219%20L%20144.933594%2016%20L%20114.757812%2016%20L%20101.351562%2042.808594%20C%20100.761719%2043.988281%2099.542969%2044.800781%2098.132812%2044.800781%20C%2096.722656%2044.800781%2095.503906%2043.988281%2094.914062%2042.808594%20L%2083.734375%2020.449219%20L%2072.550781%2042.808594%20C%2071.960938%2043.988281%2070.742188%2044.800781%2069.332031%2044.800781%20C%2067.925781%2044.800781%2066.703125%2043.988281%2066.113281%2042.808594%20L%2052.707031%2016%20L%2029.734375%2016%20L%2029.734375%2023.199219%20L%2047.734375%2023.199219%20C%2049.722656%2023.199219%2051.332031%2024.8125%2051.332031%2026.800781%20C%2051.332031%2028.789062%2049.722656%2030.398438%2047.734375%2030.398438%20L%2029.734375%2030.398438%20L%2029.734375%2041.199219%20C%2029.734375%2043.1875%2028.121094%2044.800781%2026.132812%2044.800781%20C%2024.144531%2044.800781%2022.53125%2043.1875%2022.53125%2041.199219%20L%2022.53125%2030.398438%20L%2011.730469%2030.398438%20C%209.742188%2030.398438%208.132812%2028.789062%208.132812%2026.800781%20C%208.132812%2024.8125%209.742188%2023.199219%2011.730469%2023.199219%20L%2022.53125%2023.199219%20L%2022.53125%2012.398438%20C%2022.53125%2010.410156%2024.144531%208.800781%2026.132812%208.800781%20L%2054.933594%208.800781%20C%2056.34375%208.800781%2057.5625%209.609375%2058.152344%2010.789062%20L%2069.332031%2033.148438%20L%2080.496094%2010.820312%20C%2081.101562%209.609375%2082.324219%208.800781%2083.734375%208.800781%20C%2085.140625%208.800781%2086.363281%209.609375%2086.953125%2010.789062%20L%2098.132812%2033.148438%20L%20109.296875%2010.820312%20C%20109.902344%209.609375%20111.121094%208.800781%20112.53125%208.800781%20L%20148.53125%208.800781%20C%20150.519531%208.800781%20152.132812%2010.410156%20152.132812%2012.398438%20L%20152.132812%2023.199219%20L%20162.933594%2023.199219%20C%20164.921875%2023.199219%20166.53125%2024.8125%20166.53125%2026.800781%20C%20166.53125%2028.789062%20164.921875%2030.398438%20162.933594%2030.398438%20L%20152.132812%2030.398438%20L%20152.132812%2041.199219%20C%20152.132812%2043.1875%20150.519531%2044.800781%20148.53125%2044.800781%20L%20119.734375%2044.800781%20C%20117.746094%2044.800781%20116.132812%2043.1875%20116.132812%2041.199219%20L%20116.132812%2026.800781%20'/%3e%3c/svg%3e",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/caveat/v23/WnznHAc5bAfYB2QRah7pcpNvOx-pjSx6SII.ttf",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/ttf",
+        "fromCache": false,
+        "bytes": 136919
+      },
+      {
+        "url": "https://discarchive.art/assets/AlbumStory-nwxAv3oj.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 31847
+      },
+      {
+        "url": "https://discarchive.art/assets/vendor-gsap-I1jVCVBc.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 29644
+      },
+      {
+        "url": "https://discarchive.art/assets/AlbumStory-BBBqQiXb.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 18805
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 160,
+        "delay": 55,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 160,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 35,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 35,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 160,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 160,
+        "delay": 55,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 35,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 120,
+        "delay": 225,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 35,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 70,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 540,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1268,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1520,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1478.0000000000002,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1352,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1226,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "callout-pop",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1184.0000000000002,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 640,
+        "delay": 400,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 640,
+        "delay": 400,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveYearRise",
+        "duration": 440,
+        "delay": 1537.9999999999998,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveYearRise",
+        "duration": 440,
+        "delay": 1327.9999999999998,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1562,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveYearRise",
+        "duration": 440,
+        "delay": 1622,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "callout-wipe",
+        "duration": 280,
+        "delay": 270,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1352,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1268,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1226,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveYearRise",
+        "duration": 440,
+        "delay": 1369.9999999999998,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1310,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1562,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1100,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveYearRise",
+        "duration": 440,
+        "delay": 1412,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1142.0000000000002,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveYearRise",
+        "duration": 440,
+        "delay": 1369.9999999999998,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveYearRise",
+        "duration": 440,
+        "delay": 1412,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveYearRise",
+        "duration": 440,
+        "delay": 1454,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1520,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveYearRise",
+        "duration": 440,
+        "delay": 1537.9999999999998,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveYearRise",
+        "duration": 440,
+        "delay": 1496,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveYearRise",
+        "duration": 440,
+        "delay": 1244,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1436.0000000000002,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1478.0000000000002,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1184.0000000000002,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "zwaveCombGrow",
+        "duration": 380,
+        "delay": 1394.0000000000002,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "callout-pop",
+        "duration": 180,
+        "delay": 240,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "callout-pop",
+        "duration": 240,
+        "delay": 40,
+        "iterations": 1,
+        "easing": "linear"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A07020002C350000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x167400142e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x167400142e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x167400142e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x167400142e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 11105,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 605,
+      "typography": {
+        "families": [
+          [
+            "Switzer",
+            6
+          ],
+          [
+            "Geist Mono",
+            5
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            5
+          ],
+          [
+            "400",
+            5
+          ],
+          [
+            "600",
+            1
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 12,
+        "sizeMedian": 13,
+        "sizeMax": 38.4,
+        "sizeMaxVw": 9.8,
+        "scaleRatio": 3,
+        "letterSpacingMean": -0.032,
+        "loadedFonts": [
+          {
+            "family": "Switzer",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Switzer",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Switzer",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Geist Mono",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": false,
+        "textElements": 11
+      },
+      "color": {
+        "background": "rgb(0, 0, 0)",
+        "backgroundLuminance": 0,
+        "backgrounds": [
+          [
+            "rgb(0, 0, 0)",
+            658
+          ],
+          [
+            "rgb(22, 22, 24)",
+            6
+          ],
+          [
+            "rgba(255, 255, 255, 0.06)",
+            4
+          ],
+          [
+            "rgb(44, 44, 48)",
+            2
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            68
+          ],
+          [
+            "rgb(133, 133, 133)",
+            12
+          ],
+          [
+            "rgba(255, 255, 255, 0.58)",
+            8
+          ]
+        ],
+        "meanSaturation": 0.04,
+        "rootVars": {
+          "--font-sans": "\"Switzer\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", sans-serif",
+          "--font-serif": "\"Instrument Serif\", Georgia, serif",
+          "--font-mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+          "--font-hand": "\"Caveat\", cursive",
+          "--text-display": "clamp(2.8rem, 5.2vw, 4.85rem)",
+          "--text-h1": "clamp(1.95rem, 3.2vw, 2.95rem)",
+          "--text-h2": "clamp(1.35rem, 2vw, 1.85rem)",
+          "--text-h3": "1.0625rem",
+          "--text-body": ".9375rem",
+          "--text-small": ".8125rem",
+          "--text-mono": ".75rem",
+          "--text-serif-figure": "clamp(2.5rem, 4.2vw, 3.75rem)",
+          "--text-serif-quote": "clamp(1.45rem, 2.2vw, 2rem)",
+          "--text-serif-note": "1.125rem",
+          "--grid-cols": "12",
+          "--grid-gap": "16px",
+          "--grid-margin": "20px",
+          "--control-height": "36px",
+          "--radius-control": "4px",
+          "--radius-sharp": "0px",
+          "--ds-bg": "#000000",
+          "--ds-surface": "#0c0c0c",
+          "--ds-surface-hover": "#141414",
+          "--ds-ink": "#ffffff",
+          "--ds-ink-soft": "rgba(255, 255, 255, .58)",
+          "--ds-ink-secondary": "#858585",
+          "--ds-ink-muted": "#5a5a5a",
+          "--ds-ink-inverse": "#000000",
+          "--ds-rule": "#222222",
+          "--ds-rule-strong": "#3a3a3a",
+          "--ds-glass-border": "rgba(255, 255, 255, .22)",
+          "--ds-green-bg": "rgba(77, 189, 38, .16)",
+          "--ds-green-fg": "#6ee747",
+          "--ds-seg-track": "#161618",
+          "--ds-seg-thumb": "#2c2c30",
+          "--ds-seg-shadow": "0 1px 2px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .08)",
+          "--ds-edge-fade": "rgb(0 0 0 / 26%)",
+          "--ds-grid-rail": "rgba(255, 255, 255, .045)",
+          "--ds-grid-rail-line": "rgba(255, 255, 255, .09)"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 2,
+        "sticky": 0,
+        "fixed": 3,
+        "grid": 72,
+        "flex": 41,
+        "absolute": 73,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            7,
+            61
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 4,
+        "animationKinds": [
+          "CSSTransition"
+        ],
+        "infiniteAnimations": 0,
+        "animationDurations": [
+          155,
+          155,
+          155,
+          155
+        ],
+        "easings": [
+          "cubic-bezier(0.22, 1, 0.36, 1)"
+        ],
+        "transitionDurationsMs": [
+          [
+            220,
+            123
+          ],
+          [
+            140,
+            5
+          ],
+          [
+            155,
+            5
+          ],
+          [
+            160,
+            4
+          ],
+          [
+            180,
+            2
+          ]
+        ],
+        "keyframes": [
+          "dsclFadeIn",
+          "dsclRise",
+          "dsclSpin",
+          "sfMaskRise",
+          "zwaveDotLock",
+          "zwaveHorizonDraw",
+          "zwaveCombGrow",
+          "zwaveYearRise",
+          "zwaveActiveYearRise",
+          "shelfTimelineEnter",
+          "theme-snapshot-hold",
+          "callout-pop",
+          "callout-draw",
+          "callout-wipe",
+          "stageDrawerIn"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": false
+      },
+      "hiddenElements": 21,
+      "media": {
+        "canvases": [
+          {
+            "w": 585,
+            "h": 1266,
+            "area": 1
+          },
+          {
+            "w": 246,
+            "h": 1266,
+            "area": 0.42
+          },
+          {
+            "w": 246,
+            "h": 1266,
+            "area": 0.42
+          }
+        ],
+        "videos": [],
+        "svg": 5,
+        "images": 0,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 2,
+          "2d": 25
+        },
+        "raf": 20,
+        "io": 0,
+        "ro": 3,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 1,
+        "wasm": 1
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "DISC™ — Interactive 3D CD Archive",
+      "lang": "en",
+      "description": "An interactive 3D CD jewel-case archive celebrating the physical compact disc era — 16 AI-reimagined pressings in real-time WebGL with 360° inspection, refractive polystyrene optics, and editorial liner notes."
+    },
+    "featuresBeforeScroll": {
+      "elements": 605,
+      "canvases": 3,
+      "animations": 1,
+      "hidden": 21
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 10759596,
+        "layoutCount": 10,
+        "recalcStyleCount": 18,
+        "scriptDuration": 3.306708,
+        "taskDuration": 5.338359,
+        "nodes": 852
+      },
+      "timing": {
+        "domContentLoaded": 501,
+        "load": 501,
+        "first-paint": 2936,
+        "first-contentful-paint": 2936
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 155,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 160,
+        "delay": 55,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 160,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A07020002C350000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      }
+    ],
+    "exceptions": [],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 1
+    }
+  }
+}

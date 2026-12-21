@@ -1,0 +1,2911 @@
+{
+  "url": "https://www.baseline.agency/",
+  "at": "2026-12-21T11:55:11.767Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 11974,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 4176,
+      "typography": {
+        "families": [
+          [
+            "Inter",
+            275
+          ],
+          [
+            "Geist",
+            17
+          ],
+          [
+            "Averia Serif Libre",
+            6
+          ],
+          [
+            "Inter Tight",
+            5
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            157
+          ],
+          [
+            "600",
+            91
+          ],
+          [
+            "700",
+            49
+          ],
+          [
+            "400",
+            6
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 13.37,
+        "sizeMedian": 22.92,
+        "sizeMax": 144,
+        "sizeMaxVw": 10,
+        "scaleRatio": 6.3,
+        "letterSpacingMean": -0.034,
+        "loadedFonts": [
+          {
+            "family": "Inter",
+            "weight": "100 900",
+            "style": "normal"
+          },
+          {
+            "family": "Inter Tight",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Averia Serif Libre",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Averia Serif Libre",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "family": "Geist",
+            "weight": "100 900",
+            "style": "normal"
+          },
+          {
+            "family": "Glyph DM Mono",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 303
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            8891
+          ],
+          [
+            "rgb(19, 19, 19)",
+            5184
+          ],
+          [
+            "rgb(217, 217, 217)",
+            3947
+          ],
+          [
+            "rgb(253, 253, 253)",
+            1053
+          ],
+          [
+            "rgb(246, 246, 246)",
+            163
+          ],
+          [
+            "rgb(0, 0, 0)",
+            12
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(255, 255, 255)",
+            374
+          ],
+          [
+            "rgb(0, 0, 0)",
+            280
+          ],
+          [
+            "oklab(0 0 0 / 0.6)",
+            269
+          ],
+          [
+            "rgb(4, 4, 4)",
+            78
+          ],
+          [
+            "oklab(0 0 0 / 0.3)",
+            71
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--background": "#fff",
+          "--foreground": "#000",
+          "--u": "calc(100vw/1728)",
+          "--t-display": "clamp(calc(34*1px),calc(30.1*1px) + 1.04vw,calc(48.07*1px))",
+          "--t-heading": "clamp(calc(24*1px),calc(22.9*1px) + .296vw,calc(28*1px))",
+          "--t-body": "clamp(calc(16*1px),calc(15.45*1px) + .148vw,calc(18*1px))",
+          "--t-label": "calc(14*1px)",
+          "--edge": "clamp(calc(17*1px),calc(14.5*1px) + .665vw,calc(26*1px))",
+          "--gap": "clamp(calc(16*1px),calc(13.2*1px) + .739vw,calc(26*1px))",
+          "--space-row": "clamp(calc(48*1px),calc(34.7*1px) + 3.548vw,calc(96*1px))",
+          "--space-section": "clamp(calc(96*1px),calc(72.7*1px) + 6.208vw,calc(180*1px))",
+          "--ink-light": "0",
+          "--duration-exit": ".15s",
+          "--duration-enter": ".21s",
+          "--duration-move": ".4s"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 21,
+        "sticky": 0,
+        "fixed": 16,
+        "grid": 131,
+        "flex": 481,
+        "absolute": 242,
+        "asymmetricGrids": 3,
+        "splitScreen": false,
+        "scrollHeight": 17185,
+        "pages": 19.1,
+        "spacing": [
+          [
+            3,
+            173
+          ],
+          [
+            2,
+            141
+          ],
+          [
+            11,
+            81
+          ],
+          [
+            8,
+            80
+          ],
+          [
+            5,
+            51
+          ],
+          [
+            6,
+            50
+          ],
+          [
+            20,
+            41
+          ],
+          [
+            10,
+            40
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 4,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 3,
+        "animationDurations": [
+          6000,
+          24000,
+          24000,
+          500
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            450,
+            156
+          ],
+          [
+            180,
+            94
+          ],
+          [
+            224,
+            49
+          ],
+          [
+            300,
+            38
+          ],
+          [
+            200,
+            19
+          ]
+        ],
+        "keyframes": [
+          "heroShiftY",
+          "heroShiftX",
+          "heroShiftXY",
+          "heroStretchY",
+          "heroClip",
+          "heroShot",
+          "carousel",
+          "serviceCarousel",
+          "via-blur",
+          "statCarouselProgress",
+          "heroDrift",
+          "heroRise",
+          "slQvIW_underline",
+          "i9vEpq_grain-jump"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 12,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          },
+          {
+            "w": 1024,
+            "h": 1024,
+            "area": 1.25
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/waitlist-bg.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/waitlist-bg.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/videos/steps/audit.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/videos/steps/words.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/videos/steps/look.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/videos/steps/rules.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/videos/steps/get-it.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/videos/standout.av1.mp4"
+          }
+        ],
+        "svg": 38,
+        "images": 241,
+        "iframes": 0,
+        "customCursor": true
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 1,
+          "2d": 3
+        },
+        "raf": 1037,
+        "io": 21,
+        "ro": 8,
+        "mo": 1,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Baseline | Brand identity systems, designed and built",
+      "lang": "en",
+      "description": "Baseline Studio designs and builds brand identity systems and websites for funded startups, in 3 to 4 weeks. Led by Victor Deaconu in Cluj-Napoca."
+    },
+    "featuresBeforeScroll": {
+      "elements": 4175,
+      "canvases": 2,
+      "animations": 13,
+      "hidden": 137
+    },
+    "scrollReveal": 125,
+    "hover": {
+      "probed": 6,
+      "changed": 0
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 11536720,
+        "layoutCount": 609,
+        "recalcStyleCount": 2126,
+        "scriptDuration": 0.703288,
+        "taskDuration": 5.950728,
+        "nodes": 15939
+      },
+      "timing": {
+        "domContentLoaded": 717,
+        "load": 801,
+        "first-paint": 736,
+        "first-contentful-paint": 736
+      }
+    },
+    "network": [
+      {
+        "url": "https://www.baseline.agency/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 37495
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/media/387c923d20582ec7-s.p.2m62wczl7f17o.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 22563
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/media/83afe278b6a6bb3c-s.p.3w8xekxek_6pc.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 48568
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/media/9873593f5e895d3f-s.p.1q5z3qm5aeja7.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 23037
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/media/a69a711ce91a20c2-s.p.288yeszdmy1lt.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 38713
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/media/b567d50dccb92ec5-s.p.1cjw-x356krrz.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 39111
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/media/caa3a2e1cccd8315-s.p.0zr6hhvz-h9nw.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 29562
+      },
+      {
+        "url": "https://www.baseline.agency/images/brands/takeover-take-1.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1019
+      },
+      {
+        "url": "https://www.baseline.agency/images/brands/takeover-take-2.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1037
+      },
+      {
+        "url": "https://www.baseline.agency/images/brands/takeover-over-1.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1339
+      },
+      {
+        "url": "https://www.baseline.agency/images/brands/takeover-over-2.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1326
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/light/pursuit-of-x.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2797
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/light/miracle.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2379
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/light/v21-studio.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3514
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/light/cashmere.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 4991
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/light/takeover.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1326
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/light/umia.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2369
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/1fb7h1yzkd4x1.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 17311
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/2du_phb3bdt0-.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 6133
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/027ldshog-_ys.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 632
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/0jhtgya8s2qe4.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 9536
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/3ya-20k_dn7en.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 47913
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/2lqgeycl1tj9m.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 73593
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/turbopack-1cvbnb3nlabgn.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 4368
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/06tpma_uhosff.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2782
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/31ypvsudn86ie.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 22135
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/3mxh15i5athp_.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 38867
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/2-qiret5m96ks.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 47877
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/3xxa16053jc1q.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 21331
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/00z4pmesk2f4f.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 3854
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/1sab3hvfsrggb.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 16169
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/1_rb4guc5whq3.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 37089
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/light/somnia.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 8209
+      },
+      {
+        "url": "https://www.baseline.agency/images/standout/top-fade.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 11401
+      },
+      {
+        "url": "https://www.baseline.agency/images/standout/grid-lines.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 593
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/dark/pursuit-of-x.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2782
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/dark/miracle.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2427
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/dark/v21-studio.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 3445
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/dark/cashmere.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 5017
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/dark/takeover.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1325
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/dark/umia.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 2405
+      },
+      {
+        "url": "https://www.baseline.agency/images/clients/dark/somnia.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 8205
+      },
+      {
+        "url": "https://www.baseline.agency/icons/arrow-right-up-footer.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 522
+      },
+      {
+        "url": "https://www.baseline.agency/images/about/logo-fade-mask.svg",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 728
+      },
+      {
+        "url": "https://www.baseline.agency/fonts/glyphs/dm-mono-500-s.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 939
+      },
+      {
+        "url": "https://www.baseline.agency/icons/arrow-right-up-heavy.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 511
+      },
+      {
+        "url": "https://www.baseline.agency/icons/dot.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 407
+      },
+      {
+        "url": "https://www.baseline.agency/icons/carousel-arrow.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 533
+      },
+      {
+        "url": "https://www.baseline.agency/icons/arrow-right-up-badge.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 506
+      },
+      {
+        "url": "https://www.baseline.agency/images/brands/somnia-braces.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 1466
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Fstory%2Fbaseline.webp&w=640&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 7480
+      },
+      {
+        "url": "https://www.baseline.agency/icons/testimonial-arrows-lg.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 713
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Fabout%2Fphotos%2Fmiki.webp&w=128&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 1794
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fvideos%2Fsteps%2Faudit.webp&w=1080&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 12219
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fvideos%2Fsteps%2Fwords.webp&w=640&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 12491
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fvideos%2Fsteps%2Flook.webp&w=640&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 9417
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fvideos%2Fsteps%2Frules.webp&w=640&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 9880
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fvideos%2Fsteps%2Fget-it.webp&w=1080&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 29037
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Ffaq%2Fphoto-1.webp&w=256&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 5543
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Ffaq%2Fphoto-2.webp&w=256&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 5403
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Ffaq%2Fphoto-3.webp&w=256&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 2213
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Ffaq%2Fphoto-4.webp&w=256&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 5518
+      },
+      {
+        "url": "https://www.baseline.agency/icons/arrow-right-up-cta.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 505
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Ffaq%2Fai-chatgpt.png&w=32&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 1031
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Ffaq%2Fai-claude.png&w=32&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 1420
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Ffaq%2Fai-perplexity.png&w=32&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 1324
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Ffaq%2Fai-grok.png&w=32&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 896
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Ffaq%2Fai-google.png&w=32&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 946
+      },
+      {
+        "url": "https://www.baseline.agency/icons/chevron-down-20.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 459
+      },
+      {
+        "url": "https://www.baseline.agency/icons/arrow-right-up-xl.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 535
+      },
+      {
+        "url": "https://www.baseline.agency/music/select.mp3",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 4006
+      },
+      {
+        "url": "https://www.baseline.agency/music/tap_01.mp3",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 2088
+      },
+      {
+        "url": "https://www.baseline.agency/music/tap_02.mp3",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 2114
+      },
+      {
+        "url": "https://www.baseline.agency/music/tap_03.mp3",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 2094
+      },
+      {
+        "url": "https://www.baseline.agency/music/tap_04.mp3",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 2087
+      },
+      {
+        "url": "https://www.baseline.agency/music/tap_05.mp3",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "audio/mpeg",
+        "fromCache": false,
+        "bytes": 2092
+      },
+      {
+        "url": "https://www.baseline.agency/14b12fa4686eb00e/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2368
+      },
+      {
+        "url": "https://www.baseline.agency/a55589a8d78566cc/script.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 7781
+      },
+      {
+        "url": "https://www.baseline.agency/gallery?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 505
+      },
+      {
+        "url": "https://www.baseline.agency/about?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 712
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/15jvl11mp_x93.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 2145
+      },
+      {
+        "url": "https://www.baseline.agency/about?_rsc=yIp22O3xgPPxC28X",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 2734
+      },
+      {
+        "url": "https://www.baseline.agency/about?_rsc=hzcUC6YqarYE9pKE",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 5874
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/0w0kvicnf3yeb.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 2724
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Fstory%2Fv21-billboard.webp&w=640&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 8662
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Fstory%2Fv21-guidelines.webp&w=1080&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 16880
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Fstory%2Fv21-banners.webp&w=640&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 7632
+      },
+      {
+        "url": "https://www.baseline.agency/gallery?_rsc=Ms9RZ1ulVGHZx9cA",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 4351
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/0qt-xngxaxehn.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5278
+      },
+      {
+        "url": "https://www.baseline.agency/waitlist-bg.av1.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.baseline.agency/case-study/v21?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 619
+      },
+      {
+        "url": "https://www.baseline.agency/case-study/somnia?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 519
+      },
+      {
+        "url": "https://www.baseline.agency/case-study/takeover?_rsc=5CB68i4pnAekjehf",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 514
+      },
+      {
+        "url": "https://www.baseline.agency/videos/steps/audit.av1.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 627954
+      },
+      {
+        "url": "https://www.baseline.agency/case-study/takeover?_rsc=tUrHWcXFSZeAo7cg",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 9459
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/media/0b845f677b6dfe3e-s.p.43xc6hw2m8ho8.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "script",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 16125
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/media/e41d5df559864f9e-s.p.2rlzm4mj5kw8e.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "script",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 15313
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/media/effe91970fc4db64-s.p.2ywx9loap4j4s.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "script",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 10345
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/459y_tvhnic1t.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 1308
+      },
+      {
+        "url": "https://www.baseline.agency/case-study/v21?_rsc=hcaAJMT_-e5V5NdZ",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 11036
+      },
+      {
+        "url": "https://www.baseline.agency/case-study/somnia?_rsc=0QwEzfjjVmbxc6O1",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/x-component",
+        "fromCache": false,
+        "bytes": 10086
+      },
+      {
+        "url": "https://www.baseline.agency/videos/steps/look.av1.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 2624837
+      },
+      {
+        "url": "https://www.baseline.agency/videos/steps/words.av1.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false,
+        "bytes": 1555384
+      },
+      {
+        "url": "https://www.baseline.agency/videos/steps/rules.av1.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.baseline.agency/_next/static/immutable/chunks/21_9w8_elglf8.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/javascript",
+        "fromCache": false,
+        "bytes": 5691
+      },
+      {
+        "url": "https://www.baseline.agency/videos/steps/get-it.av1.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.baseline.agency/videos/standout.av1.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "script",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://www.baseline.agency/icons/arrow-right-up-heavy-sm.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 530
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Fstory%2Fsomnia-billboard.webp&w=640&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 7162
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Fstory%2Fsomnia-guidelines.webp&w=640&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 6905
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Fstory%2Fsomnia-flag.webp&w=640&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 24359
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Fstory%2Ftakeover-billboard.webp&w=1080&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 26874
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Fstory%2Ftakeover-guidelines.webp&w=640&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 11244
+      },
+      {
+        "url": "https://www.baseline.agency/_next/image?url=%2Fimages%2Fstory%2Ftakeover-cups.webp&w=640&q=75&dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/avif",
+        "fromCache": false,
+        "bytes": 13014
+      },
+      {
+        "url": "https://www.baseline.agency/icons/arrow-right-up.svg?dpl=dpl_4LuTrrdjMUpUSmsypK7vf6FrNSCo",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "fromCache": false,
+        "bytes": 418
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "i9vEpq_grain-jump",
+        "duration": 500,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "carousel",
+        "duration": 24000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "carousel",
+        "duration": 24000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "carousel",
+        "duration": 24000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "carousel",
+        "duration": 24000,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "i9vEpq_grain-jump",
+        "duration": 500,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroShiftXY",
+        "duration": 2000,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroShiftX",
+        "duration": 2000,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroClip",
+        "duration": 2000,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroShot",
+        "duration": 2000,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroStretchY",
+        "duration": 2000,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroShiftX",
+        "duration": 2000,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroShiftXY",
+        "duration": 2000,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroShiftY",
+        "duration": 2000,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroShiftY",
+        "duration": 2000,
+        "delay": 300,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "scale",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "scale",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "max-width",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "max-width",
+        "duration": 220,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 154,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A070200084010000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1fe400142c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://www.baseline.agency/_next/static/immutable/media/0b845f677b6dfe3e-s.p.43xc6hw2m8ho8.woff2 was preloaded using link preload but not used within a few seconds from the window's load"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://www.baseline.agency/_next/static/immutable/media/e41d5df559864f9e-s.p.2rlzm4mj5kw8e.woff2 was preloaded using link preload but not used within a few seconds from the window's load"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://www.baseline.agency/_next/static/immutable/media/effe91970fc4db64-s.p.2ywx9loap4j4s.woff2 was preloaded using link preload but not used within a few seconds from the window's load"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://www.baseline.agency/_next/static/immutable/chunks/15jvl11mp_x93.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make su"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://www.baseline.agency/_next/static/immutable/chunks/459y_tvhnic1t.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make su"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1fe400142c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://www.baseline.agency/_next/static/immutable/media/0b845f677b6dfe3e-s.p.43xc6hw2m8ho8.woff2 was preloaded using link preload but not used within a few seconds from the window's load"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://www.baseline.agency/_next/static/immutable/media/e41d5df559864f9e-s.p.2rlzm4mj5kw8e.woff2 was preloaded using link preload but not used within a few seconds from the window's load"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://www.baseline.agency/_next/static/immutable/media/effe91970fc4db64-s.p.2ywx9loap4j4s.woff2 was preloaded using link preload but not used within a few seconds from the window's load"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://www.baseline.agency/_next/static/immutable/chunks/15jvl11mp_x93.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make su"
+      },
+      {
+        "level": "warning",
+        "text": "The resource https://www.baseline.agency/_next/static/immutable/chunks/459y_tvhnic1t.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make su"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1fe400142c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      }
+    ],
+    "exceptions": [
+      "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at r1 (https://www.baseline.agency/_next/static/immutable/chunks/2lqgeycl1tj9m.js:1:57734)\n    at"
+    ],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 7142,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 4058,
+      "typography": {
+        "families": [
+          [
+            "Inter",
+            266
+          ],
+          [
+            "Geist",
+            17
+          ],
+          [
+            "Averia Serif Libre",
+            6
+          ],
+          [
+            "Inter Tight",
+            5
+          ]
+        ],
+        "weights": [
+          [
+            "500",
+            167
+          ],
+          [
+            "600",
+            77
+          ],
+          [
+            "700",
+            42
+          ],
+          [
+            "400",
+            8
+          ]
+        ],
+        "textTransforms": [],
+        "sizeMin": 6.90411,
+        "sizeMedian": 16,
+        "sizeMax": 37.06,
+        "sizeMaxVw": 9.5,
+        "scaleRatio": 2.3,
+        "letterSpacingMean": -0.033,
+        "loadedFonts": [
+          {
+            "family": "Inter",
+            "weight": "100 900",
+            "style": "normal"
+          },
+          {
+            "family": "Inter Tight",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "family": "Averia Serif Libre",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Geist",
+            "weight": "100 900",
+            "style": "normal"
+          },
+          {
+            "family": "Glyph DM Mono",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 294
+      },
+      "color": {
+        "background": "rgb(255, 255, 255)",
+        "backgroundLuminance": 1,
+        "backgrounds": [
+          [
+            "rgb(255, 255, 255)",
+            2073
+          ],
+          [
+            "rgb(205, 205, 205)",
+            1354
+          ],
+          [
+            "rgb(19, 19, 19)",
+            987
+          ],
+          [
+            "rgb(217, 217, 217)",
+            821
+          ],
+          [
+            "rgb(253, 253, 253)",
+            157
+          ],
+          [
+            "rgb(246, 246, 246)",
+            51
+          ]
+        ],
+        "texts": [
+          [
+            "oklab(0 0 0 / 0.6)",
+            269
+          ],
+          [
+            "rgb(0, 0, 0)",
+            261
+          ],
+          [
+            "rgb(255, 255, 255)",
+            177
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            52
+          ],
+          [
+            "oklab(0 0 0 / 0.3)",
+            39
+          ]
+        ],
+        "meanSaturation": 0,
+        "rootVars": {
+          "--background": "#fff",
+          "--foreground": "#000",
+          "--u": "calc(100vw/1728)",
+          "--t-display": "clamp(calc(34*1px),calc(30.1*1px) + 1.04vw,calc(48.07*1px))",
+          "--t-heading": "clamp(calc(24*1px),calc(22.9*1px) + .296vw,calc(28*1px))",
+          "--t-body": "clamp(calc(16*1px),calc(15.45*1px) + .148vw,calc(18*1px))",
+          "--t-label": "calc(14*1px)",
+          "--edge": "clamp(calc(17*1px),calc(14.5*1px) + .665vw,calc(26*1px))",
+          "--gap": "clamp(calc(16*1px),calc(13.2*1px) + .739vw,calc(26*1px))",
+          "--space-row": "clamp(calc(48*1px),calc(34.7*1px) + 3.548vw,calc(96*1px))",
+          "--space-section": "clamp(calc(96*1px),calc(72.7*1px) + 6.208vw,calc(180*1px))",
+          "--ink-light": "0",
+          "--duration-exit": ".15s",
+          "--duration-enter": ".21s",
+          "--duration-move": ".4s"
+        }
+      },
+      "layout": {
+        "fullscreenSections": 22,
+        "sticky": 0,
+        "fixed": 16,
+        "grid": 117,
+        "flex": 488,
+        "absolute": 242,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 15271,
+        "pages": 18.1,
+        "spacing": [
+          [
+            3,
+            163
+          ],
+          [
+            2,
+            146
+          ],
+          [
+            8,
+            81
+          ],
+          [
+            12,
+            76
+          ],
+          [
+            6,
+            61
+          ],
+          [
+            21,
+            41
+          ],
+          [
+            5,
+            39
+          ],
+          [
+            10,
+            39
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          500
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            450,
+            160
+          ],
+          [
+            300,
+            40
+          ],
+          [
+            180,
+            36
+          ],
+          [
+            200,
+            19
+          ],
+          [
+            150,
+            16
+          ]
+        ],
+        "keyframes": [
+          "heroShiftY",
+          "heroShiftX",
+          "heroShiftXY",
+          "heroStretchY",
+          "heroClip",
+          "heroShot",
+          "carousel",
+          "serviceCarousel",
+          "via-blur",
+          "statCarouselProgress",
+          "heroDrift",
+          "heroRise",
+          "slQvIW_underline",
+          "i9vEpq_grain-jump"
+        ],
+        "viewTransitionCss": true,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 2,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          },
+          {
+            "w": 1024,
+            "h": 1024,
+            "area": 1.25
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/waitlist-bg.phone.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/waitlist-bg.phone.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/videos/steps/audit.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/videos/steps/words.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/videos/steps/look.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/videos/steps/rules.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/videos/steps/get-it.av1.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://www.baseline.agency/videos/standout.av1.mp4"
+          }
+        ],
+        "svg": 38,
+        "images": 241,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl2": 1,
+          "2d": 3
+        },
+        "raf": 830,
+        "io": 22,
+        "ro": 8,
+        "mo": 0,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Baseline | Brand identity systems, designed and built",
+      "lang": "en",
+      "description": "Baseline Studio designs and builds brand identity systems and websites for funded startups, in 3 to 4 weeks. Led by Victor Deaconu in Cluj-Napoca."
+    },
+    "featuresBeforeScroll": {
+      "elements": 4058,
+      "canvases": 2,
+      "animations": 2,
+      "hidden": 37
+    },
+    "scrollReveal": 35,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 8649368,
+        "layoutCount": 237,
+        "recalcStyleCount": 1482,
+        "scriptDuration": 0.309037,
+        "taskDuration": 1.920581,
+        "nodes": 15280
+      },
+      "timing": {
+        "domContentLoaded": 304,
+        "load": 381,
+        "first-paint": 308,
+        "first-contentful-paint": 308
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "heroDrift",
+        "duration": 5.850547622348534,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "i9vEpq_grain-jump",
+        "duration": 500,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroRise",
+        "duration": 700,
+        "delay": 390,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroRise",
+        "duration": 700,
+        "delay": 310,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroRise",
+        "duration": 700,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroRise",
+        "duration": 700,
+        "delay": 229.99999999999997,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroDrift",
+        "duration": 5.850547622348534,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroRise",
+        "duration": 700,
+        "delay": 310,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroRise",
+        "duration": 700,
+        "delay": 150,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroRise",
+        "duration": 700,
+        "delay": 390,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "heroRise",
+        "duration": 700,
+        "delay": 229.99999999999997,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "i9vEpq_grain-jump",
+        "duration": 500,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 92,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 224,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-in"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "scale",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 150,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "scale",
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "warning",
+        "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0D0200084010000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag"
+      },
+      {
+        "level": "warning",
+        "text": "[.WebGL-0x1fe400143a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      }
+    ],
+    "exceptions": [
+      "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at r1 (https://www.baseline.agency/_next/static/immutable/chunks/2lqgeycl1tj9m.js:1:57734)\n    at"
+    ],
+    "failed": [],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}

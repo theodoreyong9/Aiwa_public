@@ -1,0 +1,1788 @@
+{
+  "url": "https://dwell.au/",
+  "at": "2026-12-21T11:55:28.337Z",
+  "desktop": {
+    "mobile": false,
+    "status": 200,
+    "ms": 12112,
+    "features": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "elements": 1339,
+      "typography": {
+        "families": [
+          [
+            "bo",
+            42
+          ],
+          [
+            "fr",
+            28
+          ]
+        ],
+        "weights": [
+          [
+            "400",
+            28
+          ],
+          [
+            "360",
+            23
+          ],
+          [
+            "359",
+            19
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            28
+          ],
+          [
+            "lowercase",
+            12
+          ]
+        ],
+        "sizeMin": 12,
+        "sizeMedian": 24,
+        "sizeMax": 287.496,
+        "sizeMaxVw": 20,
+        "scaleRatio": 12,
+        "letterSpacingMean": -0.032,
+        "loadedFonts": [
+          {
+            "family": "bo",
+            "weight": "100 900",
+            "style": "normal"
+          },
+          {
+            "family": "fr",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 70
+      },
+      "color": {
+        "background": "rgb(22, 22, 5)",
+        "backgroundLuminance": 0.007553491692901328,
+        "backgrounds": [
+          [
+            "rgb(245, 244, 237)",
+            3432
+          ],
+          [
+            "rgb(29, 31, 17)",
+            1296
+          ],
+          [
+            "rgb(170, 209, 238)",
+            1203
+          ],
+          [
+            "rgb(55, 55, 16)",
+            954
+          ],
+          [
+            "rgb(22, 22, 5)",
+            6
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(170, 209, 238)",
+            88
+          ],
+          [
+            "rgb(55, 55, 16)",
+            72
+          ],
+          [
+            "rgb(245, 244, 237)",
+            45
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            30
+          ],
+          [
+            "rgb(186, 220, 247)",
+            2
+          ]
+        ],
+        "meanSaturation": 0.45,
+        "rootVars": {}
+      },
+      "layout": {
+        "fullscreenSections": 5,
+        "sticky": 2,
+        "fixed": 24,
+        "grid": 59,
+        "flex": 63,
+        "absolute": 457,
+        "asymmetricGrids": 1,
+        "splitScreen": false,
+        "scrollHeight": 900,
+        "pages": 1,
+        "spacing": [
+          [
+            12,
+            57
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            7,
+            27
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            24,
+            8
+          ],
+          [
+            32,
+            6
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 1,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          1800
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            800,
+            38
+          ],
+          [
+            400,
+            23
+          ],
+          [
+            300,
+            19
+          ],
+          [
+            220,
+            13
+          ],
+          [
+            360,
+            6
+          ]
+        ],
+        "keyframes": [],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 160,
+      "media": {
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 900,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1231958555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=d3a7cdc761ba92af44ffeec242cc"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1231958554/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=efc32e403171d5c3f7485eb9a8fb"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1228828294/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=94427d7223ad4ced86c8db5b5d1a"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1231958554/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=efc32e403171d5c3f7485eb9a8fb"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://dwell.au/assets/video-28b5047f49bb62bb.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1230478035/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=3f3c399787226b09c494196bed34"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": false,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://dwell.au/assets/video-353d6549ab2a8da1.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1231996275/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=88fa00bf5957546ef2d7c9258e38"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://dwell.au/media/loader-house.webm"
+          }
+        ],
+        "svg": 44,
+        "images": 14,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl": 1,
+          "2d": 7
+        },
+        "raf": 129,
+        "io": 12,
+        "ro": 16,
+        "mo": 11,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Dwell | A new way home",
+      "lang": "en",
+      "description": "Dwell is a third housing option that lets you have a home and build wealth without a deposit or mortgage. Discover a new way home."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1339,
+      "canvases": 1,
+      "animations": 1,
+      "hidden": 160
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 6,
+      "changed": 1
+    },
+    "shots": {
+      "desktop": "desktop.jpg",
+      "fullpage": "fullpage.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 5538648,
+        "layoutCount": 353,
+        "recalcStyleCount": 804,
+        "scriptDuration": 0.565691,
+        "taskDuration": 3.464559,
+        "nodes": 8979
+      },
+      "timing": {
+        "domContentLoaded": 1821,
+        "load": 1839,
+        "first-paint": 1068,
+        "first-contentful-paint": 1068
+      }
+    },
+    "network": [
+      {
+        "url": "https://dwell.au/",
+        "method": "GET",
+        "type": "DOCUMENT",
+        "initiator": "other",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 77007
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-5a10e4c43b24b9d1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 14011
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-0f0fb020ced0dee5.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13857
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-c9328ec438338b16.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 129556
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-998884544026fe68.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 140288
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-b8c8a2c8f6fd0b10.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 36993
+      },
+      {
+        "url": "https://dwell.au/media/loader-house.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 71326
+      },
+      {
+        "url": "https://dwell.au/assets/bogart-alt-latin-08548c5b52877c5a.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 167964
+      },
+      {
+        "url": "https://dwell.au/assets/c9f5e8f04cd3a9adb.bin",
+        "method": "GET",
+        "type": "OTHER",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "fromCache": false,
+        "bytes": 3479
+      },
+      {
+        "url": "https://dwell.au/assets/_-6ynff586.css",
+        "method": "GET",
+        "type": "CSS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/css",
+        "fromCache": false,
+        "bytes": 56147
+      },
+      {
+        "url": "https://dwell.au/assets/_-brxk6qqe.js",
+        "method": "GET",
+        "type": "JS",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromCache": false,
+        "bytes": 141609
+      },
+      {
+        "url": "https://dwell.au/media/footer-wordmark.png",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/png",
+        "fromCache": false,
+        "bytes": 97104
+      },
+      {
+        "url": "https://dwell.au/assets/texture-subtle-n2qda4bq.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 140374
+      },
+      {
+        "url": "https://dwell.au/assets/fragment-mono-regular-03840eb52c613576.woff2",
+        "method": "GET",
+        "type": "FONT",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromCache": false,
+        "bytes": 46067
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-66dfcd2cee59c5e7.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35751
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-f3a41127100da5d2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "parser",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 128906
+      },
+      {
+        "url": "https://dwell.au/media/loader-house.webm",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/webm",
+        "fromCache": false,
+        "bytes": 785712
+      },
+      {
+        "url": "https://dwell.au/assets/paint-order-75b260efca38b99f.wasm",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "application/wasm",
+        "fromCache": false,
+        "bytes": 1265
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-998884544026fe68.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-f3a41127100da5d2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "script",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://download-video-ak.vimeocdn.com/v3-1/playback/dd70e772-9d87-492e-b567-234ac8e599d4/0643f4ab-ce6fa518?__token__=st=1797854114~exp=1797857714~acl=%2Fv3-1%2Fplayback%2Fdd70e772-9d87-492e-b567-234ac8e599d4%2F0643f4ab-ce6fa518%2A~hmac=789fc2a15af2fc236de84927ae439d39314d131ff93c6870b6dfb00513b84f39&r=dXMtZWFzdDE%3D",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://download-video-ak.vimeocdn.com/v3-1/playback/3cfda269-59fe-462f-9182-f03bb63b99e3/39116481-e7576847?__token__=st=1797854114~exp=1797857714~acl=%2Fv3-1%2Fplayback%2F3cfda269-59fe-462f-9182-f03bb63b99e3%2F39116481-e7576847%2A~hmac=9b6a1f5fd3b163c9752af60459e5654f7c656bdd85ec094432eebfd858ddf4f0&r=dXMtY2VudHJhbDE%3D",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://dwell.au/media/footer-wordmark.mp4",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-998884544026fe68.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": true,
+        "bytes": 0
+      },
+      {
+        "url": "https://dwell.au/html/c917567e-0c24-4fd1-8743-89f8352bc445/home-builder/slot.html",
+        "method": "GET",
+        "type": "FETCH",
+        "initiator": "script",
+        "status": 200,
+        "mime": "text/html",
+        "fromCache": false,
+        "bytes": 13589
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-6cd5e9dd38645b95.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 13537
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-df66c88373c5f153.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 154378
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/retreat-foundation.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35548
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/retreat-living.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 57484
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/retreat-garage.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 24660
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/retreat-laundry.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18134
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/retreat-bathroom-1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19914
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/retreat-bedroom-1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20992
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/retreat-bedroom-3.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20082
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/retreat-bedroom-2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19892
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/retreat-bathroom-2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18414
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-fb30f36454cf8c31.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 52793
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-a4024bca53a08c6d.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 17217
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-b6bcaae56a3f8daf.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49355
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-8c50fb2924090c8e.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 131622
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/homestead-foundation.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 47998
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/homestead-bedroom-1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19894
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/homestead-bedroom-4.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18938
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/homestead-bathroom-3.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19500
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/homestead-bedroom-3.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 19096
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/homestead-bathroom-1.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 17738
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/homestead-laundry.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 16990
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/homestead-bedroom-2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 20208
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/homestead-bathroom-2.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18486
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/homestead-living.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 49302
+      },
+      {
+        "url": "https://dwell.au/images/builder-rooms/homestead-garage.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 35188
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-26a2bc4ff4f1e312.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 69103
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-72f803be3b194db4.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 23161
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-2059b8d182257582.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18347
+      },
+      {
+        "url": "https://dwell.au/assets/illustration-e251fa7a2bd1a0a4.webp",
+        "method": "GET",
+        "type": "IMAGE",
+        "initiator": "other",
+        "status": 200,
+        "mime": "image/webp",
+        "fromCache": false,
+        "bytes": 18685
+      },
+      {
+        "url": "https://download-video-ak.vimeocdn.com/v3-1/playback/cac05210-9391-4eac-92f2-c6436db0571c/98bf8a93-8525204b?__token__=st=1797854120~exp=1797857720~acl=%2Fv3-1%2Fplayback%2Fcac05210-9391-4eac-92f2-c6436db0571c%2F98bf8a93-8525204b%2A~hmac=6cc2c56237bb6e52e3d4fa30b86878cd30e2496f379caec63931d354584bdb6a&r=dXMtZWFzdDE%3D",
+        "method": "GET",
+        "type": "VIDEO",
+        "initiator": "other",
+        "status": 206,
+        "mime": "video/mp4",
+        "fromCache": false
+      }
+    ],
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "home-scroll",
+        "duration": 1800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 3500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 180,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "opacity",
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.45, 0, 0.55, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 800,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.19, 1, 0.22, 1)"
+      }
+    ],
+    "console": [
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(450 * var(-…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(203 * var(-…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(360 * var(-…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(360 * var(-…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(12 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(12 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(12 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(12 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(12 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(12 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(360 * var(-…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(360 * var(-…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(10 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(10 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(14 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(14 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(16 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(16 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(16 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(16 * var(--…\"."
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://dwell.au/media/footer-wordmark.mp4",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://download-video-ak.vimeocdn.com/v3-1/playback/3cfda269-59fe-462f-9182-f03bb63b99e3/39116481-e7576847?__token__=st=1797854114~exp=1797857714~acl=%2Fv3-1%2Fplayback%2F3cfda269-59fe-462f-9182-f03bb63b99e3%2F39116481-e7576847%2A~hmac=9b6a1f5fd3b163c9752af60459e5654f7c656bdd85ec094432eebfd858ddf4f0&r=dXMtY2VudHJhbDE%3D",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://download-video-ak.vimeocdn.com/v3-1/playback/dd70e772-9d87-492e-b567-234ac8e599d4/0643f4ab-ce6fa518?__token__=st=1797854114~exp=1797857714~acl=%2Fv3-1%2Fplayback%2Fdd70e772-9d87-492e-b567-234ac8e599d4%2F0643f4ab-ce6fa518%2A~hmac=789fc2a15af2fc236de84927ae439d39314d131ff93c6870b6dfb00513b84f39&r=dXMtZWFzdDE%3D",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://download-video-ak.vimeocdn.com/v3-1/playback/cac05210-9391-4eac-92f2-c6436db0571c/98bf8a93-8525204b?__token__=st=1797854120~exp=1797857720~acl=%2Fv3-1%2Fplayback%2Fcac05210-9391-4eac-92f2-c6436db0571c%2F98bf8a93-8525204b%2A~hmac=6cc2c56237bb6e52e3d4fa30b86878cd30e2496f379caec63931d354584bdb6a&r=dXMtZWFzdDE%3D",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  },
+  "mobile": {
+    "mobile": true,
+    "status": 200,
+    "ms": 4287,
+    "features": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "elements": 1341,
+      "typography": {
+        "families": [
+          [
+            "bo",
+            39
+          ],
+          [
+            "fr",
+            20
+          ]
+        ],
+        "weights": [
+          [
+            "360",
+            33
+          ],
+          [
+            "400",
+            20
+          ],
+          [
+            "359",
+            6
+          ]
+        ],
+        "textTransforms": [
+          [
+            "uppercase",
+            20
+          ],
+          [
+            "lowercase",
+            12
+          ]
+        ],
+        "sizeMin": 10,
+        "sizeMedian": 28,
+        "sizeMax": 120.404,
+        "sizeMaxVw": 30.9,
+        "scaleRatio": 4.3,
+        "letterSpacingMean": -0.033,
+        "loadedFonts": [
+          {
+            "family": "bo",
+            "weight": "100 900",
+            "style": "normal"
+          },
+          {
+            "family": "fr",
+            "weight": "400",
+            "style": "normal"
+          }
+        ],
+        "variableFont": true,
+        "textElements": 59
+      },
+      "color": {
+        "background": "rgb(22, 22, 5)",
+        "backgroundLuminance": 0.007553491692901328,
+        "backgrounds": [
+          [
+            "rgb(245, 244, 237)",
+            870
+          ],
+          [
+            "rgb(29, 31, 17)",
+            329
+          ],
+          [
+            "rgb(170, 209, 238)",
+            268
+          ],
+          [
+            "rgb(55, 55, 16)",
+            267
+          ],
+          [
+            "rgb(22, 22, 5)",
+            6
+          ]
+        ],
+        "texts": [
+          [
+            "rgb(170, 209, 238)",
+            80
+          ],
+          [
+            "rgb(55, 55, 16)",
+            59
+          ],
+          [
+            "rgb(245, 244, 237)",
+            35
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            30
+          ],
+          [
+            "rgb(218, 217, 210)",
+            10
+          ]
+        ],
+        "meanSaturation": 0.45,
+        "rootVars": {}
+      },
+      "layout": {
+        "fullscreenSections": 5,
+        "sticky": 4,
+        "fixed": 24,
+        "grid": 64,
+        "flex": 64,
+        "absolute": 437,
+        "asymmetricGrids": 0,
+        "splitScreen": false,
+        "scrollHeight": 844,
+        "pages": 1,
+        "spacing": [
+          [
+            12,
+            54
+          ],
+          [
+            8,
+            46
+          ],
+          [
+            16,
+            45
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            24,
+            6
+          ],
+          [
+            32,
+            5
+          ],
+          [
+            40,
+            5
+          ]
+        ]
+      },
+      "motion": {
+        "animations": 2,
+        "animationKinds": [
+          "CSSAnimation"
+        ],
+        "infiniteAnimations": 1,
+        "animationDurations": [
+          1,
+          1800
+        ],
+        "easings": [
+          "linear"
+        ],
+        "transitionDurationsMs": [
+          [
+            800,
+            38
+          ],
+          [
+            400,
+            23
+          ],
+          [
+            300,
+            19
+          ],
+          [
+            220,
+            13
+          ],
+          [
+            360,
+            6
+          ]
+        ],
+        "keyframes": [],
+        "viewTransitionCss": false,
+        "scrollTimelineCss": true
+      },
+      "hiddenElements": 98,
+      "media": {
+        "canvases": [
+          {
+            "w": 780,
+            "h": 1688,
+            "area": 1
+          }
+        ],
+        "videos": [
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1231958555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=d3a7cdc761ba92af44ffeec242cc"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1231958554/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=efc32e403171d5c3f7485eb9a8fb"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1228828294/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=94427d7223ad4ced86c8db5b5d1a"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1231958554/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=efc32e403171d5c3f7485eb9a8fb"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://dwell.au/assets/video-28b5047f49bb62bb.mp4"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1230478035/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=3f3c399787226b09c494196bed34"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": false,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://dwell.au/assets/video-353d6549ab2a8da1.webm"
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1231996275/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=88fa00bf5957546ef2d7c9258e38"
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": true,
+            "muted": true,
+            "src": ""
+          },
+          {
+            "autoplay": false,
+            "loop": false,
+            "muted": true,
+            "src": "https://dwell.au/media/loader-house.webm"
+          }
+        ],
+        "svg": 44,
+        "images": 14,
+        "iframes": 0,
+        "customCursor": false
+      },
+      "runtime": {
+        "contexts": {
+          "webgl": 1,
+          "2d": 7
+        },
+        "raf": 133,
+        "io": 12,
+        "ro": 16,
+        "mo": 11,
+        "startViewTransition": 0,
+        "workers": 0,
+        "wasm": 0
+      },
+      "globals": {
+        "gsap": false,
+        "ScrollTrigger": false,
+        "THREE": false,
+        "Lenis": false,
+        "PIXI": false,
+        "anime": false,
+        "barba": false,
+        "Swiper": false,
+        "Matter": false,
+        "p5": false,
+        "BABYLON": false,
+        "lottie": false,
+        "Webflow": false,
+        "jQuery": false,
+        "Alpine": false,
+        "Vue": false,
+        "React": false,
+        "ReactDOM": false,
+        "Locomotive": false,
+        "LocomotiveScroll": false,
+        "SplitType": false,
+        "SplitText": false,
+        "Rive": false,
+        "OGL": false,
+        "regl": false,
+        "PhaserGame": false,
+        "Phaser": false,
+        "motion": false,
+        "framerMotion": false
+      },
+      "markers": {
+        "next": false,
+        "nuxt": false,
+        "reactRoot": false,
+        "vue": false,
+        "svelte": false,
+        "astro": false,
+        "webflow": false,
+        "wordpress": false,
+        "framer": false,
+        "shopify": false,
+        "wix": false,
+        "squarespace": false
+      },
+      "metaTitle": "Dwell | A new way home",
+      "lang": "en",
+      "description": "Dwell is a third housing option that lets you have a home and build wealth without a deposit or mortgage. Discover a new way home."
+    },
+    "featuresBeforeScroll": {
+      "elements": 1341,
+      "canvases": 1,
+      "animations": 2,
+      "hidden": 98
+    },
+    "scrollReveal": 0,
+    "hover": {
+      "probed": 0,
+      "changed": 0
+    },
+    "shots": {
+      "mobile": "mobile.jpg"
+    },
+    "performance": {
+      "metrics": {
+        "jsHeapUsedSize": 3825308,
+        "layoutCount": 170,
+        "recalcStyleCount": 327,
+        "scriptDuration": 0.100671,
+        "taskDuration": 0.869568,
+        "nodes": 4521
+      },
+      "timing": {
+        "domContentLoaded": 1805,
+        "load": 1820,
+        "first-paint": 1032,
+        "first-contentful-paint": 1032
+      }
+    },
+    "animationsReported": [
+      {
+        "type": "CSSAnimation",
+        "name": "home-scroll",
+        "duration": 1800,
+        "delay": 0,
+        "iterations": null,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "transform",
+        "duration": 3500,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "type": "CSSAnimation",
+        "name": "hero-parallax",
+        "duration": 11.336367397600334,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "linear"
+      },
+      {
+        "type": "CSSTransition",
+        "name": "background-color",
+        "duration": 180,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease-out"
+      }
+    ],
+    "console": [
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(450 * var(-…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(203 * var(-…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(360 * var(-…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(360 * var(-…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(12 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(12 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(12 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(12 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(12 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(12 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(360 * var(-…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(360 * var(-…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(10 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(10 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(14 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(14 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(16 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(16 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute width: Expected length, \"calc(16 * var(--…\"."
+      },
+      {
+        "level": "error",
+        "text": "Error: <svg> attribute height: Expected length, \"calc(16 * var(--…\"."
+      }
+    ],
+    "exceptions": [],
+    "failed": [
+      {
+        "url": "https://download-video-ak.vimeocdn.com/v3-1/playback/dd70e772-9d87-492e-b567-234ac8e599d4/0643f4ab-ce6fa518?__token__=st=1797854126~exp=1797857726~acl=%2Fv3-1%2Fplayback%2Fdd70e772-9d87-492e-b567-234ac8e599d4%2F0643f4ab-ce6fa518%2A~hmac=c201a7b6c1dc0922102818ef384cfdb37b41244710341496e101bbd84d80653b&r=dXMtZWFzdDE%3D",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://download-video-ak.vimeocdn.com/v3-1/playback/9708bda5-001e-42c4-8200-2164ba76f189/823f59d5-bbbf2a46?__token__=st=1797854126~exp=1797857726~acl=%2Fv3-1%2Fplayback%2F9708bda5-001e-42c4-8200-2164ba76f189%2F823f59d5-bbbf2a46%2A~hmac=a4bce355c7ac5a479c98eba1e23166e8fa6abf3c5bfe365d8b876faba961fa95&r=dXMtZWFzdDE%3D",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://download-video-ak.vimeocdn.com/v3-1/playback/3cfda269-59fe-462f-9182-f03bb63b99e3/39116481-e7576847?__token__=st=1797854126~exp=1797857726~acl=%2Fv3-1%2Fplayback%2F3cfda269-59fe-462f-9182-f03bb63b99e3%2F39116481-e7576847%2A~hmac=6aff3832f1ab3014e18c65d96230492679d01cb8abce8323cacb271bc22e9035&r=dXMtY2VudHJhbDE%3D",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "targets": {
+      "frames": 1,
+      "workers": 0
+    }
+  }
+}
