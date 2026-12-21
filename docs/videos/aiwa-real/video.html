@@ -24,7 +24,7 @@ const TOTAL=54.096;
 const HITS=[...Object.values(SCENES),3.9,4.55,5.6,5.2,8.68,12.48,16.41,19.31,20.71,22.51,23.51,24.21,25.01,26.61,27.81,28.81,30.71,31.41,34.13,34.73,35.33,35.83,38.11,40.11,43.31,44.11,45.01,47.41,49.01,50.21,0.8,1.3];
 window.CUTS=Object.values(SCENES);window.TOTAL_SECONDS=TOTAL;
 // the real screens of the application (phone-views), if there are any
-const BASED={hook:1,sell:1,each:1,want:1,give:1,os:1,aiwa:1};let BASE=null;
+const BASED={meet:1,hook:1,sell:1,each:1,want:1,give:1,os:1,aiwa:1};let BASE=null;
 const loadImg=src=>new Promise(r=>{const im=new Image();im.onload=()=>r(im);im.onerror=()=>r(null);im.src=src});
 const SHOT_FILES=['shots/s1.png','shots/s2.png','shots/s3.png'];const SHOTS=[];
 // the six screens the author gave (shots-user/u1..u6.jpg: kept out of the repository); when they are there they replace the three above, each phone turning from one to the next
@@ -182,10 +182,9 @@ function logo(x,y,r,k,t){const e=E.o5(P(k,0,1));if(e<=0)return;c.save();c.transl
   // the grit of its upper edge
   c.shadowBlur=0;for(let i=0;i<150*w;i++){const u=(Math.sin(i*12.9898)*43758.5453)%1,v=(Math.sin(i*78.233)*12345.678)%1,s=Math.abs(u)*n*.98,a=Math.min(n-1,Math.floor(s)),f=s-a;const X=PT[a][0]+(PT[a+1][0]-PT[a][0])*f,Y=PT[a][1]+(PT[a+1][1]-PT[a][1])*f-r*(.14+Math.abs(v)*.12);c.fillStyle=Math.abs(v)<.3?rgba(TURQ,.85):'rgba(12,12,14,.9)';c.fillRect(X,Y,2+Math.abs(u)*3,2+Math.abs(v)*3)}
   c.restore();c.lineWidth=2.5;c.strokeStyle='rgba(255,255,255,.14)';c.beginPath();c.arc(0,0,r,0,7);c.stroke();c.restore()}
-function sMeet(l,t){backdrop(t,TURQ,.8);glowRect(W/2,H*.5,900,TURQ,.08);
-  font(40,{mono:1,track:9});c.fillStyle=rgba(INK,.75*E.o3(P(l,.1,.5)));c.textAlign='center';c.fillText('MEET',W/2,170);
-  logo(W/2,500,235,P(l,.3,1.5),t);
-  T('AIWA.',W/2,960,200,{align:'center',t:l-.55,stagger:.06,dur:.5,bold:1,track:-.04*200})}
+function sMeet(l,t){baseDraw();glowBase(.45,30);shade(H*.45,H,0,.78);shade(0,300,.55,0);
+  font(40,{mono:1,track:9});c.fillStyle=rgba(INK,.8*E.o3(P(l,.1,.5)));c.textAlign='center';c.fillText('MEET',W/2,170);
+  T('AIWA.',W/2,H/2+190,300,{align:'center',t:l-.55,stagger:.06,dur:.5,bold:1,track:-.05*300})}
 const LIST=[['meet',sMeet],['hook',sHook],['sell',sSell],['each',sEach],['want',sWant],['give',sGive],['ctx',sCtx],['mandates',sMandates],['os',sOs],['aiwa',sAiwa],['free',sFree]];
 window.render=async function(t){t=clamp(t,0,TOTAL-.001);let i=0;while(i+1<LIST.length&&t>=SCENES[LIST[i+1][0]])i++;const name=LIST[i][0],l=t-SCENES[name];
   BASE=null;if(BASED[name]){const li=Math.max(0,Math.round(t*30)-Math.round(SCENES[name]*30));BASE=await loadImg(`base/${name}/${String(li).padStart(5,'0')}.jpg`)}
