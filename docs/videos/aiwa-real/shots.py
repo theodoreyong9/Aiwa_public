@@ -429,4 +429,14 @@ elif shot == 'amplify':
             for f, loc, sc in [(f0 - 1, (0, 0, 0.3), 0.01), (f0 + 5, (math.cos(a) * rr, math.sin(a) * rr * 0.55, 0.3 + math.sin(a * 2) * 0.5), 1.0)]: key(o, f, loc=loc, scale=sc)
     accent((-3, -3.5, 3), PINK, 520); accent((3.5, -3, 2.5), CYAN, 460)
     cam_at((0, 0.5, 0.3), (0, -9.0, 1.6), (0, -15.5, 3.0), FRAMES, lens=36, fstop=3.0)
+# « --portrait 1 »: the same scenes for a tall picture. The camera is turned a quarter turn about its axis, so that what lay from left to right lies from the top to the bottom (the pair of AIs, the line of signals, the row of cubes),
+# and the picture is as tall as the screen of a phone.
+if kit.args('portrait', '0') == '1':
+    for o in bpy.data.objects:
+        if o.type == 'CAMERA':
+            for c in o.constraints:
+                if c.type == 'TRACK_TO': c.up_axis = 'UP_X'
+            o.data.lens = o.data.lens * kit.args('wide', 0.72, float)      # the long side of the picture now holds the width of the scene
+        # the floor, turned onto its side, would be a grey wall: the AIs float in the dark, lit
+        if o.type == 'MESH' and o.name.startswith('Plane') and o.dimensions.x > 40: o.hide_render = True
 kit.render(kit.args('out', 'shots3d/' + shot), frames=FRAMES)
