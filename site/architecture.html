@@ -250,7 +250,7 @@ function tick(){var vh=stack.clientHeight,top=stack.scrollTop;secs.forEach(funct
 stack.addEventListener('scroll',function(){requestAnimationFrame(tick)},{passive:true});addEventListener('resize',tick);
 document.addEventListener('keydown',function(e){if(e.key==='ArrowDown'||e.key==='PageDown'||e.key===' '){e.preventDefault();go(cur+1)}if(e.key==='ArrowUp'||e.key==='PageUp'){e.preventDefault();go(cur-1)}});
 // the film plays while its screen is in front; the sound comes with the button
-var v=document.getElementById('v'),snd=document.getElementById('snd');
+var v=document.getElementById('v'),snd=document.getElementById('snd'),sndi=document.getElementById('sndi');if(!v){v={muted:true,play:function(){return Promise.resolve()},pause:function(){}};sndi={}}
 function sync(){if(!v)return;if(cur===0&&!document.hidden){v.play().catch(function(){})}else v.pause()}
 // the sound: tried at once (a browser that knows the visitor allows it), otherwise the film starts mute and takes its sound at the first tap, key or click
 var userMuted=false;
