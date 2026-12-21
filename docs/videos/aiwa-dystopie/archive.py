@@ -82,6 +82,8 @@ if _TLJ and not V3:        # the montage in pieces (remix.py): the sequences, th
         SHOTS.append(shot(sh["t0"], sh["n"], ["r", "l", "c"][k % 3], (12 - 24 * (k % 2), -12 + 24 * (k % 2)), (1.0, 1.1 + 0.03 * (k % 3)), TINT[sh["seq"]], ghost=sh["ghost"]))
 FLASHES, FXE, SEGL, ANIM, CLEAN = [], [], [], [], []
 OPEN_END = 0.0
+CLOSE_START = 0.0       # where the last block of voices begins (after the presentation film); 0 when there is none
+RESTARTS = []           # the moments when the set shuts and comes back on
 ANIM_DIR = os.environ.get("AIWA_ANIM")
 if V3:
     TL = _TLJ; TOTAL = TL["total"]; END_AT = TL["end_at"]; INSERTS = []; SEQ = {}; FLASHES = TL["flashes"]; FXE = TL["fx"]; ANIM = TL.get("anim", []) if ANIM_DIR else []
@@ -92,6 +94,8 @@ if V3:
             SEGL.append((sg["t0"], sg["t1"], "C", sg["src"])); _c = sg["t1"]
             if sg.get("clean"): CLEAN.append((sg["t0"], sg["t1"]))
     OPEN_END = next((x[0] for x in SEGL if x[2] == "C"), TOTAL)
+    if SEGL and SEGL[-1][2] == "V" and any(x[2] == "C" for x in SEGL): CLOSE_START = [x for x in SEGL if x[2] == "C"][-1][1]
+    RESTARTS = [OPEN_END] + ([CLOSE_START] if CLOSE_START else [])
     SHOTS.clear()
     for sh in TL["shots"]:
         k = sh["k"]
@@ -369,6 +373,23 @@ def crescendo(t):
     r = min(1.0, max(0.0, (t - 1.0) / max(1.0, OPEN_END - 1.0)))
     return 0.07 + 0.88 * r ** 1.6
 
+def crescendo2(t):
+    """The passage that comes back at the end: the set is already breaking, and it ends in disorder."""
+    r = min(1.0, max(0.0, (t - CLOSE_START) / max(1.0, END_AT - CLOSE_START)))
+    return 0.35 + 0.6 * r ** 1.2
+
+def restart(t, b, rng):
+    """The television restarts: the picture shrinks to a line and goes out, a flash of snow, then it comes on again."""
+    u = t - b
+    if u < -0.14:
+        w = (u + 0.40) / 0.26; last = draw_unit(unit_at(b - 0.05), b - 0.05, rng); hh = max(2, int(H * (1 - w) ** 3))
+        f = np.zeros((H, W, 3), np.uint8); y = (H - hh) // 2; f[y:y + hh] = cv2.resize(last, (W, hh)); return tv(f, t, 0.3 + 0.5 * w, rng)
+    if u < 0.0:
+        return tv(snow(rng, 0.9 if u > -0.07 else 0.45), t, 1.0, rng)
+    v = u / 0.5; f = draw_unit(unit_at(b + 0.001), max(t, b + 0.001), rng)
+    f = (f.astype(np.float32) * min(1.0, 0.25 + v * 1.2)).astype(np.uint8)
+    return tv(f, t, 1.0 - 0.9 * v, rng)
+
 def draw_unit(u, t, rng):
     k, a, b, d = u; tc = min(max(t, a), max(a, b - 1.0 / FPS))
     if k == "C": return clip_frame(d[3] + (tc - d[0]))
@@ -378,7 +399,9 @@ def draw_unit(u, t, rng):
     else: base = scene(d, tc)
     if UNI:
         # the dystopia rises: from a faint tracking trouble to a set that tears itself, until the presentation film begins (clean)
-        return tv(base, tc, crescendo(tc), rng) if tc < OPEN_END else base
+        if tc < OPEN_END: return tv(base, tc, crescendo(tc), rng)
+        if CLOSE_START and tc >= CLOSE_START: return tv(base, tc, crescendo2(tc), rng)
+        return base
     return tv(base, tc, level(tc), rng)
 
 def _scale_about(f, s, cx=0.5, cy=0.5):
@@ -448,6 +471,8 @@ def render3(i):
             f = cv2.GaussianBlur(f, (0, 0), 4 + 2 * (1 - w)); f = (f.astype(np.float32) * (1 - w) ** 1.2).astype(np.uint8)
         return f
     if UNI and t < 1.0: return tv(draw_unit(unit_at(t), t, rng), t, 1.0 - (t - 0.5) * 2, rng)      # the television comes on
+    for b_ in RESTARTS:
+        if b_ - 0.40 <= t < b_ + 0.50: return restart(t, b_, rng)
     tr = next((x for x in TRANS if x[0] - HALF <= t < x[0] + HALF), None)
     if tr:
         A = draw_unit(tr[2], t, rng); B = draw_unit(tr[3], t, rng)
