@@ -63,7 +63,8 @@ LINES = [L1, L2, L3, L4, L5a, L5b, L6, L7, L8, L9, L10, L11, L12, L13]
 # the film in four blocks: the opening lines (their animations), the presentation film up to « Forget mails… », three lines (the old world, and what is given), the presentation film up to « Just grow with her. »,
 # three lines (the amplification, the new beginning, for everyone), the end of the presentation film. All in the style of the presentation film.
 # the film: the opening lines with their scenes, then the presentation film, whole (what lay between « Forget mails… » and « Discover a social and economic operating system » is gone)
-PLAN = [("V", LINES[:8]), ("C", 0.0, END, [], True, True)]
+# the opening lines, the presentation film whole, then the passage that was left out (science, the economy, to give and to forgive, self-amplification, the new beginning, for everyone), in the same disorder
+PLAN = [("V", LINES[:8]), ("C", 0.0, END, [], True, True), ("V", LINES[8:])]
 GLITCH = {"V": 0.55, "C": 0.45}
 _used = {}
 
