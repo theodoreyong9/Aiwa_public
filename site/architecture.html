@@ -51,7 +51,8 @@ p.lead b{color:var(--ink);font-weight:500}
 /* the film */
 .film{position:relative;width:min(960px,100%,calc((100dvh - 470px)*1.778));min-width:min(100%,300px);aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line),0 30px 90px rgba(138,92,255,.35)}
 .film video{width:100%;height:100%;object-fit:cover;display:block}
-.snd{position:absolute;left:14px;bottom:14px;height:40px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:rgba(5,4,8,.6);color:var(--ink);font:500 11px/1 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(8px)}
+.snd{position:absolute;left:10px;bottom:10px;width:28px;height:28px;padding:0;border-radius:50%;border:1px solid var(--line);background:rgba(5,4,8,.6);color:var(--ink);cursor:pointer;backdrop-filter:blur(8px);display:grid;place-items:center;opacity:.8}
+.snd svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .dl{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:22px}
 .dl a{text-decoration:none;color:var(--ink);padding:14px 22px;border-radius:14px;font:600 15px/1 Geist,system-ui;border:1px solid var(--line);background:var(--card);transition:.2s}
 .dl a:hover{border-color:var(--pink);transform:translateY(-2px)}
@@ -216,7 +217,7 @@ p.lead b{color:var(--ink);font-weight:500}
         <g class="orb-spin" style="animation-duration:19s"><circle cx="130" cy="120" r="9" fill="url(#g-cy)"/></g>
         <g class="float"><circle cx="180" cy="120" r="42" fill="url(#g-orb)"/>
           <g fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2"><path d="M142 108q19-9 38 0t38 0"/><path d="M139 123q20-9 41 0t41 0"/><path d="M144 138q18-9 36 0t36 0"/></g></g>
-      </svg></div><div class="kick" data-a style="--i:0">The agent</div><h2 data-a style="--i:1">A situation <em>is a tuple.</em></h2><div class="caps"><p data-a style="--i:3">One agent, five ways to be there, many situations. Each situation it works in is described by six coordinates.</p><p data-a style="--i:4">Five rules say which situations can exist, so a new one is placed before anything is built.</p></div>
+      </svg></div><div class="kick" data-a style="--i:0">The agent</div><h2 data-a style="--i:1">A situation <em>is a tuple.</em></h2><div class="caps"><p data-a style="--i:3">One agent, two contexts, many situations. Each situation it works in is described by six coordinates.</p><p data-a style="--i:4">Five rules say which situations can exist, so a new one is placed before anything is built.</p></div>
 </div></section>
 <section class="sec" style="--g:rgba(64,224,255,.2);--gx:50%">
 <div class="inner one scroll">
@@ -251,7 +252,13 @@ document.addEventListener('keydown',function(e){if(e.key==='ArrowDown'||e.key===
 // the film plays while its screen is in front; the sound comes with the button
 var v=document.getElementById('v'),snd=document.getElementById('snd');
 function sync(){if(!v)return;if(cur===0&&!document.hidden){v.play().catch(function(){})}else v.pause()}
-if(snd)snd.onclick=function(){v.muted=!v.muted;snd.textContent=v.muted?'Sound on':'Sound off';if(!v.muted)v.play().catch(function(){})};
+// the sound: tried at once (a browser that knows the visitor allows it), otherwise the film starts mute and takes its sound at the first tap, key or click
+var userMuted=false;
+function icon(){sndi.innerHTML=v.muted?'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 6M22 9l-5 6"/>':'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>'}
+function start(){if(!v.muted)return;if(userMuted)return;v.muted=false;icon();v.play().catch(function(){v.muted=true;icon();v.play().catch(function(){})})}
+v.muted=false;icon();v.play().catch(function(){v.muted=true;icon();v.play().catch(function(){})});
+['click','touchend','pointerup','keydown'].forEach(function(e){addEventListener(e,function(){if(cur===0)start()},{passive:true})});
+snd.onclick=function(e){e.stopPropagation();v.muted=!v.muted;userMuted=v.muted;icon();if(!v.muted)v.play().catch(function(){})};
 document.addEventListener('visibilitychange',sync);
 tick();
 </script>

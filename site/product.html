@@ -51,7 +51,8 @@ p.lead b{color:var(--ink);font-weight:500}
 /* the film */
 .film{position:relative;width:min(960px,100%,calc((100dvh - 470px)*1.778));min-width:min(100%,300px);aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line),0 30px 90px rgba(138,92,255,.35)}
 .film video{width:100%;height:100%;object-fit:cover;display:block}
-.snd{position:absolute;left:14px;bottom:14px;height:40px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:rgba(5,4,8,.6);color:var(--ink);font:500 11px/1 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(8px)}
+.snd{position:absolute;left:10px;bottom:10px;width:28px;height:28px;padding:0;border-radius:50%;border:1px solid var(--line);background:rgba(5,4,8,.6);color:var(--ink);cursor:pointer;backdrop-filter:blur(8px);display:grid;place-items:center;opacity:.8}
+.snd svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .dl{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:22px}
 .dl a{text-decoration:none;color:var(--ink);padding:14px 22px;border-radius:14px;font:600 15px/1 Geist,system-ui;border:1px solid var(--line);background:var(--card);transition:.2s}
 .dl a:hover{border-color:var(--pink);transform:translateY(-2px)}
@@ -135,7 +136,7 @@ p.lead b{color:var(--ink);font-weight:500}
 </div></section>
 <section class="sec" style="--g:rgba(255,79,216,.24);--gx:50%">
 <div class="inner one scroll">
-<div class="kick" data-a style="--i:0">Floor A · Your agent</div><h2 data-a style="--i:1">One agent. <em>Five ways</em> to be with you.</h2><div class="cards" style="--n:5"><div class="card" data-a style="--i:3;--c:var(--pink)"><h3>She acts for you.</h3><p>She answers you and acts for you: say it or write it, she carries it out, says what she is doing, and can undo it. Everything she does is in a journal.</p></div><div class="card" data-a style="--i:4;--c:var(--gold)"><h3>She reacts with you.</h3><p>Translation, perception: in your calls and around you, she tells you what to say or do after what she heard, drawing only on the tags you chose.</p></div><div class="card" data-a style="--i:5;--c:var(--cyan)"><h3>She discovers with you.</h3><p>You write one or more tags: she talks them through with you, at your place and in the world.</p></div><div class="card" data-a style="--i:6;--c:var(--violet)"><h3>She thinks with you.</h3><p>She watches over you, tells you the next move, and pushes you to act. She asks before she acts, and does only what you allowed.</p></div><div class="card" data-a style="--i:7;--c:var(--pink)"><h3>She connects you.</h3><p>World and scan: she puts you in touch with the people and the pages that fit what you offer and what you look for.</p></div></div><p class="lead" data-a style="--i:9;margin-top:14px">You choose how she is there, in the agent. It never depends on the page you are on.</p>
+<div class="kick" data-a style="--i:0">Floor A · Your agent</div><h2 data-a style="--i:1">One agent. <em>Two contexts.</em></h2><div class="cards" style="--n:2"><div class="card" data-a style="--i:3;--c:var(--pink)"><h3>Your context.</h3><p>She acts for you. She answers you and acts for you: say it or write it, she carries it out, says what she is doing, and can undo it. Everything she does is in a journal.</p></div><div class="card" data-a style="--i:4;--c:var(--gold)"><h3>Its context.</h3><p>She connects you. World and scan: she puts you in touch with the people and the pages that fit what you offer and what you look for.</p></div></div><p class="lead" data-a style="--i:9;margin-top:14px">You choose how she is there, in the agent. It never depends on the page you are on.</p>
 </div></section>
 <section class="sec" style="--g:rgba(64,224,255,.2);--gx:50%">
 <div class="inner one scroll">
@@ -248,7 +249,13 @@ document.addEventListener('keydown',function(e){if(e.key==='ArrowDown'||e.key===
 // the film plays while its screen is in front; the sound comes with the button
 var v=document.getElementById('v'),snd=document.getElementById('snd');
 function sync(){if(!v)return;if(cur===0&&!document.hidden){v.play().catch(function(){})}else v.pause()}
-if(snd)snd.onclick=function(){v.muted=!v.muted;snd.textContent=v.muted?'Sound on':'Sound off';if(!v.muted)v.play().catch(function(){})};
+// the sound: tried at once (a browser that knows the visitor allows it), otherwise the film starts mute and takes its sound at the first tap, key or click
+var userMuted=false;
+function icon(){sndi.innerHTML=v.muted?'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 6M22 9l-5 6"/>':'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>'}
+function start(){if(!v.muted)return;if(userMuted)return;v.muted=false;icon();v.play().catch(function(){v.muted=true;icon();v.play().catch(function(){})})}
+v.muted=false;icon();v.play().catch(function(){v.muted=true;icon();v.play().catch(function(){})});
+['click','touchend','pointerup','keydown'].forEach(function(e){addEventListener(e,function(){if(cur===0)start()},{passive:true})});
+snd.onclick=function(e){e.stopPropagation();v.muted=!v.muted;userMuted=v.muted;icon();if(!v.muted)v.play().catch(function(){})};
 document.addEventListener('visibilitychange',sync);
 tick();
 </script>
