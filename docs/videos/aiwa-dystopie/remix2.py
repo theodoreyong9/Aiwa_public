@@ -192,7 +192,7 @@ def main():
                 if p["opt"] == "chorus" or p["text"] == "The new beginning.":
                     place(fx_drop(), t - 0.05, 0.9); sfx(4, t)
                     sw = fx_swell(x); place(sw, max(0.0, t - len(sw) / SR), 0.5)
-                place(x, t, 1.0, pan); place(fx_ping(), t - 0.02, 0.5)
+                place(x, t, 1.0, pan)
                 roles = p["roles"] or ["office"]; n = len(roles); span = max(0.45 * n, dry)
                 for i, r in enumerate(roles):
                     tl["shots"].append({"t0": round(t + span * i / n, 2), "img": photo(r), "ghost": photo(roles[(i + 1) % n]) if n > 1 else None, "k": k + i})

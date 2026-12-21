@@ -17,8 +17,7 @@ def block(name):
 
 consts = "\n".join(L[14:19]) + "\n" + [l for l in L if l.startswith("const E=")][0] + "\n"
 noise = [l for l in L if l.startswith("const noise=")][0]
-wipes = [l for l in L if l.startswith("const WIPES=")][0]
-helpers = "const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));\n" + wipes + "\n" + "\n".join(block(n) for n in ["glowRect", "orb", "font", "T", "strike", "link", "packet", "ring", "chip", "backdrop", "hud", "post", "shake", "ctr", "baseDraw", "glowBase", "shade", "bracket", "callout", "tracksNow", "netLinks", "liquidWipe"])
+helpers = "\n".join(block(n) for n in ["glowRect", "orb", "font", "T", "strike", "link", "packet", "ring", "chip", "backdrop", "hud", "post", "shake", "ctr", "baseDraw", "glowBase", "shade", "bracket", "callout", "tracksNow", "netLinks"])
 
 page = '''<!doctype html>
 <!-- « Le recommencement » : les scènes des voix, faites avec la page de la vidéo de présentation (aiwa-real/video.html) : ses fonctions de dessin, son grain, sa vignette, ses secousses, son en-tête,
@@ -44,23 +43,18 @@ window.READY=Promise.all([document.fonts.load('600 40px Geist'),document.fonts.l
 const SCN={
   interface:{dir:'base-dys',n:78},direct:{dir:'base-dys',n:88},vanish:{dir:'base-dys',n:73},itself:{dir:'base-dys',n:83},server:{dir:'base-dys',n:153},inference:{dir:'base-dys',n:63},
   unpredictable:{dir:'base-dys',n:53},science:{dir:'base-dys',n:78},economy:{dir:'base-dys',n:68},amplify:{dir:'base-dys',n:68},
-  give:{dir:'../aiwa-real/base-metal',name:'give',n:125,off:.8},begin:{dir:'../aiwa-real/base-metal',name:'aiwa',n:125,off:.4},everyone:{dir:'../aiwa-real/base',name:'os',n:186,off:.3}};
+  give:{dir:'../aiwa-real/base',name:'give',n:118,off:.8},begin:{dir:'../aiwa-real/base',name:'aiwa',n:118,off:.4},everyone:{dir:'../aiwa-real/base',name:'os',n:186,off:.3}};
 function drawScene(name,l,t){
   if(name==='everyone'){baseDraw();c.fillStyle='rgba(5,4,8,.2)';c.fillRect(0,0,W,H);glowBase(.5,20);
     const ns=tracksNow(TRACKS.chi,l);c.save();netLinks(ns,3,260,t,CYAN,.5);
     for(const n of ns){const col=[PINK,CYAN,VIOLET,GOLD][n.id%4],r=6+Math.min(8,(n.b-150)/12);orb(n.x,n.y,r,col,{a:n.a*E.o3(P(l,n.id*.004,n.id*.004+.3)||1),t:t+n.id,amp:1,glow:.9})}c.restore();return}
   baseDraw();glowBase(.35,24);shade(0,260,.3,0);shade(H*.7,H,0,.5)}
 window.TOTAL_SECONDS=(window.APLAN&&window.APLAN.total)||60;
-const baseOf=async(w,t)=>{const sc=SCN[w.scene],l=t-w.t0,li=Math.max(0,Math.min(sc.n-1,Math.round((l+(sc.off||0))*30)));return loadImg(`${sc.dir}/${sc.name||w.scene}/${String(li).padStart(5,'0')}.jpg`)};
 window.render=async function(t){c.setTransform(1,0,0,1,0,0);c.fillStyle='#050408';c.fillRect(0,0,W,H);
   const A=window.APLAN||{windows:[]};TOTAL=A.total||60;HITS=A.windows.map(w=>w.t0);
-  const ws=A.windows,HW=.22;let k=-1;for(let j=1;j<ws.length;j++){if(Math.abs(t-ws[j].t0)<HW&&Math.abs(ws[j].t0-ws[j-1].t1)<.6){k=j;break}}
-  const w=ws.find(x=>t>=x.t0&&t<x.t1);if(!w&&k<0)return;
-  const [sx,sy]=shake(t);
-  const mk=(ww,img)=>()=>{BASE=img;const l=Math.max(0,t-ww.t0);c.save();c.translate(sx,sy);const z=1+.014*l;c.translate(W/2,H/2);c.scale(z,z);c.translate(-W/2,-H/2);drawScene(ww.scene,l,t);c.restore()};
-  if(k>0){const a=await baseOf(ws[k-1],t),b=await baseOf(ws[k],t);liquidWipe(mk(ws[k-1],a),mk(ws[k],b),(t-(ws[k].t0-HW))/(2*HW),k+2,t)}
-  else{const img=await baseOf(w,t);mk(w,img)()}
-  post(t);hud(t)};
+  const w=A.windows.find(x=>t>=x.t0&&t<x.t1);if(!w)return;const l=t-w.t0,d=w.t1-w.t0,sc=SCN[w.scene];
+  const li=Math.max(0,Math.min(sc.n-1,Math.round((l+(sc.off||0))*30)));BASE=await loadImg(`${sc.dir}/${sc.name||w.scene}/${String(li).padStart(5,'0')}.jpg`);
+  const [sx,sy]=shake(t);c.save();c.translate(sx,sy);const z=1+.014*l;c.translate(W/2,H/2);c.scale(z,z);c.translate(-W/2,-H/2);drawScene(w.scene,l,t);c.restore();post(t);hud(t)};
 </script></body></html>
 '''
 open(os.path.join(HERE, "dys.html"), "w").write(page)
