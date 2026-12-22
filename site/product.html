@@ -236,7 +236,7 @@ function icon(){sndi.innerHTML=v.muted?'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="
 function start(){if(!v.muted)return;if(userMuted)return;v.muted=false;icon();v.play().catch(function(){v.muted=true;icon();v.play().catch(function(){})})}
 v.muted=false;icon();v.play().catch(function(){v.muted=true;icon();v.play().catch(function(){})});
 ['click','touchend','pointerup','keydown'].forEach(function(e){addEventListener(e,function(){if(cur===0)start()},{passive:true})});
-snd.onclick=function(e){e.stopPropagation();v.muted=!v.muted;userMuted=v.muted;icon();if(!v.muted)v.play().catch(function(){})};
+if(snd)snd.onclick=function(e){e.stopPropagation();v.muted=!v.muted;userMuted=v.muted;icon();if(!v.muted)v.play().catch(function(){})};
 document.addEventListener('visibilitychange',sync);
 tick();
 </script>
